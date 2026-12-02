@@ -2097,6 +2097,60 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
+        <!-- AOT: Table 5.4.1.1 row1 left-aligned, as in the PDF. -->
+        <amendment id="bc-121" sequence="2370" description="Correct alignment in Table 5.4.1.1 row1">
+            <target type="canonical-id" id="nbc.divB.part5.sect4.subsect1.art1.table1.row1"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect4.subsect1.art1.table1.row1"><entry align="left" valign="top">Performance Class</entry><entry align="left" valign="top">Maximum Air Leakage Rate, L/(s×m<super>2</super>), at a Pressure Differential of <measurement units="metric">75 Pa</measurement></entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <!-- AOT: Table 5.4.1.1 row2 left-aligned, as in the PDF. -->
+        <amendment id="bc-122" sequence="2371" description="Correct alignment in Table 5.4.1.1 row2">
+            <target type="canonical-id" id="nbc.divB.part5.sect4.subsect1.art1.table1.row2"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect4.subsect1.art1.table1.row2"><entry align="left" valign="middle" rowsep="0">1</entry><entry align="left" rowsep="0">0.05</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <!-- AOT: Table 5.4.1.1 row3 left-aligned, as in the PDF. -->
+        <amendment id="bc-123" sequence="2372" description="Correct alignment in Table 5.4.1.1 row3">
+            <target type="canonical-id" id="nbc.divB.part5.sect4.subsect1.art1.table1.row3"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect4.subsect1.art1.table1.row3"><entry align="left" rowsep="0">2</entry><entry align="left" rowsep="0">0.10</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <!-- AOT: Table 5.4.1.1 row4 left-aligned, as in the PDF. -->
+        <amendment id="bc-124" sequence="2373" description="Correct alignment in Table 5.4.1.1 row4">
+            <target type="canonical-id" id="nbc.divB.part5.sect4.subsect1.art1.table1.row4"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect4.subsect1.art1.table1.row4"><entry align="left" rowsep="0">3</entry><entry align="left" rowsep="0">0.15</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <!-- AOT: Table 5.4.1.1 row5 left-aligned, as in the PDF. -->
+        <amendment id="bc-125" sequence="2374" description="Correct alignment in Table 5.4.1.1 row5">
+            <target type="canonical-id" id="nbc.divB.part5.sect4.subsect1.art1.table1.row5"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect4.subsect1.art1.table1.row5"><entry align="left" rowsep="0">4</entry><entry align="left" rowsep="0">0.20</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <!-- AOT: Table 5.4.1.1 row6 left-aligned, as in the PDF. -->
+        <amendment id="bc-126" sequence="2375" description="Correct alignment in Table 5.4.1.1 row6">
+            <target type="canonical-id" id="nbc.divB.part5.sect4.subsect1.art1.table1.row6"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect4.subsect1.art1.table1.row6"><entry align="left">5</entry><entry align="left">0.50</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
     </amendments>
     
 </bc-overlay>
