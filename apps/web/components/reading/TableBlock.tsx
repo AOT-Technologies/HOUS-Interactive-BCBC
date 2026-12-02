@@ -138,7 +138,6 @@ const renderFormattedText = (
     // Legacy placeholders used in some table content
     .replace(/<>/g, '<italic>')
     .replace(/<\/>/g, '</italic>')
-    // AOT: Keep em/en dashes in table cells; only repair mis-encoded characters to the correct dash.
     .replace(/â€”/g, '—')
     .replace(/â€“/g, '–');
 
@@ -581,9 +580,6 @@ const getResolvedTableNumber = (table: TableWithRawSupport, siblingTableCount?: 
   const formingPartEntries = table.formingPart ?? table.forming_part;
   const articleRef = buildArticleReference(table.id);
   if (articleRef) {
-    // AOT: A table that is the only one in its Article is numbered after the Article alone (Table 3.1.6.3.,
-    // Table 3.1.8.4.). Sentence suffixes such as Table 1.1.1.1.(5) apply only when an Article holds several
-    // tables; ArticleBlock computes those and passes them in as tableNumberOverride.
     return articleRef;
   }
 
@@ -653,7 +649,6 @@ const formatFormingPartLabel = (reference: ParsedInternalReference): string | nu
   return null;
 };
 
-// AOT: The "Forming Part of" caption uses a plural label for several entries ("Sentences X and Y"), no comma before the final "and", and does not repeat the Article number.
 type FormingPartItem = {
   kind: 'Article' | 'Sentence' | 'Clause' | 'Subclause';
   article: string;
@@ -726,7 +721,6 @@ const formatFormingPartItems = (items: FormingPartItem[]): string => {
       joinWithAnd([`${group.article}.${group.tails[0]}`, ...group.tails.slice(1)])
     );
     const hasGroupWithSeveralItems = groups.some((group) => group.tails.length > 1);
-    // AOT: With three or more numbers, separate them with commas and put "and" (", and" after a group that already has its own "and") only before the last one.
     const body =
       groupTexts.length === 1
         ? groupTexts[0]
@@ -738,7 +732,6 @@ const formatFormingPartItems = (items: FormingPartItem[]): string => {
     return `${pretext} ${body}`;
   });
 
-  // AOT: Runs (Sentences ..., Clause ..., Article ...) are separated by commas; "and" appears only before the last run.
   return texts.reduce((text, next, index) =>
     index === 0
       ? next
@@ -746,7 +739,6 @@ const formatFormingPartItems = (items: FormingPartItem[]): string => {
   );
 };
 
-// AOT: Tables whose caption is printed as "Forming part of ..." with a lowercase "part"; every other table uses "Forming Part of ...".
 const LOWERCASE_FORMING_PART_TABLE_IDS = new Set<string>([
   'nbc.divA.part1.sect1.subsect1.art1.table1',
   'nbc.divA.part1.sect1.subsect1.art1.table2',
@@ -761,11 +753,9 @@ const LOWERCASE_FORMING_PART_TABLE_IDS = new Set<string>([
   'nbc.divB.part10.sect2.subsect3.art3.table9',
   'nbc.divB.part10.sect2.subsect3.art3.table10',
   'nbc.divBV2.part9.sect32.subsect3.art8.table1',
-  // AOT: Table 9.37.1.3. prints "Forming part of Sentence 9.37.1.3.(1)" in the BCBC source.
   'nbc.divBV2.part9.sect37.subsect1.art3.table1',
 ]);
 
-// AOT: Appendix Note tables that have no "Forming Part of ..." line.
 const NO_FORMING_PART_TABLE_IDS = new Set<string>([
   'nbc.divBV2.part9.appendix.appnote134b.table1',
   'nbc.divBV2.part9.appendix.appnote134c.table1',
@@ -777,7 +767,6 @@ const formatFormingPartText = (formingPart: FormingPartReference[] | undefined):
     return null;
   }
 
-  // AOT: Use the Code's caption wording when every entry is an Article, Sentence, Clause or Subclause; anything else falls back to the generic wording below.
   const pdfStyleItems: FormingPartItem[] = [];
   let allPdfStyle = true;
   for (const entry of formingPart) {
@@ -822,7 +811,6 @@ const getTableNumberDisplay = (tableNumber: string): string => {
     return normalized.endsWith('.') || normalized.endsWith(')') ? normalized : `${normalized}.`;
   }
 
-  // AOT: A number that already ends with a period (e.g. from Note A-Table 9.11.1.4. or A-9.23.13.) does not get a second period.
   const omitTrailingDot =
     normalized.endsWith('.') ||
     normalized.endsWith(')') ||
@@ -1540,8 +1528,6 @@ export const TableBlock: React.FC<TableBlockProps> = ({
     return true;
   });
   const formingPartEntries = rawTable.formingPart ?? rawTable.forming_part;
-  // AOT: Untitled worked-example tables in appendix Notes get no "Table A-..." caption.
-  // AOT: The same applies to an untitled table placed directly in a Note (e.g. A-9.23.13.).
   const isUntitledExampleTable =
     /\.(?:example\d+|appnote\d+)\.table\d+$/i.test(rawTable.id ?? '') && !(typeof resolvedTitle === 'string' && resolvedTitle.trim());
   const tableNumber = isUntitledExampleTable
@@ -1549,8 +1535,6 @@ export const TableBlock: React.FC<TableBlockProps> = ({
     : tableNumberOverride ?? getResolvedTableNumber(rawTable, appendixSiblingTableCount);
   const tableNumberDisplay = tableNumber ? getTableNumberDisplay(tableNumber) : null;
   const tableNotesHeading = tableNumberDisplay ? `Notes to ${tableNumberDisplay}:` : 'Table notes';
-  // AOT: No "Forming Part of ..." line is shown under Appendix C or D tables.
-  // AOT: A table forming part of an appendix Note reads "Forming Part of Note A-3.2.6.6.(1)" (the note number, not "Article 3."); Tables A-9.23.13.7.(3) and (4)-A/-B have no such line.
   const appnoteFormingPartNumber =
     formingPartEntries?.length === 1 &&
     /\.appendix\.appnote[A-Za-z0-9]+$/.test(formingPartEntries[0]?.target ?? '') &&
@@ -1683,7 +1667,6 @@ export const TableBlock: React.FC<TableBlockProps> = ({
   // for height matching.
   const pinnedHeaderFirstColRows = useMemo(() => {
     if (!usesSplitScrollLayout) return [];
-    // AOT: A first header cell that spans several columns (e.g. Table 3.2.3.1.-C "Exposing Building Face") cannot be pinned to column 0 without being drawn twice, so no sticky overlay is used.
     let col0Covered = 0;
     for (const row of displayHeaderRows) {
       if (col0Covered > 0) { col0Covered -= 1; continue; }

@@ -1340,7 +1340,6 @@ export const ReadingView: React.FC<ReadingViewProps> = ({
     return 'Note';
   };
 
-  // AOT: Figure numbers for appendix Notes whose figures are numbered by the Sentence they illustrate, listed in figure order.
   const APPENDIX_NOTE_FIGURE_NUMBERS: Record<string, string[]> = {
     'A-9.32.3.4.': [
       'A-9.32.3.4.(2)',
@@ -1428,7 +1427,6 @@ export const ReadingView: React.FC<ReadingViewProps> = ({
 
     appendBlockNumbers(note);
 
-    // AOT: Note A-9.32.3.4. numbers its six figures by the Sentence they illustrate, not -A to -F.
     const pdfFigureNumbers = APPENDIX_NOTE_FIGURE_NUMBERS[noteNumber];
     if (pdfFigureNumbers) {
       Array.from(figureNumberById.keys()).forEach((id, index) => {
@@ -1695,8 +1693,6 @@ export const ReadingView: React.FC<ReadingViewProps> = ({
       kind: 'application-note',
       referenceId: note.id,
     };
-    // AOT: Notes to Part 1 (Division B) print the Note title with a closing period,
-    // e.g. "A-1.1.2.1.(1) Objectives and Functional Statements Attributed to Acceptable Solutions."
     const noteTitle = note.title?.trim() || '';
     const displayNoteTitle =
       noteTitle && note.id.startsWith('nbc.divB.part1.appendix.') && !/[.?!:]$/.test(noteTitle)
@@ -2265,7 +2261,6 @@ export const ReadingView: React.FC<ReadingViewProps> = ({
         ? `${divisionLabel} - ${sectionNumberPrefix}.${subtree.subsection.number} ${subtree.subsection.title} PDF`
         : `${divisionLabel} - ${sectionNumberPrefix} ${resolvedSection.title} PDF`;
   const sectionViewPartTitle = currentPartNode?.title || slug[1];
-  // AOT: The Part "(See Note ...)" shows only before the first Section, not on every Section page, matching the printed Code.
   const showPartSeeAlso = showPartSeeAlsoOnSectionPage(currentPartNode, resolvedSection.id, subtree.mode);
 
   return (

@@ -118,7 +118,6 @@ describe('filterClause', () => {
   });
 });
 
-// AOT: Defined Terms by effective date
 import { getDefinitionForDate } from './revision-filter';
 import type { Definition } from './types';
 

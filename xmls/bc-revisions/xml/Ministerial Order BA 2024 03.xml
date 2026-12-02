@@ -116,7 +116,6 @@
               
               <revision seq="1" type="amendment" effective-date="2024-08-27" id="bc-mo-2024-03-003" status="current">
                 <content>
-                  <!-- AOT: Note A-3.2.10.2.(1) and (2) -->
                   <text>A fire alarm system shall be installed in <ref type="term" target="bldng">buildings</ref> designed and constructed in accordance with <ref type="internal" target="nbc.divB.part3.sect2.subsect10" display-type="long"/>. (See <ref type="internal" target="nbc.divB.part3.appendix.appnote321021and2" display-type="short">Note A-3.2.10.2.(1) and (2)</ref>.)</text>
                 </content>
                 <change-summary>Added new sentence requiring fire alarm systems in buildings designed per Subsection 3.2.10.</change-summary>
@@ -174,7 +173,6 @@
               <revision seq="1" type="amendment" effective-date="2024-08-27" id="bc-mo-2024-03-005" status="current">
                 <content>
                   <title>Requirements for Residential Buildings with a Single Exit</title>
-                  <!-- AOT: Note A-3.2.10. and Note A-3 indicators -->
                   <see-also xml:id="nbc.divB.part3.sect2.subsect10.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote3210" display-type="short">Note A-3.2.10.</ref>) (See also <ref type="internal" target="nbc.divB.part3.appendix.appnote1" display-type="short">Note A-3</ref>.)</see-also>
                   
                   <article xml:id="nbc.divB.part3.sect2.subsect10.art1" number="1">
@@ -229,7 +227,6 @@
                       <clause xml:id="nbc.divB.part3.sect2.subsect10.art1.sent4.clause5" letter="e">
                         <text>care facilities accepted for residential use pursuant to provincial legislation.</text>
                       </clause>
-                      <!-- AOT: Note A-3.2.10.1.(4) indicator -->
                       <see-also xml:id="nbc.divB.part3.sect2.subsect10.art1.sent4.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote321014" display-type="short">Note A-3.2.10.1.(4)</ref>.)</see-also>
                     </sentence>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect10.art1.sent5" number="5">
@@ -239,7 +236,6 @@
                   
                   <article xml:id="nbc.divB.part3.sect2.subsect10.art2" number="2">
                     <title>Building Construction</title>
-                    <!-- AOT: Note A-3.2.10.2.(1) and (2); "Sentences 3.2.5.12.(2) to (4)"; NFPA 13 title once; Amendment 56 adds "and as required by Sentence (2)," -->
                     <!-- Revision 6 (MO BA 2024 06, 56) is recorded here because the merge engine cannot target an element added by an earlier revision. -->
                     <sentence xml:id="nbc.divB.part3.sect2.subsect10.art2.sent1" number="1" revised="yes">
                       <revision-history>
@@ -255,7 +251,6 @@
                         </revision>
                       </revision-history>
                     </sentence>
-                    <!-- AOT: Note A-3.2.10.2.(1) and (2); Amendment 57 strikes out "in accordance with Sentence (1)" -->
                     <!-- Revision 6 (MO BA 2024 06, 57) is recorded here because the merge engine cannot target an element added by an earlier revision. -->
                     <sentence xml:id="nbc.divB.part3.sect2.subsect10.art2.sent2" number="2" revised="yes">
                       <revision-history>
@@ -288,7 +283,6 @@
                       <clause xml:id="nbc.divB.part3.sect2.subsect10.art2.sent3.clause5" letter="e">
                         <text>have signs posted in conspicuous locations near each landing to indicate that storage is not permitted.</text>
                       </clause>
-                      <!-- AOT: Note A-3.2.10.1.(3) indicator (as worded in MO BA 2024 03; the Note is A-3.2.10.2.(3)) -->
                       <see-also xml:id="nbc.divB.part3.sect2.subsect10.art2.sent3.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote321023" display-type="short">Note A-3.2.10.1.(3)</ref>.)</see-also>
                     </sentence>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect10.art2.sent4" number="4">
@@ -346,7 +340,6 @@
                     <sentence xml:id="nbc.divB.part3.sect2.subsect10.art4.sent3" number="3">
                       <text>
                         <ref type="term" target="t">Suite</ref> entry doors shall have a <ref type="term" target="fr-prtct">fire-protection rating</ref> of not less than <measurement units="metric">45 min</measurement>.</text>
-                      <!-- AOT: Note A-3.2.10.4.(3) indicator -->
                       <see-also xml:id="nbc.divB.part3.sect2.subsect10.art4.sent3.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote321043" display-type="short">Note A-3.2.10.4.(3)</ref>.)</see-also>
                     </sentence>
                   </article>
@@ -1191,7 +1184,6 @@
               </original>
               <revision seq="1" type="amendment" effective-date="2024-08-27" id="bc-mo-2024-03-012" status="current">
                 <content>
-                  <!-- AOT: "of Division A/B" inside the link -->
                   <text>The requirements of this Subsection apply to</text>
                   <clause xml:id="nbc.divC.part2.sect2.subsect7.art1.sent1.clause1" letter="a">
                     <text><ref type="term" target="bldng">buildings</ref> within the scope of <ref type="internal" target="nbc.divB.part3" display-type="short">Part 3 of Division B</ref> which include <ref type="term" target="bldng">buildings</ref> designed and constructed in accordance with <ref type="internal" target="nbc.divB.part3.sect2.subsect10" display-type="short">Subsection 3.2.10. of Division B</ref>,</text>

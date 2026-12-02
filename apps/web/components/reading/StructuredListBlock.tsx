@@ -2,7 +2,6 @@ import React from 'react';
 import type { StructuredList } from '@bc-building-code/bcbc-parser';
 import './StructuredListBlock.css';
 
-// AOT: Lists whose labels the printed Code shows as text ("(a)", "(1)", "1.", "(i)", "A.", "a)"). These labels are written as text instead of drawn as CSS markers. Each list is identified by the start of its first item. Lists not included here (e.g. the Appendix D clause lists labelled "a)", "i)") keep the CSS markers.
 const TEXT_LABELS: Array<[string, string]> = [
   // "(1)", "(2)": Notes A-3.8.2.5., A-5.4.1.1.(3), A-9.10.13.2.(1) and the A-9.25.5.2. references.
   ['be not less than 2 600 mm wide', '(n)'],
@@ -24,7 +23,6 @@ const TEXT_LABELS: Array<[string, string]> = [
   ['Determine for each storey the span', '(a)'],
   ['sum_{1} = 6 + 6 = 12 m', '(a)'],
   ['For a 3.5 kPa specified snow load', '(a)'],
-  // AOT: The design-review list in Note A-4.1.8.19.(2) is labelled (a) to (e).
   ['site-specific spectra,', '(a)'],
   // "A.", "B.": Note A-9.36.2.4.(1); "a)", "b)": Article D-2.6.6.; "(i)", "(ii)": Note A-9.36.2.4.(1) example.
   ['calculate the effective thermal resistance', 'A.'],
@@ -35,7 +33,6 @@ const TEXT_LABELS: Array<[string, string]> = [
 function listLabel(type: string, items: Array<{ content?: string }>, index: number): string | null {
   const first = (items[0]?.content ?? '').trim();
   const entry = TEXT_LABELS.find(([prefix]) => first.startsWith(prefix));
-  // AOT: Every reference list in the printed Code is labelled (1), (2) ...
   const format = entry ? entry[1] : type === 'bibliography' ? '(n)' : null;
   const letter = String.fromCharCode(97 + index);
   const roman = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x'][index] ?? String(index + 1);
@@ -130,7 +127,6 @@ export const StructuredListBlock: React.FC<StructuredListBlockProps> = ({
       return (
         <dl className={`structuredList structuredList--${list.type}`}>
           {list.items.map((item, index) => {
-            // AOT: Items supplied only as "SYMBOL= meaning" text (e.g. "AFUE= annual fuel ..." in the notes to Tables 9.36.3.10. and 9.36.4.2.) are split at "=" so both the symbol and its meaning are shown.
             const rawContent = (item as { content?: string }).content;
             const splitAt = item.symbol === undefined && item.description === undefined && rawContent ? rawContent.indexOf('=') : -1;
             const symbol = splitAt > 0 ? rawContent!.slice(0, splitAt).trim() : item.symbol ?? '';
@@ -161,7 +157,6 @@ export const StructuredListBlock: React.FC<StructuredListBlockProps> = ({
     case 'organization':
       return (
         <div className="structuredList structuredList--organization">
-          {/* AOT: Each organization is shown as one plain line, "ABBR  Full name (www.example.org)", with no table, caption or column headings. */}
           {list.items.map((item, index) => (
             <p key={item.id || `${list.type}-${index}`} className="structuredList__organization-row">
               <span className="structuredList__organization-abbreviation">{item.abbreviation}</span>
@@ -182,7 +177,6 @@ export const StructuredListBlock: React.FC<StructuredListBlockProps> = ({
     case 'bibliography':
       return (
         <div className="structuredList structuredList--bibliography">
-          {/* AOT: The bibliography lead-in "References:" is plain text, not bold. */}
           {list.header ? (
             <p className="structuredList__bibliography-header">{list.header}</p>
           ) : null}

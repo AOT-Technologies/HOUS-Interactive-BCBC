@@ -5,7 +5,6 @@ import type { StructuredList } from '@bc-building-code/bcbc-parser';
 import { StructuredListBlock } from './StructuredListBlock';
 
 describe('StructuredListBlock organization list', () => {
-  // AOT: Organizations render as plain lines, not as a table.
   it('renders each organization as a plain line like the PDF', () => {
     const list = {
       type: 'organization',

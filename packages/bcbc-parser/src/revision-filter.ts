@@ -6,16 +6,6 @@
 
 import type { Sentence, Clause, Subclause, Revision, Definition } from './types';
 
-/**
- * AOT: the definition in force on the effective date.
- * Uses the latest dated version on or before the date (same rule as sentences). A version with
- * an empty term and definition means the definition is not in the Code on that date, so null is
- * returned. Without a date, or without revisions, the definition is returned as is (current text).
- *
- * @param definition - Definition item, possibly with revisions
- * @param effectiveDate - Date to filter by (YYYY-MM-DD format)
- * @returns The definition for the date, or null when it is not in the Code on that date
- */
 export function getDefinitionForDate(
   definition: Definition,
   effectiveDate?: string

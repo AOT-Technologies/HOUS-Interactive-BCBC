@@ -61,8 +61,6 @@ export const SentenceBlock: React.FC<SentenceBlockProps> = ({
   const sentenceOrganizations =
     (filteredSentence as Sentence & { organizations?: Organization[] }).organizations || [];
   const sentenceEquations = (filteredSentence as { equations?: Array<{ id: string; type?: string; latex?: string; plainText?: string; mathml?: string; image?: string; imageSrc?: string }> }).equations || [];
-  // AOT: a Defined Terms list shows each definition as in force on the selected date
-  // (a definition not yet added, or struck out, on that date is left out).
   const sentenceLists = ((filteredSentence as Sentence & { lists?: StructuredList[] }).lists || []).map(
     (list): StructuredList =>
       list.type === 'definition' && effectiveDate

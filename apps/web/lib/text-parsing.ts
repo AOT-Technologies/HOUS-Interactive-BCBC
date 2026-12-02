@@ -253,7 +253,6 @@ function avoidDuplicateLeadingReferenceType(precedingText: string, displayText: 
       if (sameType) {
         // Verify the prior ref is in a list context (comma/or/and separated)
         // Line breaks (from <lb/>) separate refs visually; they are not list separators.
-        // AOT: Only a real separator ("," / "and" / "or") forms a reference list; references separated only by whitespace (line breaks in table cells) keep their "Table" word.
         const trailingAfterLastRef = /\[REF:[^\]]+\][^\S\n]*(?:,\s*(?:(?:and|or)\s*)?|(?:and|or)\s*)$/i;
         if (trailingAfterLastRef.test(precedingText)) {
           return displayText.slice(displayMatch[0].length);
@@ -681,7 +680,6 @@ function getCrossReferenceDisplayText(
     shouldExpandShortArticleRef ? 'medium' : format,
     currentDivision
   );
-  // AOT: In a table cell, an unlabelled Sentence reference in "number" format shows its full number (9.32.3.9.(2), not "(2)"), and the second or later table of an Article keeps its letter suffix (Table 9.32.3.10.-B).
   if (renderContext?.kind === 'table' && parsedReference?.kind === 'section') {
     if (format === 'number' && parsedReference.sentence && !parsedReference.clause) {
       fallback = formatInternalReference(referenceId, 'medium').replace(/^Sentence /, '');
@@ -776,7 +774,6 @@ function formatInternalReference(referenceId: string, format?: InternalRefFormat
 
     if (figure) {
       const figureNumber = baseNumber || appendixLetter || '';
-      // AOT: The second or later figure of an appendix Article keeps its letter suffix (Figure D-2.6.1.-B).
       const figureIndex = Number(figure);
       if (article && figureIndex > 1) {
         const figureSuffix = `-${String.fromCharCode(64 + figureIndex)}`;
@@ -840,7 +837,6 @@ function formatInternalReference(referenceId: string, format?: InternalRefFormat
 
   if (subclause) {
     const number = toRoman(asNumber(subclause) ?? Number.NaN);
-    // AOT: An unlabelled Subclause reference keeps its Clause, and in "medium" format its Sentence too: "(b)(ii)", "Subclause (1)(b)(ii)".
     const clauseLetter = clause ? toAlphabetOrdinal(asNumber(clause) ?? Number.NaN) : '';
     if (format === 'shortNum' && clauseLetter) {
       return `(${clauseLetter})(${number})`;
@@ -1325,7 +1321,6 @@ export function parseTextWithMarkers(
   // Use non-greedy match to capture everything between [[ and ]],
   // while also supporting spaced forms like:
   // [ [REF:functional-statement:fs03] - [REF:sub-objective:nbc-obj-os1.2] ]
-  // AOT: Tolerate a stray comma before the closing bracket (e.g. "... nbc-obj-op2.3] ,]" in Table 9.38.1.1.) so raw [REF:...] markers are not left on the page.
   const doubleBracketRegex = /\[\s*\[([\s\S]*?)\]\s*,?\s*\]/g;
 
   while ((match = doubleBracketRegex.exec(sanitizedText)) !== null) {
@@ -1406,14 +1401,9 @@ export function parseTextWithMarkers(
             marker.format as InternalRefFormat
           )
           : marker.type === 'tableNote'
-            // AOT: A table note marker sits directly after its value, as printed in the Code
-            // ("1(3)", "Separations(1)"), so the space the source data puts before it is dropped.
             ? sanitizedText.substring(lastIndex, marker.start).replace(/[ \t]+$/, '')
             : sanitizedText.substring(lastIndex, marker.start);
 
-      // AOT: In a list of references such as "(a) to (c), (e) to (i)", the space after the comma is wrapped in
-      // .cross-reference-list__space so that tables whose PDF prints the tight form "(c),(e)" can hide it in CSS;
-      // every other place looks the same.
       const listSeparator =
         marker.type === 'crossref' && previousMarker?.type === 'crossref'
           ? precedingSegment.match(/^,(\s+)$/)
@@ -1521,7 +1511,6 @@ export function parseTextWithMarkers(
               format: marker.format as InternalRefFormat,
               interactive,
               preserveDisplayText: Boolean(marker.crossRefLabel || spectableTableNoteLabel),
-              // AOT: Tell the link when the text already supplies the closing period, so a resolved Note label does not add a second one.
               followedByPeriod: /^\s*\./.test(sanitizedText.slice(marker.end + crossRefDisplay.consumed)),
               currentDivision:
                 renderContext?.kind !== 'table'
@@ -1799,8 +1788,6 @@ export function parseTextWithMarkers(
           // Add separator if not last
           if (!isLast) {
             // Determine separator based on next part type.
-            // AOT: The spaces around "," and "-" are wrapped in .compound-ref__space so that tables whose PDF
-            // prints the tight form "[F31,F51-OP1.1]" can hide them in CSS; every other table looks the same.
             const nextPart = parts[i + 1];
             const space = (suffix: string) =>
               React.createElement('span', { key: `sp-${marker.start}-${i}-${suffix}`, className: 'compound-ref__space' }, ' ');

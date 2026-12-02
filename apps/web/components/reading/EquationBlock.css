@@ -14,7 +14,6 @@
   margin: 0;
 }
 
-/* AOT: block formulas are left-aligned, as in the MO/PDF. */
 .equation-block--block {
   display: block;
   text-align: left;
@@ -40,8 +39,6 @@
   color: var(--typography-color-primary, #313132);
 }
 
-/* AOT: tall glyphs (radicals, stacked fractions, superscripts) must not be cut off.
-   Wide formulas keep a horizontal scroll on narrow screens; the padding gives tall glyphs room. */
 .equation-block--block .equation-block__mathml {
   overflow-x: auto;
   overflow-y: auto;
@@ -82,7 +79,6 @@
   margin-left: 0;
 }
 
-/* AOT: a block formula inside a table cell stays centred, as before. */
 .table-block .equation-block--block {
   text-align: center;
   margin-left: auto;

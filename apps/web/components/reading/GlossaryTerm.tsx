@@ -21,11 +21,6 @@ import { useUIStore } from '../../lib/stores/ui-store';
 import { parseTextWithMarkers } from '../../lib/text-parsing';
 import './GlossaryTerm.css';
 
-/**
- * AOT: glossary-map.json definitions keep their [REF:...] markers (for italic nested terms),
- * so the screen-reader label uses the plain wording: a term marker becomes its label, other markers
- * their label (or nothing), and sub/superscript markers their text.
- */
 const definitionToPlainText = (definition: string): string =>
   definition
     .replace(/\[REF:term:[^:\]]*:([^\]]*)\]/g, '$1')

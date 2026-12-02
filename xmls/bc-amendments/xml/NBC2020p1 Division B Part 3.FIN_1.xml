@@ -99,7 +99,6 @@
                 <new-content source="bc">
                     <article xml:id="nbc.divB.part3.sect1.subsect2.art7" number="7">
                         <title>Group A, Division 2, Low Occupant Load</title>
-                        <!-- AOT: The PDF prints "(See Note A-3.1.2.7.)" under the Article heading; the BC Article had no see-also. -->
                         <see-also xml:id="nbc.divB.part3.sect1.subsect2.art7.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote.a3.1.2.7" display-type="short">Note A-3.1.2.7.</ref>)</see-also>
                         
                         <sentence xml:id="nbc.divB.part3.sect1.subsect2.art7.sent1" number="1">
@@ -108,7 +107,6 @@
                                 <text>the number of persons in the <ref type="term" target="t">suite</ref> does not exceed 30, and</text>
                             </clause>
                             <clause xml:id="nbc.divB.part3.sect1.subsect2.art7.sent1.clause2" letter="b">
-                                <!-- AOT: Unit printed "1 hr" as in the PDF. -->
                                 <text>except as permitted by <ref type="internal" target="nbc.divB.part3.sect1.subsect2.art7.sent2" display-type="short"/>, the <ref type="term" target="t">suite</ref> is separated from the remainder of the <ref type="term" target="bldng">building</ref> by a <ref type="term" target="fr-prtn">fire separation</ref> having a <ref type="term" target="fr-rtnc-">fire-resistance rating</ref> of not less than <measurement units="metric">1 hr</measurement>.</text>
                             </clause>
                         </sentence>
@@ -116,7 +114,6 @@
                             <text>The <ref type="term" target="fr-prtn">fire separation</ref> required by <ref type="internal" target="nbc.divB.part3.sect1.subsect2.art7.sent1" display-type="short"/> need not have a <ref type="term" target="fr-rtnc-">fire-resistance rating</ref> where the <ref type="term" target="t">suite</ref> is located in a <ref type="term" target="bldng">building</ref> that is <ref type="term" target="prnklrd">sprinklered</ref> throughout.</text>
                         </sentence>
                         <sentence xml:id="nbc.divB.part3.sect1.subsect2.art7.sent3" number="3">
-                            <!-- AOT: "suite’s" with a curly apostrophe, all italic, as in the PDF. -->
                             <text>A permanent sign, with lettering not less than <measurement units="metric">50 mm</measurement> high with a <measurement units="metric">12 mm</measurement> stroke, indicating the lesser of the <ref type="term" target="ccpnt-ld">occupant load</ref> for the <ref type="term" target="t">suite</ref> or 30 persons, shall be posted in a conspicuous location near the <ref type="term" target="t">suite’s</ref> principal entrance.</text>
                         </sentence>
                     </article>
@@ -139,7 +136,6 @@
                 <new-content source="bc">
                     <article xml:id="nbc.divB.part3.sect1.subsect2.art8" number="8">
                         <title>Daycare Facilities for Children</title>
-                        <!-- AOT: The PDF prints "(See Note A-3.1.2.8.)" under the Article heading; the BC Article had no see-also. -->
                         <see-also xml:id="nbc.divB.part3.sect1.subsect2.art8.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote.a3.1.2.8" display-type="short">Note A-3.1.2.8.</ref>)</see-also>
                         
                         <sentence xml:id="nbc.divB.part3.sect1.subsect2.art8.sent1" number="1">
@@ -180,7 +176,6 @@
                 <new-content source="bc">
                     <article xml:id="nbc.divB.part3.sect1.subsect4.art8" number="8">
                         <title>Exterior Cladding</title>
-                        <!-- AOT: The second Article of "Article 3.2.2.51. or 3.2.2.60." is a number reference, so the word is printed once, as in the PDF. -->
                         <sentence xml:id="nbc.divB.part3.sect1.subsect4.art8.sent1" number="1">                            <text>Except as provided in <ref type="internal" target="nbc.divB.part3.sect1.subsect4.art8.sent2" display-type="short"/>, cladding on an exterior wall assembly of a <ref type="term" target="bldng">building</ref> or part of a <ref type="term" target="bldng">building</ref> conforming to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art51" display-type="long"/> or <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art60" display-type="number"/> shall consist of</text>
                             <clause xml:id="nbc.divB.part3.sect1.subsect4.art8.sent1.clause1" letter="a">
                                 <text><ref type="term" target="ncmbtbl">noncombustible</ref> cladding, or</text>
@@ -188,7 +183,6 @@
                             <clause xml:id="nbc.divB.part3.sect1.subsect4.art8.sent1.clause2" letter="b">
                                 <text>except as provided in <ref type="internal" target="nbc.divB.part3.sect1.subsect4.art8.sent4" display-type="short"/>, a wall assembly that satisfies the criteria of <ref type="internal" target="nbc.divB.part3.sect1.subsect5.art5.sent1.clause2" display-type="long"/>.</text>
                             </clause>
-                            <!-- AOT: The PDF prints this see-also after the last Clause; the BC Sentence had none. -->
                             <see-also xml:id="nbc.divB.part3.sect1.subsect4.art8.sent1.seealso">(See Note A-3.1.4.8.(1).) (See also Notes A-3.1.5.5.(1)(b)(i) and A-3.1.5.5.(1)(b)(ii).)</see-also>
                         </sentence>
                         
@@ -305,7 +299,6 @@
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part3.sect2.subsect2.art14.sent1" number="1">
-                        <!-- AOT: no comma after "elevator lobby"; "Articles 3.2.2.20. to 3.2.2.92." -->
                         <text>A rooftop enclosure for elevator machinery, an elevator lobby or for a <ref type="term" target="rvc-rm">service room</ref> shall be constructed in accordance with the type of construction required by Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art20" display-type="number">3.2.2.20.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art92" display-type="number">3.2.2.92.</ref></text>
                     </sentence>
                 </new-content>
@@ -323,7 +316,6 @@
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part3.sect2.subsect2.art14.sent2" number="2">
-                        <!-- AOT: no comma after "elevator lobby"; "Sentences 3.3.1.3.(4) to (6)" -->
                         <text>A rooftop enclosure for elevator machinery, an elevator lobby or for a <ref type="term" target="rvc-rm">service room</ref>, not more than one <ref type="term" target="tr">storey</ref> high, and that does not serve as part of a <ref type="term" target="mn-f-gr">means of egress</ref> for an <ref type="term" target="ccpnc">occupancy</ref> on a roof in accordance with Sentences <ref type="internal" target="nbc.divB.part3.sect3.subsect1.art3.sent4" display-type="number">3.3.1.3.(4)</ref> to <ref type="internal" target="nbc.divB.part3.sect3.subsect1.art3.sent6" display-type="number">(6)</ref>, is not required to have a <ref type="term" target="fr-rtnc-">fire-resistance rating</ref>.</text>
                     </sentence>
                 </new-content>
@@ -521,7 +513,6 @@
                         <clause xml:id="nbc.divB.part3.sect2.subsect4.art16.sent1.clause3" letter="c">
                             <text>every other egress facility that has been designed and identified as an <ref type="term" target="xt">exit</ref> and has all the features of a required <ref type="term" target="xt">exit</ref>.</text>
                         </clause>
-                        <!-- AOT: Note A-3.2.4.16.(1) indicator -->
                         <see-also xml:id="nbc.divB.part3.sect2.subsect4.art16.sent1.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote74" display-type="short">Note A-3.2.4.16.(1)</ref>.)</see-also>
                     </sentence>
                 </new-content>
@@ -545,7 +536,6 @@
                         <clause xml:id="nbc.divB.part3.sect2.subsect4.art18.sent1.clause2" letter="b">
                             <text><ref type="term" target="lrt-gnl">alert signals</ref> are clearly audible in continuously staffed locations, and where there are no continuously staffed locations, throughout the <ref type="term" target="flr-r">floor area</ref> and throughout any <ref type="term" target="ccpnc">occupancy</ref> on a roof.</text>
                         </clause>
-                        <!-- AOT: Note A-3.2.4.18.(1) indicator -->
                         <see-also xml:id="nbc.divB.part3.sect2.subsect4.art18.sent1.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote76" display-type="short">Note A-3.2.4.18.(1)</ref>.)</see-also>
                     </sentence>
                 </new-content>
@@ -636,7 +626,6 @@
                             <text>consist of strobe lights conforming to <ref type="standard" target="ulcs526"/> that are designed to operate as part of the fire alarm system, and</text>
                         </clause>
                         <clause xml:id="nbc.divB.part3.sect2.subsect4.art19.sent5.clause2" letter="b">
-                            <!-- AOT: CAN/ULC-S524 without edition date -->
                             <text>be located in conformance with the installation requirements for visible signal devices in CAN/ULC-S524, “Standard for Installation of Fire Alarm Systems.”</text>
                         </clause>
                     </sentence>
@@ -664,11 +653,9 @@
                         <clause xml:id="nbc.divB.part3.sect2.subsect4.art19.sent6.clause2" letter="b">
                             <text>be connected to, and activated by,</text>
                             <subclause xml:id="nbc.divB.part3.sect2.subsect4.art19.sent6.clause2.subclause1" number="1">
-                                <!-- AOT: Article 9.10.19.1. (was 9.9.10.19.) -->
                                 <text>the <ref type="term" target="mk-lrm">smoke alarms</ref> required by Article <ref type="internal" target="nbc.divB.part3.sect2.subsect4.art20" display-type="number">3.2.4.20.</ref> and <ref type="internal" target="nbc.divBV2.part9.sect10.subsect19.art1" display-type="number">9.10.19.1.</ref>, or</text>
                             </subclause>
                             <subclause xml:id="nbc.divB.part3.sect2.subsect4.art19.sent6.clause2.subclause2" number="2">
-                                <!-- AOT: Article 9.10.19.8. (was 9.9.10.1.) -->
                                 <text>the <ref type="term" target="mk-dtctr">smoke detectors</ref> permitted by Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect4.art20" display-type="number">3.2.4.20.</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect4.art21" display-type="number">3.2.4.21.</ref> or <ref type="internal" target="nbc.divBV2.part9.sect10.subsect19.art8" display-type="number">9.10.19.8.</ref>, and</text>
                             </subclause>
                         </clause>
@@ -693,7 +680,6 @@
             <insert>
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part3.sect2.subsect4.art19.sent7" number="7">
-                        <!-- AOT: Term link now covers "adaptable dwelling unit" (italic in the PDF). -->
                         <text>Each <ref type="term" target="bc-dptbl-dwllng-nt">adaptable dwelling unit</ref> shall be provided with special outlet boxes and cover plates that</text>
                         <clause xml:id="nbc.divB.part3.sect2.subsect4.art19.sent7.clause1" letter="a">
                             <text>are designed, located and wired specifically to allow strobe lights to operate in conformance with</text>
@@ -711,7 +697,6 @@
                             <text>are installed in the locations described in <ref type="internal" target="nbc.divB.part3.sect2.subsect4.art19.sent4.clause5" display-type="medium"/>, and</text>
                         </clause>
                         <clause xml:id="nbc.divB.part3.sect2.subsect4.art19.sent7.clause4" letter="d">
-                            <!-- AOT: Term link now covers "adaptable dwelling units" (italic in the PDF). -->
                             <text>for the purposes of providing power to the strobe lights that may be connected to the outlet boxes, are assumed that the total special outlets for at least 20 percent of the <ref type="term" target="bc-dptbl-dwllng-nt">adaptable dwelling units</ref> in the <ref type="term" target="bldng">building</ref> are in use.</text>
                         </clause>
                     </sentence>
@@ -788,7 +773,6 @@
                     <clause xml:id="nbc.divB.part3.sect2.subsect5.art12.sent2.clause1" letter="a">
                         <text>in a <ref type="term" target="bldng">building</ref> of Group C <ref type="term" target="mjr-ccpn">major occupancy</ref> containing no other <ref type="term" target="mjr-ccpn">major occupancies</ref> that</text>
                         <subclause xml:id="nbc.divB.part3.sect2.subsect5.art12.sent2.clause1.subclause1" number="1">
-                            <!-- AOT: Removed the extra pretext "or" so the list ends "3.2.2.52. or 3.2.2.55., or" as in the PDF (was "or or"). -->
                             <text>is not more than 4 <ref type="term" target="tr">storeys</ref> in <ref type="term" target="bldng-hg">building height</ref> and conforms to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art47" display-type="long"/>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art49" display-type="number"/><ref type="internal" target="nbc.divB.part3.sect2.subsect2.art51" display-type="medium" pretext=","/>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art52" display-type="number"/> or <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art55" display-type="number"/>, or</text>
                         </subclause>
                         <subclause xml:id="nbc.divB.part3.sect2.subsect5.art12.sent2.clause1.subclause2" number="2">
@@ -813,7 +797,7 @@
             <insert>
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part3.sect2.subsect5.art12.sent10" number="10">
-                        <text>Fast response sprinklers shall be installed in <ref type="term" target="rdntl-cc">residential occupancies</ref>, <ref type="term" target="ca-cc">care occupancies</ref>, <ref type="term" target="trtm-cc">treatment occupancies</ref> and <ref type="term" target="dtnt-cc">detention occupancies</ref>. (See <ref type="internal" target="nbc.divB.part3.appendix.appnote3251210" display-type="short">Note A-3.2.5.12.(10)</ref>.)<!-- AOT: Note A-3.2.5.12.(10), not the Part 9 Note appnote12a --></text>
+                        <text>Fast response sprinklers shall be installed in <ref type="term" target="rdntl-cc">residential occupancies</ref>, <ref type="term" target="ca-cc">care occupancies</ref>, <ref type="term" target="trtm-cc">treatment occupancies</ref> and <ref type="term" target="dtnt-cc">detention occupancies</ref>. (See <ref type="internal" target="nbc.divB.part3.appendix.appnote3251210" display-type="short">Note A-3.2.5.12.(10)</ref>.)</text>
                     </sentence>
                 </new-content>
             </insert>
@@ -897,7 +881,6 @@
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: "a suite shall be separated", without "in other than business and personal services occupancies" -->
                         <text>Except as permitted by <ref type="internal"
                                                               target="nbc.divB.part3.sect3.subsect1.art1.sent2"
                                                               display-type="short"
@@ -967,7 +950,6 @@
                 <new-content source="bc">
                     <article xml:id="nbc.divB.part3.sect3.subsect1.art3" number="3">
                         <title>Means of Egress</title>
-                        <!-- AOT: Note A-3.3.1.3. indicator -->
                         <see-also xml:id="nbc.divB.part3.sect3.subsect1.art3.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote3313" display-type="short">Note A-3.3.1.3.</ref>)</see-also>
                         
                         <sentence xml:id="nbc.divB.part3.sect3.subsect1.art3.sent1" number="1">                            <text><ref type="term" target="cc-t-xt">Access to exit</ref> within <ref type="term" target="flr-r">floor areas</ref> shall conform to <ref type="internal" target="nbc.divB.part3.sect3.subsect2" display-type="long" pretext="Subsections"/><ref type="internal" target="nbc.divB.part3.sect3.subsect5" display-type="long" pretext="to"/>, in addition to the requirements of this Subsection.</text>
@@ -997,12 +979,10 @@
                                 <text>on the <ref type="term" target="tr">storey</ref> immediately below the roof.</text>
                             </clause>
                         </sentence>
-                        <!-- AOT: Unit typo "m m²" corrected to "m²", as in the PDF. -->
                         <sentence xml:id="nbc.divB.part3.sect3.subsect1.art3.sent9" number="9">                            <text>A rooftop enclosure which is more than <measurement units="metric">200 m²</measurement> in area shall be provided with at least 2 <ref type="term" target="mn-f-gr">means of egress</ref>.</text>
                         </sentence>
                         <sentence xml:id="nbc.divB.part3.sect3.subsect1.art3.sent10" number="10">                            <text>Two points of egress shall be provided for a <ref type="term" target="rvc-pc">service space</ref> referred to in <ref type="internal" target="nbc.divB.part3.sect2.subsect1.art1.sent8" display-type="long"/> if</text>
                             <clause xml:id="nbc.divB.part3.sect3.subsect1.art3.sent10.clause1" letter="a">
-                                <!-- AOT: Unit typo "m m²" corrected to "m²", as in the PDF. -->
                                 <text>the area is more than <measurement units="metric">200 m²</measurement>, or</text>
                             </clause>
                             <clause xml:id="nbc.divB.part3.sect3.subsect1.art3.sent10.clause2" letter="b">
@@ -1059,7 +1039,6 @@
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: no Note indicator in the lead-in; Note A-3.3.1.7.(1) stays after Clause (e) -->
                         <text>Every <ref type="term" target="flr-r"> floor area</ref> that is not <ref type="term" target="prnklrd">sprinklered</ref> throughout and that has an <ref type="term" target="brrr-fr">accessible</ref> path of travel shall</text>
                     </new-content>
                 </element-replace>
@@ -1077,7 +1056,6 @@
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: Linked the defined term "persons with disabilities" (italic in the PDF). -->
                         <text><ref type="term" target="bc-prsn-wth-dsblts">persons with disabilities</ref> can be accommodated in each zone, and</text>
                     </new-content>
                 </element-replace>
@@ -1159,8 +1137,6 @@
                             <text>be not less than <measurement units="metric">1 500 mm</measurement> deep from the outside face of the exterior wall to the inside edge of the balcony with a clear perpendicular dimension of not less than <measurement units="metric">1 700 mm</measurement>, and</text>
                         </clause>
                         <clause xml:id="nbc.divB.part3.sect3.subsect1.art7.sent4.clause3" letter="c">
-                            <!-- AOT: Unit typo "m m²" corrected to "m²", as in the PDF. -->
-                            <!-- AOT: Linked the defined term "accessible" (italic in the PDF). -->
                             <text>provide not less than <measurement units="metric">2 m²</measurement> of balcony space for each <ref type="term" target="bc-cc-t-ccbl">accessible</ref> sleeping room or bed space.</text>
                         </clause>
                     </sentence>
@@ -1182,7 +1158,6 @@
             <insert>
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part3.sect3.subsect1.art7.sent5" number="5">
-                        <!-- AOT: Term link now covers the defined term "horizontal exit" (italic in the PDF). -->
                         <text>The <ref type="term" target="flr-r">floor area</ref> on either side of a <ref type="term" target="hrzntl-x">horizontal exit</ref> conforming to <ref type="internal" target="nbc.divB.part3.sect4.subsect6.art10" display-type="long"/> is permitted to be considered as a zone in applying the requirements of <ref type="internal" target="nbc.divB.part3.sect3.subsect1.art7.sent1.clause2" display-type="medium"/>.</text>
                     </sentence>
                 </new-content>
@@ -1277,11 +1252,9 @@
                 <new-content source="bc">
                     <article xml:id="nbc.divB.part3.sect3.subsect2.art18" number="18">
                         <title>Daycare Facilities for Children under 30 Months</title>
-                        <!-- AOT: Article-level Note A-3.3.2.18. indicator -->
                         <see-also xml:id="nbc.divB.part3.sect3.subsect2.art18.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote.a3.3.2.18" display-type="short">Note A-3.3.2.18.</ref>)</see-also>
 
                         <sentence xml:id="nbc.divB.part3.sect3.subsect2.art18.sent1" number="1">
-                            <!-- AOT: Note A-3.1.5.21.(1) reference removed (not in the source) -->
                             <text>A daycare facility for children where children under 30 months are accommodated shall be located</text>
                             <clause xml:id="nbc.divB.part3.sect3.subsect2.art18.sent1.clause1" letter="a">
                                 <text>in a <ref type="term" target="bldng">building</ref> that is <ref type="term" target="prnklrd">sprinklered</ref> throughout, or</text>
@@ -1324,7 +1297,6 @@
                         <sentence xml:id="nbc.divB.part3.sect3.subsect2.art18.sent5" number="5">
                             <text><ref type="term" target="mk-lrm">Smoke alarms</ref> required by <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent4" display-type="short"/> shall</text>
                             <clause xml:id="nbc.divB.part3.sect3.subsect2.art18.sent5.clause1" letter="a">
-                                <!-- AOT: "Sentences 3.2.4.20.(6) and (12)" as in the source -->
                                 <text>comply with Sentences <ref type="internal" target="nbc.divB.part3.sect2.subsect4.art20.sent6" display-type="number">3.2.4.20.(6)</ref> and <ref type="internal" target="nbc.divB.part3.sect2.subsect4.art20.sent12" display-type="number">(12)</ref>, and</text>
                             </clause>
                             <clause xml:id="nbc.divB.part3.sect3.subsect2.art18.sent5.clause2" letter="b">
@@ -1431,7 +1403,6 @@
 
         <!-- ================================================================== -->
         <!-- Amendment: Fix reference range in Article 3.3.5.6.(1)              -->
-        <!-- AOT: source: "Sentences 3.3.4.2.(4) and (5)"                       -->
         <!-- ================================================================== -->
 
         <amendment id="bc-281" sequence="60.1"
@@ -1448,7 +1419,6 @@
 
         <!-- ================================================================== -->
         <!-- Amendment: Fix reference range in Article 3.3.5.7.(2)              -->
-        <!-- AOT: source: "Clauses 3.3.4.2.(5)(b) to (d)"                       -->
         <!-- ================================================================== -->
 
         <amendment id="bc-282" sequence="60.2"
@@ -1465,7 +1435,6 @@
 
         <!-- ================================================================== -->
         <!-- Amendment: Fix reference label in Article 3.3.5.9.(1)              -->
-        <!-- AOT: Self-service Storage Buildings is Section                    -->
         <!-- 3.9 in BCBC (sect9/sect10 swapped in re-organize-nodes.xml)        -->
         <!-- ================================================================== -->
 
@@ -1659,10 +1628,8 @@
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- AOT: Articles 3.4.2.1. to 3.4.6.8. corrections (SME feedback)      -->
         <!-- ================================================================== -->
 
-        <!-- AOT: Clause 3.4.2.1.(2)(a) - "Table 3.4.2.1.-A"                    -->
         <amendment id="bc-284" sequence="68.01"
                    description="Show Table 3.4.2.1.-A in Clause 3.4.2.1.(2)(a)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect2.art1.sent2.clause1"/>
@@ -1675,7 +1642,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Subclause 3.4.2.1.(2)(b)(ii) - "Table 3.4.2.1.-B"             -->
         <amendment id="bc-285" sequence="68.02"
                    description="Show Table 3.4.2.1.-B in Subclause 3.4.2.1.(2)(b)(ii)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect2.art1.sent2.clause2.subclause2"/>
@@ -1688,7 +1654,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.4.2.1.(4) - "Sentences 3.3.4.4.(1) to (4)"         -->
         <amendment id="bc-286" sequence="68.03"
                    description="Show second reference as number only in Sentence 3.4.2.1.(4)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect2.art1.sent4"/>
@@ -1701,7 +1666,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Note references show the Note number only (no title)          -->
         <!-- Subclause 3.4.2.4.(2)(b)(iii) - Note A-3.1.8.1.(1)(b)              -->
         <amendment id="bc-287" sequence="68.04"
                    description="Show Note A-3.1.8.1.(1)(b) without its title in Subclause 3.4.2.4.(2)(b)(iii)">
@@ -1715,7 +1679,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.4.3.4.(2) - Note A-9.8.7.4.                        -->
         <amendment id="bc-288" sequence="68.05"
                    description="Show Note A-9.8.7.4. without its title in Sentence 3.4.3.4.(2)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect3.art4.sent2"/>
@@ -1728,7 +1691,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.4.6.5.(6)(a) - Note A-9.8.7.4.                       -->
         <amendment id="bc-289" sequence="68.06"
                    description="Show Note A-9.8.7.4. without its title in Clause 3.4.6.5.(6)(a)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect6.art5.sent6.clause1"/>
@@ -1741,7 +1703,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.4.6.5.(9) - Note A-9.8.7.2.                        -->
         <amendment id="bc-290" sequence="68.07"
                    description="Show Note A-9.8.7.2. without its title in Sentence 3.4.6.5.(9)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect6.art5.sent9.seealso"/>
@@ -1752,7 +1713,6 @@
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.4.6.6.(1) - Note A-9.8.8.1.                        -->
         <amendment id="bc-291" sequence="68.08"
                    description="Show Note A-9.8.8.1. without its title in Sentence 3.4.6.6.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect6.art6.sent1.seealso"/>
@@ -1763,7 +1723,6 @@
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.4.6.6.(7) - Note A-9.8.8.6.(1)                     -->
         <amendment id="bc-292" sequence="68.09"
                    description="Show Note A-9.8.8.6.(1) without its title in Sentence 3.4.6.6.(7)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect6.art6.sent7"/>
@@ -1776,7 +1735,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Article 3.4.6.8. - Note A-9.8.4.                              -->
         <amendment id="bc-293" sequence="68.10"
                    description="Show Note A-9.8.4. without its title in Article 3.4.6.8.">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect6.art8.seealso"/>
@@ -1801,21 +1759,18 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.4.3.2.(6)(b) - "protected floor spaces"              -->
         <amendment id="bc-295" sequence="68.12"
                    description="Remove extra space in protected floor spaces in Clause 3.4.3.2.(6)(b)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect3.art2.sent6.clause2"/>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: The plural "s" of protected floor spaces is not italic, as in the PDF. -->
                         <text><ref type="term" target="prt-flr-spc">protected floor space</ref>s conforming to <ref type="internal" target="nbc.divB.part3.sect2.subsect8.art5" display-type="long"/> are provided at each floor level and the <ref type="term" target="prt-flr-spc">protected floor space</ref> on a floor level has not less than <measurement units="metric">0.5 m<super>2</super></measurement> of space for each occupant of that floor level of the <ref type="term" target="ntrcnnct">interconnected floor space</ref>.</text>
                     </new-content>
                 </element-replace>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.4.3.2.(8) - "Tables 3.4.3.2.-A and -B"             -->
         <amendment id="bc-296" sequence="68.13"
                    description="Show Tables 3.4.3.2.-A and 3.4.3.2.-B in Sentence 3.4.3.2.(8)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect3.art2.sent8"/>
@@ -1828,7 +1783,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Table 3.4.3.2.-A title - space before "in Group A"            -->
         <amendment id="bc-297" sequence="68.14"
                    description="Add missing space in Table 3.4.3.2.-A title">
             <target type="child-element" parent-id="nbc.divB.part3.sect4.subsect3.art2.table1"
@@ -1840,7 +1794,6 @@
             </replace>
         </amendment>
 
-        <!-- AOT: Tables 3.4.3.2.-A and -B - stacked stair widths shown         -->
         <!-- on separate lines: each row is split in two, other cells span both -->
         <!-- Table 3.4.3.2.-A                                                   -->
         <amendment id="bc-298" sequence="68.15"
@@ -1971,12 +1924,10 @@
         </amendment>
         
         <!-- ================================================================== -->
-        <!-- AOT: Articles 3.4.4.1. to 3.4.6.18. corrections (SME feedback) -->
         <!-- Measurements followed by punctuation are written as plain text so  -->
         <!-- no space is shown before the punctuation (e.g. "2 h.")             -->
         <!-- ================================================================== -->
 
-        <!-- AOT: Sentence 3.4.4.1.(1) - restore 3.3.5.4.(3) and                -->
         <!-- 3.4.4.2.(2) references; remove space in "45 min,"                  -->
         <amendment id="bc-306" sequence="68.20"
                    description="Show Sentences (2), 3.3.5.4.(3), 3.4.4.2.(2) and 3.4.4.3.(1) in Sentence 3.4.4.1.(1)">
@@ -1990,7 +1941,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.4.4.1.(2) - "2 h."                                 -->
         <amendment id="bc-307" sequence="68.21"
                    description="Remove space before period after 2 h in Sentence 3.4.4.1.(2)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect4.art1.sent2"/>
@@ -2003,7 +1953,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.4.4.2.(2)(b) - "15 m,"                               -->
         <amendment id="bc-308" sequence="68.22"
                    description="Remove space before comma after 15 m in Clause 3.4.4.2.(2)(b)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect4.art2.sent2.clause2"/>
@@ -2016,7 +1965,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.4.4.3.(1) - "3.2.3.13.(1) and (3)"                 -->
         <amendment id="bc-309" sequence="68.23"
                    description="Show Sentences 3.4.4.1.(1) and 3.2.3.13.(1) and (3) in Sentence 3.4.4.3.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect4.art3.sent1"/>
@@ -2029,7 +1977,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.4.5.1.(2)(b) - "ISO 3864-1" (no edition)             -->
         <amendment id="bc-310" sequence="68.24"
                    description="Show ISO 3864-1 without edition year in Clause 3.4.5.1.(2)(b)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect5.art1.sent2.clause2"/>
@@ -2042,7 +1989,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.4.5.1.(2)(c) - "ISO 7010" (no edition)               -->
         <amendment id="bc-311" sequence="68.25"
                    description="Show ISO 7010 without edition year in Clause 3.4.5.1.(2)(c)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect5.art1.sent2.clause3"/>
@@ -2055,7 +2001,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.4.5.1.(4) - "CAN/ULC-S572" (no edition)            -->
         <amendment id="bc-312" sequence="68.26"
                    description="Show CAN/ULC-S572 without edition year in Sentence 3.4.5.1.(4)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect5.art1.sent4"/>
@@ -2068,7 +2013,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.4.5.1.(7) - "Sentences (2) to (5)" (same      -->
         <!-- range-reference display issue)                                  -->
         <amendment id="bc-313" sequence="68.27"
                    description="Show second reference as number only in Sentence 3.4.5.1.(7)">
@@ -2082,7 +2026,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.4.6.4.(2)(b) - "1 100 mm."                           -->
         <amendment id="bc-314" sequence="68.28"
                    description="Remove space before period in Clause 3.4.6.4.(2)(b)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect6.art4.sent2.clause2"/>
@@ -2095,7 +2038,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.4.6.4.(5) - "900 mm."                              -->
         <amendment id="bc-315" sequence="68.29"
                    description="Remove space before period in Sentence 3.4.6.4.(5)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect6.art4.sent5"/>
@@ -2108,7 +2050,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.4.6.6.(5) - "100 mm."                              -->
         <amendment id="bc-316" sequence="68.30"
                    description="Remove space before period in Sentence 3.4.6.6.(5)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect6.art6.sent5"/>
@@ -2121,7 +2062,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.4.6.7.(1) - add reference to Sentence (3)          -->
         <amendment id="bc-317" sequence="68.31"
                    description="Add reference to Sentence (3) in Sentence 3.4.6.7.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect6.art7.sent1"/>
@@ -2134,7 +2074,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.4.6.11.(3) - "Clauses 3.3.1.7.(1)(d) and (e)" -->
         <amendment id="bc-318" sequence="68.32"
                    description="Show second reference as clause letter only in Sentence 3.4.6.11.(3)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect6.art11.sent3"/>
@@ -2147,7 +2086,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Clauses 3.4.6.15.(1)(e) and (3)(e) - standards shown          -->
         <!-- without edition, per BCBC 2024 MO                                  -->
         <amendment id="bc-319" sequence="68.33"
                    description="Show CAN/CGSB-12.1 as in the MO in Subclause 3.4.6.15.(1)(e)(i)">
@@ -2218,7 +2156,6 @@
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: "'s" after building is not italic, as in the PDF. -->
                         <text>the locking device releases upon actuation of the <ref type="term" target="lrm-gnl">alarm signal</ref> from the <ref type="term" target="bldng">building</ref>'s fire alarm system,</text>
                     </new-content>
                 </element-replace>
@@ -2231,14 +2168,12 @@
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: "'s" after building is not italic, as in the PDF. -->
                         <text>actuation of the <ref type="term" target="lrm-gnl">alarm signal</ref> from the <ref type="term" target="bldng">building</ref>'s fire alarm system,</text>
                     </new-content>
                 </element-replace>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentences 3.4.6.16.(5) and (6) - clause letters               -->
         <!-- out of order; text order already matches the MO                    -->
 
         <amendment id="bc-326" sequence="68.40"
@@ -2320,7 +2255,6 @@
                 </new-content>
             </replace>
         </amendment>
-        <!-- AOT: Clause 3.4.6.16.(6)(c) - "Subclause (b)(iii)"                 -->
         <amendment id="bc-334" sequence="68.50"
                    description="Show Subclause (b)(iii) in Clause 3.4.6.16.(6)(c)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect6.art16.sent6.clause3"/>
@@ -2359,7 +2293,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.4.6.17.(7) - "Articles 3.4.3.1. to 3.4.3.3." -->
         <amendment id="bc-337" sequence="68.53"
                    description="Show Articles 3.4.3.1. to 3.4.3.3. in Sentence 3.4.6.17.(7)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect6.art17.sent7"/>
@@ -2372,7 +2305,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.4.6.18.(2) - "Sentences 3.4.6.16.(5) and (6)" -->
         <amendment id="bc-338" sequence="68.54"
                    description="Show second reference as number only in Sentence 3.4.6.18.(2)">
             <target type="canonical-id" id="nbc.divB.part3.sect4.subsect6.art18.sent2"/>
@@ -2385,7 +2317,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.6.2.8.(1)(a) - "2 h,"                                -->
         <amendment id="bc-339" sequence="68.55"
                    description="Remove space before comma after 2 h in Clause 3.6.2.8.(1)(a)">
             <target type="canonical-id" id="nbc.divB.part3.sect6.subsect2.art8.sent1.clause1"/>
@@ -2398,7 +2329,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.7.2.2.(11) - "150 females."                        -->
         <amendment id="bc-340" sequence="68.56"
                    description="Remove space before period in Sentence 3.7.2.2.(11)">
             <target type="canonical-id" id="nbc.divB.part3.sect7.subsect2.art2.sent11"/>
@@ -2412,12 +2342,10 @@
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- AOT: Articles 3.2.2.18. to 3.2.2.38. corrections (SME feedback) -->
         <!-- Base (March 8, 2024) content; Revision 1 fixes are in              -->
         <!-- Ministerial Order BA 2024 01.xml                                   -->
         <!-- ================================================================== -->
 
-        <!-- AOT: Sentence 3.2.2.18.(1) - periods after Article numbers         -->
         <amendment id="bc-341" sequence="68.60"
                    description="Show periods after all Article references in Sentence 3.2.2.18.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art18.sent1"/>
@@ -2430,7 +2358,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.18.(2) - "Articles 3.2.2.20. to 3.2.2.92." -->
         <amendment id="bc-342" sequence="68.61"
                    description="Remove repeated Article word in ranges in Sentence 3.2.2.18.(2)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art18.sent2"/>
@@ -2443,7 +2370,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.19.(1) - "Articles 3.2.2.20. to 3.2.2.92." -->
         <amendment id="bc-343" sequence="68.62"
                    description="Remove repeated Article word in range in Sentence 3.2.2.19.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art19.sent1"/>
@@ -2456,7 +2382,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.23.(1) - "Articles 3.2.2.24. to 3.2.2.28." -->
         <amendment id="bc-344" sequence="68.63"
                    description="Remove repeated Article word in range in Sentence 3.2.2.23.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art23.sent1"/>
@@ -2469,7 +2394,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Table 3.2.2.25. - title number without "(1)"                  -->
         <amendment id="bc-345" sequence="68.64"
                    description="Show Table 3.2.2.25. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect2.subsect2.art25.table1" position="first-child"/>
@@ -2480,7 +2404,6 @@
             </insert>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.28.(2) - "Clause (1)(b)"                       -->
         <amendment id="bc-346" sequence="68.65"
                    description="Show Clause (1)(b) without Article number in Sentence 3.2.2.28.(2)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art28.sent2"/>
@@ -2493,7 +2416,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.29.(1) - "Articles 3.2.2.30. to 3.2.2.34." -->
         <amendment id="bc-347" sequence="68.66"
                    description="Remove repeated Article word in range in Sentence 3.2.2.29.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art29.sent1"/>
@@ -2506,7 +2428,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Table 3.2.2.30. - title number without "(1)"                  -->
         <amendment id="bc-348" sequence="68.67"
                    description="Show Table 3.2.2.30. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect2.subsect2.art30.table1" position="first-child"/>
@@ -2517,7 +2438,6 @@
             </insert>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.38.(1) - "Articles 3.2.2.39. to 3.2.2.41." -->
         <amendment id="bc-349" sequence="68.68"
                    description="Remove repeated Article word in range in Sentence 3.2.2.38.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art38.sent1"/>
@@ -2531,12 +2451,10 @@
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- AOT: Articles 3.2.2.76. to 3.2.2.93. corrections (SME feedback) -->
         <!-- Base (March 8, 2024) content; Revision 1 and 6 fixes are in        -->
         <!-- Ministerial Order BA 2024 01.xml and 06.xml                        -->
         <!-- ================================================================== -->
 
-        <!-- AOT: Sentence 3.2.2.76.(1) - "Articles 3.2.2.77. to 3.2.2.81." -->
         <amendment id="bc-350" sequence="68.70"
                    description="Remove repeated Article word in range in Sentence 3.2.2.76.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art76.sent1"/>
@@ -2549,7 +2467,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Table 3.2.2.78. - number without "(1)"                        -->
         <amendment id="bc-351" sequence="68.71"
                    description="Show Table 3.2.2.78. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect2.subsect2.art78.table1" position="first-child"/>
@@ -2560,7 +2477,6 @@
             </insert>
         </amendment>
 
-        <!-- AOT: Table 3.2.2.80. - number without "(1)"                        -->
         <amendment id="bc-352" sequence="68.72"
                    description="Show Table 3.2.2.80. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect2.subsect2.art80.table1" position="first-child"/>
@@ -2571,7 +2487,6 @@
             </insert>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.82.(1) - "Articles 3.2.2.83. to 3.2.2.92." -->
         <amendment id="bc-353" sequence="68.73"
                    description="Remove repeated Article word in range in Sentence 3.2.2.82.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art82.sent1"/>
@@ -2584,7 +2499,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Table 3.2.2.83. - number without "(1)"                        -->
         <amendment id="bc-354" sequence="68.74"
                    description="Show Table 3.2.2.83. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect2.subsect2.art83.table1" position="first-child"/>
@@ -2595,7 +2509,6 @@
             </insert>
         </amendment>
 
-        <!-- AOT: Table 3.2.2.85. - number without "(1)"                        -->
         <amendment id="bc-355" sequence="68.75"
                    description="Show Table 3.2.2.85. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect2.subsect2.art85.table1" position="first-child"/>
@@ -2606,7 +2519,6 @@
             </insert>
         </amendment>
 
-        <!-- AOT: Table 3.2.2.87. - number without "(1)"                        -->
         <amendment id="bc-356" sequence="68.76"
                    description="Show Table 3.2.2.87. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect2.subsect2.art87.table1" position="first-child"/>
@@ -2618,12 +2530,10 @@
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- AOT: Articles 3.2.2.57. to 3.2.2.70. corrections (SME feedback) -->
         <!-- Base (March 8, 2024) content; Revision 1 fixes are in              -->
         <!-- Ministerial Order BA 2024 01.xml                                   -->
         <!-- ================================================================== -->
 
-        <!-- AOT: Sentence 3.2.2.60.(3) - "Clause (2)(c)"                       -->
         <amendment id="bc-357" sequence="68.80"
                    description="Show Clause (2)(c) without Article number in Sentence 3.2.2.60.(3)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art60.sent3"/>
@@ -2636,7 +2546,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.66.(1) - "Articles 3.2.2.67. to 3.2.2.71." -->
         <amendment id="bc-358" sequence="68.81"
                    description="Remove repeated Article word in range in Sentence 3.2.2.66.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art66.sent1"/>
@@ -2649,7 +2558,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Table 3.2.2.58. - number without "(1)"                        -->
         <amendment id="bc-359" sequence="68.82"
                    description="Show Table 3.2.2.58. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect2.subsect2.art58.table1" position="first-child"/>
@@ -2660,7 +2568,6 @@
             </insert>
         </amendment>
 
-        <!-- AOT: Table 3.2.2.62. - number without "(1)"                        -->
         <amendment id="bc-360" sequence="68.83"
                    description="Show Table 3.2.2.62. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect2.subsect2.art62.table1" position="first-child"/>
@@ -2671,7 +2578,6 @@
             </insert>
         </amendment>
 
-        <!-- AOT: Table 3.2.2.64. - number without "(1)"                        -->
         <amendment id="bc-361" sequence="68.84"
                    description="Show Table 3.2.2.64. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect2.subsect2.art64.table1" position="first-child"/>
@@ -2682,7 +2588,6 @@
             </insert>
         </amendment>
 
-        <!-- AOT: Table 3.2.2.68. - number without "(1)"                         -->
         <amendment id="bc-362" sequence="68.85"
                    description="Show Table 3.2.2.68. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect2.subsect2.art68.table1" position="first-child"/>
@@ -2693,7 +2598,6 @@
             </insert>
         </amendment>
 
-        <!-- AOT: Table 3.2.2.70. - number without "(1)"                         -->
         <amendment id="bc-363" sequence="68.86"
                    description="Show Table 3.2.2.70. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect2.subsect2.art70.table1" position="first-child"/>
@@ -2705,12 +2609,10 @@
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- AOT: Articles 3.2.2.42. to 3.2.2.56. corrections (SME feedback) -->
         <!-- Base (March 8, 2024) content; Revision 1 fixes are in              -->
         <!-- Ministerial Order BA 2024 01.xml                                   -->
         <!-- ================================================================== -->
 
-        <!-- AOT: Sentence 3.2.2.42.(1) - "Articles 3.2.2.43. to 3.2.2.46." -->
         <amendment id="bc-364" sequence="68.90"
                    description="Remove repeated Article word in range in Sentence 3.2.2.42.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art42.sent1"/>
@@ -2723,7 +2625,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.47.(1) - "Articles 3.2.2.48. to 3.2.2.55." -->
         <amendment id="bc-365" sequence="68.91"
                    description="Remove repeated Article word in range in Sentence 3.2.2.47.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art47.sent1"/>
@@ -2736,7 +2637,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Article 3.2.2.48. title - "Storeys" capitalized               -->
         <amendment id="bc-366" sequence="68.92"
                    description="Capitalize Storeys in Article 3.2.2.48. title">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art48"/>
@@ -2749,7 +2649,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Table 3.2.2.50. - number without "(1)"                        -->
         <amendment id="bc-367" sequence="68.93"
                    description="Show Table 3.2.2.50. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect2.subsect2.art50.table1" position="first-child"/>
@@ -2760,7 +2659,6 @@
             </insert>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.51.(4) - "Clause (2)(c)"                       -->
         <amendment id="bc-368" sequence="68.94"
                    description="Show Clause (2)(c) without Article number in Sentence 3.2.2.51.(4)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art51.sent4"/>
@@ -2773,7 +2671,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Table 3.2.2.53. - number without "(1)"                         -->
         <amendment id="bc-369" sequence="68.95"
                    description="Show Table 3.2.2.53. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect2.subsect2.art53.table1" position="first-child"/>
@@ -2784,7 +2681,6 @@
             </insert>
         </amendment>
 
-        <!-- AOT: Table 3.2.2.54. - number without "(1)"                         -->
         <amendment id="bc-370" sequence="68.96"
                    description="Show Table 3.2.2.54. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect2.subsect2.art54.table1" position="first-child"/>
@@ -2795,7 +2691,6 @@
             </insert>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.56.(1) - "Articles 3.2.2.57. to 3.2.2.65." -->
         <amendment id="bc-371" sequence="68.97"
                    description="Remove repeated Article word in range in Sentence 3.2.2.56.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art56.sent1"/>
@@ -2809,13 +2704,11 @@
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- AOT: Articles 3.3.2.18. to 3.3.3.7. corrections (SME feedback)      -->
         <!-- Article 3.3.2.18. fixes are in amendment                           -->
         <!-- bc-065; the Revision 1 fix is in                                   -->
         <!-- Ministerial Order BA 2024 01.xml                                   -->
         <!-- ================================================================== -->
 
-        <!-- AOT: Sentence 3.3.3.3.(4) - "Clause (3)(a)" -->
         <amendment id="bc-372" sequence="68.980"
                    description="Show Clause (3)(a) without Article number in Sentence 3.3.3.3.(4)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect3.art3.sent4"/>
@@ -2828,7 +2721,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.3.3.5.(8) - Note title removed; "Sentences (9) to (13)" -->
         <amendment id="bc-373" sequence="68.981"
                    description="Show Note reference without Note title and remove repeated Sentence word in Sentence 3.3.3.5.(8)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect3.art5.sent8"/>
@@ -2841,7 +2733,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.3.3.5.(14) - "Sentences 3.3.4.2.(1) and (2)" -->
         <amendment id="bc-374" sequence="68.982"
                    description="Remove repeated Article number in Sentence 3.3.3.5.(14)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect3.art5.sent14"/>
@@ -2854,7 +2745,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.3.3.5.(15) - "Clauses 3.3.4.2.(3)(a) and (b)" -->
         <amendment id="bc-375" sequence="68.983"
                    description="Remove repeated Sentence number in Sentence 3.3.3.5.(15)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect3.art5.sent15"/>
@@ -2867,7 +2757,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.3.3.7.(1) - "Sentences (2) to (5)" -->
         <amendment id="bc-376" sequence="68.984"
                    description="Remove repeated Sentence word in Sentence 3.3.3.7.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect3.art7.sent1"/>
@@ -2880,7 +2769,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.3.3.7.(4) - "Articles 3.2.2.20. to 3.2.2.92." -->
         <amendment id="bc-377" sequence="68.985"
                    description="Remove repeated Article word in range in Sentence 3.3.3.7.(4)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect3.art7.sent4"/>
@@ -2894,12 +2782,10 @@
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- AOT: Articles 3.2.2.2. to 3.2.2.11. corrections (SME feedback)      -->
         <!-- Base (March 8, 2024) content; Revision 1 fixes are in              -->
         <!-- Ministerial Order BA 2024 01.xml                                   -->
         <!-- ================================================================== -->
 
-        <!-- AOT: Sentence 3.2.2.2.(1) - "Articles 3.2.2.20. to 3.2.2.92."; "(See also Notes A-3 and A-3.2.5.12.(1).)" -->
         <amendment id="bc-378" sequence="68.990"
                    description="Remove repeated Article word and Note titles in Sentence 3.2.2.2.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art2.sent1"/>
@@ -2912,7 +2798,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.4.(2) - "Articles 3.2.2.5. to 3.2.2.8." -->
         <amendment id="bc-379" sequence="68.991"
                    description="Remove repeated Article word in range in Sentence 3.2.2.4.(2)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art4.sent2"/>
@@ -2925,7 +2810,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.7.(1) - "Sentences 3.2.2.18.(2), 3.2.2.48.(4), 3.2.2.51.(5), 3.2.2.57.(3) and 3.2.2.60.(4)" -->
         <amendment id="bc-380" sequence="68.992"
                    description="Show full Sentence numbers in Sentence 3.2.2.7.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art7.sent1"/>
@@ -2938,7 +2822,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.10.(3) - "Reserved." as in the BC source       -->
         <amendment id="bc-381" sequence="68.993"
                    description="Mark Sentence 3.2.2.10.(3) as Reserved">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art10.sent3"/>
@@ -2951,7 +2834,6 @@
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.11.(1) - "Articles 3.2.2.20. to 3.2.2.92." -->
         <amendment id="bc-382" sequence="68.994"
                    description="Remove repeated Article word in range in Sentence 3.2.2.11.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art11.sent1"/>
@@ -2964,7 +2846,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.11.(2) - "Article 3.2.2.48. or 3.2.2.57." -->
         <amendment id="bc-383" sequence="68.995"
                    description="Remove repeated Article word in Sentence 3.2.2.11.(2)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art11.sent2"/>
@@ -2978,13 +2859,11 @@
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- AOT: Articles 3.2.2.12. to 3.2.2.17. corrections (SME feedback) -->
         <!-- Sentences 3.2.2.14.(1) and (2) are fixed in their existing BC      -->
         <!-- amendments above; Revision 1 fixes are in                          -->
         <!-- Ministerial Order BA 2024 01.xml                                   -->
         <!-- ================================================================== -->
 
-        <!-- AOT: Sentence 3.2.2.12.(1) - "Articles 3.2.2.20. to 3.2.2.92." -->
         <amendment id="bc-384" sequence="68.9961"
                    description="Remove repeated Article word in range in Sentence 3.2.2.12.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art12.sent1"/>
@@ -2997,7 +2876,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.13.(1) - "Articles 3.2.2.20. to 3.2.2.92." -->
         <amendment id="bc-385" sequence="68.9962"
                    description="Remove repeated Article word in range in Sentence 3.2.2.13.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art13.sent1"/>
@@ -3010,7 +2888,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.14.(3) - "Articles 3.2.2.20. to 3.2.2.92." -->
         <amendment id="bc-386" sequence="68.9963"
                    description="Remove repeated Article word in range in Sentence 3.2.2.14.(3)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art14.sent3"/>
@@ -3023,7 +2900,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.16.(1) - "Articles 3.2.2.20. to 3.2.2.92." -->
         <amendment id="bc-387" sequence="68.9964"
                    description="Remove repeated Article word in range in Sentence 3.2.2.16.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art16.sent1"/>
@@ -3036,7 +2912,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.17.(1) - Clause (a) roof loads, Clause (b) 6 m, in source order -->
         <amendment id="bc-388" sequence="68.9965"
                    description="Restore Clauses (a) and (b) of Sentence 3.2.2.17.(1) in source order and lettering">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art17.sent1"/>
@@ -3056,7 +2931,6 @@
             </replace>
         </amendment>
 
-        <!-- AOT: Clause 3.2.2.17.(2)(a) - "Sentences 3.2.1.1.(3) to (5)"       -->
         <amendment id="bc-389" sequence="68.9966"
                    description="Remove repeated Sentence word and Article number in Clause 3.2.2.17.(2)(a)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art17.sent2.clause1"/>
@@ -3069,7 +2943,6 @@
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.2.17.(3) - "Clauses (1)(b) and (2)(c)" -->
         <amendment id="bc-390" sequence="68.9967"
                    description="Show Clauses (1)(b) and (2)(c) without Article number in Sentence 3.2.2.17.(3)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art17.sent3"/>
@@ -3083,11 +2956,9 @@
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- AOT: Subsections 3.2.6. to 3.2.8. corrections (SME feedback)       -->
         <!-- Revision 1 fix is in Ministerial Order BA 2024 01                  -->
         <!-- ================================================================== -->
 
-        <!-- AOT: Clause 3.2.6.5.(6)(b) - "CAN/ULC-S139" (no edition) -->
         <amendment id="bc-391" sequence="68.99701"
                    description="Show CAN/ULC-S139 without edition year in Clause 3.2.6.5.(6)(b)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect6.art5.sent6.clause2"/>
@@ -3100,7 +2971,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.7.1.(7) - "Subclause 3.4.6.16.(5)(l)(ii)" -->
         <amendment id="bc-392" sequence="68.99702"
                    description="Show Subclause 3.4.6.16.(5)(l)(ii) in Sentence 3.2.7.1.(7)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect7.art1.sent7"/>
@@ -3113,7 +2983,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.7.3.(1) - Clauses (e) to (i) and (k) to (l) as in the BC source -->
         <amendment id="bc-393" sequence="68.99703"
                    description="Restore Clauses (a) to (n) of Sentence 3.2.7.3.(1) as in the BC source">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect7.art3.sent1"/>
@@ -3174,7 +3043,6 @@
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.7.9.(2) - "Clause (1)(a)" -->
         <amendment id="bc-394" sequence="68.99704"
                    description="Show Clause (1)(a) without Article number in Sentence 3.2.7.9.(2)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect7.art9.sent2"/>
@@ -3187,7 +3055,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.7.9.(4) - "Clause (1)(b)"; NFPA 13D as in the source -->
         <amendment id="bc-395" sequence="68.99705"
                    description="Show Clause (1)(b) without Article number in Sentence 3.2.7.9.(4)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect7.art9.sent4"/>
@@ -3200,7 +3067,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.7.10.(1) - "Clauses (a) to (c)" and "Sentences (2) to (11)" -->
         <amendment id="bc-396" sequence="68.99706"
                    description="Remove repeated Clause and Sentence words in Sentence 3.2.7.10.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect7.art10.sent1"/>
@@ -3213,7 +3079,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Subclause 3.2.7.10.(1)(a)(iii) - "Articles 3.2.6.2. to 3.2.6.8." -->
         <amendment id="bc-397" sequence="68.99707"
                    description="Remove repeated Article word in Subclause 3.2.7.10.(1)(a)(iii)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect7.art10.sent1.clause1.subclause3"/>
@@ -3226,7 +3091,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Subclause 3.2.7.10.(1)(c)(ii) - "Clauses 3.3.3.7.(4)(a) and (b)" -->
         <amendment id="bc-398" sequence="68.99708"
                    description="Remove repeated Article number in Subclause 3.2.7.10.(1)(c)(ii)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect7.art10.sent1.clause3.subclause2"/>
@@ -3239,7 +3103,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.2.7.10.(2)(a) - "CAN/ULC-S139" (no edition) -->
         <amendment id="bc-399" sequence="68.99709"
                    description="Show CAN/ULC-S139 without edition year in Clause 3.2.7.10.(2)(a)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect7.art10.sent2.clause1"/>
@@ -3252,7 +3115,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.7.10.(3) - "Clause (1)(c)" -->
         <amendment id="bc-400" sequence="68.99710"
                    description="Show Clause (1)(c) without Article number in Sentence 3.2.7.10.(3)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect7.art10.sent3"/>
@@ -3265,7 +3127,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.2.7.10.(3)(a) - "CAN/ULC-S139" (no edition) -->
         <amendment id="bc-401" sequence="68.99711"
                    description="Show CAN/ULC-S139 without edition year in Clause 3.2.7.10.(3)(a)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect7.art10.sent3.clause1"/>
@@ -3278,7 +3139,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.7.10.(4) - "Clauses (2)(b) and (3)(b)" -->
         <amendment id="bc-402" sequence="68.99712"
                    description="Show Clauses (2)(b) and (3)(b) without Article number in Sentence 3.2.7.10.(4)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect7.art10.sent4"/>
@@ -3291,7 +3151,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.8.2.(1) - "Articles 3.2.8.3. to 3.2.8.8." -->
         <amendment id="bc-403" sequence="68.99713"
                    description="Remove repeated Article word in range in Sentence 3.2.8.2.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect8.art2.sent1"/>
@@ -3304,7 +3163,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Subclause 3.2.8.2.(1)(c)(ii) - "Sentence 3.2.1.1.(3) or (4)" -->
         <amendment id="bc-404" sequence="68.99714"
                    description="Remove repeated Article number in Subclause 3.2.8.2.(1)(c)(ii)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect8.art2.sent1.clause3.subclause2"/>
@@ -3317,7 +3175,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.8.2.(5) - Clauses (c) and (d) in source order; Note without title; "Articles 3.2.8.3. to 3.2.8.8." -->
         <amendment id="bc-405" sequence="68.99715"
                    description="Restore Clause order and Note reference in Sentence 3.2.8.2.(5)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect8.art2.sent5"/>
@@ -3342,7 +3199,6 @@
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.8.2.(6) - "Articles 3.2.8.3. to 3.2.8.8." -->
         <amendment id="bc-406" sequence="68.99716"
                    description="Remove repeated Article word in range in Sentence 3.2.8.2.(6)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect8.art2.sent6"/>
@@ -3355,7 +3211,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.8.3.(2) - NFPA 13 title shown once, as in the source -->
         <amendment id="bc-407" sequence="68.99717"
                    description="Show NFPA 13 title once in Sentence 3.2.8.3.(2)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect8.art3.sent2"/>
@@ -3368,7 +3223,6 @@
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.2.8.4.(1)(b) - Note A-3.1.8.1.(1)(b) without title -->
         <amendment id="bc-408" sequence="68.99718"
                    description="Show Note reference without Note title in Clause 3.2.8.4.(1)(b)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect8.art4.sent1.clause2"/>
@@ -3382,12 +3236,10 @@
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- AOT: Articles 3.3.1.1. to 3.3.1.7. corrections (SME feedback)      -->
         <!-- Sentences 3.3.1.1.(1), Article 3.3.1.3. and Sentence 3.3.1.7.(1)   -->
         <!-- are fixed in their existing BC amendments (bc-048, bc-051, bc-053) -->
         <!-- ================================================================== -->
 
-        <!-- AOT: add BC Note A-3.3.1.3. referenced by Article 3.3.1.3. -->
         <amendment id="bc-409" sequence="68.997201"
                    description="Add BC Application Note A-3.3.1.3. Means of Egress Serving Podiums and Terraces">
             <target type="position"
@@ -3405,7 +3257,6 @@
             </insert>
         </amendment>
 
-        <!-- AOT: Sentence 3.3.1.4.(3) - "Note A-3.1.8.1.(1)(b)" without the Note title -->
         <amendment id="bc-410" sequence="68.997202"
                    description="Show Note A-3.1.8.1.(1)(b) without its title in Sentence 3.3.1.4.(3)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect1.art4.sent3"/>
@@ -3421,7 +3272,6 @@ does not serve a <ref type="term" target="ca-cc">care</ref>, <ref type="term" ta
             </modify>
         </amendment>
 
-        <!-- AOT: Subclause 3.3.1.5.(1)(c)(i) - "Table 3.3.1.5.-A" -->
         <amendment id="bc-411" sequence="68.997203"
                    description="Show table lettering in Subclause 3.3.1.5.(1)(c)(i)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect1.art5.sent1.clause3.subclause1"/>
@@ -3435,7 +3285,6 @@ the value in <ref type="internal" target="nbc.divB.part3.sect3.subsect1.art5.tab
             </modify>
         </amendment>
 
-        <!-- AOT: Subclause 3.3.1.5.(1)(c)(ii) - "Table 3.3.1.5.-A" -->
         <amendment id="bc-412" sequence="68.997204"
                    description="Show table lettering in Subclause 3.3.1.5.(1)(c)(ii)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect1.art5.sent1.clause3.subclause2"/>
@@ -3448,7 +3297,6 @@ the value in <ref type="internal" target="nbc.divB.part3.sect3.subsect1.art5.tab
             </modify>
         </amendment>
 
-        <!-- AOT: Subclause 3.3.1.5.(1)(d)(ii) - "Table 3.3.1.5.-B" -->
         <amendment id="bc-413" sequence="68.997205"
                    description="Show table lettering in Subclause 3.3.1.5.(1)(d)(ii)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect1.art5.sent1.clause4.subclause2"/>
@@ -3462,7 +3310,6 @@ than the value in <ref type="internal" target="nbc.divB.part3.sect3.subsect1.art
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.3.1.6.(1) - "Clauses 3.4.2.5.(1)(a), (b), (c) and (f)" -->
         <amendment id="bc-414" sequence="68.997206"
                    description="Remove repeated Article number from Clause list in Sentence 3.3.1.6.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect1.art6.sent1"/>
@@ -3479,7 +3326,6 @@ distances specified in Clauses <ref type="internal" target="nbc.divB.part3.sect4
             </modify>
         </amendment>
 
-        <!-- AOT: Subclause 3.3.1.7.(1)(a)(i) - "Sentences 3.2.6.5.(4) to (6)" -->
         <amendment id="bc-415" sequence="68.997207"
                    description="Remove repeated Sentence word and Article number in Subclause 3.3.1.7.(1)(a)(i)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect1.art7.sent1.clause1.subclause1"/>
@@ -3492,7 +3338,6 @@ distances specified in Clauses <ref type="internal" target="nbc.divB.part3.sect4
             </modify>
         </amendment>
 
-        <!-- AOT: Subclause 3.3.1.7.(1)(a)(ii) - "Clause 3.2.6.5.(3)(b) or (c)" -->
         <amendment id="bc-416" sequence="68.997208"
                    description="Remove repeated Clause word and Article number in Subclause 3.3.1.7.(1)(a)(ii)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect1.art7.sent1.clause1.subclause2"/>
@@ -3506,10 +3351,8 @@ distances specified in Clauses <ref type="internal" target="nbc.divB.part3.sect4
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- AOT: Articles 3.3.1.12. to 3.3.2.10. corrections (SME feedback)-->
         <!-- ================================================================== -->
 
-        <!-- AOT: Sentence 3.3.1.12.(3) - "Sentences 3.3.1.11.(1) and (2)" -->
         <amendment id="bc-417" sequence="68.997209"
                    description="Remove repeated Article number in Sentence 3.3.1.12.(3)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect1.art12.sent3"/>
@@ -3529,7 +3372,6 @@ to <ref type="internal"
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.3.1.13.(7) - "Sentence 3.4.6.16.(5) or (6)" -->
         <amendment id="bc-418" sequence="68.997210"
                    description="Remove repeated Sentence word and Article number in Sentence 3.3.1.13.(7)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect1.art13.sent7"/>
@@ -3543,7 +3385,6 @@ permitted to be equipped with an electromagnetic lock conforming to Sentence <re
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.3.1.17.(5) - "Sentences 3.4.3.2.(1) to (3)" -->
         <amendment id="bc-419" sequence="68.997211"
                    description="Remove repeated Sentence word and Article number in Sentence 3.3.1.17.(5)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect1.art17.sent5"/>
@@ -3557,7 +3398,6 @@ exit</ref> shall conform to the requirements for stairs in Sentences <ref type="
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.3.1.18.(1)(c) - "Note A-9.8.8.1." without the Note title -->
         <amendment id="bc-420" sequence="68.997212"
                    description="Show Note A-9.8.8.1. without its title in Clause 3.3.1.18.(1)(c)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect1.art18.sent1.clause3"/>
@@ -3572,7 +3412,6 @@ locations where (see <ref type="internal" target="nbc.divBV2.part9.appendix.appn
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.3.1.18.(3) - "Note A-9.8.8.5.(4)" without the Note title -->
         <amendment id="bc-421" sequence="68.997213"
                    description="Show Note A-9.8.8.5.(4) without its title in Sentence 3.3.1.18.(3)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect1.art18.sent3"/>
@@ -3601,7 +3440,6 @@ those required  by <ref type="internal"
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.3.1.18.(4) - "Note A-9.8.8.6.(1)" without the Note title -->
         <amendment id="bc-422" sequence="68.997214"
                    description="Show Note A-9.8.8.6.(1) without its title in Sentence 3.3.1.18.(4)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect1.art18.sent4"/>
@@ -3618,7 +3456,6 @@ member, attachment or opening located between <measurement units="metric">140 mm
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.3.1.18.(5) - Clauses (a) stages, (b) floor pits, (c) loading docks, (d) maintenance -->
         <amendment id="bc-423" sequence="68.997215"
                    description="Restore Clauses (a) to (d) of Sentence 3.3.1.18.(5) in source order and lettering">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect1.art18.sent5"/>
@@ -3643,7 +3480,6 @@ member, attachment or opening located between <measurement units="metric">140 mm
             </replace>
         </amendment>
 
-        <!-- AOT: Clause 3.3.1.20.(3)(b) - "CAN/CGSB-12.11-M, "Wired Safety Glass."" without issue date -->
         <amendment id="bc-424" sequence="68.997216"
                    description="Show CAN/CGSB-12.11-M without issue date in Clause 3.3.1.20.(3)(b)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect1.art20.sent3.clause2"/>
@@ -3656,7 +3492,6 @@ member, attachment or opening located between <measurement units="metric">140 mm
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.3.1.25.(1) - "Sentences 3.4.5.1.(2) and (6)" -->
         <amendment id="bc-425" sequence="68.997217"
                    description="Remove repeated Article number in Sentence 3.3.1.25.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect1.art25.sent1"/>
@@ -3672,7 +3507,6 @@ a <ref type="term" target="rvc-pc">service space</ref> referred to in <ref type=
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.3.2.9.(1) - "Sentences (2) to (4)" -->
         <amendment id="bc-426" sequence="68.997218"
                    description="Remove repeated Sentence word in Sentence 3.3.2.9.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect2.art9.sent1"/>
@@ -3686,7 +3520,6 @@ fixed seats so that</text>
             </modify>
         </amendment>
 
-        <!-- AOT: Table 3.3.2.10. - title number without "(1)" -->
         <amendment id="bc-427" sequence="68.997219"
                    description="Show Table 3.3.2.10. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect3.subsect2.art10.table1" position="first-child"/>
@@ -3697,7 +3530,6 @@ fixed seats so that</text>
             </insert>
         </amendment>
 
-        <!-- AOT: Table 3.3.2.10. row3 - "Sentences 3.4.6.5.(5) to (8), (11), (13) and (14)" -->
         <amendment id="bc-428" sequence="68.997220"
                    description="Remove repeated Sentence word in Table 3.3.2.10. row3">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect2.art10.table1.row3"/>
@@ -3716,7 +3548,6 @@ on one side at the end of each row of seats that conforms to Sentences <ref type
             </replace>
         </amendment>
 
-        <!-- AOT: Table 3.3.2.10. row4 - "Sentences 3.4.6.5.(5) to (8), (11), (13) and (14)" -->
         <amendment id="bc-429" sequence="68.997221"
                    description="Remove repeated Sentence word in Table 3.3.2.10. row4">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect2.art10.table1.row4"/>
@@ -3740,7 +3571,6 @@ seats that conforms to Sentences <ref type="internal" target="nbc.divB.part3.sec
             </replace>
         </amendment>
 
-        <!-- AOT: Clause 3.3.2.10.(2)(a) - "Sentences 3.4.6.5.(5) to (7) and (14)" -->
         <amendment id="bc-430" sequence="68.997222"
                    description="Remove repeated Sentence word and Article number in Clause 3.3.2.10.(2)(a)">
             <target type="canonical-id" id="nbc.divB.part3.sect3.subsect2.art10.sent2.clause1"/>
@@ -3754,12 +3584,10 @@ seats that conforms to Sentences <ref type="internal" target="nbc.divB.part3.sec
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- AOT: Subsections 3.2.3. and 3.2.4. corrections                      -->
         <!-- (SME feedback). Revision fixes are in Ministerial Order BA 2024 01  -->
         <!-- (Table 3.2.3.7., Sentence 3.2.3.9.(1)) and 03 (Sentence 3.2.4.1.(7)) -->
         <!-- ================================================================== -->
 
-        <!-- AOT: Sentence 3.2.3.1.(1) - "Tables 3.2.3.1.-B or 3.2.3.1.-C", "-D or -E", "Articles 3.2.3.10. to 3.2.3.12.", "Note A-3" -->
         <amendment id="bc-431" sequence="68.997301"
                    description="Show Table lettering, Article range and Note A-3 as in source in Sentence 3.2.3.1.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect3.art1.sent1"/>
@@ -3801,7 +3629,6 @@ a <ref type="term" target="bldng">building</ref> which is <ref type="term" targe
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.3.1.(2) - "Table 3.2.3.1.-B, 3.2.3.1.-C, 3.2.3.1.-D or 3.2.3.1.-E" -->
         <amendment id="bc-432" sequence="68.997302"
                    description="Show Table lettering in Sentence 3.2.3.1.(2)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect3.art1.sent2"/>
@@ -3817,7 +3644,6 @@ be the aggregate area of <ref type="term" target="nprtctd-">unprotected openings
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.2.3.1.(3)(b) - "Table 3.2.3.1.-B, 3.2.3.1.-C, 3.2.3.1.-D or 3.2.3.1.-E" -->
         <amendment id="bc-433" sequence="68.997303"
                    description="Show Table lettering in Clause 3.2.3.1.(3)(b)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect3.art1.sent3.clause2"/>
@@ -3830,7 +3656,6 @@ be the aggregate area of <ref type="term" target="nprtctd-">unprotected openings
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.2.3.1.(5)(a) - "Table 3.2.3.1.-A" -->
         <amendment id="bc-434" sequence="68.997304"
                    description="Show Table lettering in Clause 3.2.3.1.(5)(a)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect3.art1.sent5.clause1"/>
@@ -3843,7 +3668,6 @@ be the aggregate area of <ref type="term" target="nprtctd-">unprotected openings
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.3.1.(8) - "Tables 3.2.3.1.-B and 3.2.3.1.-C"; "(See Notes A-3.2.3.1.(8) and A-3.2.3.)" -->
         <amendment id="bc-435" sequence="68.997305"
                    description="Show Table lettering and Note indicators as in source in Sentence 3.2.3.1.(8)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect3.art1.sent8"/>
@@ -3873,7 +3697,6 @@ at the <ref type="term" target="bldng">building</ref> exceeds <measurement units
             </replace>
         </amendment>
 
-        <!-- AOT: Note (1) to Table 3.2.3.1.-B - "L = Length ..." and "H = Height ..." lines (unmarked list so they display) -->
         <amendment id="bc-436" sequence="68.997306"
                    description="Show L and H lines in Note (1) to Table 3.2.3.1.-B">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect3.art1.table2.note1"/>
@@ -3884,7 +3707,6 @@ at the <ref type="term" target="bldng">building</ref> exceeds <measurement units
             </replace>
         </amendment>
 
-        <!-- AOT: Note (1) to Table 3.2.3.1.-C - "L = Length ..." and "H = Height ..." lines (unmarked list so they display) -->
         <amendment id="bc-437" sequence="68.997307"
                    description="Show L and H lines in Note (1) to Table 3.2.3.1.-C">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect3.art1.table3.note1"/>
@@ -3895,7 +3717,6 @@ at the <ref type="term" target="bldng">building</ref> exceeds <measurement units
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.3.6.(3) - "Note A-3.2.3.6.(2)" without the Note title -->
         <amendment id="bc-438" sequence="68.997308"
                    description="Show Note A-3.2.3.6.(2) without its title in Sentence 3.2.3.6.(3)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect3.art6.sent3"/>
@@ -3911,7 +3732,6 @@ than <measurement units="metric">0.45 m</measurement> from the property line. (S
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.3.6.(4) - "Note A-9.10.14.5.(11) and 9.10.15.5.(10)" without the Note title -->
         <amendment id="bc-439" sequence="68.997309"
                    description="Show Note A-9.10.14.5.(11) and 9.10.15.5.(10) without its title in Sentence 3.2.3.6.(4)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect3.art6.sent4"/>
@@ -3925,7 +3745,6 @@ than <measurement units="metric">0.45 m</measurement> from the property line. (S
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.3.8.(1) - "Sentences 3.2.3.7.(1) and (2)" -->
         <amendment id="bc-440" sequence="68.997310"
                    description="Remove repeated Article number in Sentence 3.2.3.8.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect3.art8.sent1"/>
@@ -3943,7 +3762,6 @@ height</ref> shall be protected on its exterior surface by</text>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.3.8.(3) - "Note A-3.1.4.1.(1)" without the Note title -->
         <amendment id="bc-441" sequence="68.997311"
                    description="Show Note A-3.1.4.1.(1) without its title in Sentence 3.2.3.8.(3)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect3.art8.sent3"/>
@@ -3961,7 +3779,6 @@ waived for wall assemblies that comply with the requirements of <ref type="inter
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.3.9.(1) - "Articles 3.2.2.20. to 3.2.2.92." (Revision 1 text is in MO BA 2024 01) -->
         <amendment id="bc-442" sequence="68.997312"
                    description="Remove repeated Article word in range in Sentence 3.2.3.9.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect3.art9.sent1"/>
@@ -3980,7 +3797,6 @@ stated in Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.ar
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.4.1.(4) - "Sentences (5), (6) and 3.2.4.2.(4)"; Clauses (i) medium-hazard, (j) residential, (k) high-hazard, (l) below open air seating -->
         <amendment id="bc-443" sequence="68.997313"
                    description="Show Sentence 3.2.4.2.(4) and Clauses (i) to (l) of Sentence 3.2.4.1.(4) in source order">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art1.sent4"/>
@@ -4068,7 +3884,6 @@ above or below the <ref type="term" target="frt-tr">first storey</ref>,</text>
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.4.5.(1) - "CAN/ULC-S524, "Standard for Installation of Fire Alarm Systems."" -->
         <amendment id="bc-444" sequence="68.997314"
                    description="Show CAN/ULC-S524 without edition date in Sentence 3.2.4.5.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art5.sent1"/>
@@ -4081,7 +3896,6 @@ above or below the <ref type="term" target="frt-tr">first storey</ref>,</text>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.4.5.(2) - "CAN/ULC-S537, "Standard for Verification of Fire Alarm Systems,"" -->
         <amendment id="bc-445" sequence="68.997315"
                    description="Show CAN/ULC-S537 without edition date in Sentence 3.2.4.5.(2)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art5.sent2"/>
@@ -4095,14 +3909,12 @@ above or below the <ref type="term" target="frt-tr">first storey</ref>,</text>
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- AOT: Articles 3.2.4.8. to 3.2.5.12. corrections                     -->
         <!-- (SME feedback). Sentences 3.2.4.16.(1), 3.2.4.18.(1) and           -->
         <!-- 3.2.5.12.(10) are fixed in their existing BC amendments (bc-035,   -->
         <!-- bc-036, bc-043); Note A-3.2.5.12.(10) id in bc-167 (FIN_2).        -->
         <!-- Sentence 3.2.5.12.(7) Revisions 1 and 6 are in MO BA 2024 01.      -->
         <!-- ================================================================== -->
 
-        <!-- AOT: Sentence 3.2.4.8.(1) - "Sentences (3) to (5)" -->
         <amendment id="bc-446" sequence="68.997401"
                    description="Remove repeated Sentence word in Sentence 3.2.4.8.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art8.sent1"/>
@@ -4119,7 +3931,6 @@ that complies with <ref type="internal"
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.4.8.(2) - Clause (e) NFPA 96 system before (f) contained use area, (g) impeded egress zone, (h) fire compartment -->
         <amendment id="bc-447" sequence="68.997402"
                    description="Restore Clauses (a) to (h) of Sentence 3.2.4.8.(2) in source order">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art8.sent2"/>
@@ -4204,7 +4015,6 @@ detectors</ref>,</text>
             </replace>
         </amendment>
 
-        <!-- AOT: Clause 3.2.4.10.(2)(d) - "(see Note A-3.3.1.2.(1))" -->
         <amendment id="bc-448" sequence="68.997403"
                    description="Show Note A-3.3.1.2.(1) without its title in Clause 3.2.4.10.(2)(d)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art10.sent2.clause4"/>
@@ -4218,7 +4028,6 @@ detectors</ref>,</text>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.4.18.(2) - "Clause 4.2 of ISO 8201, "Acoustics – Audible emergency evacuation signal."" -->
         <amendment id="bc-449" sequence="68.997404"
                    description="Show ISO 8201 without edition date in Sentence 3.2.4.18.(2)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art18.sent2"/>
@@ -4231,7 +4040,6 @@ detectors</ref>,</text>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.4.18.(12) - "(See Note A-3.2.4.18.(8).)" -->
         <amendment id="bc-450" sequence="68.997405"
                    description="Show Note A-3.2.4.18.(8) without its title in Sentence 3.2.4.18.(12)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art18.sent12"/>
@@ -4285,7 +4093,6 @@ audible signal device circuits that serve the <ref type="term" target="dwllng-n"
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.4.18.(13) - "(See Note A-3.2.4.18.(8).)" -->
         <amendment id="bc-451" sequence="68.997406"
                    description="Show Note A-3.2.4.18.(8) without its title in Sentence 3.2.4.18.(13)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art18.sent13"/>
@@ -4304,7 +4111,6 @@ to be transmitted as part of the second stage. (See <ref type="internal" target=
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.4.19.(1) - (f) corridors Group A, (g) hotels and motels, (h) washrooms -->
         <amendment id="bc-452" sequence="68.997407"
                    description="Restore Clauses (f) to (h) of Sentence 3.2.4.19.(1) in source order and lettering">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art19.sent1"/>
@@ -4400,7 +4206,6 @@ occupancy</ref>,</text>
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.4.20.(2) - "CAN/ULC-S531, "Standard for Smoke Alarms,"" -->
         <amendment id="bc-453" sequence="68.997411"
                    description="Show CAN/ULC-S531 without edition date in Sentence 3.2.4.20.(2)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art20.sent2"/>
@@ -4418,7 +4223,6 @@ alarm system, in each sleeping room not within a <ref type="term" target="dwllng
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.4.20.(7) - "CAN/ULC-S524, "Standard for Installation of Fire Alarm Systems."" -->
         <amendment id="bc-454" sequence="68.997412"
                    description="Show CAN/ULC-S524 without edition date in Sentence 3.2.4.20.(7)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art20.sent7"/>
@@ -4436,7 +4240,6 @@ component installed in accordance with CAN/ULC-S524, "Standard for Installation 
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.4.20.(8) - "CAN/ULC-S524, ..." and "(See also Note A-3.2.4.19.(1)(g).)" -->
         <amendment id="bc-455" sequence="68.997413"
                    description="Show CAN/ULC-S524 without edition date and Note A-3.2.4.19.(1)(g) without title in Sentence 3.2.4.20.(8)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art20.sent8"/>
@@ -4451,7 +4254,6 @@ signal component installed in accordance with CAN/ULC-S524, "Standard for Instal
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.2.4.20.(10)(a) - "(see also Note A-3.2.4.18.(4))" -->
         <amendment id="bc-456" sequence="68.997414"
                    description="Show Note A-3.2.4.18.(4) without its title in Clause 3.2.4.20.(10)(a)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art20.sent10.clause1"/>
@@ -4464,7 +4266,6 @@ signal component installed in accordance with CAN/ULC-S524, "Standard for Instal
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.2.4.20.(10)(b) - "CAN/ULC-S524, "Standard for Installation of Fire Alarm Systems," and" -->
         <amendment id="bc-457" sequence="68.997415"
                    description="Show CAN/ULC-S524 without edition date in Clause 3.2.4.20.(10)(b)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art20.sent10.clause2"/>
@@ -4479,7 +4280,6 @@ signal component installed in accordance with CAN/ULC-S524, "Standard for Instal
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.4.20.(15) - "CAN/ULC-S524, ..." and "(See Note A-3.2.4.20.(10).)" -->
         <amendment id="bc-458" sequence="68.997416"
                    description="Show CAN/ULC-S524 without edition date and Note A-3.2.4.20.(10) without title in Sentence 3.2.4.20.(15)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art20.sent15"/>
@@ -4499,7 +4299,6 @@ operated device required in <ref type="internal"
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.2.4.20.(16)(a) - "(see Note A-3.2.4.18.(2))" -->
         <amendment id="bc-459" sequence="68.997417"
                    description="Show Note A-3.2.4.18.(2) without its title in Clause 3.2.4.20.(16)(a)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art20.sent16.clause1"/>
@@ -4512,7 +4311,6 @@ operated device required in <ref type="internal"
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.4.23.(2) - "(See Note A-3.2.4.22.(1)(b).)" -->
         <amendment id="bc-460" sequence="68.997418"
                    description="Show Note A-3.2.4.22.(1)(b) without its title in Sentence 3.2.4.23.(2)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art23.sent2"/>
@@ -4543,7 +4341,6 @@ messages are audible and intelligible in all parts of the <ref type="term" targe
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.4.23.(4) - "Sentences 3.2.4.22.(2) to (4) and (6)" -->
         <amendment id="bc-461" sequence="68.997419"
                    description="Remove repeated Sentence word and Article number in Sentence 3.2.4.23.(4)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect4.art23.sent4"/>
@@ -4559,7 +4356,6 @@ requirements of Sentences <ref type="internal" target="nbc.divB.part3.sect2.subs
             </modify>
         </amendment>
 
-        <!-- AOT: Table 3.2.5.8. - title number without "(1)" -->
         <amendment id="bc-462" sequence="68.997420"
                    description="Show Table 3.2.5.8. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect2.subsect5.art8.table1" position="first-child"/>
@@ -4570,7 +4366,6 @@ requirements of Sentences <ref type="internal" target="nbc.divB.part3.sect2.subs
             </insert>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.5.9.(1) - "Sentences (2) to (5)" -->
         <amendment id="bc-463" sequence="68.997421"
                    description="Remove repeated Sentence word in Sentence 3.2.5.9.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect5.art9.sent1"/>
@@ -4595,7 +4390,6 @@ system shall conform to <ref type="standard" target="nfpa14" standardId="nfpa14"
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.5.12.(1) - "Sentences (2) to (4) and (9)" -->
         <amendment id="bc-464" sequence="68.997422"
                    description="Remove repeated Sentence word in Sentence 3.2.5.12.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect5.art12.sent1"/>
@@ -4612,7 +4406,6 @@ in conformance with <ref type="standard" target="nfpa13" standardId="nfpa13"/> (
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.5.12.(3) - "(See Note A-3.2.5.12.(2).)" -->
         <amendment id="bc-465" sequence="68.997423"
                    description="Show Note A-3.2.5.12.(2) without its title in Sentence 3.2.5.12.(3)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect5.art12.sent3"/>
@@ -4700,7 +4493,6 @@ notwithstanding any exemption stated in <ref type="standard" target="nfpa13d" st
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.5.12.(7) - "Article 3.2.2.48., 3.2.2.51., 3.2.2.57. or 3.2.2.60." (Revisions 1 and 6 are in MO BA 2024 01) -->
         <amendment id="bc-466" sequence="68.997424"
                    description="Show Article list as in source in Sentence 3.2.5.12.(7)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect5.art12.sent7"/>
@@ -4714,12 +4506,10 @@ notwithstanding any exemption stated in <ref type="standard" target="nfpa13d" st
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- AOT: Articles 3.1.13.6. to 3.2.1.1. corrections                     -->
         <!-- (SME feedback). Revision 1 text of Sentence 3.1.15.2.(5) is in      -->
         <!-- Ministerial Order BA 2024 01.xml                                    -->
         <!-- ================================================================== -->
 
-        <!-- AOT: Sentence 3.1.13.7.(1) - "Sentences (2) to (4)" -->
         <amendment id="bc-467" sequence="68.997501"
                    description="Remove repeated Sentence word in Sentence 3.1.13.7.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect13.art7.sent1"/>
@@ -4746,7 +4536,6 @@ classification values in <ref type="internal"
             </modify>
         </amendment>
 
-        <!-- AOT: Table 3.1.13.7. and its Notes heading without "(1)" -->
         <amendment id="bc-468" sequence="68.997502"
                    description="Show Table 3.1.13.7. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect1.subsect13.art7.table1" position="first-child"/>
@@ -4757,7 +4546,6 @@ classification values in <ref type="internal"
             </insert>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.14.1.(1) - "CAN/ULC-S126, "...Roof-Deck Assemblies."" (no "ULC" prefix) -->
         <amendment id="bc-469" sequence="68.997503"
                    description="Show CAN/ULC-S126 as in source in Sentence 3.1.14.1.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect14.art1.sent1"/>
@@ -4773,7 +4561,6 @@ of acceptance of CAN/ULC-S126, "Standard Method of Test for Fire Spread Under Ro
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.14.2.(1) - "CAN/ULC-S126, "...Roof-Deck Assemblies," if" -->
         <amendment id="bc-470" sequence="68.997504"
                    description="Show CAN/ULC-S126 as in source in Sentence 3.1.14.2.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect14.art2.sent1"/>
@@ -4789,7 +4576,6 @@ of CAN/ULC-S126, "Standard Method of Test for Fire Spread Under Roof-Deck Assemb
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.1.14.2.(1)(b) - "Sentences 3.2.2.25.(2), 3.2.2.32.(2), 3.2.2.62.(2), 3.2.2.68.(2), 3.2.2.78.(2) and 3.2.2.85.(2)" (was "(2), (2), ...") -->
         <amendment id="bc-471" sequence="68.997505"
                    description="Show full Sentence references in Clause 3.1.14.2.(1)(b)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect14.art2.sent1.clause2"/>
@@ -4802,7 +4588,6 @@ of CAN/ULC-S126, "Standard Method of Test for Fire Spread Under Roof-Deck Assemb
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.1.14.2.(2)(a) - "Clauses 3.1.5.15.(2)(c) to (e)" as in source -->
         <amendment id="bc-472" sequence="68.997506"
                    description="Remove repeated Clause word and Article number in Clause 3.1.14.2.(2)(a)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect14.art2.sent2.clause1"/>
@@ -4818,7 +4603,6 @@ beneath the roof deck, or by a thermal barrier conforming to one of Clauses <ref
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.15.1.(1) - "CAN/ULC-S107, "Standard Methods of Fire Tests of Roof Coverings."" -->
         <amendment id="bc-473" sequence="68.997507"
                    description="Show CAN/ULC-S107 without edition date in Sentence 3.1.15.1.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect15.art1.sent1"/>
@@ -4832,7 +4616,6 @@ with CAN/ULC-S107, "Standard Methods of Fire Tests of Roof Coverings."</text>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.15.2.(1) - "Sentences (2) to (4)" -->
         <amendment id="bc-474" sequence="68.997508"
                    description="Remove repeated Sentence word in Sentence 3.1.15.2.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect15.art2.sent1"/>
@@ -4846,7 +4629,6 @@ classification as determined in accordance with <ref type="internal" target="nbc
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.15.2.(3) - "Article 3.2.2.51. or 3.2.2.60." -->
         <amendment id="bc-475" sequence="68.997509"
                    description="Remove repeated Article word in Sentence 3.1.15.2.(3)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect15.art2.sent3"/>
@@ -4863,7 +4645,6 @@ than <measurement units="metric">25 m</measurement> measured from the floor of t
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.15.2.(5) - "Article 3.2.2.48., 3.2.2.51., 3.2.2.57. or 3.2.2.60." (Revision 1 text is in MO BA 2024 01) -->
         <amendment id="bc-476" sequence="68.997510"
                    description="Show Article list as in source in Sentence 3.1.15.2.(5)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect15.art2.sent5"/>
@@ -4878,7 +4659,6 @@ to determine the roof covering classification required.</text>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.16.1.(1) - "CAN/ULC-S109, "...Films."" (no "ULC" prefix) -->
         <amendment id="bc-477" sequence="68.997511"
                    description="Show CAN/ULC-S109 as in source in Sentence 3.1.16.1.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect16.art1.sent1"/>
@@ -4892,7 +4672,6 @@ located within or attached to a <ref type="term" target="bldng">building</ref> o
             </modify>
         </amendment>
 
-        <!-- AOT: Note (3) to Table 3.1.17.1. - "See Note A-3.3." -->
         <amendment id="bc-478" sequence="68.997512"
                    description="Show Note A-3.3. without its title in Note (3) to Table 3.1.17.1.">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect17.art1.table1.note3"/>
@@ -4903,7 +4682,6 @@ located within or attached to a <ref type="term" target="bldng">building</ref> o
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.18.3.(1) - "Sentences (2) to (4)" -->
         <amendment id="bc-479" sequence="68.997513"
                    description="Remove repeated Sentence word in Sentence 3.1.18.3.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect18.art3.sent1"/>
@@ -4920,7 +4698,6 @@ structure</ref> shall conform to <ref type="internal"
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.18.5.(1) - "CAN/ULC-S109, "...Films."" -->
         <amendment id="bc-480" sequence="68.997514"
                    description="Show CAN/ULC-S109 as in source in Sentence 3.1.18.5.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect18.art5.sent1"/>
@@ -4934,7 +4711,6 @@ these structures shall conform to CAN/ULC-S109, "Standard Method for Flame Tests
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.1.18.6.(1)(a) - "4 h, or" (plain text: the website adds a space after a measurement element) -->
         <amendment id="bc-481" sequence="68.997515"
                    description="Remove space before comma in Clause 3.1.18.6.(1)(a)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect18.art6.sent1.clause1"/>
@@ -4947,7 +4723,6 @@ these structures shall conform to CAN/ULC-S109, "Standard Method for Flame Tests
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.2.1.1.(3)(b) - lettered "b" (was "c") -->
         <amendment id="bc-482" sequence="68.997516"
                    description="Show Clause (b) lettering in Sentence 3.2.1.1.(3)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect1.art1.sent3"/>
@@ -4987,7 +4762,6 @@ walls higher than 1 070 mm above the <ref type="term" target="mzznn">mezzanine
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.1.1.(7) - "(See Note A-3.2.1.1.(3)(a).)" -->
         <amendment id="bc-483" sequence="68.997517"
                    description="Show Note A-3.2.1.1.(3)(a) without its title in Sentence 3.2.1.1.(7)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect1.art1.sent7"/>
@@ -5007,7 +4781,6 @@ between the open space above the <ref type="term" target="mzznn">mezzanine</ref>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.1.1.(8) - "Sentences 3.2.4.18.(11), 3.2.7.3.(2), 3.3.1.3.(7), 3.4.2.4.(3) and 3.4.4.4.(9)" -->
         <amendment id="bc-484" sequence="68.997518"
                    description="Show full Sentence references in Sentence 3.2.1.1.(8)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect1.art1.sent8"/>
@@ -5033,12 +4806,10 @@ to <ref type="internal"
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- AOT: Articles 3.1.9.3. to 3.1.10.1. and 3.2.1.2.                   -->
         <!-- to 3.2.1.6. corrections (SME feedback). Revision 1 text of         -->
         <!-- Sentences 3.2.1.4.(1) and 3.2.1.6.(1) is in MO BA 2024 01.xml       -->
         <!-- ================================================================== -->
 
-        <!-- AOT: Article 3.1.9.3. - "(See also Note A-3.1.9.2.(1).)" -->
         <amendment id="bc-485" sequence="68.997601"
                    description="Show Note A-3.1.9.2.(1) without its title in Article 3.1.9.3.">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect9.art3.seealso"/>
@@ -5049,7 +4820,6 @@ to <ref type="internal"
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.9.3.(1) - "CAN/ULC-S115, "...Firestop Systems."" -->
         <amendment id="bc-486" sequence="68.997602"
                    description="Show CAN/ULC-S115 as in source in Sentence 3.1.9.3.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect9.art3.sent1"/>
@@ -5066,7 +4836,6 @@ test  method in CAN/ULC-S115, "Standard Method of Fire Tests of Firestop Systems
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.9.3.(2) - "CAN/ULC-S115, "...Firestop Systems," has" -->
         <amendment id="bc-487" sequence="68.997603"
                    description="Show CAN/ULC-S115 as in source in Sentence 3.1.9.3.(2)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect9.art3.sent2"/>
@@ -5083,7 +4852,6 @@ the <ref type="term" target="fr-rtnc-">fire-resistance rating</ref> for the <ref
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.9.3.(3) - "Sentences 3.1.9.1.(2) and (3)" -->
         <amendment id="bc-488" sequence="68.997604"
                    description="Remove repeated Article number in Sentence 3.1.9.3.(3)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect9.art3.sent3"/>
@@ -5099,7 +4867,6 @@ penetrate a vertical <ref type="term" target="fr-prtn">fire  separation</ref> or
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.1.9.3.(4)(c) - "CAN/ULC-S115, "...Firestop Systems."" -->
         <amendment id="bc-489" sequence="68.997605"
                    description="Show CAN/ULC-S115 as in source in Clause 3.1.9.3.(4)(c)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect9.art3.sent4.clause3"/>
@@ -5113,7 +4880,6 @@ box that has an FT rating not less than the <ref type="term" target="fr-rtnc-">f
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.9.4.(4) - (a) except as provided in Clause (b), (b) more than 3 storeys, (c) vertical service space; CAN/ULC-S115 as in source -->
         <amendment id="bc-490" sequence="68.997606"
                    description="Restore Clauses (a) to (c) of Sentence 3.1.9.4.(4) in source order and lettering">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect9.art4.sent4"/>
@@ -5154,7 +4920,6 @@ service space</ref>.</text>
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.9.4.(7) - "CAN/ULC-S115, "...Firestop Systems," with" -->
         <amendment id="bc-491" sequence="68.997607"
                    description="Show CAN/ULC-S115 as in source in Sentence 3.1.9.4.(7)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect9.art4.sent7"/>
@@ -5172,7 +4937,6 @@ on the exposed side.</text>
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.1.10.1.(2)(a) - "Sentences 3.1.10.2.(1) and (2)" -->
         <amendment id="bc-492" sequence="68.997608"
                    description="Remove repeated Article number in Clause 3.1.10.1.(2)(a)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect10.art1.sent2.clause1"/>
@@ -5187,7 +4951,6 @@ for the <ref type="term" target="frwll">firewall</ref> by Sentences <ref type="i
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.1.2.(1) - "Sentences 3.2.5.12.(2) and (3)"; "(See Notes A-3.1.10.2.(4) and A-3.2.5.12.(2).)" without titles -->
         <amendment id="bc-493" sequence="68.997609"
                    description="Show Sentence references and Notes as in source in Sentence 3.2.1.2.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect1.art2.sent1"/>
@@ -5209,7 +4972,6 @@ as <ref type="term" target="fr-prtn">fire separations </ref> of <ref type="term"
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.1.4.(1) - "Sentence 3.2.2.47.(3), 3.2.2.49.(3), ... or 3.2.2.55.(3)"; "Articles 3.2.2.20. to 3.2.2.92." (Revision 1 text is in MO BA 2024 01) -->
         <amendment id="bc-494" sequence="68.997610"
                    description="Show full Sentence references and Article range in Sentence 3.2.1.4.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect1.art4.sent1"/>
@@ -5227,7 +4989,6 @@ but not less than <measurement units="metric">45 min</measurement>.</text>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.2.1.6.(1) - "Articles 3.2.2.20. to 3.2.2.92." (Revision 1 text is in MO BA 2024 01) -->
         <amendment id="bc-495" sequence="68.997611"
                    description="Remove repeated Article word in range in Sentence 3.2.1.6.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect1.art6.sent1"/>
@@ -5243,12 +5004,10 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- AOT: Articles 3.1.8.14. to 3.1.9.1. and 3.1.11.7. -->
         <!-- to 3.1.13.4. corrections (SME feedback, -->
         <!-- so its fixes come from comparing those Articles with the source)   -->
         <!-- ================================================================== -->
 
-        <!-- AOT: Sentence 3.1.8.14.(1) - "Sentences 3.1.8.10.(2) and 3.1.8.11.(3)" -->
         <amendment id="bc-496" sequence="68.997701"
                    description="Show full Sentence reference in Sentence 3.1.8.14.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect8.art14.sent1"/>
@@ -5267,7 +5026,6 @@ the device is designed to release the <ref type="term" target="clr">closure</ref
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.8.14.(3) - "CAN/ULC-S524, "Standard for Installation of Fire Alarm Systems,"" (no "ULC" prefix or ":2019") -->
         <amendment id="bc-497" sequence="68.997702"
                    description="Show CAN/ULC-S524 as in source in Sentence 3.1.8.14.(3)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect8.art14.sent3"/>
@@ -5285,7 +5043,6 @@ on</text>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.8.14.(4) - "Clauses (3)(a) to (e)" -->
         <amendment id="bc-498" sequence="68.997703"
                    description="Show Clause range as in source in Sentence 3.1.8.14.(4)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect8.art14.sent4"/>
@@ -5302,7 +5059,6 @@ the hold-open  device is used on <ref type="term" target="clr">closures</ref> de
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.8.16.(1) - "NFPA 80, "Standard for Fire Doors and Other Opening Protectives." (See also Article 3.3.2.17.)" (the source has a period, not a comma) -->
         <amendment id="bc-499" sequence="68.997704"
                    description="Show NFPA 80 with closing period as in source in Sentence 3.1.8.16.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect8.art16.sent1"/>
@@ -5327,7 +5083,6 @@ installed in conformance with NFPA 80, "Standard for Fire Doors and Other Openin
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.9.1.(1) - "Sentences (2) to (7)" -->
         <amendment id="bc-500" sequence="68.997705"
                    description="Remove repeated Sentence word in Sentence 3.1.9.1.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect9.art1.sent1"/>
@@ -5344,7 +5099,6 @@ rating</ref> shall be</text>
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.1.9.1.(1)(a) - "CAN/ULC-S115, "...Firestop Systems," has" -->
         <amendment id="bc-501" sequence="68.997706"
                    description="Show CAN/ULC-S115 as in source in Clause 3.1.9.1.(1)(a)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect9.art1.sent1.clause1"/>
@@ -5358,7 +5112,6 @@ to the fire test method in CAN/ULC-S115, "Standard Method of Fire Tests of Fires
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.9.1.(2) - "CAN/ULC-S115, "...Firestop Systems," has" -->
         <amendment id="bc-502" sequence="68.997707"
                    description="Show CAN/ULC-S115 as in source in Sentence 3.1.9.1.(2)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect9.art1.sent2"/>
@@ -5378,7 +5131,6 @@ rating not less than the <ref type="term" target="fr-rtnc-">fire-resistance rati
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.9.1.(3) - "CAN/ULC-S115, "...Firestop Systems," has" -->
         <amendment id="bc-503" sequence="68.997708"
                    description="Show CAN/ULC-S115 as in source in Sentence 3.1.9.1.(3)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect9.art1.sent3"/>
@@ -5404,7 +5156,6 @@ rating not less than the <ref type="term" target="fr-rtnc-">fire-resistance rati
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.9.1.(6) - "CAN/ULC-S115, "...Firestop Systems," has" -->
         <amendment id="bc-504" sequence="68.997709"
                    description="Show CAN/ULC-S115 as in source in Sentence 3.1.9.1.(6)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect9.art1.sent6"/>
@@ -5427,7 +5178,6 @@ when subjected to the fire test method in CAN/ULC-S115, "Standard Method of Fire
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.9.1.(4) - "Sentences (1) to (3)"; "NFPA 13, "Standard for the Installation of Sprinkler Systems."" -->
         <amendment id="bc-505" sequence="68.997710"
                    description="Remove repeated Sentence word and add NFPA 13 period in Sentence 3.1.9.1.(4)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect9.art1.sent4"/>
@@ -5444,7 +5194,6 @@ a metal escutcheon plate in accordance with NFPA 13, "Standard for the Installat
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.9.1.(5) - "Sentences (1) to (3)"; "NFPA 80, "Standard for Fire Doors and Other Opening Protectives."" -->
         <amendment id="bc-506" sequence="68.997711"
                    description="Remove repeated Sentence word and add NFPA 80 period in Sentence 3.1.9.1.(5)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect9.art1.sent5"/>
@@ -5461,7 +5210,6 @@ in conformance with NFPA 80, "Standard for Fire Doors and Other Opening Protecti
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.9.1.(7) - "CAN/ULC-S115, "...Firestop Systems," has" -->
         <amendment id="bc-507" sequence="68.997712"
                    description="Show CAN/ULC-S115 as in source in Sentence 3.1.9.1.(7)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect9.art1.sent7"/>
@@ -5479,7 +5227,6 @@ penetration </text>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.11.7.(1) - "Sentences (2) to (5) and (8)"; "CAN/ULC-S101, "...Construction and Materials."" -->
         <amendment id="bc-508" sequence="68.997713"
                    description="Show Sentence references and CAN/ULC-S101 as in source in Sentence 3.1.11.7.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect11.art7.sent1"/>
@@ -5493,7 +5240,6 @@ and prevent the passage of flames for not less than <measurement units="metric">
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.1.11.7.(5)(a) - "ASTM D5456, "...Lumber Products," ..." -->
         <amendment id="bc-509" sequence="68.997714"
                    description="Show ASTM D5456 title comma as in source in Clause 3.1.11.7.(5)(a)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect11.art7.sent5.clause1"/>
@@ -5507,7 +5253,6 @@ to ASTM D5456, "Standard Specification for Evaluation of Structural Composite Lu
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.1.11.7.(5)(c) - "ASTM D5456, "...Lumber Products," ..." -->
         <amendment id="bc-510" sequence="68.997715"
                    description="Show ASTM D5456 title comma as in source in Clause 3.1.11.7.(5)(c)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect11.art7.sent5.clause3"/>
@@ -5524,7 +5269,6 @@ block off the space.</text>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.11.7.(6) - "Sentences (1) to (5)" -->
         <amendment id="bc-511" sequence="68.997716"
                    description="Remove repeated Sentence word in Sentence 3.1.11.7.(6)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect11.art7.sent6"/>
@@ -5538,7 +5282,6 @@ maintain the integrity of the construction.</text>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.11.7.(7) - "Sentences (1) to (5)" -->
         <amendment id="bc-512" sequence="68.997717"
                    description="Remove repeated Sentence word in Sentence 3.1.11.7.(7)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect11.art7.sent7"/>
@@ -5555,7 +5298,6 @@ seal the penetration. (See <ref type="internal"
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.12.1.(1) - "CAN/ULC-S102, "...Building Materials and Assemblies."" -->
         <amendment id="bc-513" sequence="68.997718"
                    description="Show CAN/ULC-S102 as in source in Sentence 3.1.12.1.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect12.art1.sent1"/>
@@ -5575,7 +5317,6 @@ with CAN/ULC-S102, "Standard Method of Test for Surface Burning Characteristics 
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.12.1.(2) - "CAN/ULC-S102.2, "...Materials and Assemblies," if" (no "ULC" prefix or ":2018") -->
         <amendment id="bc-514" sequence="68.997719"
                    description="Show CAN/ULC-S102.2 as in source in Sentence 3.1.12.1.(2)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect12.art1.sent2"/>
@@ -5592,7 +5333,6 @@ or assembly</text>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.1.13.1.(1) - "Section 2.3. of Division B of the British Columbia Fire Code." (was the National Fire Code of Canada 2020) -->
         <amendment id="bc-515" sequence="68.997720"
                    description="Refer to the British Columbia Fire Code in Sentence 3.1.13.1.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect13.art1.sent1"/>
@@ -5605,7 +5345,6 @@ or assembly</text>
             </modify>
         </amendment>
 
-        <!-- AOT: Table 3.1.13.2. and its Notes heading without "(1)" -->
         <amendment id="bc-516" sequence="68.997721"
                    description="Show Table 3.1.13.2. number without injected Sentence number">
             <target type="position" parent-id="nbc.divB.part3.sect1.subsect13.art2.table1" position="first-child"/>
@@ -5616,7 +5355,6 @@ or assembly</text>
             </insert>
         </amendment>
 
-        <!-- AOT: Clause 3.1.13.4.(1)(a) - "CAN/ULC-S102.2, "...Materials and Assemblies,"" -->
         <amendment id="bc-517" sequence="68.997722"
                    description="Show CAN/ULC-S102.2 as in source in Clause 3.1.13.4.(1)(a)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect13.art4.sent1.clause1"/>
@@ -5631,7 +5369,6 @@ when tested in conformance with CAN/ULC-S102.2, "Standard Method of Test for Sur
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.1.13.4.(1)(b) - "CAN/ULC-S102.3, "Standard Method of Fire Test of Light Diffusers and Lenses,"" -->
         <amendment id="bc-518" sequence="68.997723"
                    description="Show CAN/ULC-S102.3 as in source in Clause 3.1.13.4.(1)(b)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect13.art4.sent1.clause2"/>
@@ -5646,20 +5383,17 @@ tested in conformance with CAN/ULC-S102.3, "Standard Method of Fire Test of Ligh
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- AOT: Article 3.1.11.5. corrections (SME feedback). Sentence        -->
         <!-- 3.1.11.5.(3) is fixed in its existing amendment bc-579;  -->
         <!-- Sentence 3.1.11.5.(4) and Table 3.1.3.1. are fixed in             -->
         <!-- Ministerial Order BA 2024 01.xml                                   -->
         <!-- ================================================================== -->
 
-        <!-- AOT: Sentence 3.1.11.5.(5) - "Fire blocks" is not a defined-term link here -->
         <amendment id="bc-519" sequence="68.997801"
                    description="Show Fire blocks without the defined-term link in Sentence 3.1.11.5.(5)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect11.art5.sent5"/>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: "Fire blocks" is italic in the PDF; it keeps no defined-term link but is set in italic. -->
                         <text><emphasis style="italic">Fire blocks</emphasis> conforming to <ref type="internal"
                                 target="nbc.divB.part3.sect1.subsect11.art5.sent3"
                                 display-type="short"
@@ -5677,7 +5411,6 @@ deck does not exceed <measurement units="metric">50 mm</measurement>.</text>
             </modify>
         </amendment>
 
-        <!-- AOT: Clause 3.1.11.5.(1)(a) - "flame-spread rating not more than 25" (was "ratingnot") -->
         <amendment id="bc-520" sequence="68.997802"
                    description="Restore the space after flame-spread rating in Clause 3.1.11.5.(1)(a)">
             <target type="canonical-id" id="nbc.divB.part3.sect1.subsect11.art5.sent1.clause1"/>
@@ -5787,7 +5520,6 @@ materials within the space have a <ref type="term" target="flm-prd-">flame-sprea
                         <clause xml:id="nbc.divB.part3.sect4.subsect5.art1.sent3.clause2" letter="b">
                             <text>where illumination of the sign is not powered by an electrical circuit, be constructed in conformance with CAN/ULC-S572, “Standard for Photoluminescent and Self-Luminous Exit Signs and Path Marking Systems.”</text>
                         </clause>
-                        <!-- AOT: bc-081 is meant to add the Note reference after Sentence 3.4.5.1.(3) but had none; added "(See Note A-3.4.5.1.(3).)" after the Clauses, as in the PDF. -->
                         <see-also xml:id="nbc.divB.part3.sect4.subsect5.art1.sent3.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote.a3.4.5.1.3" display-type="short">Note A-3.4.5.1.(3)</ref>.)</see-also>
                     </sentence>
                 </new-content>
@@ -5962,10 +5694,8 @@ each 25 females.</find>
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- AOT: Sections 3.6 and 3.7 corrections (SME feedback)               -->
         <!-- ================================================================== -->
 
-        <!-- AOT: Sentence 3.6.1.3.(1) - remove provincial legislation          -->
         <!-- wording; standard shown as "CAN/CSA-B72-M" per BCBC 2024 MO        -->
         <amendment id="bc-521" sequence="82.1"
                    description="Remove provincial or territorial legislation wording and edition from Sentence 3.6.1.3.(1)">
@@ -5979,7 +5709,6 @@ each 25 females.</find>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.6.2.1.(6) - replace CSA C22.1 with                 -->
         <!-- Safety Standards Act (ticket lists it as 3.6.2.2.(6))              -->
         <amendment id="bc-522" sequence="82.2"
                    description="Replace CSA C22.1 with the Safety Standards Act and pursuant regulations in Sentence 3.6.2.1.(6)">
@@ -5993,7 +5722,6 @@ each 25 females.</find>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.6.2.7.(6) - "Part 6 of Division B" to              -->
         <!-- "Part 6" (short display drops the division suffix)                 -->
         <amendment id="bc-523" sequence="82.3"
                    description="Display Part 6 without the Division B suffix in Sentence 3.6.2.7.(6)">
@@ -6007,7 +5735,6 @@ each 25 females.</find>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.7.2.2.(1) - remove Note A-3.7.2.2.(1)              -->
         <!-- reference (not in BCBC 2024 MO; SME notes an erratum is needed)    -->
         <amendment id="bc-524" sequence="82.4"
                    description="Remove Note A-3.7.2.2.(1) reference from Sentence 3.7.2.2.(1)">
@@ -6021,7 +5748,6 @@ each 25 females.</find>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.7.2.2.(4) - "Table 3.7.2.2.-A"                     -->
         <amendment id="bc-525" sequence="82.5"
                    description="Show Table 3.7.2.2.-A in Sentence 3.7.2.2.(4)">
             <target type="canonical-id" id="nbc.divB.part3.sect7.subsect2.art2.sent4"/>
@@ -6034,7 +5760,6 @@ each 25 females.</find>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.7.2.2.(10) - "Table 3.7.2.2.-B"                    -->
         <amendment id="bc-526" sequence="82.6"
                    description="Show Table 3.7.2.2.-B in Sentence 3.7.2.2.(10)">
             <target type="canonical-id" id="nbc.divB.part3.sect7.subsect2.art2.sent10"/>
@@ -6047,7 +5772,6 @@ each 25 females.</find>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.7.2.2.(12) - "Table 3.7.2.2.-C"                    -->
         <amendment id="bc-527" sequence="82.7"
                    description="Show Table 3.7.2.2.-C in Sentence 3.7.2.2.(12)">
             <target type="canonical-id" id="nbc.divB.part3.sect7.subsect2.art2.sent12"/>
@@ -6060,7 +5784,6 @@ each 25 females.</find>
             </modify>
         </amendment>
 
-        <!-- AOT: Sentence 3.7.2.2.(14) - "Table 3.7.2.2.-B"                    -->
         <amendment id="bc-528" sequence="82.8"
                    description="Show Table 3.7.2.2.-B in Sentence 3.7.2.2.(14)">
             <target type="canonical-id" id="nbc.divB.part3.sect7.subsect2.art2.sent14"/>
@@ -6073,7 +5796,6 @@ each 25 females.</find>
             </modify>
         </amendment>
 
-        <!-- AOT: Left-aligned as in PDF -->
         <amendment id="bc-647" sequence="82.801"
                    description="Table 3.6.3.1. header row left-aligned as in the PDF">
             <target type="canonical-id" id="nbc.divB.part3.sect6.subsect3.art1.table1.row1"/>
@@ -6087,7 +5809,6 @@ each 25 females.</find>
             </replace>
         </amendment>
 
-        <!-- AOT: Left-aligned as in PDF -->
         <amendment id="bc-648" sequence="82.802"
                    description="Table 3.6.3.1. row 2 left-aligned as in the PDF">
             <target type="canonical-id" id="nbc.divB.part3.sect6.subsect3.art1.table1.row2"/>
@@ -6101,7 +5822,6 @@ each 25 females.</find>
             </replace>
         </amendment>
 
-        <!-- AOT: Left-aligned as in PDF -->
         <amendment id="bc-649" sequence="82.803"
                    description="Table 3.6.3.1. row 3 left-aligned as in the PDF">
             <target type="canonical-id" id="nbc.divB.part3.sect6.subsect3.art1.table1.row3"/>
@@ -6115,7 +5835,6 @@ each 25 females.</find>
             </replace>
         </amendment>
 
-        <!-- AOT: Left-aligned as in PDF -->
         <amendment id="bc-650" sequence="82.804"
                    description="Table 3.6.3.1. row 4 left-aligned as in the PDF">
             <target type="canonical-id" id="nbc.divB.part3.sect6.subsect3.art1.table1.row4"/>
@@ -6129,7 +5848,6 @@ each 25 females.</find>
             </replace>
         </amendment>
 
-        <!-- AOT: Left-aligned as in PDF -->
         <amendment id="bc-651" sequence="82.805"
                    description="Table 3.6.3.1. row 5 left-aligned as in the PDF">
             <target type="canonical-id" id="nbc.divB.part3.sect6.subsect3.art1.table1.row5"/>
@@ -6143,7 +5861,6 @@ each 25 females.</find>
             </replace>
         </amendment>
 
-        <!-- AOT: Left-aligned as in PDF -->
         <amendment id="bc-652" sequence="82.806"
                    description="Table 3.6.3.1. row 6 left-aligned as in the PDF">
             <target type="canonical-id" id="nbc.divB.part3.sect6.subsect3.art1.table1.row6"/>
@@ -6157,7 +5874,6 @@ each 25 females.</find>
             </replace>
         </amendment>
 
-        <!-- AOT: Left-aligned as in PDF -->
         <amendment id="bc-653" sequence="82.807"
                    description="Table 3.7.2.2.-A header row 1 left-aligned as in the PDF">
             <target type="canonical-id" id="nbc.divB.part3.sect7.subsect2.art2.table1.row1"/>
@@ -6171,7 +5887,6 @@ each 25 females.</find>
             </replace>
         </amendment>
 
-        <!-- AOT: Left-aligned as in PDF -->
         <amendment id="bc-654" sequence="82.808"
                    description="Table 3.7.2.2.-A row Over 400 left-aligned as in the PDF">
             <target type="canonical-id" id="nbc.divB.part3.sect7.subsect2.art2.table1.row15"/>
@@ -6186,7 +5901,6 @@ each 25 females.</find>
             </replace>
         </amendment>
 
-        <!-- AOT: Left-aligned as in PDF -->
         <amendment id="bc-655" sequence="82.809"
                    description="Table 3.7.2.2.-B header left-aligned as in the PDF">
             <target type="canonical-id" id="nbc.divB.part3.sect7.subsect2.art2.table2.row1"/>
@@ -6200,7 +5914,6 @@ each 25 females.</find>
             </replace>
         </amendment>
 
-        <!-- AOT: Left-aligned as in PDF -->
         <amendment id="bc-656" sequence="82.8095"
                    description="Table 3.7.2.2.-B row Over 50 left-aligned as in the PDF">
             <target type="canonical-id" id="nbc.divB.part3.sect7.subsect2.art2.table2.row4"/>
@@ -6214,7 +5927,6 @@ each 25 females.</find>
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.7.2.7.(1) - clause letters out of order.           -->
         <!-- Text order already matches the MO; fix letters (b) and (c)         -->
         <amendment id="bc-529" sequence="82.9"
                    description="Correct clause letter to (b) in Sentence 3.7.2.7.(1)">
@@ -6240,7 +5952,6 @@ each 25 females.</find>
             </replace>
         </amendment>
 
-        <!-- AOT: Sentence 3.7.2.8.(1) - clause letters out of order.           -->
         <!-- Text order already matches the MO; fix letters (c), (d) and (e)    -->
         <amendment id="bc-531" sequence="82.92"
                    description="Correct clause letter to (c) in Sentence 3.7.2.8.(1)">
@@ -6370,7 +6081,6 @@ each 25 females.</find>
             <insert>
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part3.sect8.subsect2.art1.sent2" number="2">
-                        <!-- AOT: Sentence 3.8.2.1.(2) prints "Clause (1)(a)" as in the PDF, not "Clause 3.8.2.1.(1)(a)". -->
                         <text><ref type="term" target="bldng">Buildings</ref> described in <ref type="internal" target="nbc.divB.part3.sect8.subsect2.art1.sent1.clause1" display-type="medium"/> shall comply with <ref type="internal" target="nbc.divB.part3.sect8.subsect5.art1.sent2" display-type="long"/>.</text>
                     </sentence>
                 </new-content>
@@ -6454,7 +6164,6 @@ each 25 females.</find>
                    description="Change article title in Article 3.8.2.3">
             <target type="canonical-id" id="nbc.divB.part3.sect8.subsect2.art3"/>
             <modify>
-                <!-- AOT: The merge engine matches element-replace on @element; with element-name the title change never applied. Title now reads "Areas Requiring Access" as in the PDF. -->
                 <element-replace element="title">
                     <new-content source="bc">
                         <title>Areas Requiring Access</title>
@@ -6618,7 +6327,6 @@ each 25 females.</find>
                 <new-content source="bc">
                     <article xml:id="nbc.divB.part3.sect8.subsect2.art5" number="5">
                         <title>Paths of Travel to Building Entrances and Exterior Passenger-Loading Zones</title>
-                        <!-- AOT: The PDF prints "(See Note A-3.8.2.5.)" under the Article heading; the BC Article had no see-also. -->
                         <see-also xml:id="nbc.divB.part3.sect8.subsect2.art5.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote189" display-type="short">Note A-3.8.2.5.</ref>)</see-also>
                         <sentence xml:id="nbc.divB.part3.sect8.subsect2.art5.sent1" number="1">
                             <text>A direct exterior <ref type="term" target="brrr-fr">accessible</ref> path of travel that complies with <ref type="internal" target="nbc.divB.part3.sect8.subsect3" display-type="long"/> shall be provided between an <ref type="term" target="brrr-fr">accessible</ref> entrance referred to in <ref type="internal" target="nbc.divB.part3.sect8.subsect2.art2" display-type="long"/> and </text>
@@ -6632,10 +6340,8 @@ each 25 females.</find>
                                 <text>common ancillary <ref type="term" target="bldng">buildings</ref> on the lot, and</text>
                             </clause>
                             <clause xml:id="nbc.divB.part3.sect8.subsect2.art5.sent1.clause4" letter="d">
-                                <!-- AOT: The PDF ends Clause (d) at "a public thoroughfare."; its see-also is printed after the Clauses (see below). -->
                                 <text>a public thoroughfare.</text>
                             </clause>
-                            <!-- AOT: The PDF prints "(See Note A-3.8.2.5.(1) and (2).)" after the last Clause of Sentence (1). -->
                             <see-also xml:id="nbc.divB.part3.sect8.subsect2.art5.sent1.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote190" display-type="short">Note A-3.8.2.5.(1) and (2)</ref>.)</see-also>
                         </sentence>
                         <sentence xml:id="nbc.divB.part3.sect8.subsect2.art5.sent2" number="2">
@@ -6735,7 +6441,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect4.art3.sent2"
                                                    number="2"
                                                    vendor-id="es016097">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Except as permitted in <ref type="internal"
                                                     target="nbc.divB.part3.sect1.subsect4.art3.sent3"
                                                     display-type="short"
@@ -6836,7 +6541,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect5.art1.sent2"
                                                    number="2"
                                                    vendor-id="es007607">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Notwithstanding the definition of <ref type="term" target="ncmbtbl">noncombustible</ref> materials stated in <ref type="internal"
                                                     target="nbc.divA.part1.sect4.subsect1.art2"
                                                     display-type="long"/>, a
@@ -6897,7 +6601,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect5.art5.sent2"
                                                    number="2"
                                                    vendor-id="es016384">
-                        <!-- AOT: The Table letters are printed once, by the reference itself (Tables 3.2.3.1.-B to 3.2.3.1.-E), as in the PDF. -->
                         <text>Except as permitted by <ref type="internal"
                                                     target="nbc.divB.part3.sect2.subsect3.art10"
                                                     display-type="long"
@@ -6928,7 +6631,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect5.art5.sent3"
                                                    number="3"
                                                    vendor-id="es000198">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>A wall assembly permitted by <ref type="internal"
                                                     target="nbc.divB.part3.sect1.subsect5.art5.sent1"
                                                     display-type="short"/> that includes <ref type="term" target="cmbtbl">combustible</ref> cladding of <ref type="term" target="fr-rtrdn">fire-retardant-treated wood</ref> shall be tested for fire exposure after the cladding has been subjected
@@ -7009,7 +6711,6 @@ each 25 females.</find>
                                             <clause xml:id="nbc.divB.part3.sect1.subsect5.art14.sent5.clause4"
                                                     letter="d"
                                                     vendor-id="es000212d">
-                                               <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                                                <text>any thermal barrier that, when tested in conformance with <ref type="standard" target="ulcs101" standardId="ulcs101" ref-style="notitle"/>, “Standard Method of Fire Endurance Tests of Building Construction and Materials,” will not develop an average temperature
                     rise more than <measurement units="metric">140°C </measurement> or a maximum temperature rise more
                     than <measurement units="metric">180°C</measurement> at any point on its unexposed face within <measurement units="metric">10 min</measurement> (see <ref type="internal"
@@ -7061,7 +6762,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect5.art21.sent2"
                                                    number="2"
                                                    vendor-id="es016100">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Except as permitted in <ref type="internal"
                                                     target="nbc.divB.part3.sect1.subsect5.art21.sent3"
                                                     display-type="short"
@@ -7087,7 +6787,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect5.art23.sent2"
                                                    number="2"
                                                    vendor-id="es016103">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Totally enclosed non-metallic raceways used in a <ref type="term" target="plnm">plenum</ref> in a <ref type="term" target="bldng">building</ref> required to be of <ref type="term" target="ncmbtbl-">noncombustible construction</ref> shall exhibit a horizontal flame distance of not more than <measurement units="metric">1.5 m</measurement>, an average optical smoke density of not more than 0.15,
                     and a peak optical smoke density of not more than 0.5 when tested
                     in conformance with <ref type="standard" target="ulcs102.4" standardId="ulcs102.4" ref-style="notitle"/>, “Standard Method of Test for Fire and Smoke Characteristics of Electrical Wiring, Cables and Non-Metallic Raceways,” (FT6 rating).</text>
@@ -7102,7 +6801,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect5.art24.sent1"
                                                    number="1"
                                                    vendor-id="es007614">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>On <ref type="term" target="bldng">buildings</ref> required to be of <ref type="term" target="ncmbtbl-">noncombustible construction</ref>, decorative wood
                     cladding is permitted to be used on the exterior  fascias and soffits
                     of marquees or canopies on the <ref type="term" target="bldng">building</ref> face of a <ref type="term" target="tr">storey</ref> having direct access  to
@@ -7121,7 +6819,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect6.art3.sent3"
                                                    number="3"
                                                    vendor-id="es013836">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Adhesives used in structural mass timber elements referred to
                     in <ref type="internal"
                                                     target="nbc.divB.part3.sect1.subsect6.art3.sent1"
@@ -7140,7 +6837,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect6.art4.sent1"
                                                    number="1"
                                                    vendor-id="es013838">
-                        <!-- AOT: The number 3.1.6.3.(4) is the reference's own text, so it prints with no space and links as a whole, as in the PDF. -->
                         <text>Except as provided in <ref type="internal"
                                                     target="nbc.divB.part3.sect1.subsect6.art4.sent3"
                                                     display-type="short"
@@ -7187,7 +6883,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect6.art4.sent4"
                                                    number="4"
                                                    vendor-id="es013841">
-                        <!-- AOT: The See-Notes text belongs only at the end of the sentence (the See-also), as in the PDF; the typed duplicate after "provided" is removed. -->
                         <text>Except as provided in <ref type="internal"
                                                     target="nbc.divB.part3.sect1.subsect6.art4.sent5"
                                                     display-type="short"
@@ -7228,7 +6923,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect6.art5.sent1"
                                                    number="1"
                                                    vendor-id="es008934">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Except as provided in <ref type="internal"
                                                     target="nbc.divB.part3.sect1.subsect6.art6"
                                                     display-type="short"/>, the rating of a material or assembly of materials that is required
@@ -7247,7 +6941,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect6.art9.sent2"
                                                    number="2"
                                                    vendor-id="es013849">
-                        <!-- AOT: The See-Note text belongs only at the end of the sentence (the See-also), as in the PDF; the typed duplicate after "consist of" is removed. -->
                         <text>Except as provided in <ref type="internal"
                                                     target="nbc.divB.part3.sect1.subsect6.art9.sent3"
                                                     display-type="short"
@@ -7415,7 +7108,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect6.art9.sent5"
                                                    number="5"
                                                    vendor-id="es013852">
-                        <!-- AOT: The Table letters are printed once, by the references themselves (Table 3.2.3.1.-D or 3.2.3.1.-E), as in the PDF. -->
                         <text>Except as provided in <ref type="internal"
                                                     target="nbc.divB.part3.sect2.subsect3.art10"
                                                     display-type="long"/>, where the <ref type="term" target="lmtng-dt">limiting distance</ref> in <ref type="internal"
@@ -7440,7 +7132,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect6.art9.sent6"
                                                    number="6"
                                                    vendor-id="es013853">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>A wall assembly conforming to <ref type="internal"
                                                     target="nbc.divB.part3.sect1.subsect6.art9.sent2.clause4"
                                                     display-type="medium">Clause (2)(d)</ref> that includes <ref type="term" target="cmbtbl">combustible</ref> cladding made of <ref type="term" target="fr-rtrdn">fire-retardant-treated wood</ref> shall be tested for fire exposure after the cladding has been subjected
@@ -7585,7 +7276,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect8.art3.sent3"
                                                    number="3"
                                                    vendor-id="es013799">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>The <ref type="term" target="fr-tp">firestop</ref> required in <ref type="internal"
                                                     target="nbc.divB.part3.sect1.subsect8.art3.sent2"
                                                     display-type="short"/> shall have an FT rating not less than
@@ -7603,7 +7293,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect8.art3.sent4"
                                                    number="4"
                                                    vendor-id="es013800">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Except as provided in <ref type="internal"
                                                     target="nbc.divB.part3.sect1.subsect8.art3.sent5"
                                                     display-type="short"/>, joints located in a horizontal plane between a floor and an exterior
@@ -7620,7 +7309,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect8.art4.sent1"
                                                    number="1"
                                                    vendor-id="es000257">
-                        <!-- AOT: The See-Articles text belongs only at the end of the sentence (the See-also), as in the PDF; the typed duplicate after "in accordance with" is removed. -->
                         <text>Except as permitted by <ref type="internal"
                                                     target="nbc.divB.part3.sect1.subsect8.art4.sent2"
                                                     display-type="short"
@@ -7632,7 +7320,6 @@ each 25 females.</find>
                                             <clause xml:id="nbc.divB.part3.sect1.subsect8.art4.sent1.clause1"
                                                     letter="a"
                                                     vendor-id="es000257a">
-                                               <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                                                <text>
                                                   <ref type="standard" target="ulcs104" standardId="ulcs104" ref-style="notitle"/>, “Standard Method for Fire Tests of Door Assemblies,”
                                                </text>
@@ -7640,14 +7327,12 @@ each 25 females.</find>
                                             <clause xml:id="nbc.divB.part3.sect1.subsect8.art4.sent1.clause2"
                                                     letter="b"
                                                     vendor-id="es000257b">
-                                               <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                                                <text>
                                                   <ref type="standard" target="ulcs106" standardId="ulcs106" ref-style="notitle"/>, “Standard Method for Fire Tests of Window and Glass Block Assemblies,” or</text>
                                             </clause>
                                             <clause xml:id="nbc.divB.part3.sect1.subsect8.art4.sent1.clause3"
                                                     letter="c"
                                                     vendor-id="es000257c">
-                                               <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                                                <text>
                                                   <ref type="standard" target="ulcs112" standardId="ulcs112" ref-style="notitle"/>, “Standard Method of Fire Test of Fire Damper Assemblies.”
                                                </text>
@@ -7671,7 +7356,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect8.art4.sent4"
                                                    number="4"
                                                    vendor-id="es005936">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>The leakage rate of a door assembly shall be determined in accordance
                     with <ref type="standard" target="ul1784" standardId="ul1784" ref-style="notitle"/>, “Standard for Air Leakage Tests of Door Assemblies and Other Opening Protectives.”
                                             </text>
@@ -7704,7 +7388,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect8.art5.sent2"
                                                    number="2"
                                                    vendor-id="es000260">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Except as otherwise specified in this Part, every door, <ref type="term" target="fr-dmpr">fire damper</ref>, window assembly or glass block
                      used as a <ref type="term" target="clr">closure</ref> in a required <ref type="term" target="fr-prtn">fire separation</ref> shall be installed in conformance
                      with <ref type="standard" target="nfpa80" standardId="nfpa80" ref-style="notitle"/>, “Standard for Fire Doors and Other Opening Protectives.” (See <ref type="internal"
@@ -7721,7 +7404,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect8.art5.sent3"
                                                    number="3"
                                                    vendor-id="es005937">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Except as otherwise specified in this Part, every smoke damper
                     or combination smoke/<ref type="term" target="fr-dmpr">fire damper</ref> used
                     as a <ref type="term" target="clr">closure</ref> in a required <ref type="term" target="fr-prtn">fire separation</ref> shall be installed in conformance
@@ -7738,7 +7420,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect8.art5.sent7"
                                                    number="7"
                                                    vendor-id="es005939">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Leakage-rated door assemblies required by <ref type="internal"
                                                     target="nbc.divB.part3.sect1.subsect8.art5.sent6"
                                                     display-type="short"/> shall be installed in accordance with <ref type="standard" target="nfpa105" standardId="nfpa105" ref-style="notitle"/>, “Standard for Smoke Door Assemblies and Other Opening Protectives.”
@@ -7754,7 +7435,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect8.art10.sent2"
                                                    number="2"
                                                    vendor-id="es000272">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>A <ref type="term" target="fr-dmpr"> fire damper</ref> shall be arranged
                     so as to close automatically upon the operation of a fusible link
                     conforming to <ref type="standard" target="ulcs505" standardId="ulcs505" ref-style="notitle"/>, “Standard for Fusible Links for Fire Protection Services,” or other
@@ -7770,7 +7450,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect8.art11.sent3"
                                                    number="3"
                                                    vendor-id="es005947">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Except as required by a smoke control system, smoke dampers
                      and combination smoke/<ref type="term" target="fr-dmpr">fire dampers</ref> shall
                     be configured  so as to close automatically upon a signal from an
@@ -7815,7 +7494,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect8.art12.sent2"
                                                    number="2"
                                                    vendor-id="es000278">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>The requirements for <ref type="term" target="ncmbtbl">noncombustible</ref> sills and <ref type="term" target="cmbtbl">combustible</ref> floor coverings
                     in <ref type="standard" target="nfpa80" standardId="nfpa80" ref-style="notitle"/>, “Standard for Fire Doors and Other Opening Protectives,” do not apply to a door
                     described in <ref type="internal"
@@ -7855,7 +7533,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect1.subsect11.art5.sent3"
                                                    number="3"
                                                    vendor-id="es005955">
-                                            <!-- AOT: "Article 3.2.2.51. or 3.2.2.60."; Note line kept only as the see-also below (no duplicate in the text) -->
                         <text>Except as provided in <ref type="internal"
                                                     target="nbc.divB.part3.sect1.subsect11.art5.sent5"
                                                     display-type="short"/>, in <ref type="term" target="bldng">buildings</ref> or parts thereof conforming to Article <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art51" display-type="number">3.2.2.51.</ref> or <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art60" display-type="number">3.2.2.60.</ref>, horizontal
@@ -8021,7 +7698,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect3.art13.sent1"
                                                    number="1"
                                                    vendor-id="es000591">
-                        <!-- AOT: The See-Note text belongs only at the end of the sentence (the See-also), as in the PDF; the typed duplicate after "horizontally and" is removed. -->
                         <text>Except as required by <ref type="internal"
                                                     target="nbc.divB.part3.sect2.subsect3.art13.sent3"
                                                     display-type="short"/> and as permitted by <ref type="internal"
@@ -8113,7 +7789,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect3.art22.sent1"
                                                    number="1"
                                                    vendor-id="es016141">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>When a <ref type="term" target="bldng">building</ref> is erected over existing
                     buried flammable gas mains, such service lines shall be encased in
                     gas-tight conduits in conformance with <ref type="standard" target="csaz662" standardId="csaz662" ref-style="notitle"/>, “Oil and gas pipeline systems.”
@@ -8129,7 +7804,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect4.art1.sent2"
                                                    number="2"
                                                    vendor-id="es016020">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>
                                                <ref type="term" target="bldng">Buildings</ref> in which a sprinkler system
                     is installed in accordance with <ref type="standard" target="nfpa13d" standardId="nfpa13d" ref-style="notitle"/>, “Standard for the Installation of Sprinkler Systems in One- and Two-Family Dwellings and Manufactured Homes,” need
@@ -8172,7 +7846,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect4.art7.sent4"
                                                    number="4"
                                                    vendor-id="es007656">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Notification of the fire department, as required by <ref type="internal"
                                                     target="nbc.divB.part3.sect2.subsect4.art7.sent1"
                                                     display-type="short"
@@ -8213,7 +7886,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect4.art9.sent4"
                                                    number="4"
                                                    vendor-id="es016001">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>A fire pump shall be electrically supervised as stipulated in <ref type="standard" target="nfpa20" standardId="nfpa20" ref-style="notitle"/>, “Standard for the Installation of Stationary Pumps for Fire Protection.”
                                             </text>
                                          </sentence>
@@ -8262,7 +7934,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect4.art20.sent13"
                                                    number="13"
                                                    vendor-id="es000695">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>A <ref type="term" target="mk-lrm">smoke alarm</ref> required by <ref type="internal"
                                                     target="nbc.divB.part3.sect2.subsect4.art20.sent2"
                                                     display-type="short"/> shall be installed in conformance
@@ -8279,7 +7950,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect4.art21.sent1"
                                                    number="1"
                                                    vendor-id="es005973">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Except where a fire alarm system is installed or required in
                     a <ref type="term" target="bldng">building</ref>, <ref type="term" target="mk-dtctr">smoke
                     detectors</ref> forming part of a residential fire warning system
@@ -8354,7 +8024,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect5.art10.sent1"
                                                    number="1"
                                                    vendor-id="es000722">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Hose connections shall be located in <ref type="term" target="xt">exits</ref>, in accordance with <ref type="standard" target="nfpa14" standardId="nfpa14" ref-style="notitle"/>, “Standard for the Installation of Standpipe and Hose Systems.”
                                             </text>
                                          </sentence>
@@ -8368,7 +8037,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect5.art12.sent9"
                                                    number="9"
                                                    vendor-id="es008932">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Except as provided in <ref type="internal"
                                                     target="nbc.divB.part3.sect2.subsect8"
                                                     display-type="long"/>, closely
@@ -8386,7 +8054,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect5.art13.sent2"
                                                    number="2"
                                                    vendor-id="es000742">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>
                                                <ref type="term" target="cmbtbl">Combustible </ref> sprinkler piping shall
                     meet the requirements of <ref type="standard" target="ulcc199p" standardId="ulcc199p" ref-style="notitle"/>, “Combustible Piping for Sprinkler Systems.”
@@ -8402,7 +8069,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect5.art13.sent5"
                                                    number="5"
                                                    vendor-id="es007683">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Where <ref type="term" target="cmbtbl">combustible</ref> sprinkler piping
                     has been tested in conformance with <ref type="standard" target="ulcc199p" standardId="ulcc199p" ref-style="notitle"/>, “Combustible Piping for Sprinkler Systems,” and has been shown to meet the requirements
                     therein without additional protection, conformance to <ref type="internal"
@@ -8424,7 +8090,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect5.art18.sent1"
                                                    number="1"
                                                    vendor-id="es000753">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>If a fire pump is installed, it shall be installed in accordance
                     with the requirements of <ref type="standard" target="nfpa20" standardId="nfpa20" ref-style="notitle"/>, “Standard for the Installation of Stationary Pumps for Fire Protection.” (See <ref type="internal"
                                                     target="nbc.divB.part3.appendix.appnote100"
@@ -8483,7 +8148,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect7.art3.sent4"
                                                    number="4"
                                                    vendor-id="es007685">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>In addition to the requirements of <ref type="internal"
                                                     target="nbc.divB.part3.sect2.subsect7.art3.sent1"
                                                     display-type="short"
@@ -8505,7 +8169,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect7.art4.sent2"
                                                    number="2"
                                                    vendor-id="es000789">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>If self-contained emergency lighting units are used, they shall
                     conform to <ref type="standard" target="csac22.2no.141" standardId="csac22.2no.141" ref-style="notitle"/>, “Emergency lighting equipment.”
                                             </text>
@@ -8520,7 +8183,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect7.art5.sent1"
                                                    number="1"
                                                    vendor-id="es007686">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Except as required by <ref type="internal"
                                                     target="nbc.divB.part3.sect2.subsect7.art6"
                                                     display-type="long"
@@ -8544,7 +8206,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect7.art6.sent1"
                                                    number="1"
                                                    vendor-id="es007687">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Except as required by <ref type="internal"
                                                     target="nbc.divB.part3.sect2.subsect7.art7"
                                                     display-type="long"/>, an emergency
@@ -8607,7 +8268,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect2.subsect9.art1.sent1"
                                                    number="1"
                                                    vendor-id="es005960">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Where fire protection and life safety systems and systems with
                     fire protection and life safety functions are integrated with each
                     other, they shall be tested as a whole in accordance with <ref type="standard" target="ulcs1001" standardId="ulcs1001" ref-style="notitle"/>, “Standard for Integrated Systems Testing of Fire Protection and Life Safety Systems,” to verify that they have been
@@ -8773,7 +8433,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect3.subsect2.art1.sent2"
                                                    number="2"
                                                    vendor-id="es016235">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Except as required in <ref type="internal"
                                                     target="nbc.divB.part3.sect3.subsect2.art1.sent3"
                                                     display-type="short"/>, provisions 12.2.3.2, 12.2.3.3, 12.2.5.4, 12.2.5.5, 12.2.5.6, 12.2.11.1,
@@ -8811,7 +8470,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect3.subsect2.art1.sent3"
                                                    number="3"
                                                    vendor-id="es016236">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>The minimum clear width of aisle accessways between rows of
                     seats shall be calculated according to provisions 12.2.5.5.2, 12.2.5.5.4.1
                     and 12.2.5.5.5.1 of Chapter 12 of <ref type="standard" target="nfpa101" standardId="nfpa101" ref-style="notitle"/>, “Life Safety Code,” except
@@ -8827,7 +8485,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect3.subsect2.art4.sent2"
                                                    number="2"
                                                    vendor-id="es000910">
-                        <!-- AOT: The See-Note text belongs only at the end of the sentence (the See-also), as in the PDF; the typed duplicate after "provided" is removed. -->
                         <text>For fixed seats with backs and with folding tablet arms, the
                     value of <measurement units="metric">400 mm</measurement> required by <ref type="internal"
                                                     target="nbc.divB.part3.sect3.subsect2.art4.sent1.clause3"
@@ -8913,7 +8570,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect3.subsect2.art17.sent1"
                                                    number="1"
                                                    vendor-id="es014609">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Except as permitted in <ref type="internal"
                                                     target="nbc.divB.part3.sect3.subsect2.art17.sent3"
                                                     display-type="short"/>, glazing in all fixed and operable panels of doors shall conform
@@ -8930,7 +8586,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect3.subsect2.art17.sent2"
                                                    number="2"
                                                    vendor-id="es014610">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Except as permitted in <ref type="internal"
                                                     target="nbc.divB.part3.sect3.subsect2.art17.sent4"
                                                     display-type="short"/>, glazing in all fixed and operable panels of windows shall conform
@@ -9099,7 +8754,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect6.subsect3.art5.sent1"
                                                    number="1"
                                                    vendor-id="es000068">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Except as provided in <ref type="internal"
                                                     target="nbc.divB.part3.sect6.subsect3.art5.sent2"
                                                     display-type="short"/>, <ref type="term" target="fr-prtn">fire separations</ref> enclosing grease
@@ -9116,7 +8770,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect6.subsect3.art5.sent2"
                                                    number="2"
                                                    vendor-id="es000069">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>The <ref type="term" target="fr-rtnc-">fire-resistance rating</ref> of
                     field-applied and factory-built grease duct enclosure assemblies shall
                     be determined in conformance with <ref type="standard" target="ulcs144" standardId="ulcs144" ref-style="notitle"/>, “Standard Method of Fire Resistance Test – Grease Duct Assemblies.”
@@ -9156,7 +8809,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect6.subsect5.art3.sent1"
                                                    number="1"
                                                    vendor-id="es001253">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Tape used to seal joints in air ducts, <ref type="term" target="plnm">plenums</ref> and other parts of air duct systems shall meet the flame-resistance
                     requirements for fabric in <ref type="standard" target="ulcs109" standardId="ulcs109" ref-style="notitle"/>, “Standard Method for Flame Tests of Flame-Resistant Fabrics and Films.”
                                             </text>
@@ -9171,7 +8823,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect6.subsect5.art4.sent4"
                                                    number="4"
                                                    vendor-id="es001257">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>
                                                <ref type="term" target="cmbtbl">Combustible</ref> coverings and linings
                     referred to in <ref type="internal"
@@ -9211,7 +8862,6 @@ each 25 females.</find>
                 </new-content>
             </replace>
         </amendment>
-        <!-- AOT: Sentence 3.6.5.5.(2): "horizontal service space" was linked to the Horizontal exit definition (hrzntl-x) in the NBC source; now linked to hrzntl-r. -->
         <amendment id="bc-657" sequence="1114"
                    description="Sentence 3.6.5.5.(2) links horizontal service space to its own definition">
             <target type="canonical-id" id="nbc.divB.part3.sect6.subsect5.art5.sent2"/>
@@ -9230,7 +8880,6 @@ each 25 females.</find>
                     <sentence xml:id="nbc.divB.part3.sect7.subsect2.art4.sent1"
                                                    number="1"
                                                    vendor-id="es001302">
-                        <!-- AOT: The standard number is printed by the reference (notitle) and the title stays typed after it, so the website prints it as in the PDF (CAN/ULC-S102.4, “Title,”) instead of its own agency, edition and straight quotes. -->
                         <text>Glazing used for
                     a shower or bathtub enclosure shall conform to Class A of <ref type="standard" target="cgsb-12.1" standardId="cgsb-12.1" ref-style="notitle"/>, “Safety Glazing.”
                                             </text>
@@ -9248,7 +8897,6 @@ each 25 females.</find>
                 </new-content>
             </insert>
         </amendment>
-        <!-- AOT: Sentence (4) is inserted after Sentence (3), so its sequence must follow 1116 (Sentence (3) moved there in c6d1e37); it is shown again, as in the PDF. -->
         <amendment id="bc-638" sequence="1117" description="Add missing content at B.3.8.1.1.(4)">
             <target type="position" parent-id="nbc.divB.part3.sect8.subsect1.art1" position="after" reference-id="nbc.divB.part3.sect8.subsect1.art1.sent3"/>
             <insert>
@@ -9343,7 +8991,6 @@ each 25 females.</find>
                 </new-content>
             </replace>
         </amendment>
-        <!-- AOT: Sentence 3.2.5.6.(2) refers to "an access route required by Sentence 3.2.2.10.(1)", as in the PDF. -->
         <amendment id="bc-645" sequence="748"
                    description="Sentence 3.2.5.6.(2) refers to an access route required by Sentence 3.2.2.10.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect2.subsect5.art6.sent2"/>

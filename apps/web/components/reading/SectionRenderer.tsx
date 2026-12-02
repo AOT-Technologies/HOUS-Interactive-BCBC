@@ -25,7 +25,6 @@ export const SectionRenderer: React.FC<SectionRendererProps> = ({
   interactive = true 
 }) => {
   const fullSectionNumber = partNumber ? `${partNumber}.${section.number}` : section.number;
-  // AOT: The PDF prints "(See Note ...)" under the section title; the JSON now has it as see_also.
   const seeAlsoText = (section as Section & { see_also?: string }).see_also?.trim();
 
   return (

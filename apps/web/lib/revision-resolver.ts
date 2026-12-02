@@ -55,7 +55,6 @@ function getApplicableRevision(
   return sorted.find((rev) => (rev.effective_date || '') <= effectiveDate) || sorted[sorted.length - 1];
 }
 
-// AOT: A Sentence whose revision in force at the selected date is an empty "original" (it was added by a later Ministerial Order) is not shown at that date.
 function isAddedByLaterRevision(node: ContentNode, effectiveDate?: string): boolean {
   if (!effectiveDate || !Array.isArray(node.revisions) || node.revisions.length < 2) return false;
   const revision = getApplicableRevision(node.revisions, effectiveDate);
@@ -243,11 +242,9 @@ function resolveClause(node: ContentNode, effectiveDate?: string): ContentNode |
 }
 
 function resolveSentence(node: ContentNode, effectiveDate?: string): ContentNode | null {
-  // AOT: Not yet in force at this date (empty original revision).
   if (isAddedByLaterRevision(node, effectiveDate)) return null;
   const applied = applyRevision(node, effectiveDate);
   if (!applied) return null;
-  // AOT: A revision in force without clauses (clauses added by a later revision) shows none, matching the printed Code.
   const revisionInForce = getApplicableRevision(node.revisions, effectiveDate);
   const resolved =
     revisionInForce &&

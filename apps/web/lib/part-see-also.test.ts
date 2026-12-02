@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { showPartSeeAlsoOnSectionPage } from './part-see-also';
 
-// AOT: The Part "(See Note ...)" shows once, before the first Section, matching the printed Code.
 describe('showPartSeeAlsoOnSectionPage', () => {
   const part = {
     children: [
