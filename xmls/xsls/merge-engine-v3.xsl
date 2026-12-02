@@ -1208,6 +1208,12 @@
 
         <revision-history>
             <xsl:choose>
+                <!-- BBC-193 | <original empty="true"> means the BC code had nothing here before the revision
+                     (e.g. "(See Note A-5.)" only added under the Part 5 title by MO BA 2024 06 item 73),
+                     so the NBC base content must not be copied in as the original. -->
+                <xsl:when test="original/@empty = 'true'">
+                    <original effective-date="{original/@effective-date}"/>
+                </xsl:when>
                 <xsl:when test="original/node()[not(self::comment())][normalize-space()]">
                     <xsl:apply-templates select="original" mode="bc-to-canonical"/>
                 </xsl:when>
@@ -1321,6 +1327,8 @@
             </xsl:when>
             <xsl:when test="local-name($source-element) = 'article'">
                 <xsl:apply-templates select="$source-element/title" mode="extract-original"/>
+                <!-- BBC-190 | Keep the original Article's "(See Note ...)" under its title (e.g. 3.1.6.6. on March 8, 2024) when an MO repeals and substitutes the Article. -->
+                <xsl:apply-templates select="$source-element/see-also" mode="extract-original"/>
                 <xsl:apply-templates select="$source-element/sentence" mode="extract-original"/>
                 <xsl:apply-templates select="$source-element/table" mode="extract-original"/>
                 <xsl:apply-templates select="$source-element/figure" mode="extract-original"/>
@@ -1412,6 +1420,36 @@
             <xsl:copy-of select="@*[not(name() = 'target')]"/>
             <xsl:apply-templates select="node()" mode="post-process"/>
         </ref>
+    </xsl:template>
+
+    <!-- Map: replaced element id -> new id, for replace amendments whose new content
+         carries a different xml:id (e.g. definition thrt-hvn -> bc-thrt-hvn). -->
+    <xsl:variable name="replaced-id-renames" as="map(xs:string, xs:string)">
+        <xsl:map>
+            <xsl:for-each-group select="$sorted-amendments[target/@type = 'canonical-id'][replace/new-content/*[1]/@xml:id]
+                                        [string(replace/new-content/*[1]/@xml:id) != string(target/@id)]"
+                                group-by="string(target/@id)">
+                <xsl:map-entry key="current-grouping-key()"
+                               select="string(current-group()[last()]/replace/new-content/*[1]/@xml:id)"/>
+            </xsl:for-each-group>
+        </xsl:map>
+    </xsl:variable>
+
+    <!-- Term refs left pointing at a definition that was replaced under a new id
+         (and no longer exists) are redirected to the replacement definition. -->
+    <xsl:template match="ref[@type = 'term'][map:contains($replaced-id-renames, string(@target))]" mode="post-process">
+        <xsl:variable name="old-target" select="string(@target)"/>
+        <xsl:choose>
+            <xsl:when test="exists(root(.)//*[@xml:id = $old-target])">
+                <xsl:next-match/>
+            </xsl:when>
+            <xsl:otherwise>
+                <ref type="term" target="{map:get($replaced-id-renames, $old-target)}">
+                    <xsl:copy-of select="@*[not(name() = ('type', 'target'))]"/>
+                    <xsl:apply-templates select="node()" mode="post-process"/>
+                </ref>
+            </xsl:otherwise>
+        </xsl:choose>
     </xsl:template>
 
     <!-- ================================================================== -->
