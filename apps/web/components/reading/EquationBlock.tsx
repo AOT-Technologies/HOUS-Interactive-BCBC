@@ -60,7 +60,7 @@ export const EquationBlock: React.FC<EquationBlockProps> = ({
     resolvedMathml.trim().length > 0 &&
     !isMalformedMathml(resolvedMathml);
 
-  // CLAUDE-AUTOFIX CL-093 CF-09340 | issue 1281 | A word equation given only as plain text ("Ss = smooth normalized SL + bZ") is printed as text, as in the PDF, not typeset as maths (which ran the words together in italic).
+  // AOT: A word equation supplied only as plain text (e.g. "Ss = smooth normalized SL + bZ") is rendered as text, matching the printed Code, rather than typeset as math, which runs the words together in italics.
   const plainWordEquation =
     !hasMathml &&
     !repairedLatex &&

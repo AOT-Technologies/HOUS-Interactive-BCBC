@@ -1339,7 +1339,7 @@ export const ReadingView: React.FC<ReadingViewProps> = ({
     return 'Note';
   };
 
-  // CLAUDE-AUTOFIX CF-08312 | issue 5261 | Figure numbers the PDF prints for appendix Notes whose figures are numbered by Sentence (in figure order).
+  // AOT: Figure numbers for appendix Notes whose figures are numbered by the Sentence they illustrate, listed in figure order.
   const APPENDIX_NOTE_FIGURE_NUMBERS: Record<string, string[]> = {
     'A-9.32.3.4.': [
       'A-9.32.3.4.(2)',
@@ -1427,7 +1427,7 @@ export const ReadingView: React.FC<ReadingViewProps> = ({
 
     appendBlockNumbers(note);
 
-    // CLAUDE-AUTOFIX CF-08312 | issue 5261 | The PDF numbers the 6 figures of Note A-9.32.3.4. by the Sentence they illustrate, not -A to -F.
+    // AOT: Note A-9.32.3.4. numbers its six figures by the Sentence they illustrate, not -A to -F.
     const pdfFigureNumbers = APPENDIX_NOTE_FIGURE_NUMBERS[noteNumber];
     if (pdfFigureNumbers) {
       Array.from(figureNumberById.keys()).forEach((id, index) => {
@@ -1694,7 +1694,7 @@ export const ReadingView: React.FC<ReadingViewProps> = ({
       kind: 'application-note',
       referenceId: note.id,
     };
-    // BBC-198 #2: Notes to Part 1 (Division B) print the Note title with a closing period,
+    // AOT: Notes to Part 1 (Division B) print the Note title with a closing period,
     // e.g. "A-1.1.2.1.(1) Objectives and Functional Statements Attributed to Acceptable Solutions."
     const noteTitle = note.title?.trim() || '';
     const displayNoteTitle =

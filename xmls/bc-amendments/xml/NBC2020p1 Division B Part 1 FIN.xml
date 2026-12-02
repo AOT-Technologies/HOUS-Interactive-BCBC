@@ -30,7 +30,6 @@
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part1.sect1.subsect2.art1.sent1" number="1">
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:142 Punctuation ceaee21c97 -->
                         <text>For the purpose of compliance with this Code as required in 
                             <ref type="internal" target="nbc.divA.part1.sect2.subsect1.art1.sent1.clause2" 
                                  display-type="medium"/>, the objectives and functional statements attributed to the acceptable solutions in Division B shall be the objectives and functional statements identified in 
@@ -241,8 +240,8 @@
             </insert>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10535 | issue 150 | Article 1.3.2.1. lists USACE (United States Army Corps of Engineers) after ULC, as in the PDF. -->
-        <amendment id="bc-autofix-org-usace" sequence="10.5"
+        <!-- AOT: Article 1.3.2.1. lists USACE (United States Army Corps of Engineers) after ULC, as in the PDF. -->
+        <amendment id="bc-012" sequence="10.5"
                    description="Add USACE to the organization list after ULC">
             <target type="position"
                     parent-id="nbc.divB.part1.sect3.subsect2.art1.sent1"
@@ -259,8 +258,8 @@
         </amendment>
         
 
-        <!-- CLAUDE-AUTOFIX CF-10743 | issue 77 | Article 1.3.2.1. lists TECA (Thermal Environmental Comfort Association) after TC, as in the PDF. -->
-        <amendment id="bc-autofix-org-teca" sequence="10.6"
+        <!-- AOT: Article 1.3.2.1. lists TECA (Thermal Environmental Comfort Association) after TC, as in the PDF. -->
+        <amendment id="bc-013" sequence="10.6"
                    description="Add TECA to the organization list after TC">
             <target type="position"
                     parent-id="nbc.divB.part1.sect3.subsect2.art1.sent1"
@@ -298,8 +297,8 @@
             </insert>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-00375 | issue 38 | Table 1.3.1.2. lists AAMA 1304-02, as in the PDF. -->
-        <amendment id="bc-autofix-t1312-1" sequence="11.01"
+        <!-- AOT: Table 1.3.1.2. lists AAMA 1304-02, as in the PDF. -->
+        <amendment id="bc-014" sequence="11.01"
                    description="Add AAMA 1304-02 to Table 1.3.1.2. (listed in the PDF)">
             <target type="position"
                     parent-id="nbc.divB.part1.sect3.subsect1.art2.table1.row7"
@@ -316,8 +315,8 @@
             </insert>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-00375 | issue 41 | Table 1.3.1.2. lists ASTM E779-10, as in the PDF. -->
-        <amendment id="bc-autofix-t1312-2" sequence="11.02"
+        <!-- AOT: Table 1.3.1.2. lists ASTM E779-10, as in the PDF. -->
+        <amendment id="bc-015" sequence="11.02"
                    description="Add ASTM E779-10 to Table 1.3.1.2. (listed in the PDF)">
             <target type="position"
                     parent-id="nbc.divB.part1.sect3.subsect1.art2.table1.row110"
@@ -334,8 +333,8 @@
             </insert>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-00375 | issue 42 | Table 1.3.1.2. lists ASTM E3158-18, as in the PDF. -->
-        <amendment id="bc-autofix-t1312-3" sequence="11.03"
+        <!-- AOT: Table 1.3.1.2. lists ASTM E3158-18, as in the PDF. -->
+        <amendment id="bc-016" sequence="11.03"
                    description="Add ASTM E3158-18 to Table 1.3.1.2. (listed in the PDF)">
             <target type="position"
                     parent-id="nbc.divB.part1.sect3.subsect1.art2.table1.row118"
@@ -352,8 +351,8 @@
             </insert>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-00375 | issue 43 | Table 1.3.1.2. lists ASTM F842-01 or 04, as in the PDF. -->
-        <amendment id="bc-autofix-t1312-4" sequence="11.04"
+        <!-- AOT: Table 1.3.1.2. lists ASTM F842-01 or 04, as in the PDF. -->
+        <amendment id="bc-017" sequence="11.04"
                    description="Add ASTM F842-01 or 04 to Table 1.3.1.2. (listed in the PDF)">
             <target type="position"
                     parent-id="nbc.divB.part1.sect3.subsect1.art2.table1.row119"
@@ -370,8 +369,8 @@
             </insert>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-00375 | issue 75 | Table 1.3.1.2. lists CGSB CAN/CGSB-149.11-2019, as in the PDF. -->
-        <amendment id="bc-autofix-t1312-5" sequence="11.05"
+        <!-- AOT: Table 1.3.1.2. lists CGSB CAN/CGSB-149.11-2019, as in the PDF. -->
+        <amendment id="bc-018" sequence="11.05"
                    description="Add CGSB CAN/CGSB-149.11-2019 to Table 1.3.1.2. (listed in the PDF)">
             <target type="position"
                     parent-id="nbc.divB.part1.sect3.subsect1.art2.table1.row168"
@@ -388,8 +387,8 @@
             </insert>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-00375 | issue 86 | Table 1.3.1.2. lists CSA CSA-A344.2-05, as in the PDF. -->
-        <amendment id="bc-autofix-t1312-6" sequence="11.06"
+        <!-- AOT: Table 1.3.1.2. lists CSA CSA-A344.2-05, as in the PDF. -->
+        <amendment id="bc-019" sequence="11.06"
                    description="Add CSA CSA-A344.2-05 to Table 1.3.1.2. (listed in the PDF)">
             <target type="position"
                     parent-id="nbc.divB.part1.sect3.subsect1.art2.table1.row197"
@@ -406,8 +405,8 @@
             </insert>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-00375 | issue 110 | Table 1.3.1.2. lists FM Approvals 2008, as in the PDF. -->
-        <amendment id="bc-autofix-t1312-7" sequence="11.07"
+        <!-- AOT: Table 1.3.1.2. lists FM Approvals 2008, as in the PDF. -->
+        <amendment id="bc-020" sequence="11.07"
                    description="Add FM Approvals 2008 to Table 1.3.1.2. (listed in the PDF)">
             <target type="position"
                     parent-id="nbc.divB.part1.sect3.subsect1.art2.table1.row313"
@@ -424,8 +423,8 @@
             </insert>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-00375 | issue 119 | Table 1.3.1.2. lists NFPA 1142-2007, as in the PDF. -->
-        <amendment id="bc-autofix-t1312-8" sequence="11.08"
+        <!-- AOT: Table 1.3.1.2. lists NFPA 1142-2007, as in the PDF. -->
+        <amendment id="bc-021" sequence="11.08"
                    description="Add NFPA 1142-2007 to Table 1.3.1.2. (listed in the PDF)">
             <target type="position"
                     parent-id="nbc.divB.part1.sect3.subsect1.art2.table1.row379"
@@ -442,8 +441,8 @@
             </insert>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-00375 | issue 121 | Table 1.3.1.2. lists UL 2034-2008, as in the PDF. -->
-        <amendment id="bc-autofix-t1312-9" sequence="11.09"
+        <!-- AOT: Table 1.3.1.2. lists UL 2034-2008, as in the PDF. -->
+        <amendment id="bc-022" sequence="11.09"
                    description="Add UL 2034-2008 to Table 1.3.1.2. (listed in the PDF)">
             <target type="position"
                     parent-id="nbc.divB.part1.sect3.subsect1.art2.table1.row410"
@@ -460,8 +459,8 @@
             </insert>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-00375 | issue 136 | Table 1.3.1.2. lists USACE Version 3-2012, as in the PDF. -->
-        <amendment id="bc-autofix-t1312-10" sequence="11.10"
+        <!-- AOT: Table 1.3.1.2. lists USACE Version 3-2012, as in the PDF. -->
+        <amendment id="bc-023" sequence="11.10"
                    description="Add USACE Version 3-2012 to Table 1.3.1.2. (listed in the PDF)">
             <target type="position"
                     parent-id="nbc.divB.part1.sect3.subsect1.art2.table1.row471"
@@ -478,8 +477,8 @@
             </insert>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10029 | issue 70 | The Code Reference cell of NRCC-CONST-56529E lists only what the PDF lists (no references to repealed Part 2 or non-BC provisions). -->
-        <amendment id="bc-autofix-t1312-ref-1" sequence="13.01"
+        <!-- AOT: The Code Reference cell of NRCC-CONST-56529E lists only what the PDF lists (no references to repealed Part 2 or non-BC provisions). -->
+        <amendment id="bc-024" sequence="13.01"
                    description="Table 1.3.1.2.: remove Code References to provisions not in the BC Code for NRCC-CONST-56529E">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row134"/>
             <modify>
@@ -519,8 +518,8 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10029 | issue 74 | The Code Reference cell of CAN/CGSB-149.10-2019 lists only what the PDF lists (no references to repealed Part 2 or non-BC provisions). -->
-        <amendment id="bc-autofix-t1312-ref-2" sequence="13.02"
+        <!-- AOT: The Code Reference cell of CAN/CGSB-149.10-2019 lists only what the PDF lists (no references to repealed Part 2 or non-BC provisions). -->
+        <amendment id="bc-025" sequence="13.02"
                    description="Table 1.3.1.2.: remove Code References to provisions not in the BC Code for CAN/CGSB-149.10-2019">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row168"/>
             <modify>
@@ -534,8 +533,8 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10029 | issue 78 | The Code Reference cell of CSA A23.1:19 lists only what the PDF lists (no references to repealed Part 2 or non-BC provisions). -->
-        <amendment id="bc-autofix-t1312-ref-3" sequence="13.03"
+        <!-- AOT: The Code Reference cell of CSA A23.1:19 lists only what the PDF lists (no references to repealed Part 2 or non-BC provisions). -->
+        <amendment id="bc-026" sequence="13.03"
                    description="Table 1.3.1.2.: remove Code References to provisions not in the BC Code for CSA A23.1:19">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row173"/>
             <modify>
@@ -555,8 +554,8 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10029 | issue 91 | The Code Reference cell of CSA B149.1-15 lists only what the PDF lists (no references to repealed Part 2 or non-BC provisions). -->
-        <amendment id="bc-autofix-t1312-ref-4" sequence="13.04"
+        <!-- AOT: The Code Reference cell of CSA B149.1-15 lists only what the PDF lists (no references to repealed Part 2 or non-BC provisions). -->
+        <amendment id="bc-027" sequence="13.04"
                    description="Table 1.3.1.2.: remove Code References to provisions not in the BC Code for CSA B149.1-15">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row217"/>
             <modify>
@@ -574,8 +573,8 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10029 | issue 102 | The Code Reference cell of CAN/CSA-P.3-15 lists only what the PDF lists (no references to repealed Part 2 or non-BC provisions). -->
-        <amendment id="bc-autofix-t1312-ref-5" sequence="13.05"
+        <!-- AOT: The Code Reference cell of CAN/CSA-P.3-15 lists only what the PDF lists (no references to repealed Part 2 or non-BC provisions). -->
+        <amendment id="bc-028" sequence="13.05"
                    description="Table 1.3.1.2.: remove Code References to provisions not in the BC Code for CAN/CSA-P.3-15">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row272"/>
             <modify>
@@ -589,8 +588,8 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10029 | issue 122 | The Code Reference cell of CAN/ULC-S101-14 lists only what the PDF lists (no references to repealed Part 2 or non-BC provisions). -->
-        <amendment id="bc-autofix-t1312-ref-6" sequence="13.06"
+        <!-- AOT: The Code Reference cell of CAN/ULC-S101-14 lists only what the PDF lists (no references to repealed Part 2 or non-BC provisions). -->
+        <amendment id="bc-029" sequence="13.06"
                    description="Table 1.3.1.2.: remove Code References to provisions not in the BC Code for CAN/ULC-S101-14">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row411"/>
             <modify>
@@ -614,8 +613,8 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10029 | issue 124 | The Code Reference cell of CAN/ULC-S109-14 lists only what the PDF lists (no references to repealed Part 2 or non-BC provisions). -->
-        <amendment id="bc-autofix-t1312-ref-7" sequence="13.07"
+        <!-- AOT: The Code Reference cell of CAN/ULC-S109-14 lists only what the PDF lists (no references to repealed Part 2 or non-BC provisions). -->
+        <amendment id="bc-030" sequence="13.07"
                    description="Table 1.3.1.2.: remove Code References to provisions not in the BC Code for CAN/ULC-S109-14">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row420"/>
             <modify>
@@ -633,8 +632,8 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10024 | issue 56 | The NPC row lists only 7.1.2.1.(1), as in the PDF. -->
-        <amendment id="bc-autofix-t1312-row-1" sequence="13.21"
+        <!-- AOT: The NPC row lists only 7.1.2.1.(1), as in the PDF. -->
+        <amendment id="bc-031" sequence="13.21"
                    description="Table 1.3.1.2.: Code References of NRCC-CONST-56436E (NPC 2020) as in the BC PDF">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row130"/>
             <modify>
@@ -648,8 +647,8 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10024 | issue 57 | The NFC row lists only 7.1.2.1.(2), as in the PDF. -->
-        <amendment id="bc-autofix-t1312-row-2" sequence="13.22"
+        <!-- AOT: The NFC row lists only 7.1.2.1.(2), as in the PDF. -->
+        <amendment id="bc-032" sequence="13.22"
                    description="Table 1.3.1.2.: Code References of NRCC-CONST-56437E (NFC 2020) as in the BC PDF">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row131"/>
             <modify>
@@ -663,15 +662,15 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10024 | issue 57 | The PDF has no "National Fire Code of Canada 2020 (continued)" row: its NBC references are not in the BC list. -->
-        <amendment id="bc-autofix-t1312-row-3" sequence="13.23"
+        <!-- AOT: The PDF has no "National Fire Code of Canada 2020 (continued)" row: its NBC references are not in the BC list. -->
+        <amendment id="bc-033" sequence="13.23"
                    description="Table 1.3.1.2.: delete the NFC (continued) row">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row132"/>
             <delete/>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10024 | issue 87 | The A440 row lists 9.7.4.3.(1) and (2) instead of Table 9.7.3.3., 9.7.4.1.(1) and 9.7.4.2.(1), as in the PDF. -->
-        <amendment id="bc-autofix-t1312-row-4" sequence="13.24"
+        <!-- AOT: The A440 row lists 9.7.4.3.(1) and (2) instead of Table 9.7.3.3., 9.7.4.1.(1) and 9.7.4.2.(1), as in the PDF. -->
+        <amendment id="bc-034" sequence="13.24"
                    description="Table 1.3.1.2.: Code References of AAMA/WDMA/CSA 101/I.S.2/A440-17 as in the BC PDF">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row201"/>
             <modify>
@@ -694,8 +693,8 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10048 | issue 93 | The Code Reference cell of CSA B651-18 also lists A-3.8.2.5., as in the PDF. -->
-        <amendment id="bc-autofix-t1312-add-1" sequence="13.30"
+        <!-- AOT: The Code Reference cell of CSA B651-18 also lists A-3.8.2.5., as in the PDF. -->
+        <amendment id="bc-035" sequence="13.30"
                    description="Table 1.3.1.2.: add Code Reference A-3.8.2.5. to CSA B651-18">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row225"/>
             <modify>
@@ -716,8 +715,8 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10048 | issue 127 | The Code Reference cell of CAN/ULC-S524:2019 also lists 3.2.4.19.(5), as in the PDF. -->
-        <amendment id="bc-autofix-t1312-add-2" sequence="13.31"
+        <!-- AOT: The Code Reference cell of CAN/ULC-S524:2019 also lists 3.2.4.19.(5), as in the PDF. -->
+        <amendment id="bc-036" sequence="13.31"
                    description="Table 1.3.1.2.: add Code Reference 3.2.4.19.(5) to CAN/ULC-S524:2019">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row440"/>
             <modify>
@@ -744,8 +743,8 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10048 | issue 129 | The Code Reference cell of CAN/ULC-S531:2019 also lists 3.3.2.18.(4), as in the PDF. -->
-        <amendment id="bc-autofix-t1312-add-3" sequence="13.32"
+        <!-- AOT: The Code Reference cell of CAN/ULC-S531:2019 also lists 3.3.2.18.(4), as in the PDF. -->
+        <amendment id="bc-037" sequence="13.32"
                    description="Table 1.3.1.2.: add Code Reference 3.3.2.18.(4) to CAN/ULC-S531:2019">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row442"/>
             <modify>
@@ -761,8 +760,8 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10048 | issue 133 | The Code Reference cell of CAN/ULC-S702.1-14 also lists 9.10.3.1.(3), as in the PDF. -->
-        <amendment id="bc-autofix-t1312-add-4" sequence="13.33"
+        <!-- AOT: The Code Reference cell of CAN/ULC-S702.1-14 also lists 9.10.3.1.(3), as in the PDF. -->
+        <amendment id="bc-038" sequence="13.33"
                    description="Table 1.3.1.2.: add Code Reference 9.10.3.1.(3) to CAN/ULC-S702.1-14">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row453"/>
             <modify>
@@ -783,8 +782,8 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10046 | issue 90 | The Code Reference cell of CSA A440.4:19 lists only A-5.9.2.3.(1), as in the PDF. -->
-        <amendment id="bc-autofix-t1312-a4404" sequence="13.34"
+        <!-- AOT: The Code Reference cell of CSA A440.4:19 lists only A-5.9.2.3.(1), as in the PDF. -->
+        <amendment id="bc-039" sequence="13.34"
                    description="Table 1.3.1.2.: CSA A440.4:19 Code Reference is only A-5.9.2.3.(1)">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row206"/>
             <modify>
@@ -798,8 +797,8 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10072 | issue 128 | The Code Reference cell of CAN/ULC-S526-2016 lists 3.2.4.19.(5) and 3.2.4.19.(6) before A-3.2.4.19.(3), as in the PDF. -->
-        <amendment id="bc-autofix-t1312-s526" sequence="13.35"
+        <!-- AOT: The Code Reference cell of CAN/ULC-S526-2016 lists 3.2.4.19.(5) and 3.2.4.19.(6) before A-3.2.4.19.(3), as in the PDF. -->
+        <amendment id="bc-040" sequence="13.35"
                    description="Table 1.3.1.2.: add Code References 3.2.4.19.(5) and (6) to CAN/ULC-S526-2016">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row441"/>
             <modify>
@@ -815,8 +814,8 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10214 | issue 134 | The Code Reference cell of CAN/ULC-S703-09 also lists 9.10.3.1.(3), as in the PDF. -->
-        <amendment id="bc-autofix-t1312-s703" sequence="13.36"
+        <!-- AOT: The Code Reference cell of CAN/ULC-S703-09 also lists 9.10.3.1.(3), as in the PDF. -->
+        <amendment id="bc-041" sequence="13.36"
                    description="Table 1.3.1.2.: add Code Reference 9.10.3.1.(3) to CAN/ULC-S703-09">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row454"/>
             <modify>
@@ -833,8 +832,8 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10734 | issue 57 | The Code Reference cell of CAN/CGSB-12.20-M89 ends with A-9.6.1.3.(2) as printed text, as in the PDF (the NBC reference points to a Note the BC Code does not have). -->
-        <amendment id="bc-autofix-t1312-cgsb1220" sequence="13.37"
+        <!-- AOT: The Code Reference cell of CAN/CGSB-12.20-M89 ends with A-9.6.1.3.(2) as printed text, as in the PDF (the NBC reference points to a Note the BC Code does not have). -->
+        <amendment id="bc-042" sequence="13.37"
                    description="Table 1.3.1.2.: CAN/CGSB-12.20-M89 Code Reference A-9.6.1.3.(2) as in the PDF">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row148"/>
             <modify>
@@ -850,8 +849,8 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10735 | issue 62 | The Code Reference cell of CAN/CSA-C745-03 reads Table 9.36.4.2. Table 9.36.8.10., as in the PDF (the NBC reference printed Table 9.36.9.10.). -->
-        <amendment id="bc-autofix-t1312-c745" sequence="13.38"
+        <!-- AOT: The Code Reference cell of CAN/CSA-C745-03 reads Table 9.36.4.2. Table 9.36.8.10., as in the PDF (the NBC reference printed Table 9.36.9.10.). -->
+        <amendment id="bc-043" sequence="13.38"
                    description="Table 1.3.1.2.: CAN/CSA-C745-03 Code Reference Table 9.36.8.10. as in the PDF">
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row240"/>
             <modify>
@@ -1108,7 +1107,7 @@
                                  <entry standard-id="ahri1060-13"
                                         standard-ref-id="ahri1060"
                                         standard-ref-title="Performance Rating of Air-to-Air Exchangers for Energy Recovery Ventilation Equipment">Performance Rating of Air-to-Air Exchangers for Energy Recovery Ventilation Equipment</entry>
-                                 <!-- CLAUDE-AUTOFIX CF-06087 | issue 3222 | References to Section 9.37/9.38 elements that do not exist now point to the matching 9.36 element, as in the PDF (9.36 = Energy Efficiency). -->
+                                 <!-- AOT: References to Section 9.37/9.38 elements that do not exist now point to the matching 9.36 element, as in the PDF (9.36 = Energy Efficiency). -->
                                  <entry>
                                     <ref type="internal"
                                          target="nbc.divBV2.part9.sect36.subsect3.art8.sent4"
@@ -1961,7 +1960,7 @@
                                  <entry standard-id="astmc518-17"
                                         standard-ref-id="astmc518"
                                         standard-ref-title="Standard Test Method for Steady-State Thermal Transmission Properties by Means of the Heat Flow Meter Apparatus">Standard Test Method for Steady-State Thermal Transmission Properties by Means of the Heat Flow Meter Apparatus</entry>
-                                 <!-- CLAUDE-AUTOFIX CF-06087 | issue 3222 | References to Section 9.37/9.38 elements that do not exist now point to the matching 9.36 element, as in the PDF (9.36 = Energy Efficiency). -->
+                                 <!-- AOT: References to Section 9.37/9.38 elements that do not exist now point to the matching 9.36 element, as in the PDF (9.36 = Energy Efficiency). -->
                                  <entry>
                                     <ref type="internal"
                                          target="nbc.divBV2.part9.sect36.subsect2.art2.sent1"
@@ -1977,7 +1976,7 @@
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row60"/>
             <replace>
                 <new-content source="bc">
-                    <!-- CLAUDE-AUTOFIX CF-00379 | issue 148 | The reference points to Table 5.9.1.1. (the standards table), as in the PDF, not Table 5.10.1.1. (objectives) (also CF-00380). -->
+                    <!-- AOT: The reference points to Table 5.9.1.1. (the standards table), as in the PDF, not Table 5.10.1.1. (objectives). -->
                     <row xml:id="nbc.divB.part1.sect3.subsect1.art2.table1.row60">
                                  <entry>ASTM</entry>
                                  <entry standard-ref-number="C700">C700-18</entry>
@@ -2003,7 +2002,7 @@
             <target type="canonical-id" id="nbc.divB.part1.sect3.subsect1.art2.table1.row61"/>
             <replace>
                 <new-content source="bc">
-                    <!-- CLAUDE-AUTOFIX CF-00379 | issue 148 | The reference points to Table 5.9.1.1. (the standards table), as in the PDF, not Table 5.10.1.1. (objectives) (also CF-00380). -->
+                    <!-- AOT: The reference points to Table 5.9.1.1. (the standards table), as in the PDF, not Table 5.10.1.1. (objectives). -->
                     <row xml:id="nbc.divB.part1.sect3.subsect1.art2.table1.row61">
                                  <entry>ASTM</entry>
                                  <entry standard-ref-number="C726">C726-17</entry>
@@ -3367,7 +3366,7 @@
             </replace>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10517 | issue 295 | Note (6) to Figure A-1.1.3.1.(4) reads as in the PDF ("Refer to the procedure set out in the section entitled ...Seismic Hazard for Part 9... in Appendix C."). -->
+        <!-- AOT: Note (6) to Figure A-1.1.3.1.(4) reads as in the PDF ("Refer to the procedure set out in the section entitled ...Seismic Hazard for Part 9... in Appendix C."). -->
         <amendment id="bc-p1-110" sequence="110"
                    description="Note (6) to Figure A-1.1.3.1.(4): refer to the Seismic Hazard for Part 9 procedure in Appendix C">
             <target type="canonical-id" id="nbc.divB.part1.appendix.appnote4.figure1.note6"/>
@@ -3378,7 +3377,7 @@
             </replace>
         </amendment>
 
-        <!-- BBC-198 #1 | Notes to Part 1 begin with Note A-1.1.2.1.(1) in the BCBC source; the NBC introductory
+        <!-- AOT: Notes to Part 1 begin with Note A-1.1.2.1.(1) in the BCBC source; the NBC introductory
              paragraph ("These Notes are included for explanatory purposes only ...") is not printed. -->
         <amendment id="bc-p1-111" sequence="111"
                    description="Delete introduction from Division B Part 1 Notes">

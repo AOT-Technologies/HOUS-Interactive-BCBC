@@ -253,7 +253,7 @@ function avoidDuplicateLeadingReferenceType(precedingText: string, displayText: 
       if (sameType) {
         // Verify the prior ref is in a list context (comma/or/and separated)
         // Line breaks (from <lb/>) separate refs visually; they are not list separators.
-        // CLAUDE-AUTOFIX CL-084 CF-10036 | issue 79 | Only a real separator ("," / and / or) makes a list; refs separated by whitespace alone (table-cell line breaks) keep their "Table" word, as in the PDF.
+        // AOT: Only a real separator ("," / "and" / "or") forms a reference list; references separated only by whitespace (line breaks in table cells) keep their "Table" word.
         const trailingAfterLastRef = /\[REF:[^\]]+\][^\S\n]*(?:,\s*(?:(?:and|or)\s*)?|(?:and|or)\s*)$/i;
         if (trailingAfterLastRef.test(precedingText)) {
           return displayText.slice(displayMatch[0].length);
@@ -681,7 +681,7 @@ function getCrossReferenceDisplayText(
     shouldExpandShortArticleRef ? 'medium' : format,
     currentDivision
   );
-  // CLAUDE-AUTOFIX CL-086 CF-10034 | issue 77 | In a table cell an unlabelled Sentence "number" ref shows its full number (9.32.3.9.(2), not "(2)") and the 2nd+ table of an article keeps its letter (Table 9.32.3.10.-B), as in the PDF.
+  // AOT: In a table cell, an unlabelled Sentence reference in "number" format shows its full number (9.32.3.9.(2), not "(2)"), and the second or later table of an Article keeps its letter suffix (Table 9.32.3.10.-B).
   if (renderContext?.kind === 'table' && parsedReference?.kind === 'section') {
     if (format === 'number' && parsedReference.sentence && !parsedReference.clause) {
       fallback = formatInternalReference(referenceId, 'medium').replace(/^Sentence /, '');
@@ -776,7 +776,7 @@ function formatInternalReference(referenceId: string, format?: InternalRefFormat
 
     if (figure) {
       const figureNumber = baseNumber || appendixLetter || '';
-      // CLAUDE-AUTOFIX CL-088 CF-10660 | issue 1721 | The 2nd+ figure of an appendix Article keeps its letter (Figure D-2.6.1.-B), as in the PDF.
+      // AOT: The second or later figure of an appendix Article keeps its letter suffix (Figure D-2.6.1.-B).
       const figureIndex = Number(figure);
       if (article && figureIndex > 1) {
         const figureSuffix = `-${String.fromCharCode(64 + figureIndex)}`;
@@ -840,7 +840,7 @@ function formatInternalReference(referenceId: string, format?: InternalRefFormat
 
   if (subclause) {
     const number = toRoman(asNumber(subclause) ?? Number.NaN);
-    // CLAUDE-AUTOFIX CL-091 CF-06891 | issue 561 | An unlabelled Subclause ref keeps its Clause (and, in "medium" format, its Sentence): "(b)(ii)", "Subclause (1)(b)(ii)", as in the PDF.
+    // AOT: An unlabelled Subclause reference keeps its Clause, and in "medium" format its Sentence too: "(b)(ii)", "Subclause (1)(b)(ii)".
     const clauseLetter = clause ? toAlphabetOrdinal(asNumber(clause) ?? Number.NaN) : '';
     if (format === 'shortNum' && clauseLetter) {
       return `(${clauseLetter})(${number})`;
@@ -1325,7 +1325,7 @@ export function parseTextWithMarkers(
   // Use non-greedy match to capture everything between [[ and ]],
   // while also supporting spaced forms like:
   // [ [REF:functional-statement:fs03] - [REF:sub-objective:nbc-obj-os1.2] ]
-  // CLAUDE-AUTOFIX CL-095 CF-10189 | issue 571 | A stray comma before the closing bracket ("... nbc-obj-op2.3] ,]", Table 9.38.1.1.) no longer leaves the raw [REF:...] markers on the page.
+  // AOT: Tolerate a stray comma before the closing bracket (e.g. "... nbc-obj-op2.3] ,]" in Table 9.38.1.1.) so raw [REF:...] markers are not left on the page.
   const doubleBracketRegex = /\[\s*\[([\s\S]*?)\]\s*,?\s*\]/g;
 
   while ((match = doubleBracketRegex.exec(sanitizedText)) !== null) {
@@ -1406,8 +1406,8 @@ export function parseTextWithMarkers(
             marker.format as InternalRefFormat
           )
           : marker.type === 'tableNote'
-            // BBC-181 (QA re-open #5): a table note marker sits right after its value, as in the PDF
-            // ("1(3)", "Separations(1)"), so the space the JSON puts before it is dropped.
+            // AOT: A table note marker sits directly after its value, as printed in the Code
+            // ("1(3)", "Separations(1)"), so the space the source data puts before it is dropped.
             ? sanitizedText.substring(lastIndex, marker.start).replace(/[ \t]+$/, '')
             : sanitizedText.substring(lastIndex, marker.start);
 
@@ -1502,7 +1502,7 @@ export function parseTextWithMarkers(
               format: marker.format as InternalRefFormat,
               interactive,
               preserveDisplayText: Boolean(marker.crossRefLabel || spectableTableNoteLabel),
-              // CLAUDE-AUTOFIX CF-04057 | issue 10373 | Tell the link when the text already supplies the closing period, so a resolved Note label does not add a second one.
+              // AOT: Tell the link when the text already supplies the closing period, so a resolved Note label does not add a second one.
               followedByPeriod: /^\s*\./.test(sanitizedText.slice(marker.end + crossRefDisplay.consumed)),
               currentDivision:
                 renderContext?.kind !== 'table'

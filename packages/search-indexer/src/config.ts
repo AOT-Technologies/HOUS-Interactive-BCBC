@@ -229,7 +229,7 @@ export interface SearchDocument {
   referenceIds?: string[];
 
   /**
-   * Glossary only: the definition with its [REF:...] markers kept (BBC-316), so the
+   * Glossary only: the definition with its [REF:...] markers kept, so the
    * definition pop-up and sidebar can show nested defined terms in italic.
    * Written to glossary-map.json only, not to the search documents.
    */

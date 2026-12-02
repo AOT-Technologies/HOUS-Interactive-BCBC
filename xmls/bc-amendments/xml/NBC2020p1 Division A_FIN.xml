@@ -519,7 +519,7 @@
                                 </row>
                                 
                                 <!-- Row 2: Fire Separations - 30 min acceptable -->
-                                <!-- CLAUDE-AUTOFIX CF-00006 | issue 1 | "some" is italic, as in the PDF (1 h fire separation required between some major occupancies). -->
+                                <!-- AOT: "some" is italic, as in the PDF (1 h fire separation required between some major occupancies). -->
                                 <row
                                     xml:id="nbc.divA.part1.sect1.subsect1.art1.table1.row2"
                                     >
@@ -924,7 +924,7 @@
                                             type="term"
                                             target="nncmbtbl-cnstrctn"
                                             >noncombustible construction</ref>.</entry>
-                                    <!-- CLAUDE-AUTOFIX CF-00026 | issue 9305 | Curly quotes around "Installation of Sprinkler Systems." to match the PDF. -->
+                                    <!-- AOT: Curly quotes around "Installation of Sprinkler Systems." to match the PDF. -->
                                     <entry><ref type="term" target="xpng-bld">Exposing building face</ref> is not required to have a <ref
                                             type="term"
                                             target="fr-rtnc-"
@@ -943,7 +943,7 @@
                                             >noncombustible construction</ref> if it is protected by an exterior sprinkler system conforming to NFPA 13, “Installation of Sprinkler Systems.”</entry>
                                 </row>
                                 
-                                <!-- CLAUDE-AUTOFIX CF-00027 | issue 9306 | Curly quotes in col 2 and col 3 and "CAN/ULC-S107" without space, to match the PDF. -->
+                                <!-- AOT: Curly quotes in col 2 and col 3 and "CAN/ULC-S107" without space, to match the PDF. -->
                                 <row
                                     xml:id="nbc.divA.part1.sect1.subsect1.art1.table1.row12"
                                     >
@@ -1095,7 +1095,7 @@
                                             >interconnected floor space</ref>.</entry>
                                 </row>
                                 
-                                <!-- CLAUDE-AUTOFIX CF-00006 | issue 10 | "fire resistance rating" is italic (defined term), as in the PDF. -->
+                                <!-- AOT: "fire resistance rating" is italic (defined term), as in the PDF. -->
                                 <row
                                     xml:id="nbc.divA.part1.sect1.subsect1.art1.table1.row15"
                                     >
@@ -1143,7 +1143,7 @@
                                             >building height</ref>.</entry>
                                 </row>
                                 
-                                <!-- CLAUDE-AUTOFIX CF-00006 | issue 11 | "fire resistance ratings" is italic (defined term), as in the PDF. -->
+                                <!-- AOT: "fire resistance ratings" is italic (defined term), as in the PDF. -->
                                 <row
                                     xml:id="nbc.divA.part1.sect1.subsect1.art1.table1.row16"
                                     >
@@ -1456,7 +1456,7 @@
                                             >sprinklered</ref>.</entry>
                                 </row>
                                 
-                                <!-- CLAUDE-AUTOFIX CF-00006 | issue 13 | "fire resistance rating" is italic (defined term), as in the PDF. -->
+                                <!-- AOT: "fire resistance rating" is italic (defined term), as in the PDF. -->
                                 <row
                                     xml:id="nbc.divA.part1.sect1.subsect1.art1.table1.row24"
                                     >
@@ -1591,7 +1591,7 @@
                                     xml:id="nbc.divA.part1.sect1.subsect1.art1.table1.row27"
                                     >
                                     <entry>27</entry>
-                                    <!-- CLAUDE-AUTOFIX CF-00019 | issue 14 | Second Sentence of each pair printed as the number only (3.4.5.1.(4), 9.9.11.3.(4)) to match the PDF. -->
+                                    <!-- AOT: Second Sentence of each pair printed as the number only (3.4.5.1.(4), 9.9.11.3.(4)) to match the PDF. -->
                                     <entry>
                                     <emphasis style="bold">
                                     Illumination of <ref type="term" target="xt">Exit</ref> Signs
@@ -1640,7 +1640,7 @@
                                             display-type="long"
                                             />.<lb/>
                                         Stair risers shall not be closer than 300 mm from an <ref type="term" target="xt">exit</ref> door.</entry>
-                                    <!-- CLAUDE-AUTOFIX CF-00021 | issue 14 | "Except as permitted in Sentences 3.4.6.11.(3) or 9.6.6.(2)", as in the PDF. -->
+                                    <!-- AOT: "Except as permitted in Sentences 3.4.6.11.(3) or 9.6.6.(2)", as in the PDF. -->
                                     <entry
                                         >Except as permitted in Sentences <ref
                                             type="internal"
@@ -1657,7 +1657,7 @@
                                     xml:id="nbc.divA.part1.sect1.subsect1.art1.table1.row29"
                                     >
                                     <entry>29</entry>
-                                    <!-- CLAUDE-AUTOFIX CF-00029 | issue 9308 | Removed the space before the comma after "Subsection 3.4.7." to match the PDF. -->
+                                    <!-- AOT: Removed the space before the comma after "Subsection 3.4.7." to match the PDF. -->
                                     <entry>
                                     <emphasis style="bold">
                                     Fire Escapes
@@ -1954,7 +1954,6 @@
                             <colspec colname="col2" colwidth="2*" />
                             <colspec colname="col3" colwidth="2.5*" />
                             <thead>
-                                <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:18 Punctuation cc714a61c3 -->
                                 <row
                                     xml:id="nbc.divA.part1.sect1.subsect1.art1.table2.rowh1"
                                     >
@@ -2327,9 +2326,6 @@
                                 xml:id="nbc.divA.part1.sect1.subsect2.art2.sent1"
                                 number="1"
                                 >
-                                <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9309 Punctuation ff559446ff -->
-                                <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9310 Punctuation 2d8c1a1bcd -->
-                                <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9311 Punctuation a8f7540b1b -->
                                 <text
                                     >Unless a Book is specified, references to “the British Columbia Building Code,” “the Code,” “this Code” and the like shall be read as references to the Book in which they appear.</text>
                             </sentence>
@@ -2372,7 +2368,7 @@
                 />
             <replace preserve-references="true">
                 <new-content source="bc">
-                    <!-- CLAUDE-AUTOFIX CF-00038 | issue 10053 | Label "Section 2.3 of Division C" on the reference (no period after 2.3) to match the PDF. -->
+                    <!-- AOT: Label "Section 2.3 of Division C" on the reference (no period after 2.3) to match the PDF. -->
                     <clause
                         xml:id="nbc.divA.part1.sect2.subsect1.art1.sent1.clause2"
                         letter="b"
@@ -2546,7 +2542,6 @@
                                     xml:id="nbc.divA.part1.sect2.subsect3.art1.sent1.clause1"
                                     letter="a"
                                     >
-                                    <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:10054 Punctuation ae38549c76 -->
                                     <text
                                         >possess a Canadian tradesperson’s qualification certification as a plumber,</text>
                                 </clause>
@@ -2723,8 +2718,8 @@
                 />
             <insert>
                 <new-content source="bc">
-                    <!-- CLAUDE-AUTOFIX CL-054 CF-10474 | issue 3022 | Defined terms in these definitions are term links (italic), as in the PDF. -->
-                    <!-- BBC-322 | The BCBC source (March 8, 2024) prints "in thier professional discretion";
+                    <!-- AOT: Defined terms in these definitions are term links (italic), as in the PDF. -->
+                    <!-- AOT: The BCBC source (March 8, 2024) prints "in thier professional discretion";
                          MO BA 2024 06 item 9 corrects it to "their" from June 16, 2025. -->
                     <item xml:id="bc-fld-rvw">
                         <term>Field review</term>
@@ -2847,7 +2842,7 @@
             <target type="canonical-id" id="pt-dtr-b" />
             <replace preserve-references="false">
                 <new-content source="bc">
-                    <!-- CLAUDE-AUTOFIX CL-054 CF-10474 | issue 3022 | Defined terms in these definitions are term links (italic), as in the PDF. -->
+                    <!-- AOT: Defined terms in these definitions are term links (italic), as in the PDF. -->
                     <item xml:id="pt-dtr-b">
                         <term>Post-disaster building</term>
                         <definition
@@ -2901,7 +2896,7 @@
             <target type="canonical-id" id="prcs-plnt" />
             <replace preserve-references="false">
                 <new-content source="bc">
-                    <!-- CLAUDE-AUTOFIX CF-00006 | issue 1516 | "industrial occupancy", "flammable liquids" and "combustible liquids" are defined terms (italic), as in the PDF. -->
+                    <!-- AOT: "industrial occupancy", "flammable liquids" and "combustible liquids" are defined terms (italic), as in the PDF. -->
                     <item xml:id="prcs-plnt">
                         <term>Process plant</term>
                         <definition
@@ -2965,7 +2960,7 @@
                 />
             <insert>
                 <new-content source="bc">
-                    <!-- CLAUDE-AUTOFIX CF-00006 | issue 1517 | "field review" is a defined term (italic), as in the PDF. -->
+                    <!-- AOT: "field review" is a defined term (italic), as in the PDF. -->
                     <item xml:id="bc-rgstrd-prfssnl-f-rcrd">
                         <term>Registered professional of record</term>
                         <definition>means a <emphasis
@@ -3132,16 +3127,12 @@
                         >
                         <number>1.1.1.1.(3)</number>
                         <title>Factory-Constructed Buildings.</title>
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9312 Punctuation a5b35b5420 -->
                         <paragraph
                             xml:id="nbc.divA.part1.appendix.appnote2.para1"
                             >The British Columbia Building Code applies the same requirements to site-built and factory-constructed buildings. However, it can often be difficult to determine whether a factory-constructed building complies with the Code once it has been delivered to the construction site because many of the wall, roof and floor assemblies are closed in and so their components cannot be inspected. CSA A277, “Procedure for certification of prefabricated buildings, modules, and panels,” was developed to address this problem with regard to residential, commercial and industrial buildings. This standard describes a procedure whereby an independent certification agency can review the quality control procedures of a factory and make periodic unannounced inspections of its products. The standard is not a building code, only a procedure for certifying compliance of factory-constructed components with a building code or other standard. If a factory-constructed building bears the label of an accredited certification agency indicating that compliance with the National Building Code has been certified using the CSA A277 procedure, the accepting authority will have some assurance that the concealed components do not require re-inspection on site.</paragraph>
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9313 Punctuation bb31980ca2 -->
                         <paragraph
                             xml:id="nbc.divA.part1.appendix.appnote2.para2"
                             >On the other hand, standards in the CSA Z240 MH Series, “Manufactured homes,” do resemble a building code. Most of the individual standards in the series contain requirements regarding many issues also covered in this Code. Some of these Z240 MH Series provisions are performance requirements with no quantitative criteria, some simply reference the applicable British Columbia Building Code requirements, while others contain requirements that differ from those in the British Columbia Building Code. One of the individual standards in the Z240 MH Series deals with special requirements for manufactured homes related to the fact that these houses must be moved over roads, which is an issue the British Columbia Building Code does not address. Therefore, labeling that indicates that a factory-constructed house complies with the Z240 MH Series standards can NOT be taken as an indication that the house necessarily complies with the building code in effect for the location where the house will be sited.</paragraph>
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9314 Punctuation e3468b5bb9 -->
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9315 Punctuation 6a03722d86 -->
                         <paragraph
                             xml:id="nbc.divA.part1.appendix.appnote2.para3"
                             >The British Columbia Building Code does reference CSA Z240.10.1, “Site preparation, foundation, and installation of buildings,” which is not actually part of the CSA Z240 MH Series. This standard contains requirements for surface foundations where buildings—not just houses— comply with the deformation resistance test provided in CSA Z240.2.1, “Structural requirements for manufactured homes.”</paragraph>
@@ -3176,8 +3167,6 @@
                         >
                         <number>1.1.1.1.(5)</number>
                         <title>Heritage Buildings.</title>
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9830 Punctuation 0bb84f01fe -->
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9831 Punctuation 2f070bb042 -->
                         <paragraph
                             xml:id="nbc.divA.part1.appendix.appnote2a.para1"
                             >Many local governments have identified conservation of selected heritage properties, or protection of the heritage character of certain areas, as being community planning objectives. The Province’s planning objectives and growth strategy encourage and support local government in this effort. The key is to find ways to make restoration and rehabilitation of <ref
@@ -3299,7 +3288,7 @@
                             xml:id="nbc.divA.part1.appendix.appnote2b.figure1"
                             vendor-id="en000009b-fig1"
                             >
-                            <!-- CLAUDE-AUTOFIX CL-065 CF-00279 | issue 10055 | The title does not repeat the table/figure number - the website prints the number on its own line, as the PDF does (also CF-00260). -->
+                            <!-- AOT: The title does not repeat the table/figure number - the website prints the number on its own line, as the PDF does. -->
                             <title
                                 >Application of Alternative Compliance Methods in <ref
                                     type="internal"
@@ -3349,7 +3338,6 @@
                         >
                         <number>1.1.1.2.(1)</number>
                         <title>Application to Existing Buildings.</title>
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:47 Incorrect Content 2c15dc5658 -->
                         <paragraph
                             xml:id="nbc.divA.part1.appendix.appnote1.para1"
                             >This Code is most often applied to existing or relocated <ref
@@ -3633,7 +3621,7 @@
                     <table xml:id="nbc.divA.part1.appendix.appnote7.div5.table1"
                            vendor-id="et000071"
                         >
-                        <!-- CLAUDE-AUTOFIX CL-065 CF-00279 | issue 10055 | The title does not repeat the table/figure number - the website prints the number on its own line, as the PDF does (also CF-00260). -->
+                        <!-- AOT: The title does not repeat the table/figure number - the website prints the number on its own line, as the PDF does. -->
                         <title
                             >TDGR, WHMIS and British Columbia Building Code Class Descriptors for Dangerous Goods</title>
                         <tgroup cols="4">
@@ -4197,7 +4185,7 @@
                 <new-content source="bc">
                     <sub-objective xml:id="nbc.objective.OE2" key="OE2">
                         <title>Greenhouse Gases</title>
-                        <!-- CLAUDE-AUTOFIX CF-00306 | issue 9833 | Curly apostrophe in building’s, as in the PDF (objective OE2 / OE2.1). -->
+                        <!-- AOT: Curly apostrophe in building’s, as in the PDF (objective OE2 / OE2.1). -->
                         <definition
                             >An objective of this Code is to limit the probability that, as a result of design and construction of the <ref
                                 type="term"
@@ -4213,7 +4201,7 @@
                             xml:id="nbc.objective.OE2.1"
                             key="OE2.1"
                             >
-                            <!-- CLAUDE-AUTOFIX CF-00306 | issue 9833 | Curly apostrophe in building’s, as in the PDF (objective OE2 / OE2.1). -->
+                            <!-- AOT: Curly apostrophe in building’s, as in the PDF (objective OE2 / OE2.1). -->
                             <title
                                 >excessive emissions as a result of the design and construction of the building, including the building’s systems, and the energy consumed in the operation of those systems</title>
                         </sub-sub-objective>
@@ -4506,7 +4494,6 @@
                         <sentence xml:id="nbc.divA.part1.sect3.subsect3.art3.sent1" number="1" vendor-id="es007226">
                             <text>Part 9 of Division B applies to all <ref type="term" target="bldng">buildings</ref> described in <ref type="internal" target="nbc.divA.part1.sect1.subsect1.art1" display-type="long"/> of <measurement units="metric">3 <ref type="term" target="tr">storeys</ref></measurement> or less in <ref type="term" target="bldng-hg">building height</ref>, having a <ref type="term" target="bldng-r">building area</ref> not exceeding <measurement units="metric">600 m<super>2</super></measurement>, and used for <ref type="term" target="mjr-ccpn">major occupancies</ref> classified as</text>
                             <clause xml:id="nbc.divA.part1.sect3.subsect3.art3.sent1.clause1" letter="a" vendor-id="es007226a">
-                                <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:21 Punctuation 58bb5165bc -->
                                 <text>reserved,</text>
                             </clause>
                             <clause xml:id="nbc.divA.part1.sect3.subsect3.art3.sent1.clause2" letter="b" vendor-id="es007226b">
@@ -4707,7 +4694,7 @@ building on a flat site.</paragraph>
                             to perform the following functions (see 
                             <ref type="internal" target="nbc.divA.part3.appendix.appnote1" display-type="short"/>): 
                         </text>
-                            <!-- CLAUDE-AUTOFIX CF-00316 | issue 84 | Removed bold from the functional statement codes F01 to F101 (plain in the PDF). -->
+                            <!-- AOT: Removed bold from the functional statement codes F01 to F101 (plain in the PDF). -->
                             <text>F01&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;To minimize the risk of accidental ignition.</text> 
                             <text>F02&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;To limit the severity and effects of fire or explosions.</text> 
                             <text>F03&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;To retard the effects of fire on areas beyond its point of origin.</text> 
@@ -5347,8 +5334,8 @@ building on a flat site.</paragraph>
         <!-- ================================================================== -->
         <!-- END OF AMENDMENTS                                                  -->
         <!-- ================================================================== -->
-        <!-- CLAUDE-AUTOFIX CF-00042 | issue 24 | Care occupancy is defined as in the PDF, without the NBC words "other than a home-type care occupancy". -->
-        <amendment id="bc-custom-1412-ca-cc" sequence="200"
+        <!-- AOT: Care occupancy is defined as in the PDF, without the NBC words "other than a home-type care occupancy". -->
+        <amendment id="bc-085" sequence="200"
                    description="Care occupancy definition as in the BC Building Code (no home-type care occupancy exception)">
             <target type="canonical-id" id="ca-cc"/>
             <replace preserve-references="false">
@@ -5360,8 +5347,8 @@ building on a flat site.</paragraph>
                 </new-content>
             </replace>
         </amendment>
-        <!-- CLAUDE-AUTOFIX CF-00046 | issue 28 | Farm building is defined as in the PDF (BC wording), not with the NBC "contains an agricultural occupancy". -->
-        <amendment id="bc-custom-1412-frm-bldn" sequence="201"
+        <!-- AOT: Farm building is defined as in the PDF (BC wording), not with the NBC "contains an agricultural occupancy". -->
+        <amendment id="bc-086" sequence="201"
                    description="Farm building definition as in the BC Building Code">
             <target type="canonical-id" id="frm-bldn"/>
             <replace preserve-references="false">
@@ -5373,8 +5360,8 @@ building on a flat site.</paragraph>
                 </new-content>
             </replace>
         </amendment>
-        <!-- CLAUDE-AUTOFIX CF-00045 | issue 27 | The two kinds of Dangerous goods are lettered (a) and (b), as in the PDF (the NBC list was bulleted). -->
-        <amendment id="bc-custom-1412-dngr-gd" sequence="202"
+        <!-- AOT: The two kinds of Dangerous goods are lettered (a) and (b), as in the PDF (the NBC list was bulleted). -->
+        <amendment id="bc-087" sequence="202"
                    description="Dangerous goods definition: items lettered (a) and (b) as in the BC Building Code">
             <target type="canonical-id" id="dngr-gd"/>
             <replace preserve-references="false">
@@ -5386,9 +5373,9 @@ building on a flat site.</paragraph>
                 </new-content>
             </replace>
         </amendment>
-        <!-- CLAUDE-AUTOFIX CF-00052 | issue 34 | The major occupancy classifications A1 to F3 are listed after "are as follows:", one per line, as in the PDF. -->
-        <!-- CLAUDE-AUTOFIX CL-058 CF-10489 | issue 1 | The occupancy names in the major occupancy list are term links (italic), as in the PDF. -->
-        <amendment id="bc-custom-1412-mjr-ccpn" sequence="203"
+        <!-- AOT: The major occupancy classifications A1 to F3 are listed after "are as follows:", one per line, as in the PDF. -->
+        <!-- AOT: The occupancy names in the major occupancy list are term links (italic), as in the PDF. -->
+        <amendment id="bc-088" sequence="203"
                    description="Major occupancy definition with its list of classifications A1 to F3 as in the BC Building Code">
             <target type="canonical-id" id="mjr-ccpn"/>
             <replace preserve-references="false">
@@ -5400,8 +5387,8 @@ building on a flat site.</paragraph>
                 </new-content>
             </replace>
         </amendment>
-        <!-- CLAUDE-AUTOFIX CF-00056 | issue 38 | The Run definition names Figure A-9.8.4.-B, as in the PDF; the website labelled the cross-division figure reference with the Note number. -->
-        <amendment id="bc-custom-1412-run" sequence="204"
+        <!-- AOT: The Run definition names Figure A-9.8.4.-B, as in the PDF; the website labelled the cross-division figure reference with the Note number. -->
+        <amendment id="bc-089" sequence="204"
                    description="Run definition: reference text Figure A-9.8.4.-B as in the BC Building Code">
             <target type="canonical-id" id="run"/>
             <replace preserve-references="false">

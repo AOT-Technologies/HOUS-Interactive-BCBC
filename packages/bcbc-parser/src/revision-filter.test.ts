@@ -118,7 +118,7 @@ describe('filterClause', () => {
   });
 });
 
-// BBC-322: Defined Terms by effective date
+// AOT: Defined Terms by effective date
 import { getDefinitionForDate } from './revision-filter';
 import type { Definition } from './types';
 

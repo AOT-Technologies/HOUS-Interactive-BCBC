@@ -14,7 +14,7 @@
   margin: 0;
 }
 
-/* BBC-307 (G4): block formulas are left-aligned, as in the MO/PDF. */
+/* AOT: block formulas are left-aligned, as in the MO/PDF. */
 .equation-block--block {
   display: block;
   text-align: left;
@@ -40,7 +40,7 @@
   color: var(--typography-color-primary, #313132);
 }
 
-/* BBC-308 (G5): tall glyphs (radicals, stacked fractions, superscripts) must not be cut off.
+/* AOT: tall glyphs (radicals, stacked fractions, superscripts) must not be cut off.
    Wide formulas keep a horizontal scroll on narrow screens; the padding gives tall glyphs room. */
 .equation-block--block .equation-block__mathml {
   overflow-x: auto;
@@ -82,7 +82,7 @@
   margin-left: 0;
 }
 
-/* BBC-307 covers formulas in the text only: a block formula inside a table cell stays centred, as before. */
+/* AOT: a block formula inside a table cell stays centred, as before. */
 .table-block .equation-block--block {
   text-align: center;
   margin-left: auto;
