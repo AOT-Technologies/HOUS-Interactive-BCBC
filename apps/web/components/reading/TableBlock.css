@@ -455,6 +455,31 @@
 .table-block[id="nbc.divB.part3.sect10.subsect1.art1.table1"] thead > tr:nth-child(1) > :nth-child(2) .cross-reference-link {
   font-weight: var(--typography-font-weights-regular, 400);
 }
+/* AOT: Table 6.10.1.1, header "Functional Statements and Objectives(1)": the PDF prints the note marker (1) as a superscript. */
+.table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] thead > tr:nth-child(1) > :nth-child(2) .cross-reference-link {
+  font-size: 0.75em;
+  line-height: 0;
+  vertical-align: super;
+}
+/* AOT: Table 6.10.1.1: the PDF prints attributions without inner spaces, e.g. "[F31,F51-OP1.1]". */
+.table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] .compound-ref::before {
+  content: '[';
+}
+.table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] .compound-ref::after {
+  content: ']';
+}
+.table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] .compound-ref__space {
+  display: none;
+}
+/* AOT: Table 6.10.1.1: Article heading rows and Provision numbers are left- and top-aligned in the PDF. */
+.table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] tbody .table-block__cell--first-col {
+  text-align: left;
+  vertical-align: top;
+}
+/* AOT: Table 6.10.1.1: the PDF prints "Notes to Table 6.10.1.1.:" in bold. */
+.table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] .table-block__notes-title {
+  font-weight: var(--typography-font-weights-bold, 700);
+}
 
 .table-block__wrapper {
   display: block;
