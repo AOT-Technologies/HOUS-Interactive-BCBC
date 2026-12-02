@@ -523,7 +523,7 @@
             </xsl:if>
             
             <xsl:choose>
-                <!-- BBC-193 | A Part "(See Note ...)" changed by a revision keeps each dated version, so the site
+                <!-- AOT: A Part "(See Note ...)" changed by a revision keeps each dated version, so the site
                      shows the right one for the selected date (Part 5: none before 2025-06-16, MO BA 2024 06 item 73). -->
                 <xsl:when test="see-also[1]/revision-history">
                     <xsl:variable name="sa-history" select="see-also[1]/revision-history"/>
@@ -587,7 +587,7 @@
             
             <fn:string key="title"><xsl:apply-templates select="title" mode="text-only"/></fn:string>
             
-            <!-- CLAUDE-AUTOFIX CF-20128 | issue 1247 | Write the section "(See Note ...)" pointer, as the subsection template does. -->
+            <!-- AOT: Write the section "(See Note ...)" pointer, as the subsection template does. -->
             <xsl:if test="see-also">
                 <fn:string key="see_also"><xsl:apply-templates select="see-also" mode="rich-text-json"/></fn:string>
             </xsl:if>
@@ -3085,7 +3085,7 @@
                     <fn:string key="plainText"><xsl:apply-templates select="*[local-name()='math']" mode="mathml-to-plaintext"/></fn:string>
                     
                     <!-- MathML (optional - can be large) -->
-                    <!-- BBC-320: formula letters print upright (roman) in the BCBC source, so every identifier
+                    <!-- AOT: formula letters print upright (roman) in the BCBC source, so every identifier
                          without an explicit style gets mathvariant="normal" (MathJax would draw a single
                          letter in italic, so one formula mixed italic and upright letters). -->
                     <xsl:variable name="upright-math">
@@ -3119,7 +3119,7 @@
         </fn:map>
     </xsl:template>
     
-    <!-- BBC-320: copy MathML as is; an identifier (mi) with no mathvariant is set upright. -->
+    <!-- AOT: copy MathML as is; an identifier (mi) with no mathvariant is set upright. -->
     <xsl:template match="@* | node()" mode="mathml-upright">
         <xsl:copy>
             <xsl:apply-templates select="@* | node()" mode="mathml-upright"/>
@@ -3502,7 +3502,7 @@
                 $item"/>
         <fn:string key="term"><xsl:apply-templates select="$content-node/term" mode="text-only"/></fn:string>
         <fn:string key="definition"><xsl:apply-templates select="$content-node/definition" mode="rich-text-json"/></fn:string>
-        <!-- BBC-322: a definition changed by a revision keeps its dated versions (same shape as sentence
+        <!-- AOT: a definition changed by a revision keeps its dated versions (same shape as sentence
              revisions, with term/definition instead of text) so the Defined Terms list can show the
              wording in force on the selected date. An empty term/definition means "not in the Code". -->
         <xsl:if test="$item/@revised='yes' and $item/revision-history">
@@ -3550,7 +3550,7 @@
                 <fn:string key="full_title"><xsl:apply-templates select="." mode="text-only"/></fn:string>
                 
                 <!-- Get agency and number from sibling entries in the same row -->
-                <!-- BBC-206 follow-up: a row changed by a revision keeps its entries in revision-history/original
+                <!-- AOT: a row changed by a revision keeps its entries in revision-history/original
                      or revision/content, so those count as the row too (the number and agency were dropped). -->
                 <xsl:variable name="row" select="parent::*[self::row or self::original or self::content]"/>
                 <xsl:if test="$row/entry[@standard-ref-number]">

@@ -39,7 +39,7 @@ p {
   margin-top: var(--layout-margin-medium);
 }
 
-/* BBC-309 (G9): subscripts and superscripts in running text (C_pi, C_e, I_W, (C_gC_p)_net, m^2) sit
+/* AOT: subscripts and superscripts in running text (C_pi, C_e, I_W, (C_gC_p)_net, m^2) sit
    compactly on the text baseline, as in the MO, and no longer push lines apart. Only plain sub/sup
    are styled: note-reference markers (sup.note-reference) and MathJax formulas keep their own styles. */
 sub:not([class]),

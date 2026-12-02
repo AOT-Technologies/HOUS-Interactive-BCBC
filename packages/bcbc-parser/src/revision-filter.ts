@@ -7,7 +7,7 @@
 import type { Sentence, Clause, Subclause, Revision, Definition } from './types';
 
 /**
- * BBC-322: the definition in force on the effective date.
+ * AOT: the definition in force on the effective date.
  * Uses the latest dated version on or before the date (same rule as sentences). A version with
  * an empty term and definition means the definition is not in the Code on that date, so null is
  * returned. Without a date, or without revisions, the definition is returned as is (current text).

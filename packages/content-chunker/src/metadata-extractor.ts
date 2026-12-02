@@ -19,7 +19,7 @@ export interface NavigationNode {
   number?: string;
   title: string;
   path: string;
-  /** Part nodes only: "(See Note A-x.)" printed under the Part title (BBC-193). */
+  /** Part nodes only: "(See Note A-x.)" printed under the Part title. */
   see_also?: string;
   /** Part nodes only: dated versions of see_also when a revision changes it. */
   see_also_revisions?: Array<{ effective_date: string; content: string }>;

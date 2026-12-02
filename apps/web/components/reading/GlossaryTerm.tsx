@@ -22,7 +22,7 @@ import { parseTextWithMarkers } from '../../lib/text-parsing';
 import './GlossaryTerm.css';
 
 /**
- * BBC-316: glossary-map.json definitions keep their [REF:...] markers (for italic nested terms),
+ * AOT: glossary-map.json definitions keep their [REF:...] markers (for italic nested terms),
  * so the screen-reader label uses the plain wording: a term marker becomes its label, other markers
  * their label (or nothing), and sub/superscript markers their text.
  */

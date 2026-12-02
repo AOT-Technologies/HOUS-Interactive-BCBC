@@ -40,7 +40,7 @@
         <replace from="nbc.divBV2.part9.sect37" to="nbc.divBV2.part9.sect36"/>
         <replace from="nbc.divBV2.part9.sect36_bkp" to="nbc.divBV2.part9.sect37"/>
         
-        <!-- CLAUDE-AUTOFIX | Part 3 TOC order | Swap Part 3 sect9 and sect10 to match the BC code:  -->
+        <!-- AOT: Part 3 TOC order | Swap Part 3 sect9 and sect10 to match the BC code:  -->
         <!-- the NBC XML stores Self-service Storage Buildings as ep001023.10 with xssanum="3.9." and  -->
         <!-- Objectives and Functional Statements as ep001023.9, but the BC code numbers them 3.9 and  -->
         <!-- 3.10 (BC amendments already target sect10 = Objectives, e.g. Table 3.10.1.1).             -->
@@ -92,7 +92,7 @@
         <replace from="nbc.divB.part5.sect11" to="nbc.divB.part5.sect10"/>
         <replace from="5.11." to="5.10."/>
 
-        <!-- CLAUDE-AUTOFIX CL-107 | refresh 2026-11-26 B.3.10.1.1.(1) | The PDF has 3.9 Self-service Storage Buildings and 3.10 Objectives and Functional Statements; the NBC ids are the other way round, so swap them (the BC and revision amendments already target sect10 = Table 3.10.1.1.). -->
+        <!-- AOT: The PDF has 3.9 Self-service Storage Buildings and 3.10 Objectives and Functional Statements; the NBC ids are the other way round, so swap them (the BC and revision amendments already target sect10 = Table 3.10.1.1.). -->
         <replace from="nbc.divB.part3.sect9" to="nbc.divB.part3.sect9_bkp"/>
         <replace from="nbc.divB.part3.sect10" to="nbc.divB.part3.sect9"/>
         <replace from="nbc.divB.part3.sect9_bkp" to="nbc.divB.part3.sect10"/>

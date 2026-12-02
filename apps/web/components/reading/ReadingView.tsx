@@ -1694,7 +1694,7 @@ export const ReadingView: React.FC<ReadingViewProps> = ({
       kind: 'application-note',
       referenceId: note.id,
     };
-    // BBC-198 #2: Notes to Part 1 (Division B) print the Note title with a closing period,
+    // AOT: Notes to Part 1 (Division B) print the Note title with a closing period,
     // e.g. "A-1.1.2.1.(1) Objectives and Functional Statements Attributed to Acceptable Solutions."
     const noteTitle = note.title?.trim() || '';
     const displayNoteTitle =

@@ -9,7 +9,7 @@ interface SeeAlsoRevision {
 
 interface PartTitleProps {
   title: string;
-  /** "(See Note A-3.)" printed under the Part title in the PDF (BBC-193). Current version. */
+  /** "(See Note A-3.)" printed under the Part title in the PDF. Current version. */
   seeAlso?: string;
   /** Dated versions of seeAlso when a revision changes it (e.g. Part 5, MO BA 2024 06 item 73). */
   seeAlsoRevisions?: SeeAlsoRevision[];
