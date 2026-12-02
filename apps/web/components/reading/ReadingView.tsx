@@ -31,6 +31,7 @@ import {
 } from '../../lib/stores/appendix-store';
 import { useSpectablesStore, type Spectables } from '../../lib/stores/spectables-store';
 import { useFrontMatterStore } from '../../lib/stores/front-matter-store';
+import { showPartSeeAlsoOnSectionPage } from '../../lib/part-see-also';
 import { useIndexConversionsStore } from '../../lib/stores/index-conversions-store';
 import { useNavigationStore, NavigationNode } from '../../stores/navigation-store';
 import { useEquationStore } from '../../stores/equation-store';
@@ -2264,6 +2265,8 @@ export const ReadingView: React.FC<ReadingViewProps> = ({
         ? `${divisionLabel} - ${sectionNumberPrefix}.${subtree.subsection.number} ${subtree.subsection.title} PDF`
         : `${divisionLabel} - ${sectionNumberPrefix} ${resolvedSection.title} PDF`;
   const sectionViewPartTitle = currentPartNode?.title || slug[1];
+  // AOT: The Part "(See Note ...)" shows only before the first Section, not on every Section page, matching the printed Code.
+  const showPartSeeAlso = showPartSeeAlsoOnSectionPage(currentPartNode, resolvedSection.id, subtree.mode);
 
   return (
     <CrossReferenceContext.Provider
@@ -2274,8 +2277,8 @@ export const ReadingView: React.FC<ReadingViewProps> = ({
         <div className="reading-view__content">
           <PartTitle
             title={sectionViewPartTitle}
-            seeAlso={currentPartNode?.see_also}
-            seeAlsoRevisions={currentPartNode?.see_also_revisions}
+            seeAlso={showPartSeeAlso ? currentPartNode?.see_also : undefined}
+            seeAlsoRevisions={showPartSeeAlso ? currentPartNode?.see_also_revisions : undefined}
             effectiveDate={effectiveDate}
             partId={currentPartNode?.id}
           />
