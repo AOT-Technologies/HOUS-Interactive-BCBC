@@ -1411,13 +1411,32 @@ export function parseTextWithMarkers(
             ? sanitizedText.substring(lastIndex, marker.start).replace(/[ \t]+$/, '')
             : sanitizedText.substring(lastIndex, marker.start);
 
-      nodes.push(
-        ...parseInlineFormatting(
-          precedingSegment,
-          interactive,
-          lastIndex
-        )
-      );
+      // AOT: In a list of references such as "(a) to (c), (e) to (i)", the space after the comma is wrapped in
+      // .cross-reference-list__space so that tables whose PDF prints the tight form "(c),(e)" can hide it in CSS;
+      // every other place looks the same.
+      const listSeparator =
+        marker.type === 'crossref' && previousMarker?.type === 'crossref'
+          ? precedingSegment.match(/^,(\s+)$/)
+          : null;
+
+      if (listSeparator) {
+        nodes.push(
+          ',',
+          React.createElement(
+            'span',
+            { key: `ref-list-space-${marker.start}`, className: 'cross-reference-list__space' },
+            ' '
+          )
+        );
+      } else {
+        nodes.push(
+          ...parseInlineFormatting(
+            precedingSegment,
+            interactive,
+            lastIndex
+          )
+        );
+      }
     }
 
     // Add the appropriate component based on marker type
