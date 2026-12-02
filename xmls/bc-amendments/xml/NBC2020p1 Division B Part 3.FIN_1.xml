@@ -6087,6 +6087,147 @@ each 25 females.</find>
             </modify>
         </amendment>
 
+        <!-- AOT | Left-aligned as in PDF -->
+        <amendment id="bc-custom-bbc382-3631-row1" sequence="82.801"
+                   description="BBC-382: Table 3.6.3.1. header row left-aligned as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect6.subsect3.art1.table1.row1"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect6.subsect3.art1.table1.row1" rowsep="1">
+                        <entry align="left" valign="middle"><ref type="term" target="fr-rtnc-">Fire-Resistance Rating</ref> of <ref type="term" target="fr-prtn">Fire Separation</ref> Required for Floor Assembly</entry>
+                        <entry align="left" valign="middle">Minimum <ref type="term" target="fr-rtnc-">Fire-Resistance Rating</ref> of <ref type="term" target="vrtcl-rv">Vertical Service Space</ref></entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <!-- AOT | Left-aligned as in PDF -->
+        <amendment id="bc-custom-bbc382-3631-row2" sequence="82.802"
+                   description="BBC-382: Table 3.6.3.1. row 2 left-aligned as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect6.subsect3.art1.table1.row2"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect6.subsect3.art1.table1.row2">
+                        <entry align="left" valign="middle">less than 45 min</entry>
+                        <entry align="left" valign="middle">—</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <!-- AOT | Left-aligned as in PDF -->
+        <amendment id="bc-custom-bbc382-3631-row3" sequence="82.803"
+                   description="BBC-382: Table 3.6.3.1. row 3 left-aligned as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect6.subsect3.art1.table1.row3"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect6.subsect3.art1.table1.row3">
+                        <entry align="left" valign="middle">45 min</entry>
+                        <entry align="left" valign="middle">45 min</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <!-- AOT | Left-aligned as in PDF -->
+        <amendment id="bc-custom-bbc382-3631-row4" sequence="82.804"
+                   description="BBC-382: Table 3.6.3.1. row 4 left-aligned as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect6.subsect3.art1.table1.row4"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect6.subsect3.art1.table1.row4">
+                        <entry align="left" valign="middle">1 h</entry>
+                        <entry align="left" valign="middle">45 min</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <!-- AOT | Left-aligned as in PDF -->
+        <amendment id="bc-custom-bbc382-3631-row5" sequence="82.805"
+                   description="BBC-382: Table 3.6.3.1. row 5 left-aligned as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect6.subsect3.art1.table1.row5"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect6.subsect3.art1.table1.row5">
+                        <entry align="left" valign="middle">1.5 h</entry>
+                        <entry align="left" valign="middle">1 h</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <!-- AOT | Left-aligned as in PDF -->
+        <amendment id="bc-custom-bbc382-3631-row6" sequence="82.806"
+                   description="BBC-382: Table 3.6.3.1. row 6 left-aligned as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect6.subsect3.art1.table1.row6"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect6.subsect3.art1.table1.row6">
+                        <entry align="left" valign="middle">2 h or more</entry>
+                        <entry align="left" valign="middle">1 h</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <!-- AOT | Left-aligned as in PDF -->
+        <amendment id="bc-custom-bbc382-3722a-row1" sequence="82.807"
+                   description="BBC-382: Table 3.7.2.2.-A header row 1 left-aligned as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect7.subsect2.art2.table1.row1"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect7.subsect2.art2.table1.row1" valign="middle" rowsep="1">
+                        <entry align="left" colname="1" rowspan="2">Number of Persons of Each Sex</entry>
+                        <entry align="left" colspan="2">Minimum Number of Water Closets</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <!-- AOT | Left-aligned as in PDF -->
+        <amendment id="bc-custom-bbc382-3722a-row15" sequence="82.808"
+                   description="BBC-382: Table 3.7.2.2.-A row Over 400 left-aligned as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect7.subsect2.art2.table1.row15"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect7.subsect2.art2.table1.row15">
+                        <entry align="left" valign="middle">Over 400</entry>
+                        <entry>7, plus 1 for each additional increment of 200 males in excess of 400</entry>
+                        <entry>13, plus 1 for each additional increment of 100 females in excess of 400</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <!-- AOT | Left-aligned as in PDF -->
+        <amendment id="bc-custom-bbc382-3722b-row1" sequence="82.809"
+                   description="BBC-382: Table 3.7.2.2.-B header left-aligned as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect7.subsect2.art2.table2.row1"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect7.subsect2.art2.table2.row1" valign="middle" rowsep="1">
+                        <entry align="left">Number of Persons of Each Sex</entry>
+                        <entry>Minimum Number of Water Closets for Each Sex</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <!-- AOT | Left-aligned as in PDF -->
+        <amendment id="bc-custom-bbc382-3722b-row4" sequence="82.8095"
+                   description="BBC-382: Table 3.7.2.2.-B row Over 50 left-aligned as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect7.subsect2.art2.table2.row4"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect7.subsect2.art2.table2.row4">
+                        <entry align="left">Over 50</entry>
+                        <entry valign="middle">3, plus 1 for each additional increment of 50 persons of each sex in excess of 50</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
         <!-- Issue 287: Sentence 3.7.2.7.(1) - clause letters out of order.     -->
         <!-- Text order already matches the MO; fix letters (b) and (c)         -->
         <amendment id="bc-custom-3727-b" sequence="82.9"
