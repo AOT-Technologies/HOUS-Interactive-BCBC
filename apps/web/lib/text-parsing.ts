@@ -1779,10 +1779,17 @@ export function parseTextWithMarkers(
 
           // Add separator if not last
           if (!isLast) {
-            // Determine separator based on next part type
+            // Determine separator based on next part type.
+            // AOT: The spaces around "," and "-" are wrapped in .compound-ref__space so that tables whose PDF
+            // prints the tight form "[F31,F51-OP1.1]" can hide them in CSS; every other table looks the same.
             const nextPart = parts[i + 1];
-            const separator = nextPart.type === part.type ? ', ' : ' - ';
-            displayParts.push(separator);
+            const space = (suffix: string) =>
+              React.createElement('span', { key: `sp-${marker.start}-${i}-${suffix}`, className: 'compound-ref__space' }, ' ');
+            if (nextPart.type === part.type) {
+              displayParts.push(',', space('a'));
+            } else {
+              displayParts.push(space('b'), '-', space('a'));
+            }
           }
         }
 
