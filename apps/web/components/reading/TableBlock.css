@@ -721,6 +721,15 @@
   vertical-align: middle;
 }
 
+/* AOT | Spanned cells keep left/right align */
+.table-block__cell--spanned.table-block__cell--left {
+  text-align: left;
+}
+
+.table-block__cell--spanned.table-block__cell--right {
+  text-align: right;
+}
+
 /* Figure within table cell */
 .table-block__figure {
   margin: 0.2rem auto;
