@@ -1785,6 +1785,17 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
+        <!-- AOT: Space before the semicolon after the standard title, as in the PDF. -->
+        <amendment id="bc-106" sequence="809.5" description="Correct content at B.5.8.1.5.(5)(a)">
+            <target type="canonical-id" id="nbc.divB.part5.sect8.subsect1.art5.sent5.clause1"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <clause xml:id="nbc.divB.part5.sect8.subsect1.art5.sent5.clause1" letter="a" vendor-id="es008824a">
+                        <text>for a separating wall or floor assembly with lightweight wood or steel framing and connected flanking assemblies with lightweight wood or steel framing, the index shall be taken as equal to the weighted normalized flanking level difference re-normalized for the <ref type="term" target="astc">ASTC</ref> field situation in accordance with Annex F of <ref type="standard" target="iso15712-1" standardId="iso15712-1" ref-style="default" ref-punc="none"/> ;</text>
+                    </clause>
+                </new-content>
+            </replace>
+        </amendment>
         <amendment id="bc-091" sequence="810" description="Correct content at B.8.2.4.3.(1)(c)">
             <target type="canonical-id" id="nbc.divB.part8.sect2.subsect4.art3.sent1.clause3"/>
             <replace preserve-references="true">
