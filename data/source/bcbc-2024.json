@@ -2,7 +2,7 @@
  { "document_type" : "bc_building_code",
   "version" : "2020",
   "canonical_version" : "1.0",
-  "generated_timestamp" : "2026-12-01T03:39:54.4982628+05:30",
+  "generated_timestamp" : "2026-12-01T17:22:02.4272431+05:30",
   "metadata" : 
   { "title" : "National Building Code of Canada 2020",
    "subtitle" : "Volume 1",
@@ -6299,7 +6299,7 @@
                    
                    { "id" : "cntrctr",
                     "term" : "Constructor",
-                    "definition" : "means a person who contracts with an [REF:term:wnr:owner] or their authorized agent to undertake a project, and includes an [REF:term:wnr:owner] who contracts with more than one person for the work on a project or undertakes the work on a project or any part thereof." },
+                    "definition" : "means a person who contracts with an [REF:term:bc-wnr:owner] or their authorized agent to undertake a project, and includes an [REF:term:bc-wnr:owner] who contracts with more than one person for the work on a project or undertakes the work on a project or any part thereof." },
                    
                    { "id" : "cntnd-r",
                     "term" : "Contained use area",
@@ -8964,7 +8964,7 @@
                { "id" : "nbc.divB.part1.sect1.subsect3.art1.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "Where they have not been established by the [REF:term:thrt-hvn:authority having jurisdiction] , the climatic values required for the design of [REF:term:bldng:buildings] shall be in conformance with [REF:internal:nbc.divB.part1.sect1.subsect3.art1.sent3:short] and the values listed in [REF:internal:nbc.divB.appendixC:long] . (See [REF:internal:nbc.divB.part1.appendix.appnote2:short] .)" },
+                "text" : "Where they have not been established by the [REF:term:bc-thrt-hvn:authority having jurisdiction] , the climatic values required for the design of [REF:term:bldng:buildings] shall be in conformance with [REF:internal:nbc.divB.part1.sect1.subsect3.art1.sent3:short] and the values listed in [REF:internal:nbc.divB.appendixC:long] . (See [REF:internal:nbc.divB.part1.appendix.appnote2:short] .)" },
                
                { "id" : "nbc.divB.part1.sect1.subsect3.art1.sent3",
                 "type" : "sentence",
@@ -8974,7 +8974,7 @@
                { "id" : "nbc.divB.part1.sect1.subsect3.art1.sent4",
                 "type" : "sentence",
                 "number" : 4,
-                "text" : "Where they have not been established by the [REF:term:thrt-hvn:authority having jurisdiction] , the seismic values required for the design of [REF:term:bldng:buildings] under Part 4 and Part 9 shall be in conformance with [REF:internal:nbc.divB.appendixC:long] . (See [REF:internal:nbc.divB.part1.appendix.appnote4:short] .)" },
+                "text" : "Where they have not been established by the [REF:term:bc-thrt-hvn:authority having jurisdiction] , the seismic values required for the design of [REF:term:bldng:buildings] under Part 4 and Part 9 shall be in conformance with [REF:internal:nbc.divB.appendixC:long] . (See [REF:internal:nbc.divB.part1.appendix.appnote4:short] .)" },
                
                { "id" : "nbc.divB.part1.sect1.subsect3.art1.sent5",
                 "type" : "sentence",
@@ -70299,7 +70299,7 @@
                  { "id" : "nbc.divB.part3.sect2.subsect3.art20.sent1.clause1",
                   "type" : "clause",
                   "letter" : "a",
-                  "text" : "the purpose is acceptable to the [REF:term:thrt-hvn:authority having jurisdiction] , and" },
+                  "text" : "the purpose is acceptable to the [REF:term:bc-thrt-hvn:authority having jurisdiction] , and" },
                  
                  { "id" : "nbc.divB.part3.sect2.subsect3.art20.sent1.clause2",
                   "type" : "clause",
@@ -77512,7 +77512,7 @@
                { "id" : "nbc.divB.part3.sect3.subsect2.art14.sent4",
                 "type" : "sentence",
                 "number" : 4,
-                "text" : "A fire curtain required by [REF:internal:nbc.divB.part3.sect3.subsect2.art14.sent3:short] shall be of a type acceptable to the [REF:term:thrt-hvn:authority having jurisdiction] and designed to close",
+                "text" : "A fire curtain required by [REF:internal:nbc.divB.part3.sect3.subsect2.art14.sent3:short] shall be of a type acceptable to the [REF:term:bc-thrt-hvn:authority having jurisdiction] and designed to close",
                 "clauses" : 
                 [ 
                  { "id" : "nbc.divB.part3.sect3.subsect2.art14.sent4.clause1",
@@ -84312,7 +84312,8 @@
                { "id" : "nbc.divB.part3.sect6.subsect5.art5.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "Except as permitted by [REF:internal:nbc.divB.part3.sect6.subsect5.art5.sent5:short] , where [REF:term:cmbtbl:combustible] insulation is used on piping in a [REF:term:hrzntl-x:horizontal service space] or a [REF:term:vrtcl-rv:vertical service space] , the insulation and coverings on that piping shall have a [REF:term:flm-prd-:flame-spread rating] , on any exposed surface and on any surface that would be exposed by cutting through the material in any direction,",
+                "source" : "bc",
+                "text" : "Except as permitted by [REF:internal:nbc.divB.part3.sect6.subsect5.art5.sent5:short] , where [REF:term:cmbtbl:combustible] insulation is used on piping in a [REF:term:hrzntl-r:horizontal service space] or a [REF:term:vrtcl-rv:vertical service space] , the insulation and coverings on that piping shall have a [REF:term:flm-prd-:flame-spread rating] , on any exposed surface and on any surface that would be exposed by cutting through the material in any direction,",
                 "clauses" : 
                 [ 
                  { "id" : "nbc.divB.part3.sect6.subsect5.art5.sent2.clause1",
@@ -150089,7 +150090,7 @@
                  { "id" : "nbc.divB.part4.sect2.subsect2.art3.sent2.clause2",
                   "type" : "clause",
                   "letter" : "b",
-                  "text" : "as required, unless otherwise directed by the [REF:term:thrt-hvn:authority having jurisdiction] ,",
+                  "text" : "as required, unless otherwise directed by the [REF:term:bc-thrt-hvn:authority having jurisdiction] ,",
                   "subclauses" : 
                   [ 
                    { "id" : "nbc.divB.part4.sect2.subsect2.art3.sent2.clause2.subclause1",
@@ -623622,7 +623623,7 @@
     "location_id" : "nbc.divA.part1.sect4.subsect1.art2.sent1" },
    "cntrctr" : 
    { "term" : "Constructor",
-    "definition" : "means a person who contracts with an [REF:term:wnr:owner] or their authorized agent to undertake a project, and includes an [REF:term:wnr:owner] who contracts with more than one person for the work on a project or undertakes the work on a project or any part thereof.",
+    "definition" : "means a person who contracts with an [REF:term:bc-wnr:owner] or their authorized agent to undertake a project, and includes an [REF:term:bc-wnr:owner] who contracts with more than one person for the work on a project or undertakes the work on a project or any part thereof.",
     "location_id" : "nbc.divA.part1.sect4.subsect1.art2.sent1" },
    "cntnd-r" : 
    { "term" : "Contained use area",

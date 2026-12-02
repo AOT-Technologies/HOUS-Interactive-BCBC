@@ -9302,6 +9302,18 @@ each 25 females.</find>
                 </new-content>
             </replace>
         </amendment>
+        <!-- CLAUDE-AUTOFIX | content validation | Sentence 3.6.5.5.(2): "horizontal service space" was linked to the Horizontal exit definition (hrzntl-x) in the NBC source; now linked to hrzntl-r. -->
+        <amendment id="bc-custom-3-6-5-5-2" sequence="1114"
+                   description="Sentence 3.6.5.5.(2) links horizontal service space to its own definition">
+            <target type="canonical-id" id="nbc.divB.part3.sect6.subsect5.art5.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Except as permitted by <ref type="internal" target="nbc.divB.part3.sect6.subsect5.art5.sent5" display-type="short"/>, where <ref type="term" target="cmbtbl">combustible</ref> insulation is used on piping in a <ref type="term" target="hrzntl-r">horizontal service space</ref> or a <ref type="term" target="vrtcl-rv">vertical service space</ref>, the insulation and coverings on that piping shall have a <ref type="term" target="flm-prd-">flame-spread rating</ref>, on any exposed surface and on any surface that would be exposed by cutting through the material in any direction,</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
         <amendment id="bc-qa-b1a55e13b9" sequence="1115" description="Issue 1115 Incorrect Content at B.3.7.2.4.(1)">
             <target type="canonical-id" id="nbc.divB.part3.sect7.subsect2.art4.sent1"/>
             <replace preserve-references="true">

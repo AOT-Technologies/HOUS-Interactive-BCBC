@@ -40,6 +40,16 @@
         <replace from="nbc.divBV2.part9.sect37" to="nbc.divBV2.part9.sect36"/>
         <replace from="nbc.divBV2.part9.sect36_bkp" to="nbc.divBV2.part9.sect37"/>
         
+        <!-- CLAUDE-AUTOFIX | Part 3 TOC order | Swap Part 3 sect9 and sect10 to match the BC code:  -->
+        <!-- the NBC XML stores Self-service Storage Buildings as ep001023.10 with xssanum="3.9." and  -->
+        <!-- Objectives and Functional Statements as ep001023.9, but the BC code numbers them 3.9 and  -->
+        <!-- 3.10 (BC amendments already target sect10 = Objectives, e.g. Table 3.10.1.1).             -->
+        <!-- No display-text swap: "3.9.x" text only appears in application-note numbers, which are    -->
+        <!-- already correct and excluded from replacement.                                           -->
+        <replace from="nbc.divB.part3.sect9" to="nbc.divB.part3.sect9_bkp"/>
+        <replace from="nbc.divB.part3.sect10" to="nbc.divB.part3.sect9"/>
+        <replace from="nbc.divB.part3.sect9_bkp" to="nbc.divB.part3.sect10"/>
+
         <!-- Swap display text (9.36. ↔ 9.37.) -->
         <replace from="9.36." to="9.36_bkp."/>
         <replace from="9.37." to="9.36."/>
