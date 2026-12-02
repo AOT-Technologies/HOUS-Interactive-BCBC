@@ -1607,14 +1607,14 @@
                             </fn:map>
                         </xsl:when>
                         <!-- Table note marker -->
-                        <!-- CLAUDE-AUTOFIX CL-026 CF-01777 | issue 1017 | Note markers in tables inside an appendix Note are written as short note references, so they show as (3) as in the PDF. -->
+                        <!-- AOT: Note markers in tables inside an appendix Note are written as short note references, so they show as (3) as in the PDF. -->
                         <xsl:when test="self::note[@xml:id][contains(@xml:id, '.appnote')]">
                             <fn:map>
                                 <fn:string key="type">text</fn:string>
                                 <fn:string key="value"> [REF:internal:<xsl:value-of select="@xml:id"/>:short] </fn:string>
                             </fn:map>
                         </xsl:when>
-                        <!-- CLAUDE-AUTOFIX CL-036 CF-05801 | issue 9972 | Inline header notes with ids ending fnN (Tables 9.36.2.7.-A/-B/-D) are written as short note references labelled (N), so they show as (1) as in the PDF, not (fn1). -->
+                        <!-- AOT: Inline header notes with ids ending fnN (Tables 9.36.2.7.-A/-B/-D) are written as short note references labelled (N), so they show as (1) as in the PDF, not (fn1). -->
                         <xsl:when test="self::note[@xml:id][matches(@xml:id, '\.fn\d+$')]">
                             <fn:map>
                                 <fn:string key="type">text</fn:string>
@@ -1631,9 +1631,9 @@
                         <xsl:when test="self::graphic">
                             <fn:map>
                                 <fn:string key="type">figure</fn:string>
-                                <!-- CLAUDE-AUTOFIX CL-007 CF-07500 | issue 4844 | The Part 9 span tables print no title above their drawings in the PDF: keep the description as alt text only. -->
-                                <!-- CLAUDE-AUTOFIX CF-09739 | issue 784 | The drawings in the Design column of Table D-6.1.1. print no "EXTW-n" caption in the PDF: keep the description as alt text only. -->
-                                <!-- CLAUDE-AUTOFIX CF-07984 | issue 510 | The drawings of Tables A-9.11.1.4.-A and -C have their captions in a separate row and no title above them in the PDF: keep the description as alt text only. -->
+                                <!-- AOT: The Part 9 span tables print no title above their drawings in the PDF: keep the description as alt text only. -->
+                                <!-- AOT: The drawings in the Design column of Table D-6.1.1. print no "EXTW-n" caption in the PDF: keep the description as alt text only. -->
+                                <!-- AOT: The drawings of Tables A-9.11.1.4.-A and -C have their captions in a separate row and no title above them in the PDF: keep the description as alt text only. -->
                                 <xsl:if test="@alt and not(ancestor::table[starts-with(@xml:id, 'nbc.divBV2.part9.spectables1.') or @xml:id = 'nbc.divB.appendixD.appsect6.subsect1.article1.table1' or @xml:id = 'nbc.divBV2.part9.appendix.appnote82.table1' or @xml:id = 'nbc.divBV2.part9.appendix.appnote82.table3'])">
                                     <fn:string key="title"><xsl:value-of select="@alt"/></fn:string>
                                 </xsl:if>
@@ -1654,7 +1654,7 @@
                             <xsl:variable name="text-content-raw">
                                 <xsl:apply-templates select="." mode="rich-text-json"/>
                             </xsl:variable>
-                            <!-- CLAUDE-AUTOFIX CL-034 CF-04985 | issue 8938 | In a table cell with figures, a defined term followed by a comma or other closing punctuation gets no trailing space, as in the PDF (braced wall band, partially clad). -->
+                            <!-- AOT: In a table cell with figures, a defined term followed by a comma or other closing punctuation gets no trailing space, as in the PDF (braced wall band, partially clad). -->
                             <xsl:variable name="text-content" select="if (self::ref and following-sibling::node()[1][self::text()][matches(., '^[,.;:)]')]) then replace($text-content-raw, '\s+$', '') else $text-content-raw"/>
                             <xsl:if test="normalize-space($text-content)">
                                 <fn:map>
@@ -1671,13 +1671,13 @@
                 <xsl:variable name="text-content">
                     <xsl:for-each select="$entry/node()">
                         <xsl:choose>
-                            <!-- CLAUDE-AUTOFIX CL-026 CF-01777 | issue 1017 | Note markers in tables inside an appendix Note are written as short note references, so they show as (3) as in the PDF. -->
+                            <!-- AOT: Note markers in tables inside an appendix Note are written as short note references, so they show as (3) as in the PDF. -->
                             <xsl:when test="self::note[@xml:id][contains(@xml:id, '.appnote')]">
                                 <xsl:text>[REF:internal:</xsl:text>
                                 <xsl:value-of select="@xml:id"/>
                                 <xsl:text>:short]</xsl:text>
                             </xsl:when>
-                            <!-- CLAUDE-AUTOFIX CL-036 CF-05801 | issue 9972 | Inline header notes with ids ending fnN (Tables 9.36.2.7.-A/-B/-D) are written as short note references labelled (N), so they show as (1) as in the PDF, not (fn1). -->
+                            <!-- AOT: Inline header notes with ids ending fnN (Tables 9.36.2.7.-A/-B/-D) are written as short note references labelled (N), so they show as (1) as in the PDF, not (fn1). -->
                             <xsl:when test="self::note[@xml:id][matches(@xml:id, '\.fn\d+$')]">
                                 <xsl:text>[REF:internal:</xsl:text>
                                 <xsl:value-of select="@xml:id"/>
@@ -2234,15 +2234,15 @@
     </xsl:template>
     
     <xsl:template match="text()" mode="rich-text-json">
-        <!-- BBC-311: drop an "of Division X" that the preceding reference took into its link -->
+        <!-- AOT: drop an "of Division X" that the preceding reference took into its link -->
         <xsl:variable name="txt" select="
             if (preceding-sibling::node()[1][self::ref][exists(bcf:div-suffix(.))])
             then replace(., '^\s*\.?\s*of Division [A-C]', '') else string(.)"/>
         <!-- Normalize whitespace but preserve word boundaries -->
-        <!-- CLAUDE-AUTOFIX CL-017 CF-01112 | issue 9346 | Straight double quotes in the text print as curly quotes, as in the PDF (merged with develop: works on $txt, BBC-311). -->
+        <!-- AOT: Straight double quotes in the text print as curly quotes, as in the PDF (applied to $txt). -->
         <xsl:variable name="q-open" select="replace($txt, '([\s(\[&#8212;&#8211;])&quot;', '$1&#8220;')"/>
         <xsl:variable name="q-first" select="if (starts-with($q-open, '&quot;') and not(preceding-sibling::node())) then concat('&#8220;', substring($q-open, 2)) else $q-open"/>
-        <!-- CLAUDE-AUTOFIX CL-017 CF-01112 | issue 9346 | The PDF prints straight quotes in Division C appendix note appnote12 (Letters of Assurance guidance), Table 9.23.13.7 note (3) and Division A Table 1.1.1.1 row 4, so those keep them (approved by user 2026-11-10). -->
+        <!-- AOT: The PDF prints straight quotes in Division C appendix note appnote12 (Letters of Assurance guidance), Table 9.23.13.7 note (3) and Division A Table 1.1.1.1 row 4, so those keep them. -->
         <xsl:variable name="keep-straight" as="xs:boolean" select="matches(string((ancestor::*[@xml:id])[last()]/@xml:id), '^(nbc\.divC\.part2\.appendix\.appnote12|nbc\.divBV2\.part9\.sect23\.subsect13\.art7\.table4\.note4|nbc\.divA\.part1\.sect1\.subsect1\.art1\.table1\.row4)(\.|$)')"/>
         <xsl:variable name="normalized" select="if ($keep-straight) then normalize-space($txt) else normalize-space(replace($q-first, '&quot;', '&#8221;'))"/>
         <xsl:if test="$normalized != ''">
@@ -2262,13 +2262,13 @@
         <xsl:text>&#10;</xsl:text>
     </xsl:template>
     
-    <!-- CLAUDE-AUTOFIX CL-033 CF-02294 | issue 10097 | A bold title at the start of a table cell, joined straight to the text, goes on its own line, as in the PDF (Table 4.1.8.6.). -->
+    <!-- AOT: A bold title at the start of a table cell, joined straight to the text, goes on its own line, as in the PDF (Table 4.1.8.6.). -->
     <xsl:template match="entry/emphasis[@style = 'bold'][not(preceding-sibling::node()[self::* or self::text()[normalize-space()]])][following-sibling::node()[1][self::text()][matches(., '^\S')]]" mode="rich-text-json" priority="1">
         <xsl:next-match/>
         <xsl:text>&#10;</xsl:text>
     </xsl:template>
 
-    <!-- CLAUDE-AUTOFIX CF-10725 | issue 2664 | Upright (roman) emphasis prints as plain text; the website showed the raw roman tag (two cells of Table A-9.36.2.4.(1)). -->
+    <!-- AOT: Upright (roman) emphasis prints as plain text; the website showed the raw roman tag (two cells of Table A-9.36.2.4.(1)). -->
     <xsl:template match="emphasis[@style = 'roman']" mode="rich-text-json" priority="2">
         <xsl:apply-templates select="node()" mode="rich-text-json"/>
     </xsl:template>
@@ -2295,10 +2295,10 @@
         <xsl:text>}</xsl:text>
     </xsl:template>
     
-    <!-- CLAUDE-AUTOFIX CL-001 | CF-00900 issue 8016 | Print standard references as the PDF does: curly quotes, comma or period inside the closing quote, and the style of the base XML. -->
+    <!-- AOT: Print standard references as the PDF does: curly quotes, comma or period inside the closing quote, and the style of the source document. -->
     <xsl:key name="standard-entry-by-ref-id" match="entry[@standard-ref-id]" use="@standard-ref-id"/>
 
-    <!-- CLAUDE-AUTOFIX CL-055 CF-00045 | issue 27 | A standard reference in abbreviated style prints its abbreviation, as in the PDF (the NFC, the NECB, the NPC, the NBC 2015). -->
+    <!-- AOT: A standard reference in abbreviated style prints its abbreviation, as in the PDF (the NFC, the NECB, the NPC, the NBC 2015). -->
     <xsl:template match="ref[@type = 'standard'][@ref-style = 'abbr']" mode="rich-text-json" priority="3">
         <xsl:variable name="abbr" select="if (@target = 'nrcc-nfc') then 'NFC' else if (@target = 'nrcc-necb') then 'NECB' else if (@target = 'nrcc-npc') then 'NPC' else if (@target = 'nrcc56190') then 'NBC 2015' else ''"/>
         <xsl:choose>
@@ -2311,10 +2311,10 @@
         </xsl:choose>
     </xsl:template>
 
-    <!-- CLAUDE-AUTOFIX CL-013 CF-00914 | issue 8022 | Standard references from the BC amendments (no ref-style) print as in the PDF: curly quotes, punctuation inside, agency only when not already in the number. -->
+    <!-- AOT: Standard references from the BC amendments (no ref-style) print as in the PDF: curly quotes, punctuation inside, agency only when not already in the number. -->
     <xsl:template match="ref[@type = 'standard'][not(@ref-style = 'abbr')]" mode="rich-text-json" priority="2">
         <xsl:variable name="entry" select="(key('standard-entry-by-ref-id', @target), key('standard-entry-by-ref-id', concat('d-', @target)), key('standard-entry-by-ref-id', replace(@target, '^d-', '')))[1]"/>
-        <!-- CLAUDE-AUTOFIX CF-03674 | issue 2050 | A standard whose Table 1.3.1.2. row was revised (row inside revision-history) still finds its number and agency, so it prints as in the PDF (“Industrial Ventilation: ... for Design,”). -->
+        <!-- AOT: A standard whose Table 1.3.1.2. row was revised (row inside revision-history) still finds its number and agency, so it prints as in the PDF (“Industrial Ventilation: ... for Design,”). -->
         <xsl:variable name="row" select="$entry/parent::*[self::row or self::original or self::content]"/>
         <xsl:variable name="number" select="normalize-space($row/entry[@standard-ref-number][1]/@standard-ref-number)"/>
         <xsl:variable name="agency" select="normalize-space($row/entry[1][not(@standard-ref-id) and not(@standard-ref-number)])"/>
@@ -2325,7 +2325,7 @@
         <xsl:variable name="title-written" as="xs:boolean" select="$bare and matches($next-text, '^\s*,\s*[&#8220;&quot;]')"/>
         <xsl:variable name="bare-punc" select="if (not($next-node)) then (if (parent::entry or parent::title or parent::caption) then '' else if (parent::text/parent::*[self::clause or self::subclause][following-sibling::clause or following-sibling::subclause]) then ',' else '.') else if (matches($next-text, '^\s*(\.|\(See\s)')) then '.' else if (matches($next-text, '^\s*[;:()\]]')) then '' else ','"/>
         <xsl:variable name="punc" select="if ($bare and not(@ref-punc)) then $bare-punc else if (@ref-style = ('notitle', 'number') or @ref-punc = 'none') then '' else if (@ref-punc = 'period') then '.' else ','"/>
-        <!-- CLAUDE-AUTOFIX CL-039 CF-10141 | issue 3760 | A standard printed as agency plus number leaves out the agency when the number already contains it, as in the PDF (CAN/CSA A82.27-M, not CSA CAN/CSA A82.27-M). -->
+        <!-- AOT: A standard printed as agency plus number leaves out the agency when the number already contains it, as in the PDF (CAN/CSA A82.27-M, not CSA CAN/CSA A82.27-M). -->
         <xsl:variable name="full-number" select="normalize-space(concat(if ($agency != '' and not(contains($number, $agency))) then concat($agency, ' ') else '', $number))"/>
         <xsl:variable name="text" select="
             if ($bare) then concat(if ($agency != '' and not(contains($number, $agency))) then concat($agency, ' ') else '', $number, ', &#8220;', $title, $punc, '&#8221;')
@@ -2346,7 +2346,7 @@
                     <xsl:text> </xsl:text>
                 </xsl:if>
                 <xsl:value-of select="$text"/>
-                <!-- CLAUDE-AUTOFIX CF-05998 | issue 10272 | No space between a standard reference and a dash or closing quote typed right after it (S716.1—including), as in the PDF. -->
+                <!-- AOT: No space between a standard reference and a dash or closing quote typed right after it (S716.1—including), as in the PDF. -->
                 <xsl:if test="$next-significant[self::text() and not(matches(., '^([\s,.;:)\]&#8212;&#8221;]|-\w)'))] or $next-significant[self::ref]">
                     <xsl:text> </xsl:text>
                 </xsl:if>
@@ -2354,7 +2354,7 @@
         </xsl:choose>
     </xsl:template>
 
-    <!-- CLAUDE-AUTOFIX CL-013 CF-00914 | issue 8022 | The comma or period after a BC amendment standard reference now sits inside its closing quote, so drop it from the following text. -->
+    <!-- AOT: The comma or period after a BC amendment standard reference now sits inside its closing quote, so drop it from the following text. -->
     <xsl:template match="text()[matches(., '^\s*[,.]')][preceding-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'standard'][not(@ref-style)][not(@ref-punc)][normalize-space(.) = '']]]" mode="rich-text-json" priority="2">
         <xsl:variable name="ref" select="preceding-sibling::node()[not(self::text() and normalize-space(.) = '')][1]"/>
         <xsl:variable name="entry" select="(key('standard-entry-by-ref-id', $ref/@target), key('standard-entry-by-ref-id', concat('d-', $ref/@target)), key('standard-entry-by-ref-id', replace($ref/@target, '^d-', '')))[1]"/>
@@ -2377,18 +2377,18 @@
         </xsl:choose>
     </xsl:template>
 
-    <!-- CLAUDE-AUTOFIX CL-002 CF-02489 | issue 1305 | Title rows of the attribution tables are bold in the PDF: bold a spanning cell that holds only a title cross-reference. -->
+    <!-- AOT: Title rows of the attribution tables are bold in the PDF: bold a spanning cell that holds only a title cross-reference. -->
     <xsl:template match="row/entry[@colspan]/ref[@type = 'internal'][@display-type = 'title'][not(preceding-sibling::node()[self::* or self::text()[normalize-space()]] or following-sibling::node()[self::* or self::text()[normalize-space()]])]" mode="rich-text-json" priority="1">
         <xsl:text>&lt;bold&gt;</xsl:text>
         <xsl:next-match/>
         <xsl:text>&lt;/bold&gt;</xsl:text>
     </xsl:template>
     <!-- ================================================================== -->
-    <!-- BBC-310 / BBC-311: reference label helpers                          -->
-    <!--  - BBC-310: second reference of a range ("Sentences (2) to (7)")    -->
+    <!-- AOT: reference label helpers                                        -->
+    <!--  - second reference of a range ("Sentences (2) to (7)")             -->
     <!--    gets its short label baked in, so the site does not repeat the   -->
     <!--    type word ("to Sentence (7)").                                  -->
-    <!--  - BBC-311: a plain-text "of Division X" right after a reference   -->
+    <!--  - a plain-text "of Division X" right after a reference            -->
     <!--    is moved inside the link label.                                 -->
     <!-- ================================================================== -->
     <xsl:key name="bcf-by-id" match="*[@xml:id]" use="string(@xml:id)"/>
@@ -2399,9 +2399,7 @@
                               then key('bcf-by-id', string($ref/@target), root($ref))[1] else ()"/>
     </xsl:function>
 
-    <!-- BBC-184 Issues 6-7 / BBC-187 Issue 4 | The NBC XML links some "noncombustible" words to the
-         "combustible" definitions (cmbtbl / cmbtbl-c), and some to ids that do not exist (nncmbtbl,
-         nncmbtbl-cnstrctn). Point each one at the definition its text names, as in the PDF. -->
+    <!-- AOT: Some NBC "noncombustible" term links point to "combustible" or missing ids; link each to the definition its text names, as in the PDF. -->
     <xsl:function name="bcf:term-target" as="xs:string">
         <xsl:param name="target" as="xs:string"/>
         <xsl:param name="label" as="xs:string"/>
@@ -2460,7 +2458,7 @@
                               else string($ref/preceding-sibling::node()[1][self::text()])"/>
     </xsl:function>
 
-    <!-- BBC-310: short label for the second reference of a range "X to Y" / "X through Y" -->
+    <!-- AOT: short label for the second reference of a range "X to Y" / "X through Y" -->
     <xsl:function name="bcf:range-label" as="xs:string?">
         <xsl:param name="ref" as="element()"/>
         <xsl:variable name="prev-ref" select="$ref/preceding-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref]
@@ -2473,11 +2471,11 @@
                 (not($ref/@pretext) and matches($between, '^\s*(to|through)\s*$'))
                 or ($ref/@pretext and matches(string($ref/@pretext), '^\s*(to|through)\s*$') and normalize-space($between) = '')
             )"/>
-        <!-- CLAUDE-AUTOFIX CL-041 CF-10451 | issue 2621 | Range label only when both ends are the same kind (Clause ... to Article is not a range), and a sentence is numbered from its id, as in the PDF (Sentences (3) to (6)). -->
+        <!-- AOT: Range label only when both ends are the same kind (Clause ... to Article is not a range), and a sentence is numbered from its id, as in the PDF (Sentences (3) to (6)). -->
         <xsl:variable name="t" select="if ($is-range and local-name(bcf:target($ref/preceding-sibling::*[1][self::ref])) = local-name(bcf:target($ref))) then bcf:target($ref) else ()"/>
         <xsl:variable name="n" select="local-name($t)"/>
         <xsl:variable name="full" select="bcf:full-number($t)"/>
-        <!-- CLAUDE-AUTOFIX CL-059 CF-09869 | issue 3018 | A short reference to a Subclause prints its Clause letter too, as in the PDF ((a)(ii) to (a)(iv), (d)(i)). -->
+        <!-- AOT: A short reference to a Subclause prints its Clause letter too, as in the PDF ((a)(ii) to (a)(iv), (d)(i)). -->
         <xsl:sequence select="
             if (empty($full)) then ()
             else if ($n = 'sentence') then concat('(', replace(string($ref/@target), '^.*\.sent(\d+).*$', '$1'), ')')
@@ -2487,7 +2485,7 @@
             else ()"/>
     </xsl:function>
 
-    <!-- BBC-311: Division letter when the reference is directly followed by "of Division X"
+    <!-- AOT: Division letter when the reference is directly followed by "of Division X"
          and a link label can be built for it -->
     <xsl:function name="bcf:div-suffix" as="xs:string?">
         <xsl:param name="ref" as="element()"/>
@@ -2499,7 +2497,7 @@
         <xsl:sequence select="if ($ok) then replace(string($next), '^\s*\.?\s*of Division ([A-C])([^A-Za-z].*)?$', '$1', 's') else ()"/>
     </xsl:function>
 
-    <!-- BBC-311: full link label for a reference whose "of Division X" is moved into the link -->
+    <!-- AOT: full link label for a reference whose "of Division X" is moved into the link -->
     <xsl:function name="bcf:division-label" as="xs:string">
         <xsl:param name="ref" as="element()"/>
         <xsl:param name="div" as="xs:string"/>
@@ -2510,7 +2508,7 @@
             if (normalize-space($ref) != '') then normalize-space($ref)
             else if ($typed or $word = '') then bcf:full-number($t)
             else concat($word, ' ', bcf:full-number($t))"/>
-        <!-- CLAUDE-AUTOFIX CL-050 CF-10463 | issue 3730 | A period typed between the reference and "of Division X" is kept when the number does not already end in one, as in the PDF (Sentence 10.2.3.4.(3). of Division B). -->
+        <!-- AOT: A period typed between the reference and "of Division X" is kept when the number does not already end in one, as in the PDF (Sentence 10.2.3.4.(3). of Division B). -->
         <xsl:sequence select="concat($base, if (matches(string($ref/following-sibling::node()[1][self::text()]), '^\s*\.') and not(ends-with($base, '.'))) then '.' else '', ' of Division ', $div)"/>
     </xsl:function>
 
@@ -2522,19 +2520,19 @@
         
         <!-- Add leading space if preceded by non-whitespace text OR another ref element -->
         <!-- BUT: Don't add leading space if this ref has pretext (pretext will provide the separation) -->
-        <!-- CLAUDE-AUTOFIX CL-006 CF-00255 | issue 9829 | No space between a hyphen or slash and a defined term, as in the PDF (part-storey, non-loadbearing). -->
-        <!-- CLAUDE-AUTOFIX CL-031 CF-02248 | issue 9912 | No space between "inter" and the defined term storey, as in the PDF (interstorey). -->
-        <!-- CLAUDE-AUTOFIX CL-032 CF-07755 | issue 9983 | No space after an opening bracket before a reference without pretext, as in the PDF ((Subsection 9.29.2.)); external links keep it, as the PDF prints ( https://...). -->
-        <!-- CLAUDE-AUTOFIX CL-037 CF-08197 | issue 9993 | The same applies after an opening square bracket before an internal reference without pretext ([Article 9.23.13.4.]). -->
-        <!-- CLAUDE-AUTOFIX CL-038 CF-10018 | issue 3796 | No space between an opening quotation mark and a defined term, as in the PDF (“heritage building.”). -->
-        <!-- BBC-184 | A defined term after a measurement keeps the space the source puts between them ("19 mm thick fire-retardant-treated wood"), as in the PDF. Table-note markers stay attached ("20 min(1)"), and a measurement ending in a superscript already gets its space from the rule in the measurement template. -->
+        <!-- AOT: No space between a hyphen or slash and a defined term, as in the PDF (part-storey, non-loadbearing). -->
+        <!-- AOT: No space between "inter" and the defined term storey, as in the PDF (interstorey). -->
+        <!-- AOT: No space after an opening bracket before a reference without pretext, as in the PDF ((Subsection 9.29.2.)); external links keep it, as the PDF prints ( https://...). -->
+        <!-- AOT: The same applies after an opening square bracket before an internal reference without pretext ([Article 9.23.13.4.]). -->
+        <!-- AOT: No space between an opening quotation mark and a defined term, as in the PDF (“heritage building.”). -->
+        <!-- AOT: A defined term after a measurement keeps its source space ("19 mm thick fire-retardant-treated wood"), as in the PDF; table-note markers stay attached ("20 min(1)"). -->
         <xsl:if test="not(@pretext) and ($prev-significant[self::text() and not(matches(., '\s$')) and not(current()/@type = 'term' and matches(., '[\-/]$|(^|\W)inter$|(^|\s)[&quot;“‘]$')) and not(matches(., '\($') and current()/@type != 'external') and not(matches(., '\[$') and current()/@type = 'internal')] or $prev-significant[self::ref] or (current()/@type = 'term' and $prev-significant[self::measurement][not(node()[normalize-space(.) != ''][last()][self::super or self::sub])] and preceding-sibling::node()[1][self::text()][normalize-space(.) = '' and string-length(.) &gt; 0]))">
             <xsl:text> </xsl:text>
         </xsl:if>
         
         <!-- Include pretext if present (with leading space only if preceded by something) -->
         <xsl:if test="@pretext">
-            <!-- CLAUDE-AUTOFIX CL-037 CF-08197 | issue 9993 | No space between an opening square bracket and a reference with pretext, as in the PDF ([Clauses 9.23.13.4.(1)(b)...]). -->
+            <!-- AOT: No space between an opening square bracket and a reference with pretext, as in the PDF ([Clauses 9.23.13.4.(1)(b)...]). -->
             <xsl:if test="$prev-significant and not(@type = 'internal' and $prev-significant[self::text()][matches(., '\[$')])">
                 <xsl:text> </xsl:text>
             </xsl:if>
@@ -2542,14 +2540,14 @@
             <xsl:text> </xsl:text>
         </xsl:if>
         
-        <!-- CLAUDE-AUTOFIX CL-008 CF-00314 | issue 6323 | Second reference of a range such as Sentences (2) to (4) prints no word, as in the PDF. -->
-        <!-- CLAUDE-AUTOFIX CL-022 CF-01021 | issue 677 | Ranges ending on a Clause, or on a Sentence in the same Article, print only the end number, as in the PDF (Clauses (a) to (d), Sentences 3.1.5.1.(2) to (4)). -->
+        <!-- AOT: Second reference of a range such as Sentences (2) to (4) prints no word, as in the PDF. -->
+        <!-- AOT: Ranges ending on a Clause, or on a Sentence in the same Article, print only the end number, as in the PDF (Clauses (a) to (d), Sentences 3.1.5.1.(2) to (4)). -->
         <xsl:variable name="range-start" select="($prev-significant[self::ref[@type = 'internal']], $prev-significant[self::text()][normalize-space(.) = 'to']/preceding-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'internal']])[1]"/>
         <xsl:variable name="is-range-end" as="xs:boolean" select="@type = 'internal' and @display-type = ('short', 'long') and not(contains(@target, '.subclause')) and (not(contains(@target, '.clause')) or @display-type = 'short') and (not(@display-type = 'long' and contains(@target, '.sent')) or (exists($range-start) and replace(string($range-start/@target), '\.sent\d+.*$', '') = replace(@target, '\.sent\d+.*$', ''))) and ((normalize-space(@pretext) = 'to' and exists($prev-significant[self::ref[@type = 'internal'][@pretext = ('Sentences', 'Articles', 'Subsections', 'Sections', 'Clauses', 'Subclauses')]])) or (not(@pretext) and exists($prev-significant[self::text()][normalize-space(.) = 'to']/preceding-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'internal']]/preceding-sibling::node()[1][self::text()][matches(., '(Sentences|Articles|Subsections|Sections|Clauses|Subclauses)\s*$')])))"/>
-        <!-- CLAUDE-AUTOFIX CL-008 CF-09846 | issue 5078 | Article and Subsection range ends keep their final period, as in the PDF. -->
+        <!-- AOT: Article and Subsection range ends keep their final period, as in the PDF. -->
         <xsl:variable name="range-end-label" select="if ($is-range-end and not(contains(@target, '.sent')) and normalize-space(.) = '') then string-join(id(@target)/ancestor-or-self::*[self::part or self::section or self::subsection or self::article]/@number, '.') else ''"/>
         <xsl:text>[REF:</xsl:text>
-        <!-- CLAUDE-AUTOFIX CL-026 CF-01777 | issue 1017 | A table-note reference to a note in a table inside an appendix Note is written as a short internal note reference, so it shows as (3) as in the PDF. -->
+        <!-- AOT: A table-note reference to a note in a table inside an appendix Note is written as a short internal note reference, so it shows as (3) as in the PDF. -->
         <xsl:variable name="appnote-table-note" as="xs:boolean" select="@type = 'table-note' and contains(@target, '.appnote') and not(@display-type) and normalize-space(.) = ''"/>
         <xsl:value-of select="if ($appnote-table-note) then 'internal' else @type"/>
         <xsl:text>:</xsl:text>
@@ -2561,7 +2559,7 @@
             <xsl:text>:</xsl:text>
             <xsl:value-of select="if ($is-range-end) then (if (@display-type = 'short') then 'shortNum' else 'number') else @display-type"/>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-025 CF-08103 | issue 5145 | A table-note reference without a display type is written as a short note marker, so it shows as (8) as in the PDF. -->
+        <!-- AOT: A table-note reference without a display type is written as a short note marker, so it shows as (8) as in the PDF. -->
         <xsl:if test="not(@display-type) and @type = 'internal' and normalize-space(.) = '' and matches(@target, '\.table\d+\.note\d+$')">
             <xsl:text>:short</xsl:text>
         </xsl:if>
@@ -2570,12 +2568,12 @@
             <xsl:value-of select="$range-end-label"/>
             <xsl:text>.</xsl:text>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-010 CF-00376 | issue 145 | Table references to a Note print only its number, as in the PDF. -->
+        <!-- AOT: Table references to a Note print only its number, as in the PDF. -->
         <xsl:if test="@type = 'internal' and @display-type = 'number' and normalize-space(.) = '' and contains(@target, '.appnote') and ancestor::entry and id(@target)/number">
             <xsl:text>:A-</xsl:text>
             <xsl:value-of select="normalize-space(id(@target)/number[1])"/>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-023 CF-07867 | issue 5007 | Note references in running text print as in the PDF: "Note A-9.10.3.1." without its title, and just "A-9.8.8.5.(1) and (3)" in a list after "Notes". -->
+        <!-- AOT: Note references in running text print as in the PDF: "Note A-9.10.3.1." without its title, and just "A-9.8.8.5.(1) and (3)" in a list after "Notes". -->
         <xsl:if test="@type = 'internal' and @display-type = ('long', 'number') and normalize-space(.) = '' and $range-end-label = '' and matches(@target, '\.appnote[^.]+$') and not(ancestor::entry) and id(@target)/number and substring(@target, 8, 1) = substring(string((ancestor::*[@xml:id])[last()]/@xml:id), 8, 1)">
             <xsl:variable name="note-in-list" as="xs:boolean" select="exists($prev-significant[self::text()][matches(., 'Notes\s*$')]) or normalize-space(@pretext) = 'Notes' or exists($prev-significant[self::text()][normalize-space(.) = (',', 'and', 'or', ', and', ', or')]/preceding-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'internal'][matches(@target, '\.appnote[^.]+$')]]) or (normalize-space(@pretext) = ('and', 'or', ',') and exists($prev-significant[self::ref[@type = 'internal'][matches(@target, '\.appnote[^.]+$')]]))"/>
             <xsl:text>:</xsl:text>
@@ -2585,12 +2583,12 @@
             <xsl:text>A-</xsl:text>
             <xsl:value-of select="normalize-space(id(@target)/number[1])"/>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-030 CF-04502 | issue 10165 | Short-format Note references in a list after "Notes" print just "A-9.15.1.1.", as in the PDF (no "Note" before each one). -->
+        <!-- AOT: Short-format Note references in a list after "Notes" print just "A-9.15.1.1.", as in the PDF (no "Note" before each one). -->
         <xsl:if test="@type = 'internal' and @display-type = 'short' and normalize-space(.) = '' and $range-end-label = '' and matches(@target, '\.appnote[^.]+$') and not(ancestor::entry) and id(@target)/number and substring(@target, 8, 1) = substring(string((ancestor::*[@xml:id])[last()]/@xml:id), 8, 1) and (normalize-space(@pretext) = 'Notes' or exists($prev-significant[self::text()][matches(., 'Notes\s*$')]) or (normalize-space(@pretext) = ('and', 'or', ',', 'to') and exists($prev-significant[self::ref[@type = 'internal'][matches(@target, '\.appnote[^.]+$')]])) or exists($prev-significant[self::text()][normalize-space(.) = (',', 'and', 'or', ', and', ', or', 'to')]/preceding-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'internal'][matches(@target, '\.appnote[^.]+$')]]))">
             <xsl:text>:A-</xsl:text>
             <xsl:value-of select="normalize-space(id(@target)/number[1])"/>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-024 CF-07869 | issue 5009 | References to a figure or table inside a Note print its PDF number (Figure A-9.8.8.1., Table A-9.25.5.1.(1), Figure A-9.8.4.-B). -->
+        <!-- AOT: References to a figure or table inside a Note print its PDF number (Figure A-9.8.8.1., Table A-9.25.5.1.(1), Figure A-9.8.4.-B). -->
         <xsl:if test="@type = 'internal' and normalize-space(.) = '' and $range-end-label = '' and not(@display-type = 'number' and ancestor::entry and id(@target)/number) and matches(@target, '\.appnote[^.]+(\.div\d+)*\.(figure|table)\d+$') and id(replace(@target, '(\.div\d+)*\.(figure|table)\d+$', ''))/number and id(@target) and substring(@target, 8, 1) = substring(string((ancestor::*[@xml:id])[last()]/@xml:id), 8, 1)">
             <xsl:variable name="nf-kind" select="replace(@target, '^.*\.(figure|table)\d+$', '$1')"/>
             <xsl:variable name="nf-note-id" select="replace(@target, '(\.div\d+)*\.(figure|table)\d+$', '')"/>
@@ -2607,7 +2605,7 @@
             </xsl:if>
             <xsl:value-of select="$nf-number"/>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-021 CF-00384 | issue 153 | Sentence and Clause references in number format inside a table cell print the full number, as in the PDF (4.3.6.1.(1)); in running text the PDF keeps the short form. -->
+        <!-- AOT: Sentence and Clause references in number format inside a table cell print the full number, as in the PDF (4.3.6.1.(1)); in running text the PDF keeps the short form. -->
         <xsl:if test="@type = 'internal' and @display-type = 'number' and ancestor::entry and normalize-space(.) = '' and $range-end-label = '' and matches(@target, '^nbc\.div[A-Z0-9]+\.part\d+\.sect\d+\.subsect\d+\.art\d+\.sent\d+(\.clause\d+)?$') and id(@target)">
             <xsl:variable name="num-sent" select="id(@target)/ancestor-or-self::sentence[1]"/>
             <xsl:text>:</xsl:text>
@@ -2617,7 +2615,7 @@
                 <xsl:value-of select="concat('(', id(@target)/@letter, ')')"/>
             </xsl:if>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-042 CF-10418 | issue 521 | A long reference to a Subclause prints its full number, as in the PDF (Subclauses 3.8.2.3.(2)(g)(ii); Subclause 3.1.5.5.(1)(b)(i)), not just (ii) of Division B. -->
+        <!-- AOT: A long reference to a Subclause prints its full number, as in the PDF (Subclauses 3.8.2.3.(2)(g)(ii); Subclause 3.1.5.5.(1)(b)(i)), not just (ii) of Division B. -->
         <xsl:if test="@type = 'internal' and @display-type = 'long' and normalize-space(.) = '' and $range-end-label = '' and matches(@target, '\.subclause\d+$') and exists(bcf:full-number(id(@target)))">
             <xsl:text>:</xsl:text>
             <xsl:if test="not(matches(bcf:text-before(.), 'Subclauses?\s*$'))">
@@ -2625,13 +2623,13 @@
             </xsl:if>
             <xsl:value-of select="bcf:full-number(id(@target))"/>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-015 CF-01285 | issue 9842 | Article, Subsection and Section numbers keep their final period, as in the PDF (3.2.2.49.). -->
+        <!-- AOT: Article, Subsection and Section numbers keep their final period, as in the PDF (3.2.2.49.). -->
         <xsl:if test="@type = 'internal' and @display-type = ('number', 'shortNum') and normalize-space(.) = '' and $range-end-label = '' and matches(@target, '^nbc\.div[A-Z0-9]+\.part\d+\.sect\d+(\.subsect\d+(\.art\d+)?)?$') and id(@target) and not($next-significant[self::text() and matches(., '^\s*\.')])">
             <xsl:text>:</xsl:text>
             <xsl:value-of select="string-join(id(@target)/ancestor-or-self::*[self::part or self::section or self::subsection or self::article]/@number, '.')"/>
             <xsl:text>.</xsl:text>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-020 CF-01130 | issue 6337 | A reference joined to the previous one of the same kind by its pretext (or / and) prints only its number, as in the PDF (Article 3.2.2.51. or 3.2.2.60.). -->
+        <!-- AOT: A reference joined to the previous one of the same kind by its pretext (or / and) prints only its number, as in the PDF (Article 3.2.2.51. or 3.2.2.60.). -->
         <xsl:variable name="list-prev-ref" select="$prev-significant[self::ref[@type = 'internal']]"/>
         <xsl:variable name="list-level" select="replace(@target, '^.*\.([a-z]+)\d+$', '$1')"/>
         <xsl:if test="@type = 'internal' and @display-type = ('long', 'short') and normalize-space(.) = '' and @pretext = ('or', 'and', ',', ', or', ', and') and not($is-range-end) and $list-prev-ref and $list-prev-ref/@display-type = @display-type and replace($list-prev-ref/@target, '^.*\.([a-z]+)\d+$', '$1') = $list-level and $list-level = ('art', 'subsect', 'sect', 'sent', 'clause') and matches(@target, '^nbc\.div[A-Z][A-Z0-9]*\.part\d+\.') and substring(@target, 8, 1) = substring(string((ancestor::*[@xml:id])[last()]/@xml:id), 8, 1) and substring($list-prev-ref/@target, 8, 1) = substring(@target, 8, 1) and id(@target)">
@@ -2647,16 +2645,16 @@
                 <xsl:value-of select="$list-label"/>
             </xsl:if>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-068 CF-01052 | issue 690 | A short Sentence reference listed after a Sentence of the same Article (", ", "and", "or" as plain text, or a pretext the CL-020 rule does not handle such as pretext=" and" after a long Sentence) prints only (N), as in the PDF (Sentences 3.1.6.4.(1) and (2)). -->
-        <!-- CLAUDE-AUTOFIX CL-068 CF-05625 | issue 6536 | The same rule also covers a medium Sentence reference (Sentence 9.32.3.4.(2) or (3)), as in the PDF. -->
+        <!-- AOT: A short Sentence reference listed after a Sentence of the same Article (", ", "and", "or" as plain text, or a pretext the same-level pretext rule does not handle such as pretext=" and" after a long Sentence) prints only (N), as in the PDF (Sentences 3.1.6.4.(1) and (2)). -->
+        <!-- AOT: The same rule also covers a medium Sentence reference (Sentence 9.32.3.4.(2) or (3)), as in the PDF. -->
         <xsl:variable name="sent-list-prev" select="if (@pretext) then (if (normalize-space(@pretext) = ('and', 'or', ',', ', and', ', or') and not(@pretext = normalize-space(@pretext) and $list-prev-ref/@display-type = @display-type and @display-type = ('long', 'short'))) then $list-prev-ref else ()) else $prev-significant[self::text()][normalize-space(.) = (',', 'and', 'or', ', and', ', or')]/preceding-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'internal']]"/>
-        <!-- CLAUDE-AUTOFIX CL-068 CF-10644 | issue 2018 | A Sentence joined only by a comma is a list item only when the list goes on after it; in "Sentences (9) to (12), Sentence (6) shall not apply" the comma ends a phrase, so the word stays, as in the PDF. -->
+        <!-- AOT: A Sentence joined only by a comma is a list item only when the list goes on after it; in "Sentences (9) to (12), Sentence (6) shall not apply" the comma ends a phrase, so the word stays, as in the PDF. -->
         <xsl:if test="@type = 'internal' and @display-type = ('short', 'medium') and normalize-space(.) = '' and not($is-range-end) and not((normalize-space(@pretext) = ',' or (not(@pretext) and normalize-space(string($prev-significant[self::text()])) = ',')) and not($next-significant[self::ref] or $next-significant[self::text()][matches(., '^\s*(,|and(\s|$)|or(\s|$)|to(\s|$))')])) and matches(@target, '\.art\d+\.sent\d+$') and $sent-list-prev and matches($sent-list-prev/@target, '\.art\d+\.sent\d+$') and replace($sent-list-prev/@target, '\.sent\d+$', '') = replace(@target, '\.sent\d+$', '') and id(@target)/@number">
             <xsl:text>:(</xsl:text>
             <xsl:value-of select="id(@target)/@number"/>
             <xsl:text>)</xsl:text>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-068 CF-01388 | issue 808 | A medium reference to a Clause in the same Article prints "Clause (1)(b)" (or only "(1)(b)" when it follows another Clause of that Article in a list), as in the PDF. -->
+        <!-- AOT: A medium reference to a Clause in the same Article prints "Clause (1)(b)" (or only "(1)(b)" when it follows another Clause of that Article in a list), as in the PDF. -->
         <xsl:variable name="ctx-art" select="replace(string((ancestor::*[@xml:id][matches(@xml:id, '\.art\d+')])[last()]/@xml:id), '^(.*?\.art\d+).*$', '$1')"/>
         <xsl:variable name="clause-list-prev" select="if (@pretext) then (if (normalize-space(@pretext) = ('and', 'or', ',', ', and', ', or')) then $list-prev-ref else ()) else $prev-significant[self::text()][normalize-space(.) = (',', 'and', 'or', ', and', ', or')]/preceding-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'internal']]"/>
         <xsl:if test="@type = 'internal' and @display-type = 'medium' and normalize-space(.) = '' and not($is-range-end) and $ctx-art != '' and matches(@target, '\.art\d+\.sent\d+\.clause\d+$') and replace(@target, '\.sent\d+\.clause\d+$', '') = $ctx-art and id(@target)/@letter">
@@ -2666,29 +2664,29 @@
             </xsl:if>
             <xsl:value-of select="concat('(', id(@target)/ancestor::sentence[1]/@number, ')(', id(@target)/@letter, ')')"/>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-068 CF-02362 | issue 1261 | A number-only Sentence reference listed after a Sentence of another Article prints its full number, as in the PDF (Sentences 4.1.8.10.(8) and 4.1.8.16.(1)), not just (1). -->
+        <!-- AOT: A number-only Sentence reference listed after a Sentence of another Article prints its full number, as in the PDF (Sentences 4.1.8.10.(8) and 4.1.8.16.(1)), not just (1). -->
         <xsl:if test="@type = 'internal' and @display-type = 'number' and normalize-space(.) = '' and not(ancestor::entry) and not($is-range-end) and $range-end-label = '' and matches(@target, '\.art\d+\.sent\d+$') and $clause-list-prev and matches($clause-list-prev/@target, '\.art\d+\.sent\d+$') and replace($clause-list-prev/@target, '\.sent\d+$', '') != replace(@target, '\.sent\d+$', '') and id(@target)/@number">
             <xsl:text>:</xsl:text>
             <xsl:value-of select="concat(string-join(id(@target)/ancestor::*[self::part or self::section or self::subsection or self::article]/@number, '.'), '.(', id(@target)/@number, ')')"/>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-068 CF-05817 | issue 3049 | A short Clause reference (or a medium one into another Article) listed after a Clause of the same Sentence prints only its letter, as in the PDF (Clause 9.36.2.7.(9)(a) or (b); Clauses 3.8.3.12.(1)(f) and (g)). -->
+        <!-- AOT: A short Clause reference (or a medium one into another Article) listed after a Clause of the same Sentence prints only its letter, as in the PDF (Clause 9.36.2.7.(9)(a) or (b); Clauses 3.8.3.12.(1)(f) and (g)). -->
         <xsl:if test="@type = 'internal' and normalize-space(.) = '' and (@display-type = 'short' or (@display-type = 'medium' and replace(@target, '\.sent\d+\.clause\d+$', '') != $ctx-art)) and not($is-range-end) and $range-end-label = '' and matches(@target, '\.art\d+\.sent\d+\.clause\d+$') and $clause-list-prev and matches($clause-list-prev/@target, '\.sent\d+\.clause\d+$') and replace($clause-list-prev/@target, '\.clause\d+$', '') = replace(@target, '\.clause\d+$', '') and not(@pretext = normalize-space(@pretext) and $list-prev-ref/@display-type = @display-type and @display-type = ('long', 'short')) and not((normalize-space(@pretext) = ',' or (not(@pretext) and normalize-space(string($prev-significant[self::text()])) = ',')) and not($next-significant[self::ref] or $next-significant[self::text()][matches(., '^\s*(,|and(\s|$)|or(\s|$)|to(\s|$))')])) and id(@target)/@letter">
             <xsl:text>:(</xsl:text>
             <xsl:value-of select="id(@target)/@letter"/>
             <xsl:text>)</xsl:text>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-068 CF-01215 | issue 745 | An Article, Subsection or Section reference joined by a pretext (and / or / ,) to a reference of the same level prints only its number, as in the PDF (Article 3.1.5.5. or 3.1.5.6.), also when the pretext has a leading space or the two display types differ (cases the CL-020 rule leaves out). -->
+        <!-- AOT: An Article, Subsection or Section reference joined by a pretext (and / or / ,) to a reference of the same level prints only its number, as in the PDF (Article 3.1.5.5. or 3.1.5.6.), also when the pretext has a leading space or the two display types differ (cases the same-level pretext rule leaves out). -->
         <xsl:if test="@type = 'internal' and normalize-space(.) = '' and @display-type = ('long', 'short', 'medium') and normalize-space(@pretext) = ('and', 'or', ',', ', and', ', or') and not(@pretext = normalize-space(@pretext) and $list-prev-ref/@display-type = @display-type and @display-type = ('long', 'short')) and not($is-range-end) and $range-end-label = '' and $list-prev-ref and $list-level = ('art', 'subsect', 'sect') and replace($list-prev-ref/@target, '^.*\.([a-z]+)\d+$', '$1') = $list-level and matches(@target, '^nbc\.div[A-Z][A-Z0-9]*\.part\d+\.') and substring(@target, 8, 1) = substring(string((ancestor::*[@xml:id])[last()]/@xml:id), 8, 1) and substring($list-prev-ref/@target, 8, 1) = substring(@target, 8, 1) and id(@target)">
             <xsl:text>:</xsl:text>
             <xsl:value-of select="concat(string-join(id(@target)/ancestor-or-self::*[self::part or self::section or self::subsection or self::article]/@number, '.'), '.')"/>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-068 CF-10139 | issue 896 | The last Article, Subsection or Section of a list whose "or" / "and" pretext follows a separate comma also prints only its number, as in the PDF (9.27.9., or 9.27.10.). -->
+        <!-- AOT: The last Article, Subsection or Section of a list whose "or" / "and" pretext follows a separate comma also prints only its number, as in the PDF (9.27.9., or 9.27.10.). -->
         <xsl:variable name="cl-comma-prev" select="$prev-significant[self::text()][normalize-space(.) = ',']/preceding-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'internal']]"/>
         <xsl:if test="@type = 'internal' and normalize-space(.) = '' and @display-type = ('long', 'short', 'medium') and normalize-space(@pretext) = ('or', 'and') and not($is-range-end) and $range-end-label = '' and $cl-comma-prev and $list-level = ('art', 'subsect', 'sect') and replace($cl-comma-prev/@target, '^.*\.([a-z]+)\d+$', '$1') = $list-level and matches(@target, '^nbc\.div[A-Z][A-Z0-9]*\.part\d+\.') and substring(@target, 8, 1) = substring(string((ancestor::*[@xml:id])[last()]/@xml:id), 8, 1) and substring($cl-comma-prev/@target, 8, 1) = substring(@target, 8, 1) and id(@target)">
             <xsl:text>:</xsl:text>
             <xsl:value-of select="concat(string-join(id(@target)/ancestor-or-self::*[self::part or self::section or self::subsection or self::article]/@number, '.'), '.')"/>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-068 CF-04478 | issue 2464 | Two Article, Subsection or Section references joined by plain "and" / "or" (no pretext) print as in the PDF: "Articles 5.4.1.1. and 6.2.1.1." (plural first, bare second) and "Article X or Y". -->
+        <!-- AOT: Two Article, Subsection or Section references joined by plain "and" / "or" (no pretext) print as in the PDF: "Articles 5.4.1.1. and 6.2.1.1." (plural first, bare second) and "Article X or Y". -->
         <xsl:variable name="pl-level" select="replace(@target, '^.*\.([a-z]+)\d+$', '$1')"/>
         <xsl:variable name="pl-prev" select="$prev-significant[self::text()][normalize-space(.) = ('and', 'or', ', and', ', or')]/preceding-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'internal'][@display-type = 'long'][normalize-space(.) = '']]"/>
         <xsl:variable name="pl-next" select="$next-significant[self::text()][normalize-space(.) = 'and']/following-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'internal'][@display-type = 'long'][not(@pretext)][normalize-space(.) = '']]"/>
@@ -2704,24 +2702,24 @@
             <xsl:text>:</xsl:text>
             <xsl:value-of select="concat(if ($pl-level = 'art') then 'Articles ' else if ($pl-level = 'subsect') then 'Subsections ' else 'Sections ', string-join(id(@target)/ancestor-or-self::*[self::part or self::section or self::subsection or self::article]/@number, '.'), '.')"/>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-068 CF-07918 | issue 5034 | In an appendix Note, a standalone long reference to a Sentence, Article, Subsection or Section of another Division prints "of Division X", as in the PDF (Sentence 1.4.1.2.(1) of Division A). -->
+        <!-- AOT: In an appendix Note, a standalone long reference to a Sentence, Article, Subsection or Section of another Division prints "of Division X", as in the PDF (Sentence 1.4.1.2.(1) of Division A). -->
         <xsl:variable name="xd-ctx" select="string((ancestor::*[@xml:id])[last()]/@xml:id)"/>
-        <!-- CLAUDE-AUTOFIX CF-05356 | issue 2858 | Outside appendix Notes too, a standalone long reference to a Sentence of another Division prints "of Division X", as in the PDF (See Sentence 1.5.1.2.(1) of Division A.). -->
-        <!-- CLAUDE-AUTOFIX CL-068 CF-08223 | issue 5222 | A neighbouring list reference only blocks the label when it is also in another Division (Subsection 4.3.1. and Sentence 2.2.1.2.(1) of Division C). -->
+        <!-- AOT: Outside appendix Notes too, a standalone long reference to a Sentence of another Division prints "of Division X", as in the PDF (See Sentence 1.5.1.2.(1) of Division A.). -->
+        <!-- AOT: A neighbouring list reference only blocks the label when it is also in another Division (Subsection 4.3.1. and Sentence 2.2.1.2.(1) of Division C). -->
         <xsl:if test="@type = 'internal' and @display-type = 'long' and normalize-space(.) = '' and not(@pretext) and not(ancestor::entry) and (contains($xd-ctx, '.appendix.appnote') or (starts-with($xd-ctx, 'nbc.div') and matches(@target, '\.sent\d+$'))) and matches(@target, '^nbc\.div[A-Z][A-Z0-9]*\.part\d+\.sect\d+(\.subsect\d+(\.art\d+(\.sent\d+)?)?)?$') and substring(@target, 8, 1) != substring($xd-ctx, 8, 1) and not($prev-significant[self::ref]) and not($next-significant[self::ref]) and not($prev-significant[self::text()][normalize-space(.) = (',', 'and', 'or', 'to', ', and', ', or')]/preceding-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'internal'][substring(@target, 8, 1) != substring($xd-ctx, 8, 1)]]) and not($next-significant[self::text()][normalize-space(.) = (',', 'and', 'or', 'to', ', and', ', or')]/following-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'internal'][substring(@target, 8, 1) != substring($xd-ctx, 8, 1)]]) and not(following-sibling::node()[1][self::text()][matches(., '^\s*\.?\s*of Division')]) and id(@target)">
             <xsl:variable name="xd-t" select="id(@target)"/>
             <xsl:variable name="xd-art" select="string-join(($xd-t/ancestor-or-self::*[self::part or self::section or self::subsection or self::article])/@number, '.')"/>
             <xsl:text>:</xsl:text>
             <xsl:value-of select="concat(if (contains(@target, '.sent')) then 'Sentence ' else if (contains(@target, '.art')) then 'Article ' else if (contains(@target, '.subsect')) then 'Subsection ' else 'Section ', $xd-art, '.', if (contains(@target, '.sent')) then concat('(', $xd-t/@number, ')') else '', ' of Division ', substring(@target, 8, 1))"/>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-068 CF-09482 | issue 5600 | A reference to an Appendix D table or figure prints its PDF label: the letter (-A, -B ...) only when its Article has more than one table (or figure), as in the PDF (Table D-2.1.1., Tables D-2.3.4.-A); without the word after another such reference in a list or as the end of a range. -->
+        <!-- AOT: A reference to an Appendix D table or figure prints its PDF label: the letter (-A, -B ...) only when its Article has more than one table (or figure), as in the PDF (Table D-2.1.1., Tables D-2.3.4.-A); without the word after another such reference in a list or as the end of a range. -->
         <xsl:variable name="appd-art" select="replace(@target, '\.(table|figure)\d+$', '')"/>
         <xsl:variable name="appd-kind" select="replace(@target, '^.*\.(table|figure)\d+$', '$1')"/>
         <xsl:if test="@type = 'internal' and normalize-space(.) = '' and @display-type = ('long', 'medium') and matches(@target, '^nbc\.div[A-Z]\.appendixD\.appsect\d+(\.subsect\d+)?(\.article\d+)?\.(table|figure)\d+$') and id(@target)">
             <xsl:variable name="appd-count" select="count(id($appd-art)//*[local-name() = $appd-kind][starts-with(@xml:id, concat($appd-art, '.', $appd-kind))][matches(substring-after(@xml:id, concat($appd-art, '.', $appd-kind)), '^\d+$')])"/>
             <xsl:variable name="appd-no" select="xs:integer(replace(@target, '^.*\.(table|figure)(\d+)$', '$2'))"/>
             <xsl:text>:</xsl:text>
-            <!-- CLAUDE-AUTOFIX CL-068 CF-09625 | issue 5663 | The end of an Appendix D range (Tables D-2.6.1.-A to D-2.6.1.-D) also prints without the word, as in the PDF. -->
+            <!-- AOT: The end of an Appendix D range (Tables D-2.6.1.-A to D-2.6.1.-D) also prints without the word, as in the PDF. -->
             <xsl:if test="not($is-range-end) and not($clause-list-prev and matches($clause-list-prev/@target, '\.appendixD\..*\.(table|figure)\d+$')) and not(exists($prev-significant[self::text()][normalize-space(.) = 'to']/preceding-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'internal'][matches(@target, '\.appendixD\..*\.(table|figure)\d+$')]]) or (normalize-space(@pretext) = 'to' and exists($prev-significant[self::ref[@type = 'internal'][matches(@target, '\.appendixD\..*\.(table|figure)\d+$')]])))">
                 <xsl:value-of select="if ($appd-kind = 'table') then 'Table ' else 'Figure '"/>
             </xsl:if>
@@ -2730,24 +2728,24 @@
                 <xsl:value-of select="concat('-', codepoints-to-string(64 + $appd-no))"/>
             </xsl:if>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-019 CF-01368 | issue 802 | A Part reference inside the same Division prints as "Part 6", without "of Division B", as in the PDF. -->
+        <!-- AOT: A Part reference inside the same Division prints as "Part 6", without "of Division B", as in the PDF. -->
         <xsl:if test="@type = 'internal' and @display-type = 'long' and normalize-space(.) = '' and matches(@target, '^nbc\.div[A-Z][A-Z0-9]*\.part\d+$') and substring(@target, 8, 1) = substring(string((ancestor::*[@xml:id])[last()]/@xml:id), 8, 1)">
             <xsl:text>:Part </xsl:text>
             <xsl:value-of select="replace(@target, '^.*\.part', '')"/>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-018 CF-01980 | issue 1135 | Table and Figure references carry the table/figure number as in the PDF (Table 4.1.3.2.-A). -->
-        <!-- CLAUDE-AUTOFIX CL-068 CF-10180 | issue 1298 | A short or medium table/figure reference listed after another one (or / and / ,) also gets its number label, so it shows as 9.36.2.6.-B as in the PDF. -->
+        <!-- AOT: Table and Figure references carry the table/figure number as in the PDF (Table 4.1.3.2.-A). -->
+        <!-- AOT: A short or medium table/figure reference listed after another one (or / and / ,) also gets its number label, so it shows as 9.36.2.6.-B as in the PDF. -->
         <xsl:if test="@type = 'internal' and (@display-type = ('long', 'number', 'shortNum') or (@display-type = ('short', 'medium') and (exists($prev-significant[self::text()][normalize-space(.) = (',', 'or', 'and', ', or', ', and')]/preceding-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'internal'][matches(@target, '\.(table|figure)\d+$')]]) or (normalize-space(@pretext) = ('or', 'and', ',', ', or', ', and') and exists($prev-significant[self::ref[@type = 'internal'][matches(@target, '\.(table|figure)\d+$')]]))))) and normalize-space(.) = '' and $range-end-label = '' and matches(@target, '^nbc\.div[A-Z0-9]+\.part\d+\.sect\d+\.subsect\d+\.art\d+\.(table|figure)\d+$') and id(@target)">
             <xsl:variable name="tf-kind" select="replace(@target, '^.*\.(table|figure)\d+$', '$1')"/>
             <xsl:variable name="tf-art-id" select="replace(@target, '\.(table|figure)\d+$', '')"/>
             <xsl:variable name="tf-sibs" select="id($tf-art-id)/*[local-name() = $tf-kind][matches(@xml:id, '\.(table|figure)\d+$')]"/>
             <xsl:variable name="tf-self" select="id(@target)"/>
-            <!-- CLAUDE-AUTOFIX CL-029 CF-03052 | issue 1593 | A table listed after another table reference (… or / and / to / , …) prints only its number, as in the PDF (Table 9.10.3.1.-A or 9.10.3.1.-B). -->
+            <!-- AOT: A table listed after another table reference (… or / and / to / , …) prints only its number, as in the PDF (Table 9.10.3.1.-A or 9.10.3.1.-B). -->
             <xsl:variable name="tf-in-list" as="xs:boolean" select="$tf-kind = 'table' and @display-type = ('long', 'short', 'medium') and (exists($prev-significant[self::text()][normalize-space(.) = (',', 'or', 'and', 'to', ', or', ', and')]/preceding-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'internal'][matches(@target, '\.table\d+$')]]) or (normalize-space(@pretext) = ('or', 'and', 'to', ',') and exists($prev-significant[self::ref[@type = 'internal'][matches(@target, '\.table\d+$')]])))"/>
             <xsl:if test="count($tf-sibs) gt 1 and $tf-sibs[. is $tf-self]">
                 <xsl:variable name="tf-pos" select="count($tf-self/preceding-sibling::*[local-name() = $tf-kind][matches(@xml:id, '\.(table|figure)\d+$')]) + 1"/>
                 <xsl:variable name="tf-art-number" select="string-join($tf-self/ancestor::*[self::part or self::section or self::subsection or self::article]/@number, '.')"/>
-                <!-- CLAUDE-AUTOFIX CL-018 CF-01980 | issue 1135 | BC deleted Table 9.23.11.4.-B and kept the NBC letters, so the second table of that Article is -C in the PDF. -->
+                <!-- AOT: BC deleted Table 9.23.11.4.-B and kept the NBC letters, so the second table of that Article is -C in the PDF. -->
                 <xsl:variable name="tf-number" select="if (@target = 'nbc.divBV2.part9.sect23.subsect11.art4.table2') then '9.23.11.4.-C' else concat($tf-art-number, '.-', codepoints-to-string(64 + $tf-pos))"/>
                 <xsl:text>:</xsl:text>
                 <xsl:value-of select="if (@display-type = 'long' and not($tf-in-list)) then concat(if ($tf-kind = 'table') then 'Table ' else 'Figure ', $tf-number) else $tf-number"/>
@@ -2757,17 +2755,17 @@
                 <xsl:value-of select="concat(string-join($tf-self/ancestor::*[self::part or self::section or self::subsection or self::article]/@number, '.'), '.')"/>
             </xsl:if>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-029 CF-03052 | issue 1593 | A span table listed after another table reference (… or / and / to / , …) prints only its number, as in the PDF (Table 9.10.3.1.-A or 9.10.3.1.-B). -->
-        <!-- CLAUDE-AUTOFIX CL-040 CF-04737 | issue 2568 | A span table reference with the lead words Span Table prints only its number, as in the PDF (Span Table 9.23.4.2.-A). -->
-        <!-- CLAUDE-AUTOFIX CL-068 CF-10294 | issue 773 | A span table reference with the lead word Table / Tables also prints only its number, as in the PDF (Tables 9.10.3.1.-A and 9.10.3.1.-B). -->
+        <!-- AOT: A span table listed after another table reference (… or / and / to / , …) prints only its number, as in the PDF (Table 9.10.3.1.-A or 9.10.3.1.-B). -->
+        <!-- AOT: A span table reference with the lead words Span Table prints only its number, as in the PDF (Span Table 9.23.4.2.-A). -->
+        <!-- AOT: A span table reference with the lead word Table / Tables also prints only its number, as in the PDF (Tables 9.10.3.1.-A and 9.10.3.1.-B). -->
         <xsl:if test="@type = 'internal' and @display-type = 'long' and normalize-space(.) = '' and $range-end-label = '' and matches(@target, '\.spectables\d+\.table\d+$') and normalize-space(id(@target)/number[1]) != '' and (exists($prev-significant[self::text()][normalize-space(.) = (',', 'or', 'and', 'to', ', or', ', and')]/preceding-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'internal'][matches(@target, '\.table\d+$')]]) or (normalize-space(@pretext) = ('or', 'and', 'to', ',') and exists($prev-significant[self::ref[@type = 'internal'][matches(@target, '\.table\d+$')]])) or normalize-space(@pretext) = ('Span Table', 'Span Tables', 'Table', 'Tables'))">
             <xsl:text>:</xsl:text>
             <xsl:value-of select="normalize-space(id(@target)/number[1])"/>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-027 CF-09419 | issue 5561 | References to an Appendix Sentence print as in the PDF: Sentence (5), or Sentence D-1.6.1.(5) in long form, without the extra period. -->
+        <!-- AOT: References to an Appendix Sentence print as in the PDF: Sentence (5), or Sentence D-1.6.1.(5) in long form, without the extra period. -->
         <xsl:if test="@type = 'internal' and @display-type = ('short', 'long') and normalize-space(.) = '' and not($is-range-end) and matches(@target, '^nbc\.div[A-Z0-9]+\.appendix[A-Z]\.appsect\d+(\.subsect\d+)?(\.article\d+)?\.para\d+$')">
             <xsl:variable name="ap-same" select="'^nbc\.div[A-Z0-9]+\.appendix[A-Z]\.appsect\d+(\.subsect\d+)?(\.article\d+)?\.para\d+$'"/>
-            <!-- CLAUDE-AUTOFIX CL-068 CF-10377 | issue 2003 | With the lead word Clause (pretext="Clause" followed by the letter as text) the Appendix Sentence prints only its number, as in the PDF (Clause (3)(d)). -->
+            <!-- AOT: With the lead word Clause (pretext="Clause" followed by the letter as text) the Appendix Sentence prints only its number, as in the PDF (Clause (3)(d)). -->
             <xsl:variable name="ap-bare" as="xs:boolean" select="exists($prev-significant[self::text()][matches(., 'Sentences?\s*$')]) or normalize-space(@pretext) = ('Sentence', 'Sentences', 'Clause', 'Clauses') or exists($prev-significant[self::text()][normalize-space(.) = (',', 'and', 'or', ', and', ', or')]/preceding-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'internal'][matches(@target, $ap-same)]]) or (normalize-space(@pretext) = ('and', 'or', ',') and exists($prev-significant[self::ref[@type = 'internal'][matches(@target, $ap-same)]]))"/>
             <xsl:variable name="ap-para" select="replace(@target, '^.*\.para(\d+)$', '$1')"/>
             <xsl:variable name="ap-number" select="concat(replace(@target, '^nbc\.div[A-Z0-9]+\.appendix([A-Z])\..*$', '$1'), '-', string-join(for $t in tokenize(replace(replace(@target, '^nbc\.div[A-Z0-9]+\.appendix[A-Z]\.', ''), '\.para\d+$', ''), '\.') return replace($t, '^\D+', ''), '.'), '.(', $ap-para, ')')"/>
@@ -2777,7 +2775,7 @@
             </xsl:if>
             <xsl:value-of select="if (@display-type = 'short') then concat('(', $ap-para, ')') else $ap-number"/>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CL-014 CF-09365 | issue 10304 | Appendix D references print as in the PDF: Article and Subsection numbers end with a period, a Section reference does not. -->
+        <!-- AOT: Appendix D references print as in the PDF: Article and Subsection numbers end with a period, a Section reference does not. -->
         <xsl:if test="@type = 'internal' and normalize-space(.) = '' and $range-end-label = '' and matches(@target, '^nbc\.div[A-Z0-9]+\.appendix[A-Z]\.appsect\d+(\.subsect\d+(\.article\d+)?)?$') and not($next-significant[self::text() and matches(., '^\s*\.')])">
             <xsl:variable name="appx-number" select="concat(replace(@target, '^nbc\.div[A-Z0-9]+\.appendix([A-Z])\..*$', '$1'), '-', string-join(for $t in tokenize(replace(@target, '^nbc\.div[A-Z0-9]+\.appendix[A-Z]\.', ''), '\.') return replace($t, '^\D+', ''), '.'))"/>
             <xsl:choose>
@@ -2794,16 +2792,16 @@
         </xsl:if>
         <!-- Include display text if present, preserving trailing space -->
         <xsl:variable name="has-trailing-space" select="matches(., '\s$')"/>
-        <!-- BBC-311: trailing "of Division X" moved into the label; BBC-310: range label -->
+        <!-- AOT: trailing "of Division X" moved into the label; range label -->
         <xsl:variable name="div-suffix" select="bcf:div-suffix(.)"/>
         <xsl:variable name="range-label" select="bcf:range-label(.)"/>
-        <!-- CLAUDE-AUTOFIX merge-develop | BBC-310 x CL-015 | The range label is not written again when our range-end label (CL-008/CL-022) or the CL-015 number label is already written, so the reference keeps one label (develop merge 2026-11-11). -->
-        <!-- CLAUDE-AUTOFIX CL-041 CF-10451 | issue 2621 | No range label where our range-end rule (CL-008/CL-022) already handles the range, so the plural Sentences and the list after it stay as in the PDF. -->
-        <!-- CLAUDE-AUTOFIX CL-049 CF-10452 | issue 1117 | The first reference of a range with no word typed before it is labelled Sentences, as in the PDF (Sentences (1) to (3), Sentences 3.2.7.1.(4) to (7)). -->
+        <!-- AOT: The range label is not written again when the range-end label or the number label is already written, so the reference keeps one label. -->
+        <!-- AOT: No range label where the range-end rule already handles the range, so the plural Sentences and the list after it stay as in the PDF. -->
+        <!-- AOT: The first reference of a range with no word typed before it is labelled Sentences, as in the PDF (Sentences (1) to (3), Sentences 3.2.7.1.(4) to (7)). -->
         <xsl:variable name="range-start-label" select="if (@type = 'internal' and normalize-space(.) = '' and not(@pretext) and @display-type = ('short', 'long') and matches(@target, '\.sent\d+$') and not(matches(string(preceding-sibling::node()[1][self::text()]), '(Sentences?|Clauses?)\s*$')) and exists($next-significant[self::text()][matches(., '^\s*(to|through)\s*$')]/following-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'internal'][matches(@target, '\.sent\d+$')]]) and exists(bcf:full-number(id(@target)))) then concat('Sentences ', if (@display-type = 'short' and replace(@target, '\.sent\d+$', '') = string(ancestor::*[self::article][1]/@xml:id)) then concat('(', replace(@target, '^.*\.sent(\d+)$', '$1'), ')') else bcf:full-number(id(@target))) else ''"/>
-        <!-- CLAUDE-AUTOFIX CL-051 CF-10417 | issue 471 | A Sentence listed after a "Sentences X to Y" range carries the plural, so it prints only its number when it is itself a range or follows a comma, as in the PDF (Sentences 9.10.14.5.(5) to (7) and 9.10.15.5.(5) to (7)). -->
+        <!-- AOT: A Sentence listed after a "Sentences X to Y" range carries the plural, so it prints only its number when it is itself a range or follows a comma, as in the PDF (Sentences 9.10.14.5.(5) to (7) and 9.10.15.5.(5) to (7)). -->
         <xsl:variable name="list-after-range-label" select="if (@type = 'internal' and @display-type = 'long' and normalize-space(.) = '' and matches(@target, '\.sent\d+$') and normalize-space(@pretext) = (',', 'and') and exists($prev-significant[self::ref[@type = 'internal'][normalize-space(@pretext) = 'to']]/preceding-sibling::node()[not(self::text() and normalize-space(.) = '')][1][self::ref[@type = 'internal'][normalize-space(@pretext) = 'Sentences']]) and (normalize-space(@pretext) = ',' or exists($next-significant[self::ref[@type = 'internal'][normalize-space(@pretext) = 'to']])) and exists(bcf:full-number(id(@target)))) then bcf:full-number(id(@target)) else ''"/>
-        <!-- CLAUDE-AUTOFIX CL-059 CF-09869 | issue 3018 | A short reference to a Subclause prints its Clause letter too, as in the PDF ((a)(ii) to (a)(iv), (d)(i)). -->
+        <!-- AOT: A short reference to a Subclause prints its Clause letter too, as in the PDF ((a)(ii) to (a)(iv), (d)(i)). -->
         <xsl:variable name="label" select="
             if (exists($div-suffix)) then bcf:division-label(., $div-suffix)
             else if (exists($range-label) and $range-end-label = '' and not($is-range-end) and not(@type = 'internal' and @display-type = ('number', 'shortNum') and normalize-space(.) = '' and $range-end-label = '' and matches(@target, '^nbc\.div[A-Z0-9]+\.part\d+\.sect\d+(\.subsect\d+(\.art\d+)?)?$') and id(@target) and not($next-significant[self::text() and matches(., '^\s*\.')]))) then $range-label
@@ -2823,8 +2821,8 @@
         
         <!-- Add trailing space if followed by non-whitespace text OR another ref WITHOUT pretext -->
         <!-- BUT: Don't add trailing space if the ref content already had a trailing space -->
-        <!-- CLAUDE-AUTOFIX CL-031 CF-02248 | issue 9912 | No space between a defined term and a following 's or plural s, as in the PDF (building's, fire compartments). -->
-        <!-- CLAUDE-AUTOFIX CF-05998 | issue 10272 | No space between a reference and a dash or closing quote typed right after it (boiler-based, soil- and rock-retaining, dead load—0.9D, space”), as in the PDF. -->
+        <!-- AOT: No space between a defined term and a following 's or plural s, as in the PDF (building's, fire compartments). -->
+        <!-- AOT: No space between a reference and a dash or closing quote typed right after it (boiler-based, soil- and rock-retaining, dead load—0.9D, space”), as in the PDF. -->
         <xsl:if test="not($has-trailing-space) and ($next-significant[self::text() and not(matches(., '^\s')) and not(matches(., '^(&#8212;|&#8221;|-\w|-\s+(and|or)\s)')) and not(current()/@type = 'term' and matches(., '^([''’]s|s)(\W|$)'))] or $next-significant[self::ref and not(@pretext)])">
             <xsl:text> </xsl:text>
         </xsl:if>
@@ -2834,7 +2832,7 @@
     <xsl:template match="measurement" mode="rich-text-json">
         <!-- Add leading space if preceded by text without trailing space -->
         <!-- BUT: not after an opening bracket or quote, e.g. "(38 mm)" -->
-        <!-- CLAUDE-AUTOFIX CF-02410 | issue 10118 | No space inside a decimal number split at a measurement boundary (15.9 mm, RdRo = 1.3), as in the PDF. -->
+        <!-- AOT: No space inside a decimal number split at a measurement boundary (15.9 mm, RdRo = 1.3), as in the PDF. -->
         <xsl:if test="preceding-sibling::node()[1][self::text() and not(matches(., '[\s(\[&#8220;&#8216;]$')) and not(matches(., '\d\.$') and matches(string(current()), '^\d'))]">
             <xsl:text> </xsl:text>
         </xsl:if>
@@ -2842,13 +2840,13 @@
         <xsl:apply-templates select="node()" mode="rich-text-json"/>
         <!-- Add trailing space if followed by text without leading space -->
         <!-- BUT: not before punctuation, e.g. "13 mm," or "13 mm." -->
-        <!-- CLAUDE-AUTOFIX CF-09433 | issue 10341 | No space between a measurement and a plural s typed after it, as in the PDF (3 parts). -->
-        <!-- CLAUDE-AUTOFIX CF-06052 | issue 10275 | No space between a measurement and a unit part typed right after it (97 L/day/house, 4.8 kPa), as in the PDF. -->
-        <!-- CLAUDE-AUTOFIX CF-02410 | issue 10118 | No space inside a decimal number split at a measurement boundary (RdRo = 1.3), as in the PDF. -->
+        <!-- AOT: No space between a measurement and a plural s typed after it, as in the PDF (3 parts). -->
+        <!-- AOT: No space between a measurement and a unit part typed right after it (97 L/day/house, 4.8 kPa), as in the PDF. -->
+        <!-- AOT: No space inside a decimal number split at a measurement boundary (RdRo = 1.3), as in the PDF. -->
         <xsl:if test="following-sibling::node()[1][self::text() and not(matches(., '^[\s,.;:!?)\]&#8221;&#8217;]')) and not(matches(., '^s(\W|$)')) and not(starts-with(., '/')) and not(matches(string(current()), 'kP\s*$') and matches(., '^a(\W|$)')) and not(matches(string(current()), '\d\.$') and matches(., '^\d'))]">
             <xsl:text> </xsl:text>
         </xsl:if>
-        <!-- CLAUDE-AUTOFIX CF-05714 | issue 10243 | A space between a measurement ending in a superscript/subscript and a defined term after it (55 m2 floor area), as in the PDF. -->
+        <!-- AOT: A space between a measurement ending in a superscript/subscript and a defined term after it (55 m2 floor area), as in the PDF. -->
         <xsl:if test="node()[normalize-space(.) != ''][last()][self::super or self::sub] and following-sibling::node()[1][self::text() and normalize-space(.) = '']/following-sibling::node()[1][self::ref[@type = 'term'][not(@pretext)]]">
             <xsl:text> </xsl:text>
         </xsl:if>
@@ -2857,7 +2855,7 @@
     <xsl:template match="equation" mode="rich-text-json">
         <!-- Insert placeholder in text that matches the pattern [EQ:type:id] -->
         <!-- Use same ID fallback logic as equation-json template -->
-        <!-- CLAUDE-AUTOFIX CF-08522 | issue 5401 | A display equation written as plain text (<text>) without an id got an empty id, so the website could not find it and showed nothing; it now gets an id from its paragraph and its text as upright LaTeX (	ext{...}), as in the PDF. -->
+        <!-- AOT: A display equation written as plain text (<text>) without an id got an empty id, so the website could not find it and showed nothing; it now gets an id from its paragraph and its text as upright LaTeX (	ext{...}), as in the PDF. -->
         <xsl:variable name="equation-id" as="xs:string"
                       select="
                         if (@xml:id) then string(@xml:id)
@@ -2896,7 +2894,7 @@
         <xsl:text>]</xsl:text>
     </xsl:template>
     
-    <!-- CLAUDE-AUTOFIX CL-054 CF-00045 | issue 27 | A list inside a definition is written out item by item (• or (a), (b) …), as in the PDF, instead of an empty [LIST] placeholder. -->
+    <!-- AOT: A list inside a definition is written out item by item (• or (a), (b) …), as in the PDF, instead of an empty [LIST] placeholder. -->
     <xsl:template match="definition//list" mode="rich-text-json" priority="3">
         <xsl:for-each select="item">
             <xsl:text>&#10;</xsl:text>
@@ -2906,7 +2904,7 @@
         <xsl:text>&#10;</xsl:text>
     </xsl:template>
 
-    <!-- CLAUDE-AUTOFIX CL-066 CF-00860 | issue 862 | A list inside a figure note is written out line by line, as in the PDF (AHJ = ..., NPARC = ...), instead of an empty [LIST] placeholder. -->
+    <!-- AOT: A list inside a figure note is written out line by line, as in the PDF (AHJ = ..., NPARC = ...), instead of an empty [LIST] placeholder. -->
     <xsl:template match="figure/note//list" mode="rich-text-json" priority="3">
         <xsl:for-each select="item">
             <xsl:text>&#10;</xsl:text>
@@ -3031,7 +3029,7 @@
     <!-- EQUATION PROCESSING FOR JSON                                       -->
     <!-- ================================================================== -->
     
-    <!-- CLAUDE-AUTOFIX CF-08522 | issue 5401 | A display equation written as plain text (<text>) without an id got an empty id, so the website could not find it and showed nothing; it now gets an id from its paragraph and its text as upright LaTeX (	ext{...}), as in the PDF. -->
+    <!-- AOT: A display equation written as plain text (<text>) without an id got an empty id, so the website could not find it and showed nothing; it now gets an id from its paragraph and its text as upright LaTeX (	ext{...}), as in the PDF. -->
     <xsl:template match="text()" mode="eqtext-latex">
         <xsl:variable name="t" select="replace(replace(., '\s+', ' '), '([{}%$#&amp;_])', '\\$1')"/>
         <xsl:if test="$t != ''"><xsl:value-of select="concat('\text{', $t, '}')"/></xsl:if>
@@ -3042,7 +3040,7 @@
     
     <!-- Convert equation element to JSON object with multiple formats -->
     <xsl:template match="equation" mode="equation-json">
-        <!-- CLAUDE-AUTOFIX CF-08522 | issue 5401 | A display equation written as plain text (<text>) without an id got an empty id, so the website could not find it and showed nothing; it now gets an id from its paragraph and its text as upright LaTeX (	ext{...}), as in the PDF. -->
+        <!-- AOT: A display equation written as plain text (<text>) without an id got an empty id, so the website could not find it and showed nothing; it now gets an id from its paragraph and its text as upright LaTeX (	ext{...}), as in the PDF. -->
         <xsl:variable name="equation-id" as="xs:string"
                       select="
                         if (@xml:id) then string(@xml:id)
@@ -3072,7 +3070,7 @@
                     <fn:string key="latex"><xsl:value-of select="latex"/></fn:string>
                     <fn:string key="plainText"><xsl:value-of select="latex"/></fn:string>
                 </xsl:when>
-                <!-- CLAUDE-AUTOFIX CF-08522 | issue 5401 | A display equation written as plain text (<text>) without an id got an empty id, so the website could not find it and showed nothing; it now gets an id from its paragraph and its text as upright LaTeX (	ext{...}), as in the PDF. -->
+                <!-- AOT: A display equation written as plain text (<text>) without an id got an empty id, so the website could not find it and showed nothing; it now gets an id from its paragraph and its text as upright LaTeX (	ext{...}), as in the PDF. -->
                 <xsl:when test="text and not(@xml:id)">
                     <fn:string key="latex"><xsl:apply-templates select="text/node()" mode="eqtext-latex"/></fn:string>
                     <fn:string key="plainText"><xsl:apply-templates select="text" mode="rich-text-json"/></fn:string>
@@ -3102,7 +3100,7 @@
         <xsl:apply-templates select="*" mode="mathml-to-latex"/>
     </xsl:template>
     
-    <!-- Numbers (BBC-319: MathML children may be in the MathML namespace or in no namespace) -->
+    <!-- AOT: Numbers; MathML children may be in the MathML namespace or in no namespace -->
     <xsl:template match="*[local-name()='mn']" mode="mathml-to-latex">
         <xsl:value-of select="."/>
     </xsl:template>
@@ -3184,7 +3182,7 @@
         <xsl:text>}</xsl:text>
     </xsl:template>
     
-    <!-- BBC-319: summation with limits (munderover) -> \sum_{i=1}^{n} -->
+    <!-- AOT: summation with limits (munderover) -> \sum_{i=1}^{n} -->
     <xsl:template match="*[local-name()='munderover']" mode="mathml-to-latex">
         <xsl:apply-templates select="*[1]" mode="mathml-to-latex"/>
         <xsl:text>_{</xsl:text>
@@ -3194,7 +3192,7 @@
         <xsl:text>}</xsl:text>
     </xsl:template>
 
-    <!-- BBC-318: accent (mover), e.g. N with a bar -> \bar{N} -->
+    <!-- AOT: accent (mover), e.g. N with a bar -> \bar{N} -->
     <xsl:template match="*[local-name()='mover']" mode="mathml-to-latex">
         <xsl:variable name="acc" select="normalize-space(*[2])"/>
         <xsl:choose>
@@ -3223,7 +3221,7 @@
     <!-- MATHML TO PLAIN TEXT CONVERSION                                    -->
     <!-- ================================================================== -->
     
-    <!-- Match MathML elements with or without namespace (fallback: lower priority than the specific templates below, BBC-319) -->
+    <!-- AOT: Match MathML elements with or without namespace (fallback: lower priority than the specific templates below) -->
     <xsl:template match="*[namespace-uri()='http://www.w3.org/1998/Math/MathML'] | math | *[local-name()='math']" mode="mathml-to-plaintext" priority="-1">
         <xsl:apply-templates select="*" mode="mathml-to-plaintext"/>
     </xsl:template>
@@ -3258,7 +3256,7 @@
         <xsl:apply-templates select="*[2]" mode="mathml-to-plaintext"/>
     </xsl:template>
     
-    <!-- BBC-318/319: summation limits, sub+superscript and accent in plain text -->
+    <!-- AOT: summation limits, sub+superscript and accent in plain text -->
     <xsl:template match="*[local-name()='munderover']" mode="mathml-to-plaintext">
         <xsl:apply-templates select="*[1]" mode="mathml-to-plaintext"/>
         <xsl:text>_(</xsl:text>
@@ -3305,14 +3303,14 @@
         <xsl:apply-templates select="text()" mode="text-only"/>
     </xsl:template>
 
-    <!-- CLAUDE-AUTOFIX CL-068 CF-08304 | issue 5257 | An empty long Sentence or Clause reference inside a title written as plain text prints its number, as in the PDF (Performance Approach [Clause 9.32.3.1.(1)(a)]), instead of disappearing. -->
+    <!-- AOT: An empty long Sentence or Clause reference inside a title written as plain text prints its number, as in the PDF (Performance Approach [Clause 9.32.3.1.(1)(a)]), instead of disappearing. -->
     <xsl:template match="title//ref[@type = 'internal'][@display-type = 'long'][normalize-space(.) = ''][matches(@target, '\.art\d+\.sent\d+(\.clause\d+)?$')][id(@target)]" mode="text-only" priority="2">
         <xsl:variable name="tt" select="id(@target)"/>
         <xsl:variable name="ts" select="$tt/ancestor-or-self::sentence[1]"/>
         <xsl:value-of select="concat(if (contains(@target, '.clause')) then 'Clause ' else 'Sentence ', string-join($ts/ancestor::*[self::part or self::section or self::subsection or self::article]/@number, '.'), '.(', $ts/@number, ')', if (contains(@target, '.clause')) then concat('(', $tt/@letter, ')') else '')"/>
     </xsl:template>
 
-    <!-- CLAUDE-AUTOFIX CF-08302 | issue 5255 | An empty long Subsection reference inside a title written as plain text prints "Subsection 9.32.3.", as in the PDF (Application of Subsection 9.32.3. and Ventilation ...), instead of disappearing. -->
+    <!-- AOT: An empty long Subsection reference inside a title written as plain text prints "Subsection 9.32.3.", as in the PDF (Application of Subsection 9.32.3. and Ventilation ...), instead of disappearing. -->
     <xsl:template match="title//ref[@type = 'internal'][@display-type = 'long'][normalize-space(.) = ''][matches(@target, '\.sect\d+\.subsect\d+$')][id(@target)]" mode="text-only" priority="2">
         <xsl:variable name="tt" select="id(@target)"/>
         <xsl:if test="preceding-sibling::node()[1][self::text()][normalize-space(.) != '']"><xsl:text> </xsl:text></xsl:if>
@@ -4458,7 +4456,7 @@
                                                 </xsl:for-each>
                                             </xsl:variable>
                                             <xsl:variable name="trimmed-name" select="normalize-space(replace($name-text, '\s*\($', ''))"/>
-                                            <!-- CLAUDE-AUTOFIX CF-10524 | issue 139 | An organization without a web address keeps its full name (CCBFC, NBC, NECB, NFC, NPC), and the web address is the printed one (www.fpinnovations.ca, www.hvi.org, www.iccsafe.org ...), not the NBC href (several are wrong or empty), as in the PDF. -->
+                                            <!-- AOT: An organization without a web address keeps its full name (CCBFC, NBC, NECB, NFC, NPC), and the web address is the printed one (www.fpinnovations.ca, www.hvi.org, www.iccsafe.org ...), not the NBC href (several are wrong or empty), as in the PDF. -->
                                             <fn:string key="fullName"><xsl:value-of select="if (address//ref[@type='external']) then $trimmed-name else normalize-space(string(address))"/></fn:string>
                                             <xsl:if test="address//ref[@type='external']">
                                                 <xsl:variable name="web-text" select="replace(normalize-space(string((address//ref[@type='external'])[1])), '^\((.*)\)$', '$1')"/>
