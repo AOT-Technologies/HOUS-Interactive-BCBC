@@ -245,8 +245,18 @@ function resolveClause(node: ContentNode, effectiveDate?: string): ContentNode |
 function resolveSentence(node: ContentNode, effectiveDate?: string): ContentNode | null {
   // AOT: Not yet in force at this date (empty original revision).
   if (isAddedByLaterRevision(node, effectiveDate)) return null;
-  const resolved = applyRevision(node, effectiveDate);
-  if (!resolved) return null;
+  const applied = applyRevision(node, effectiveDate);
+  if (!applied) return null;
+  // AOT: A revision in force without clauses (clauses added by a later revision) shows none, matching the printed Code.
+  const revisionInForce = getApplicableRevision(node.revisions, effectiveDate);
+  const resolved =
+    revisionInForce &&
+    !Array.isArray(revisionInForce.clauses) &&
+    Array.isArray(applied.clauses) &&
+    !Array.isArray(applied.content) &&
+    (node.revisions ?? []).some((rev) => Array.isArray(rev.clauses))
+      ? { ...applied, clauses: [] }
+      : applied;
   const includeEquationContent = !hasEquationPlaceholder(resolved.text);
 
   let nestedSource: unknown[] = [];
