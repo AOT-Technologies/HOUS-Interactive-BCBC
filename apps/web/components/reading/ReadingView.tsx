@@ -31,7 +31,6 @@ import {
 } from '../../lib/stores/appendix-store';
 import { useSpectablesStore, type Spectables } from '../../lib/stores/spectables-store';
 import { useFrontMatterStore } from '../../lib/stores/front-matter-store';
-import { showPartSeeAlsoOnSectionPage } from '../../lib/part-see-also';
 import { useIndexConversionsStore } from '../../lib/stores/index-conversions-store';
 import { useNavigationStore, NavigationNode } from '../../stores/navigation-store';
 import { useEquationStore } from '../../stores/equation-store';
@@ -67,6 +66,16 @@ import {
 import { parseTextWithMarkers } from '../../lib/text-parsing';
 import { PrintFooter } from './PrintFooter';
 import './ReadingView.css';
+
+function showPartSeeAlsoOnSectionPage(
+  part: Pick<NavigationNode, 'children'> | null | undefined,
+  sectionId: string | undefined,
+  mode: string
+): boolean {
+  if (!part || !sectionId || mode !== 'section') return false;
+  const firstSection = (part.children || []).find((child) => child.type === 'section');
+  return firstSection?.id === sectionId;
+}
 
 type SectionWithAppendix = Section & {
   appendix?: {
