@@ -35,3 +35,12 @@ Before implementing any changes:
 - Do not fix issues by directly editing source JSON files in `data/source/`.
 - Do not fix issues by directly editing generated JSON files in `apps/web/public/data/`.
 - Fix the underlying parser, transformation, generation, or rendering logic instead, then regenerate derived data when needed.
+
+### Fix Conventions (client decision, 2026-12-03)
+
+- Add no comments for a fix: no `<!-- -->` in XML/XSL, no `//`, `/* */` or `{/* */}` in code, no `AOT:` tag.
+- Put no ticket keys, issue refs or IDs (`BBC-`, `CF-`, `CL-`, `CLAUDE-AUTOFIX`, `bcbc-xml-fix`) in the files.
+- Leave existing comments alone unless asked.
+- New amendments: `id="bc-NNN"`, the next free number in that Part (Part 3 FIN_1 and FIN_2 share one series); Ministerial Order items `bc-mo-YYYY-NN-NNN`.
+- Amendment descriptions: `Correct <category> at <location>` or `Add missing content at <location>`.
+- Commit message: one line, `<ticket no>: <short summary>`, e.g. `BBC-382: Left-align Table 3.6.3.1. as in the PDF`. No `AOT:` prefix and no body. Several tickets: `BBC-381, BBC-382: ...`.

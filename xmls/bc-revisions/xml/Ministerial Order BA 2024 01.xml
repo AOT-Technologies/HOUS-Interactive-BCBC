@@ -192,16 +192,12 @@
       <replace preserve-references="false">
         <new-content source="bc">
           <table xml:id="nbc.divB.part3.sect1.subsect3.art1.table1" vendor-id="et000115" revised="yes">
-            <!-- BBC-181: table number without the injected Sentence number "(1)" (all dates) -->
             <number>Table 3.1.3.1.</number>
-            <!-- BBC-181: Forming Part line at table level so the website shows it for every date (it reads only the table-level line) -->
             <forming-part>
               <ref type="internal" target="nbc.divB.part3.sect1.subsect3.art1.sent1" display-type="long"/>
             </forming-part>
             <revision-history>
               <original effective-date="2024-03-08">
-                <!-- BBC-181 QA re-open: title carries the Note (1) marker as in the MO (both dates) -->
-                <!-- BBC-181: original Table 3.1.3.1. written out in full (an empty original loses the Forming Part line and Notes to Table 3.1.3.1.); Notes (3) and (4): "3.2.2.51." / "3.2.2.60." with period and "2 h fire-resistance" with space -->
                 <title>Major Occupancy Fire Separations<ref type="table-note" target="nbc.divB.part3.sect1.subsect3.art1.table1.note1"/></title>
                         <forming-part>
                            <ref type="internal"
@@ -289,7 +285,6 @@
                                          vendor-target="nbc.divB.part3.sect1.subsect3.art1.table1.note4"/>
                                  </entry>
                                  <entry align="center" valign="middle">2</entry>
-                                 <!-- CLAUDE-AUTOFIX CF-00887 | issue 77 | Row A-2, column F-1 shows the note marker (2), as in the PDF (p.100). -->
                                  <entry align="center" valign="middle">
                                     <ref type="table-note"
                                          target="nbc.divB.part3.sect1.subsect3.art1.table1.note2"
@@ -599,8 +594,6 @@ required between the Group D and Group E or Group F, Division 2 or
               </original>
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-005" status="current">
                 <content>
-                  <!-- BBC-181: Note markers as table-note references; Notes (5) and (6) end with a period -->
-                  <!-- BBC-181 QA re-open: cells C/A-2, D/A-2, E/C and F-2/C show "1(3)", "1(4)", "2(5)", "2(6)" as in the MO (the value was missing) -->
                   <title>Major Occupancy Fire Separations<ref type="table-note" target="nbc.divB.part3.sect1.subsect3.art1.table1.note1"/></title>
                  
                   <forming-part>
@@ -893,7 +886,6 @@ required between the Group D and Group E or Group F, Division 2 or
               
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-006" status="current">
                 <content>
-                  <!-- BBC-185: the substituted Article keeps its title and "(See also Note A-3.1.6.3.)", as in MO BA 2024 01 item 4. -->
                   <title>Encapsulation of Mass Timber Elements</title>
                   <see-also xml:id="nbc.divB.part3.sect1.subsect6.art4.seealso">(See also <ref type="internal" target="nbc.divB.part3.appendix.appnote20" display-type="short" pretext="Note"/>.)</see-also>
                   <sentence xml:id="nbc.divB.part3.sect1.subsect6.art4.sent1" number="1">
@@ -926,7 +918,6 @@ required between the Group D and Group E or Group F, Division 2 or
                       <text>materials that conform to <ref type="internal" target="nbc.divB.part3.sect1.subsect5.art1.sent2" display-type="long" pretext="Sentences"/>
                         <ref type="internal" target="nbc.divB.part3.sect1.subsect5.art1.sent4" display-type="medium" pretext="to"/>, or</text>
                     </clause>
-                    <!-- bcbc-xml-fix: dba2a2b5a4844284b93480b4225b2b11:742 Reference a2ead2492a -->
                     <clause xml:id="nbc.divB.part3.sect1.subsect6.art4.sent2.clause5" letter="e">
                       <text>any combination of the materials listed in <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art4.sent2.clause1" display-type="short" pretext="Clauses"/>
                         <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art4.sent2.clause4" display-type="short" pretext="to">(d)</ref>.</text>
@@ -1013,10 +1004,8 @@ required between the Group D and Group E or Group F, Division 2 or
                 <change-summary>Repealed and substituted Article 3.1.6.4 Encapsulation of Mass Timber Elements</change-summary>
                 <note>Ministerial Order BA 2024 01</note>
               </revision>
-              <!-- BBC-185: Revision 6 (MO BA 2025 02 item 50, file MO BA 2024 06) amends Clause (8)(a) of this substituted Article; it is recorded here because the merge engine cannot stack two revisions on one element. -->
               <revision seq="2" type="amendment" effective-date="2025-06-16" id="bc-mo-2024-06-050" status="current">
                 <content>
-                  <!-- BBC-185: the substituted Article keeps its title and "(See also Note A-3.1.6.3.)", as in MO BA 2024 01 item 4. -->
                   <title>Encapsulation of Mass Timber Elements</title>
                   <see-also xml:id="nbc.divB.part3.sect1.subsect6.art4.seealso">(See also <ref type="internal" target="nbc.divB.part3.appendix.appnote20" display-type="short" pretext="Note"/>.)</see-also>
                   <sentence xml:id="nbc.divB.part3.sect1.subsect6.art4.sent1" number="1">
@@ -1049,7 +1038,6 @@ required between the Group D and Group E or Group F, Division 2 or
                       <text>materials that conform to <ref type="internal" target="nbc.divB.part3.sect1.subsect5.art1.sent2" display-type="long" pretext="Sentences"/>
                         <ref type="internal" target="nbc.divB.part3.sect1.subsect5.art1.sent4" display-type="medium" pretext="to"/>, or</text>
                     </clause>
-                    <!-- bcbc-xml-fix: dba2a2b5a4844284b93480b4225b2b11:742 Reference a2ead2492a -->
                     <clause xml:id="nbc.divB.part3.sect1.subsect6.art4.sent2.clause5" letter="e">
                       <text>any combination of the materials listed in <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art4.sent2.clause1" display-type="short" pretext="Clauses"/>
                         <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art4.sent2.clause4" display-type="short" pretext="to">(d)</ref>.</text>
@@ -1165,22 +1153,18 @@ required between the Group D and Group E or Group F, Division 2 or
                   </sentence>
                   
                   <sentence xml:id="nbc.divB.part3.sect1.subsect6.art6.sent2" number="2">
-                    <!-- CLAUDE-AUTOFIX CF-10141 | issue 3760 | The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
                     <text>One layer of Type X gypsum board conforming to <ref type="standard" target="astmc1396m" standardId="astmc1396m" ref-style="notitle"/>, "Standard Specification for Gypsum Board," or <ref type="standard" target="csaa82.27" standardId="csaa82.27" ref-style="notitle"/>, "Gypsum Board," not less than <measurement units="metric">12.7 mm</measurement> thick, is deemed to have an <ref type="term" target="ncps-rtng">encapsulation rating</ref> of <measurement units="metric">25 min</measurement> when installed on a mass timber element in accordance with <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art6.sent6" display-type="short"/>.</text>
                   </sentence>
                   
                   <sentence xml:id="nbc.divB.part3.sect1.subsect6.art6.sent3" number="3">
-                    <!-- CLAUDE-AUTOFIX CF-10141 | issue 3760 | The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
                     <text>Two layers of Type X gypsum board conforming to <ref type="standard" target="astmc1396m" standardId="astmc1396m" ref-style="notitle"/>, "Standard Specification for Gypsum Board," or <ref type="standard" target="csaa82.27" standardId="csaa82.27" ref-style="notitle"/>, "Gypsum Board," each not less than <measurement units="metric">12.7 mm</measurement> thick, are deemed to have an <ref type="term" target="ncps-rtng">encapsulation rating</ref> of <measurement units="metric">50 min</measurement> when installed on a mass timber element in accordance with <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art6.sent6" display-type="short"/>.</text>
                   </sentence>
                   
                   <sentence xml:id="nbc.divB.part3.sect1.subsect6.art6.sent4" number="4">
-                    <!-- CLAUDE-AUTOFIX CF-10141 | issue 3760 | The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
                     <text>Two layers of Type X gypsum board conforming to <ref type="standard" target="astmc1396m" standardId="astmc1396m" ref-style="notitle"/>, "Standard Specification for Gypsum Board," or <ref type="standard" target="csaa82.27" standardId="csaa82.27" ref-style="notitle"/>, "Gypsum Board," each not less than <measurement units="metric">15.9 mm</measurement> thick, are deemed to have an <ref type="term" target="ncps-rtng">encapsulation rating</ref> of <measurement units="metric">70 min</measurement> when installed on a mass timber element in accordance with <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art6.sent6" display-type="short"/>.</text>
                   </sentence>
                   
                   <sentence xml:id="nbc.divB.part3.sect1.subsect6.art6.sent5" number="5">
-                    <!-- CLAUDE-AUTOFIX CF-10141 | issue 3760 | The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
                     <text>Three layers of Type X gypsum board conforming to <ref type="standard" target="astmc1396m" standardId="astmc1396m" ref-style="notitle"/>, "Standard Specification for Gypsum Board," or <ref type="standard" target="csaa82.27" standardId="csaa82.27" ref-style="notitle"/>, "Gypsum Board," each not less than <measurement units="metric">12.7 mm</measurement> thick, are deemed to have an <ref type="term" target="ncps-rtng">encapsulation rating</ref> of <measurement units="metric">80 min</measurement> when installed on a mass timber element in accordance with <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art6.sent6" display-type="short"/>.</text>
                   </sentence>
                   
@@ -1200,9 +1184,9 @@ required between the Group D and Group E or Group F, Division 2 or
                       <text>for multiple layer systems, installed with the joints in each layer staggered from those in the adjacent layer, and</text>
                     </clause>
                     <clause xml:id="nbc.divB.part3.sect1.subsect6.art6.sent6.clause3" letter="c">
-                      <!-- CLAUDE-AUTOFIX CF-10141 | issue 3760 | The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
-                      <text>installed in conformance with <ref type="standard" target="astmc840" standardId="astmc840" ref-style="notitle"/>, "Standard Specification for Application and Finishing of Gypsum Board," except that, for multiple layer systems, their joints need not be taped and finished. (See <ref type="internal" target="nbc.divB.part3.appendix.appnote24" display-type="short" pretext="Note"/>.)</text>
+                      <text>installed in conformance with <ref type="standard" target="astmc840" standardId="astmc840" ref-style="notitle"/>, "Standard Specification for Application and Finishing of Gypsum Board," except that, for multiple layer systems, their joints need not be taped and finished.</text>
                     </clause>
+                    <see-also xml:id="nbc.divB.part3.sect1.subsect6.art6.sent6.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote25" display-type="short" pretext="Note"/>.)</see-also>
                   </sentence>
                 </content>
                 <change-summary>Repealed and substituted Article 3.1.6.6 Encapsulation Materials</change-summary>
@@ -1251,6 +1235,7 @@ required between the Group D and Group E or Group F, Division 2 or
                     <clause xml:id="nbc.divB.part3.sect1.subsect6.art9.sent1.clause4" letter="d">
                       <text>a combination of the cladding described in <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent1.clause1" display-type="short" pretext="Clauses"/> <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent1.clause3" display-type="short" pretext="to"/>.</text>
                     </clause>
+                    <see-also xml:id="nbc.divB.part3.sect1.subsect6.art9.sent1.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote26" display-type="short" pretext="Note"/>.)</see-also>
                   </sentence>
                   <sentence xml:id="nbc.divB.part3.sect1.subsect6.art9.sent2" number="2">
                     <text>Except as provided in <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent3" display-type="short" pretext="Sentences"/>
@@ -1297,11 +1282,10 @@ required between the Group D and Group E or Group F, Division 2 or
                       <text><ref type="term" target="cmbtbl">combustible</ref> cladding representing up to 100% of the cladding on exterior walls of the first <ref type="term" target="tr">storey</ref>, provided all portions of the cladding can be directly accessed and are located not more than <measurement units="metric">15 m</measurement> from a <ref type="term" target="trt">street</ref> or access route conforming to <ref type="internal" target="nbc.divB.part3.sect2.subsect5.art6" display-type="long"/>, measured horizontally from the face of the <ref type="term" target="bldng">building</ref>, or</text>
                     </clause>
                     <clause xml:id="nbc.divB.part3.sect1.subsect6.art9.sent2.clause4" letter="d">
-                      <text>a combination of <ref type="term" target="ncmbtbl">noncombustible</ref> cladding and the cladding described in <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent1" display-type="short" pretext="Sentence"/> and <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent2.clause1" display-type="short" pretext="Clauses"/> <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent2.clause3" display-type="short" pretext="to"/>.</text>
+                      <text>a combination of cladding described in <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent1" display-type="short" pretext="Sentence"/> and the cladding described in <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent2.clause1" display-type="short" pretext="Clauses"/> <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent2.clause3" display-type="short" pretext="to"/>.</text>
                     </clause>
+                    <see-also xml:id="nbc.divB.part3.sect1.subsect6.art9.sent2.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote26" display-type="short" pretext="Note"/>.)</see-also>
                   </sentence>
-                  <!-- bcbc-xml-fix: dba2a2b5a4844284b93480b4225b2b11:747 Reference a72bd31dc3 -->
-                  <!-- bcbc-xml-fix: dba2a2b5a4844284b93480b4225b2b11:748 Incorrect Content 28554a8112 -->
                   <sentence xml:id="nbc.divB.part3.sect1.subsect6.art9.sent3" number="3">
                     <text>The permitted area of <ref type="term" target="cmbtbl">combustible</ref> cladding in <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent2.clause1" display-type="medium">Clause (2)(a)</ref> or <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent2.clause2" display-type="short">(b)</ref> shall not exceed 5% of the cladding on each exterior wall of each <ref type="term" target="tr">storey</ref> where the time from receipt of notification of a fire by the fire department until the arrival of the first fire department vehicle at the <ref type="term" target="bldng">building</ref> exceeds <measurement units="metric">10 min</measurement> in 10% or more of all fire department calls to the <ref type="term" target="bldng">building</ref>. (See <ref type="internal" target="nbc.divB.part3.appendix.appnote58" display-type="long">Note A-3.2.3.1.(8)</ref>.)</text>
                   </sentence>
@@ -1317,11 +1301,12 @@ required between the Group D and Group E or Group F, Division 2 or
                       </subclause>
                     </clause>
                     <clause xml:id="nbc.divB.part3.sect1.subsect6.art9.sent4.clause2" letter="b">
-                      <text>a combination of the cladding described in <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent4.clause1" display-type="short"/> and the cladding described in <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent1" display-type="short" pretext="Sentence"/> and <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent2.clause3" display-type="short"/>.</text>
+                      <text>a combination of the cladding described in <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent4.clause1" display-type="short"/> and the cladding described in <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent1" display-type="short" pretext="Sentence"/> and <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent2.clause3" display-type="medium"/>.</text>
                     </clause>
+                    <see-also xml:id="nbc.divB.part3.sect1.subsect6.art9.sent4.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote26" display-type="short" pretext="Note"/>.)</see-also>
                   </sentence>
                   <sentence xml:id="nbc.divB.part3.sect1.subsect6.art9.sent5" number="5">
-                    <text>Where <ref type="term" target="cmbtbl">combustible</ref> cladding conforming to <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent2.clause1" display-type="medium"/>, <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent2.clause2" display-type="short"/> or <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent4.clause1" display-type="short"/> on an exterior wall of a <ref type="term" target="fr-cmprt">fire compartment</ref> is exposed to <ref type="term" target="cmbtbl">combustible</ref> cladding conforming to <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent2.clause1" display-type="medium"/>, <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent2.clause2" display-type="short"/> or <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent4.clause1" display-type="short"/> on an exterior wall of the same <ref type="term" target="fr-cmprt">fire compartment</ref> or of another <ref type="term" target="fr-cmprt">fire compartment</ref>, and the planes of the two walls are parallel or at an angle less than 135Â° measured from the exterior of the <ref type="term" target="bldng">building</ref>, the different portions of <ref type="term" target="cmbtbl">combustible</ref> cladding shall</text>
+                    <text>Where <ref type="term" target="cmbtbl">combustible</ref> cladding conforming to <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent2.clause1" display-type="medium"/>, <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent2.clause2" display-type="short"/> or <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent4.clause1" display-type="short">(4)(a)</ref> on an exterior wall of a <ref type="term" target="fr-cmprt">fire compartment</ref> is exposed to <ref type="term" target="cmbtbl">combustible</ref> cladding conforming to <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent2.clause1" display-type="medium"/>, <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent2.clause2" display-type="short"/> or <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent4.clause1" display-type="short">(4)(a)</ref> on an exterior wall of the same <ref type="term" target="fr-cmprt">fire compartment</ref> or of another <ref type="term" target="fr-cmprt">fire compartment</ref>, and the planes of the two walls are parallel or at an angle less than 135° measured from the exterior of the <ref type="term" target="bldng">building</ref>, the different portions of <ref type="term" target="cmbtbl">combustible</ref> cladding shall</text>
                     <clause xml:id="nbc.divB.part3.sect1.subsect6.art9.sent5.clause1" letter="a">
                       <text>be separated by a horizontal distance of not less than <measurement units="metric">3 m</measurement>, and</text>
                     </clause>
@@ -1339,7 +1324,6 @@ required between the Group D and Group E or Group F, Division 2 or
                     <text>Except as provided in <ref type="internal" target="nbc.divB.part3.sect2.subsect3.art10" display-type="long"/>, where the <ref type="term" target="lmtng-dt">limiting distance</ref> in <ref type="internal" target="nbc.divB.part3.sect2.subsect3.art1.table4" display-type="long"/> or <ref type="internal" target="nbc.divB.part3.sect2.subsect3.art1.table5" display-type="long"/> permits an area of <ref type="term" target="nprtctd-">unprotected openings</ref> of not more than 10% of the <ref type="term" target="xpng-bld">exposing building face</ref>, the construction requirements of <ref type="internal" target="nbc.divB.part3.sect2.subsect3.art7.table1" display-type="long"/> shall be met.</text>
                   </sentence>
                   <sentence xml:id="nbc.divB.part3.sect1.subsect6.art9.sent9" number="9">
-                    <!-- CLAUDE-AUTOFIX CF-10141 | issue 3760 | The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
                     <text>A wall assembly conforming to <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art9.sent1.clause3" display-type="medium"/> that includes <ref type="term" target="cmbtbl">combustible</ref> cladding made of <ref type="term" target="fr-rtrdn">fire-retardant-treated wood</ref> shall be tested for fire exposure after the cladding has been subjected to the accelerated weathering test specified in <ref type="standard" target="astmd2898" standardId="astmd2898" ref-style="notitle"/>, "Standard Practice for Accelerated Weathering of Fire-Retardant-Treated Wood for Fire Testing."</text>
                   </sentence>
                 </content>
@@ -1461,7 +1445,6 @@ required between the Group D and Group E or Group F, Division 2 or
               <original effective-date="2024-03-08">
               </original>
               
-              <!-- bcbc-xml-fix: dba2a2b5a4844284b93480b4225b2b11:765 Reference 6c8ffc1a52 -->
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-011" status="current">
                 <content>
                   <text>Except as permitted by <ref type="internal" target="nbc.divB.part3.sect1.subsect7.art5.sent2" display-type="short"/> and by <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art20" display-type="long" pretext="Articles"/> <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="medium" pretext="to">3.2.2.92.</ref> for mixed types of construction, all <ref type="term" target="ldbrng">loadbearing</ref> walls, columns and arches in the <ref type="term" target="tr">storey</ref> immediately below a floor or roof assembly required to have a <ref type="term" target="fr-rtnc-">fire-resistance rating</ref> shall have a <ref type="term" target="fr-rtnc-">fire-resistance rating</ref> not less than that required for the supported floor or roof assembly.</text>
@@ -1486,13 +1469,11 @@ required between the Group D and Group E or Group F, Division 2 or
           <sentence xml:id="nbc.divB.part3.sect1.subsect11.art5.sent4" number="4" revised="yes">
             <revision-history>
               <original effective-date="2024-03-08">
-                <!-- BBC-182 Issues 9 and 10: original written out in full (an empty original loses the Note A-3.1.11.5.(3) and (4) line); "Article 3.2.2.48. or 3.2.2.57." -->
                 <text>Except for crawl spaces conforming to <ref type="internal" target="nbc.divB.part3.sect1.subsect11.art6.sent1" display-type="long">Sentence 3.1.11.6.(1)</ref> and except as provided in <ref type="internal" target="nbc.divB.part3.sect1.subsect11.art5.sent5" display-type="short">Sentence (5)</ref>, in <ref type="term" target="bldng">buildings</ref> or parts thereof conforming to Article <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art48" display-type="number">3.2.2.48.</ref> or <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art57" display-type="number">3.2.2.57.</ref>, horizontal concealed spaces within a floor assembly or roof assembly of <ref type="term" target="ncps-mt-nstr">encapsulated mass timber construction</ref> shall be separated by construction conforming to <ref type="internal" target="nbc.divB.part3.sect1.subsect11.art7" display-type="long">Article 3.1.11.7.</ref> into compartments that are</text><clause xml:id="nbc.divB.part3.sect1.subsect11.art5.sent4.clause1" letter="a"><text>not more than <measurement units="metric">600 m<super>2</super></measurement> in area with no dimension more than <measurement units="metric">60 m</measurement>, if the exposed construction materials within the space have a <ref type="term" target="flm-prd-">flame-spread rating</ref> not more than 25, and</text></clause><clause xml:id="nbc.divB.part3.sect1.subsect11.art5.sent4.clause2" letter="b"><text>not more than <measurement units="metric">300 m<super>2</super></measurement> in area with no dimension more than <measurement units="metric">20 m</measurement>, if the exposed construction materials within the space have a <ref type="term" target="flm-prd-">flame-spread rating</ref> more than 25.</text></clause><see-also xml:id="nbc.divB.part3.sect1.subsect11.art5.sent4.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote43" display-type="short">Note A-3.1.11.5.(3) and (4)</ref>.)</see-also>
               </original>
               
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-012" status="current">
                 <content>
-                  <!-- BBC-182 Issues 10 and 11: "Article 3.2.2.48., 3.2.2.57. or 3.2.2.93."; Note A-3.1.11.5.(3) and (4) (not A-3.1.8.10.(5) and A-3.1.8.18.(1)) -->
                   <text>Except for crawl spaces conforming to <ref type="internal" target="nbc.divB.part3.sect1.subsect11.art6.sent1" display-type="long">Sentence 3.1.11.6.(1)</ref> and except as provided in <ref type="internal" target="nbc.divB.part3.sect1.subsect11.art5.sent5" display-type="short">Sentence (5)</ref>, in <ref type="term" target="bldng">buildings</ref> or parts thereof conforming to Article <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art48" display-type="number">3.2.2.48.</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art57" display-type="number">3.2.2.57.</ref> or <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref>, horizontal concealed spaces within a floor assembly or roof assembly of <ref type="term" target="ncps-mt-nstr">encapsulated mass timber construction</ref> shall be separated by construction conforming to <ref type="internal" target="nbc.divB.part3.sect1.subsect11.art7" display-type="long">Article 3.1.11.7.</ref> into compartments that are</text><clause xml:id="nbc.divB.part3.sect1.subsect11.art5.sent4.clause1" letter="a"><text>not more than <measurement units="metric">600 m<super>2</super></measurement> in area with no dimension more than <measurement units="metric">60 m</measurement>, if the exposed construction materials within the space have a <ref type="term" target="flm-prd-">flame-spread rating</ref> not more than 25, and</text></clause><clause xml:id="nbc.divB.part3.sect1.subsect11.art5.sent4.clause2" letter="b"><text>not more than <measurement units="metric">300 m<super>2</super></measurement> in area with no dimension more than <measurement units="metric">20 m</measurement>, if the exposed construction materials within the space have a <ref type="term" target="flm-prd-">flame-spread rating</ref> more than 25.</text></clause><see-also xml:id="nbc.divB.part3.sect1.subsect11.art5.sent4.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote43" display-type="short">Note A-3.1.11.5.(3) and (4)</ref>.)</see-also>
                 </content>
                 <change-summary>Added reference to Article 3.2.2.93</change-summary>
@@ -1519,7 +1500,6 @@ required between the Group D and Group E or Group F, Division 2 or
               
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-013" status="current">
                 <content>
-                  <!-- BBC-174 Issue 11: MO item 11 - "3.2.2.48., 3.2.2.51., 3.2.2.57., 3.2.2.60. or 3.2.2.93." -->
                   <text>Where <ref type="term" target="bldng">buildings</ref> or parts thereof conforming to Article <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art48" display-type="number">3.2.2.48.</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art51" display-type="number">3.2.2.51.</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art57" display-type="number">3.2.2.57.</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art60" display-type="number">3.2.2.60.</ref> or <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref> include non-contiguous roof assemblies at different elevations,
 the roof coverings referred to in Sentences <ref type="internal" target="nbc.divB.part3.sect1.subsect15.art2.sent3" display-type="short">(3)</ref> and <ref type="internal" target="nbc.divB.part3.sect1.subsect15.art2.sent4" display-type="short">(4)</ref> are permitted to be evaluated separately
 to determine the roof covering classification required.</text>
@@ -1548,7 +1528,6 @@ to determine the roof covering classification required.</text>
               
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-014" status="current">
                 <content>
-                  <!-- BBC-176 Issue 9: MO item 12 wording -->
                   <text>Except as permitted by Sentence <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art47.sent3" display-type="number">3.2.2.47.(3)</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art48.sent3" display-type="number">3.2.2.48.(3)</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art49.sent3" display-type="number">3.2.2.49.(3)</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art50.sent3" display-type="number">3.2.2.50.(3)</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art51.sent3" display-type="number">3.2.2.51.(3)</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art52.sent3" display-type="number">3.2.2.52.(3)</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art53.sent3" display-type="number">3.2.2.53.(3)</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art54.sent3" display-type="number">3.2.2.54.(3)</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art55.sent3" display-type="number">3.2.2.55.(3)</ref> or <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93.sent3" display-type="number">3.2.2.93.(3)</ref>, a floor
 assembly immediately above a <ref type="term" target="bmnt">basement</ref> shall
 be constructed as a <ref type="term" target="fr-prtn">fire separation</ref> having
@@ -1567,9 +1546,8 @@ but not less than <measurement units="metric">45 min</measurement>.</text>
     
     <!-- ================================================================== -->
     <!-- MO Amendment 14: Sentence 3.2.2.2.(1) - Change reference 3.2.2.92 to 3.2.2.93 -->
-    <!-- BBC-164 Issue 7: this amendment was missing                       -->
     <!-- ================================================================== -->
-    <amendment id="bc-mo-2024-01-014a" sequence="1013.5"
+    <amendment id="bc-mo-2024-01-053" sequence="1013.5"
                description="Amend Sentence 3.2.2.2.(1) by changing reference from 3.2.2.92 to 3.2.2.93">
       <target type="canonical-id" id="nbc.divB.part3.sect2.subsect2.art2.sent1"/>
       <replace preserve-references="false">
@@ -1578,7 +1556,7 @@ but not less than <measurement units="metric">45 min</measurement>.</text>
             <revision-history>
               <original effective-date="2024-03-08">
               </original>
-              <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-014a" status="current">
+              <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-053" status="current">
                 <content>
                   <text>A structure that cannot be identified with the characteristics of a <ref type="term" target="bldng">building</ref> in Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art20" display-type="number">3.2.2.20.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref> shall be protected against fire spread and collapse in conformance with good fire protection engineering practice. (See <ref type="internal" target="nbc.divB.part3.appendix.appnote50" display-type="short"/>.) (See also Notes <ref type="internal" target="nbc.divB.part3.appendix.appnote1" display-type="short">A-3</ref> and <ref type="internal" target="nbc.divB.part3.appendix.appnote94" display-type="short">A-3.2.5.12.(1)</ref>.)</text>
                 </content>
@@ -1606,7 +1584,6 @@ but not less than <measurement units="metric">45 min</measurement>.</text>
               
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-015" status="current">
                 <content>
-                  <!-- BBC-176 Issue 11: MO item 13 - only "3.2.2.93." replaces "3.2.2.92." -->
                   <text>The floor assembly of a <ref type="term" target="mzznn">mezzanine</ref> that is required to be considered as a <ref type="term" target="tr">storey</ref> in calculating the <ref type="term" target="bldng">building height</ref> shall
 be constructed in conformance with the <ref type="term" target="fr-prtn">fire
 separation</ref> requirements for floor assemblies stated in Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art20" display-type="number">3.2.2.20.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref>.</text>
@@ -1637,7 +1614,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-016" status="current">
                 <content>
-                  <!-- BBC-164 Issue 9: Sentence references written out as in Revision 1 Amendment 15 -->
                   <title>Multiple Major Occupancies</title>
                   <sentence xml:id="nbc.divB.part3.sect2.subsect2.art6.sent1" number="1">
                     <text>Except as permitted by Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art7" display-type="number">3.2.2.7.</ref> and <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art8" display-type="number">3.2.2.8.</ref>, and Sentences <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art48.sent4" display-type="number">3.2.2.48.(4)</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art51.sent5" display-type="number">3.2.2.51.(5)</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art57.sent3" display-type="number">3.2.2.57.(3)</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art60.sent4" display-type="number">3.2.2.60.(4)</ref> and <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93.sent5" display-type="number">3.2.2.93.(5)</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93.sent7" display-type="number">(7)</ref>, in a <ref type="term" target="bldng">building</ref> containing more than one <ref type="term" target="mjr-ccpn">major occupancy</ref>, the requirements of this Subsection for the most restricted <ref type="term" target="mjr-ccpn">major occupancy</ref> contained shall apply to the whole <ref type="term" target="bldng">building</ref>.</text>
@@ -1672,7 +1648,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-017" status="current">
                 <content>
-                  <!-- BBC-164 Issue 10: Sentence references written out as in Revision 1 Amendment 16 -->
                   <title>Superimposed Major Occupancies</title>
                   <sentence xml:id="nbc.divB.part3.sect2.subsect2.art7.sent1" number="1">
                     <text>Except as provided in Article <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art8" display-type="number">3.2.2.8.</ref> and Sentences <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art18.sent2" display-type="number">3.2.2.18.(2)</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art48.sent4" display-type="number">3.2.2.48.(4)</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art51.sent5" display-type="number">3.2.2.51.(5)</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art57.sent3" display-type="number">3.2.2.57.(3)</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art60.sent4" display-type="number">3.2.2.60.(4)</ref> and <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93.sent5" display-type="number">3.2.2.93.(5)</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93.sent7" display-type="number">(7)</ref>, in a <ref type="term" target="bldng">building</ref> in which one <ref type="term" target="mjr-ccpn">major occupancy</ref> is located entirely above another <ref type="term" target="mjr-ccpn">major occupancy</ref>, the requirements in this Subsection for each portion of the <ref type="term" target="bldng">building</ref> containing a <ref type="term" target="mjr-ccpn">major occupancy</ref> shall apply to that portion as if the entire <ref type="term" target="bldng">building</ref> were of that <ref type="term" target="mjr-ccpn">major occupancy</ref>.</text>
@@ -1720,7 +1695,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-018" status="current">
                 <content>
-                  <!-- BBC-164 Issue 12: keep the base Sentence; only "3.2.2.93." replaces "3.2.2.92." -->
                   <text>Except as provided in <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art11.sent2" display-type="short"/>, an exterior balcony shall be constructed in accordance with the type of construction required by Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art20" display-type="number">3.2.2.20.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref>, as applicable to the <ref type="term" target="ccpnc">occupancy</ref> classification of the <ref type="term" target="bldng">building</ref>.</text>
                 </content>
                 <change-summary>Changed reference from 3.2.2.92 to 3.2.2.93</change-summary>
@@ -1747,7 +1721,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-019" status="current">
                 <content>
-                  <!-- BBC-164 Issue 13: "3.2.2.48., 3.2.2.57. or 3.2.2.93." replaces "3.2.2.48. or 3.2.2.57." -->
                   <text>The floor assembly of an exterior balcony in a <ref type="term" target="bldng">building</ref> or part of a <ref type="term" target="bldng">building</ref> conforming to Article <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art48" display-type="number">3.2.2.48.</ref>, <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art57" display-type="number">3.2.2.57.</ref> or <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref> shall</text>
                   <clause xml:id="nbc.divB.part3.sect2.subsect2.art11.sent2.clause1" letter="a">
                     <text>be of <ref type="term" target="cmbtbl-c">noncombustible construction</ref>, or</text>
@@ -1780,7 +1753,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-020" status="current">
                 <content>
-                  <!-- BBC-165 Issue 1: keep the base Sentence; only "3.2.2.93." replaces "3.2.2.92." -->
                   <text>An elevated exterior passageway used as part of a <ref type="term" target="mn-f-gr">means of egress</ref> shall conform to the requirements of Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art20" display-type="number">3.2.2.20.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref> for <ref type="term" target="mzznn">mezzanines</ref>.</text>
                 </content>
                 <change-summary>Changed reference from 3.2.2.92 to 3.2.2.93</change-summary>
@@ -1807,7 +1779,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-021" status="current">
                 <content>
-                  <!-- BBC-165 Issue 2: keep the base Sentence; only "3.2.2.93." replaces "3.2.2.92." -->
                   <text>A portion of a roof that supports an <ref type="term" target="ccpnc">occupancy</ref> shall be constructed in conformance with the <ref type="term" target="fr-prtn">fire separation</ref> requirements of Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art20" display-type="number">3.2.2.20.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref> for floor assemblies, and not the <ref type="term" target="fr-rtnc-">fire-resistance rating</ref> for roof assemblies.</text>
                 </content>
                 <change-summary>Changed reference from 3.2.2.92 to 3.2.2.93</change-summary>
@@ -1834,7 +1805,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-022" status="current">
                 <content>
-                  <!-- BBC-165 Issue 3 and 4: keep the base Sentence; only "3.2.2.93." replaces "3.2.2.92." -->
                   <text>A rooftop enclosure for elevator machinery, an elevator lobby or for a <ref type="term" target="rvc-rm">service room</ref> shall be constructed in accordance with the type of construction required by Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art20" display-type="number">3.2.2.20.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref></text>
                 </content>
                 <change-summary>Changed reference from 3.2.2.92 to 3.2.2.93</change-summary>
@@ -1861,7 +1831,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-023" status="current">
                 <content>
-                  <!-- BBC-165 Issue 7: keep the base Sentence; only "3.2.2.93." replaces "3.2.2.92." -->
                   <text>A rooftop enclosure for a stairway shall be constructed in accordance with the type of construction required by Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art20" display-type="number">3.2.2.20.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref></text>
                 </content>
                 <change-summary>Changed reference from 3.2.2.92 to 3.2.2.93</change-summary>
@@ -1888,7 +1857,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-024" status="current">
                 <content>
-                  <!-- BBC-165 Issue 8: keep the base Sentence; only "3.2.2.93." replaces "3.2.2.92." -->
                   <text>Unless otherwise permitted by Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art20" display-type="number">3.2.2.20.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref>, a roof assembly in a <ref type="term" target="bldng">building</ref> up to 2 <ref type="term" target="tr">storeys</ref> in <ref type="term" target="bldng-hg">building height</ref> is permitted to be of <ref type="term" target="hv-tmbr-">heavy timber construction</ref> regardless of <ref type="term" target="bldng-r">building area</ref> or type of construction required, provided the <ref type="term" target="bldng">building</ref> is <ref type="term" target="prnklrd">sprinklered</ref> throughout.</text>
                 </content>
                 <change-summary>Changed reference from 3.2.2.92 to 3.2.2.93</change-summary>
@@ -1947,7 +1915,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               </original>
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-026" status="current">
                 <content>
-                  <!-- BBC-158 Issue 4: keep the base Sentence and its Clauses; only 3.2.2.92. changes to 3.2.2.93. -->
                   <text>A <ref type="term" target="bldng">building</ref> containing an <ref type="term" target="mpdd-gr-">impeded egress zone</ref> and conforming to the appropriate requirements of Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art20" display-type="number">3.2.2.20.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref> is not required to conform to the requirements of Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art36" display-type="number">3.2.2.36.</ref> and <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art37" display-type="number">3.2.2.37.</ref> for a Group B, Division 1 <ref type="term" target="mjr-ccpn">major occupancy</ref> provided</text>
                   <clause xml:id="nbc.divB.part3.sect2.subsect2.art19.sent1.clause1" letter="a">
                     <text>the <ref type="term" target="bldng">building</ref> is <ref type="term" target="prnklrd">sprinklered</ref> throughout,</text>
@@ -2003,7 +1970,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               </original>
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-027" status="current">
                 <content>
-                  <!-- BBC-158 Issue 6: keep the base Sentence; only "and 3.2.2.93." is added -->
                   <text>Except as permitted by <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art24" display-type="long">Articles 3.2.2.24.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art28" display-type="number">3.2.2.28.</ref> and <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref>, a <ref type="term" target="bldng">building</ref> classified as Group A, Division 2 shall conform to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art23.sent2" display-type="short">Sentence (2)</ref>.</text>
                 </content>
                 <change-summary>Added reference to 3.2.2.93 after 3.2.2.28</change-summary>
@@ -2029,7 +1995,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               </original>
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-028" status="current">
                 <content>
-                  <!-- BBC-161 Issue 2: keep the base Sentence; only "and 3.2.2.93." is added after "3.2.2.46." -->
                   <text>Except as permitted by Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art43" display-type="number">3.2.2.43.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art46" display-type="number">3.2.2.46.</ref> and <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref>, a <ref type="term" target="bldng">building</ref> classified as Group B, Division 3 shall conform to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art42.sent2" display-type="short"/>.</text>
                 </content>
                 <change-summary>Added reference to 3.2.2.93 after 3.2.2.46</change-summary>
@@ -2055,7 +2020,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               </original>
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-029" status="current">
                 <content>
-                  <!-- BBC-161 Issue 4: keep the base Sentence; only "and 3.2.2.93." is added after "3.2.2.55." -->
                   <text>Except as permitted by Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art48" display-type="number">3.2.2.48.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art55" display-type="number">3.2.2.55.</ref> and <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref>, a <ref type="term" target="bldng">building</ref> classified as Group C shall conform to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art47.sent2" display-type="short"/>.</text>
                 </content>
                 <change-summary>Added reference to 3.2.2.93 after 3.2.2.55</change-summary>
@@ -2077,7 +2041,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
         <new-content source="bc">
           <sentence xml:id="nbc.divB.part3.sect2.subsect2.art48.sent4" number="4" revised="yes">
             <revision-history>
-              <!-- BBC-161 Issues 6 and 7: original written out in full so its Note reference is kept   -->
               <!-- (an empty original is auto-filled with text and Clauses only, dropping see-also);     -->
               <!-- Revision 1 keeps the Sentence and Clauses (a) to (c) and only changes the Note wording -->
               <original effective-date="2024-03-08">
@@ -2130,7 +2093,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               </original>
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-031" status="current">
                 <content>
-                  <!-- BBC-161 Issue 13: keep the base Sentence; only "and 3.2.2.93." is added after "3.2.2.65." -->
                   <text>Except as permitted by Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art57" display-type="number">3.2.2.57.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art65" display-type="number">3.2.2.65.</ref> and <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref>, a <ref type="term" target="bldng">building</ref> classified as Group D shall conform to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art56.sent2" display-type="short"/>.</text>
                 </content>
                 <change-summary>Added reference to 3.2.2.93 after 3.2.2.65</change-summary>
@@ -2152,7 +2114,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
         <new-content source="bc">
           <sentence xml:id="nbc.divB.part3.sect2.subsect2.art57.sent3" number="3" revised="yes">
             <revision-history>
-              <!-- BBC-160 Issues 1 and 2: original written out in full so its Note reference is kept   -->
               <!-- (an empty original is auto-filled with text and Clauses only, dropping see-also);     -->
               <!-- Revision 1 keeps the Sentence and Clauses (a) to (c) and only changes the Note wording -->
               <original effective-date="2024-03-08">
@@ -2205,7 +2166,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               </original>
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-033" status="current">
                 <content>
-                  <!-- BBC-160 Issue 9: keep the base Sentence; only "and 3.2.2.93." is added after "3.2.2.71." -->
                   <text>Except as permitted by Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art67" display-type="number">3.2.2.67.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art71" display-type="number">3.2.2.71.</ref> and <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref>, a <ref type="term" target="bldng">building</ref> classified as Group E shall conform to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art66.sent2" display-type="short"/>.</text>
                 </content>
                 <change-summary>Added reference to 3.2.2.93 after 3.2.2.71</change-summary>
@@ -2231,7 +2191,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               </original>
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-034" status="current">
                 <content>
-                  <!-- BBC-159 Issue 2: keep the base Sentence; only "and 3.2.2.93." is added after "3.2.2.81." -->
                   <text>Except as permitted by Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art77" display-type="number">3.2.2.77.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art81" display-type="number">3.2.2.81.</ref> and <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref>, a <ref type="term" target="bldng">building</ref> classified as Group F, Division 2 shall conform to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art76.sent2" display-type="short"/>.</text>
                 </content>
                 <change-summary>Added reference to 3.2.2.93 after 3.2.2.81</change-summary>
@@ -2257,7 +2216,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               </original>
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-035" status="current">
                 <content>
-                  <!-- BBC-159 Issue 6: keep the base Sentence; only 3.2.2.92. changes to 3.2.2.93. -->
                   <text>Except as permitted by Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art83" display-type="number">3.2.2.83.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref>, a <ref type="term" target="bldng">building</ref> classified as Group F, Division 3 shall conform to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art82.sent2" display-type="short"/>.</text>
                 </content>
                 <change-summary>Changed reference from 3.2.2.92 to 3.2.2.93</change-summary>
@@ -2295,7 +2253,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
                     <clause xml:id="nbc.divB.part3.sect2.subsect2.art93.sent1.clause2" letter="b">
                       <text>the <ref type="term" target="bldng">building</ref> has a <ref type="term" target="bldng-hght">building height</ref> not exceeding the number of <ref type="term" target="tr">storeys</ref> shown in <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93.table1" display-type="long">Table 3.2.2.93.</ref> for the applicable <ref type="term" target="mjr-ccpn">major occupancy</ref> and minimum <ref type="term" target="ncps-rtng">encapsulation rating</ref>,</text>
                     </clause>
-                    <!-- BBC-159 Issue 11: Revision 6 (MO BA 2024 06, Amendment 55) changes this Clause from June 16, 2025. -->
                     <!-- It is recorded here because the merge engine cannot target an element added by an earlier revision. -->
                     <clause xml:id="nbc.divB.part3.sect2.subsect2.art93.sent1.clause3" letter="c" revised="yes">
                       <revision-history>
@@ -2317,12 +2274,10 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
                     <clause xml:id="nbc.divB.part3.sect2.subsect2.art93.sent1.clause5" letter="e">
                       <text>except as provided in <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art3.sent4" display-type="long">Sentences 3.1.6.3.(4)</ref> and <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art7.sent1" display-type="number">3.1.6.7.(1)</ref> and <ref type="internal" target="nbc.divB.part3.sect1.subsect6.art4" display-type="long">Article 3.1.6.4.</ref>, the <ref type="term" target="ncps-rtng">encapsulation rating</ref> conforms to the value shown in <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93.table1" display-type="long">Table 3.2.2.93.</ref> for the applicable <ref type="term" target="mjr-ccpn">major occupancy</ref> and maximum <ref type="term" target="bldng-hght">building height</ref>.</text>
                     </clause>
-                    <!-- BBC-159 Issue 10: Note reference after Clause (1)(e) -->
                     <see-also xml:id="nbc.divB.part3.sect2.subsect2.art93.sent1.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote55a" display-type="short">Note A-3.2.2.93.(1) and Table 3.2.2.93.</ref> See also Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art48" display-type="number">3.2.2.48.</ref> and <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art57" display-type="number">3.2.2.57.</ref>)</see-also>
                   </sentence>
                   
                   <table xml:id="nbc.divB.part3.sect2.subsect2.art93.table1">
-                    <!-- BBC-159 Issue 11: table number without "(1)"; number kept out of the title -->
                     <number>Table 3.2.2.93.</number>
                     <title>Encapsulated Mass Timber Construction Requirements</title>
                     
@@ -2508,7 +2463,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
                     <clause xml:id="nbc.divB.part3.sect2.subsect2.art93.sent5.clause2" letter="b">
                       <text>the <ref type="term" target="trg-grg">storage garage</ref> is located below the fifth <ref type="term" target="tr">storey</ref> (see also <ref type="internal" target="nbc.divB.part4.sect4.subsect2.art1" display-type="long">Article 4.4.2.1.</ref>).</text>
                     </clause>
-                    <!-- BBC-159 Issue 11: Note reference after Sentence (5), before Sentence (6) -->
                     <see-also xml:id="nbc.divB.part3.sect2.subsect2.art93.sent5.seealso">(See Note A-3.2.2.48.(4), 3.2.2.57.(3) and 3.2.2.93.(5) to (7).)</see-also>
                   </sentence>
                   
@@ -2538,7 +2492,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
       <target type="canonical-id" id="nbc.divB.part3.sect2.subsect3.art7.table1"/>
       <replace preserve-references="false">
         <new-content source="bc">
-          <!-- BBC-171 Issue 134: no repeated "Noncombustible" in Type of Construction; Notes (1)(2) on Group A to D &gt;50 to &lt;100 row; Note (2) "3.2.2.57. or 3.2.2.93." -->
           <table xml:id="nbc.divB.part3.sect2.subsect3.art7.table1" vendor-id="et001204" revised="yes">
             <revision-history>
               <original effective-date="2024-03-08">
@@ -2643,7 +2596,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-038" status="current">
                 <content>
-                  <!-- BBC-171 Issue 137: only "3.2.2.93." replaces "3.2.2.92."; ", but not less than 1 h" stays -->
                   <text>Structural members, including beams, columns and arches, that are placed wholly or partly outside the exterior face of a <ref type="term" target="bldng">building</ref> and are less than <measurement units="metric">3 m</measurement> from the property line or the centre line of a public thoroughfare shall be protected from exterior fire exposure by fire protection having a <ref type="term" target="fr-rtnc-">fire-resistance rating</ref> not less than that required for their protection from interior fire exposure, as stated in Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art20" display-type="number">3.2.2.20.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref>, but not less than <measurement units="metric">1 h</measurement>.</text>
                 </content>
                 <change-summary>Changed reference from 3.2.2.92 to 3.2.2.93</change-summary>
@@ -2686,7 +2638,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
     <!-- ================================================================== -->
     <amendment id="bc-mo-2024-01-040" sequence="1039"
                description="Amend Sentence 3.2.5.12.(7) by adding reference to Article 3.2.2.93">
-      <!-- BBC-173 Issue 167: MO BA 2024 01 item 39 only strikes out " or 3.2.2.60." and substitutes ", 3.2.2.60 or 3.2.2.93."; -->
       <!-- the rest of the Sentence and Note A-3.2.5.12.(7) stay. Revision 6 (MO BA 2025 02 item 59, file MO BA 2024 06) is recorded -->
       <!-- here because the merge engine cannot stack two revisions on one element. -->
       <target type="canonical-id" id="nbc.divB.part3.sect2.subsect5.art12.sent7"/>
@@ -2733,7 +2684,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-041" status="current">
                 <content>
-                  <!-- BBC-166 Issue 171: "Clause 3.2.6.1.(1)(c)" and "Article 3.2.2.57. or 3.2.2.93." as in MO BA 2024 01, Item 40 -->
                   <text>Except as required by Clause <ref type="internal" target="nbc.divB.part3.sect2.subsect6.art1.sent1.clause3" display-type="number">3.2.6.1.(1)(c)</ref>, this Subsection applies to a <ref type="term" target="bldng">building</ref> or part of a <ref type="term" target="bldng">building</ref> constructed in conformance with Article <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art57" display-type="number">3.2.2.57.</ref> or <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref> in which the floor level of the highest <ref type="term" target="tr">storey</ref> is more than 18 m above <ref type="term" target="grade">grade</ref>.</text>
                 </content>
                 <change-summary>Added reference to Article 3.2.2.93 and reference to Clause 3.2.6.1.(1)(c)</change-summary>
@@ -2760,7 +2710,6 @@ separation</ref> requirements for floor assemblies stated in Articles <ref type=
               
               <revision seq="1" type="amendment" effective-date="2024-04-05" id="bc-mo-2024-01-042" status="current">
                 <content>
-                  <!-- BBC-162 Issues 236 and 237: keep the base Sentence and Clauses (a) to (d);  -->
                   <!-- Revision 1 only substitutes "3.2.2.93." for "3.2.2.92."                     -->
                   <text>A <ref type="term" target="cntnd-r">contained use area</ref>, in a <ref type="term" target="bldng">building</ref> for which Articles <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art20" display-type="number">3.2.2.20.</ref> to <ref type="internal" target="nbc.divB.part3.sect2.subsect2.art93" display-type="number">3.2.2.93.</ref> do not require the installation of an automatic sprinkler system, is not required to be <ref type="term" target="prnklrd">sprinklered</ref> as required by <ref type="internal" target="nbc.divB.part3.sect3.subsect3.art7.sent3" display-type="short"/> provided</text>
                   <clause xml:id="nbc.divB.part3.sect3.subsect3.art7.sent4.clause1" letter="a">

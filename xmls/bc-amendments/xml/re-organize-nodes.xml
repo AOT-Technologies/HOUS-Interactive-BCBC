@@ -39,7 +39,7 @@
         <replace from="nbc.divBV2.part9.sect36" to="nbc.divBV2.part9.sect36_bkp"/>
         <replace from="nbc.divBV2.part9.sect37" to="nbc.divBV2.part9.sect36"/>
         <replace from="nbc.divBV2.part9.sect36_bkp" to="nbc.divBV2.part9.sect37"/>
-        
+
         <!-- Swap display text (9.36. ↔ 9.37.) -->
         <replace from="9.36." to="9.36_bkp."/>
         <replace from="9.37." to="9.36."/>
@@ -81,5 +81,9 @@
         <!-- Renumber sect11 → sect10 -->
         <replace from="nbc.divB.part5.sect11" to="nbc.divB.part5.sect10"/>
         <replace from="5.11." to="5.10."/>
+
+        <replace from="nbc.divB.part3.sect9" to="nbc.divB.part3.sect9_bkp"/>
+        <replace from="nbc.divB.part3.sect10" to="nbc.divB.part3.sect9"/>
+        <replace from="nbc.divB.part3.sect9_bkp" to="nbc.divB.part3.sect10"/>
     </text-replacements>
 </bc-overlay>

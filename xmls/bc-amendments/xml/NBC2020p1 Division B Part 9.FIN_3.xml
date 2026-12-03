@@ -77,7 +77,6 @@
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote9.para3"/>
             <replace preserve-references="false">
                 <new-content source="bc">
-                    <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9772 Punctuation fb4eca0d10 -->
                     <paragraph xml:id="nbc.divBV2.part9.appendix.appnote9.para3">Design according to Part 4 or accepted good engineering practice, such as that described in the CWC, “Engineering Guide for Wood Frame Construction”, requires engineering expertise. The CWC Guide contains alternative solutions and provides information on the applicability of the Part 9 prescriptive structural requirements to further assist designers and building officials to identify the appropriate design approach. The need for professional involvement in the structural design of a building, whether to Part 4 or Part 9 requirements or accepted good practice, is defined by provincial and territorial legislation.</paragraph>
                 </new-content>
             </replace>
@@ -215,7 +214,6 @@
                         <number>9.7.</number>
                         <title>Windows, Doors and Skylights</title>
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote20a.para1">This section applies only to windows, doors and skylights as defined in the scope of the standards referenced in <ref type="internal" target="nbc.divBV2.part9.sect7.subsect4.art2" display-type="long"/>. Other glazed products, such as site-built windows, curtain walls or sloped glazing, are required to conform to Part 5.</paragraph>
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:4987 Punctuation 73c15c5f3d -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote20a.para2">It is also permitted for fenestration products within the scope of the NAFS standard to conform to Part 5. This option is typically used for windows and doors that are impractical to subject to the testing requirements of NAFS due to their size or for custom configurations</paragraph>
                     </application-note>
                 </new-content>
@@ -258,10 +256,7 @@
                 <new-content source="bc">
                     <note-division xml:id="nbc.divBV2.part9.appendix.appnote22.div0">
                         <title>General</title>
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9112 Punctuation 4c5007a157 -->
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9113 Punctuation 1dc5653215 -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote22.div0.para1">Doors between an unconditioned garage and a dwelling unit are considered to be in scope of the standard referenced in this Sentence. Although the standard refers to windows in “exterior building envelopes”, a note to the definition of “building envelope” clarifies that for the purpose of application of the standard, in some cases a building envelope may consist of 2 separate walls (such as a wall between garage and dwelling unit as well as the exterior wall of the garage itself).</paragraph>
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9114 Punctuation ced046800b -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote22.div0.para2">A door leading to the exterior from an unconditioned garage is also within scope of the referenced standard, as it is also part of the exterior building envelope. However, because the scope of the BC Building Code takes precedence, these doors are not required to conform to “NAFS”. This Subsection of the Code does not apply to a door separating two unconditioned spaces.</paragraph>
                     </note-division>
                 </new-content>
@@ -429,8 +424,7 @@
             </replace>
         </amendment>
         
-        <!-- CLAUDE-AUTOFIX CF-07884 | issue 6151 | Figure A-9.8.8.6.(1)-D shows the drawing EG00167B as in the PDF (the base graphic eg00179a does not exist, so the site showed a broken image). -->
-        <amendment id="bc-custom-6151-fig" sequence="358"
+        <amendment id="bc-2585" sequence="358"
                    description="Replace graphic of Figure A-9.8.8.6.(1)-D with EG00167B as in the BC PDF">
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote47.figure4"/>
             <replace preserve-references="false">
@@ -527,7 +521,6 @@
                     <application-note xml:id="nbc.divBV2.part9.appendix.appnote61">
                         <number>9.10.9.3.(2)</number>
                         <title>Openings in Fire Separations with a 15 min Fire-Resistance Rating to be Protected with Closures</title>
-                        <!-- CLAUDE-AUTOFIX CF-10095 | issue 642 | CAN/ULC-S113 is printed once, as in the PDF (the website expanded the reference and repeated the title). -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote61.para1">Doors described in <ref type="internal" target="nbc.divBV2.part9.sect10.subsect9.art3.sent2" display-type="long"/> are deemed to provide a minimum <measurement units="metric">20 min</measurement> fire-protection rating, which is considered an acceptable level of protection against the spread of fire in a house with a secondary suite. They are not required to be marked to identify conformance to CAN/ULC-S113, "Standard Specification for Wood Core Doors Meeting the Performance Required by CAN/ULC-S104 for Twenty Minute Fire Rated Closure Assemblies," as is the case for solid-core doors installed in fire separations.</paragraph>
                     </application-note>
                 </new-content>
@@ -546,7 +539,6 @@
                     <application-note xml:id="nbc.divBV2.part9.appendix.appnote68">
                         <number>9.10.13.2.(1)</number>
                         <title>Wood Doors in Fire Separations</title>
-                        <!-- CLAUDE-AUTOFIX CF-10095 | issue 643 | CAN/ULC-S113 is printed once, as in the PDF (the website expanded the reference and repeated the title). -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote68.para1">CAN/ULC-S113, "Standard Specification for Wood Core Doors Meeting the Performance Required by CAN/ULC-S104 for Twenty Minute Fire Rated Closure Assemblies," provides construction details to enable manufacturers to build wood core doors that will provide a <measurement units="metric">20 min</measurement> fire-protection rating without the need for testing. The standard requires each door to be marked with<list type="numbered">
                                 <item>the manufacturer's or vendor's name or identifying symbol,</item>
                                 <item>the words "Fire Door," and</item>
@@ -567,7 +559,6 @@
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote73.para1"/>
             <modify>
                 <text-change xpath-within-target=".//item[2]">
-                    <!-- CLAUDE-AUTOFIX CF-07930 | issue 5040 | The merge engine treats a plain find as a regex, so "(doubles)" matched only "doubles" and the website printed "((side by side))"; an escaped regex gives "(side by side)" as in the PDF. -->
                     <find-replace regex="true">
                         <find>\(doubles\)</find>
                         <replace>(side by side)</replace>
@@ -664,7 +655,6 @@
         <!-- Amendment 374: Modify A-9.13.4.3.(2)(b) and (3)(b)(i)               -->
         <!-- Change note number to (2)(b) and (3)(b), add through-footing text  -->
         <!-- ================================================================== -->
-        <!-- CLAUDE-AUTOFIX CF-08053 | issue 5114 | The merge engine turns a non-regex find into a regex (only spaces are escaped), so the brackets in '(2)(b) and (3)(b)(i)' never matched; an escaped regex renumbers the Note (and its Figure) to A-9.13.4.3.(2)(b) and (3)(b) as in the PDF. -->
         <amendment id="bc-374" sequence="374"
                    description="Modify A-9.13.4.3.(2)(b) and (3)(b)(i) - change number and add through-footing pipe text">
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote91"/>
@@ -718,9 +708,7 @@
                         <number>9.23.3.1.(2)</number>
                         <title>Alternative Nail Sizes</title>
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote115.para1">Where power nails or nails with a diameter smaller than that required by <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art1.table1" display-type="long">Tables 9.23.3.1.</ref> or 9.23.3.5.-C are used to connect framing, the following equations can be used to determine the required spacing or required number of nails.</paragraph>
-                        <!-- CLAUDE-AUTOFIX CF-08080 | issue 6194 | The display equation had no id, so the website could not find it and showed nothing; with an id it renders its LaTeX as in the PDF. -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote115.para2">The maximum spacing can be reduced using the following equation:<equation type="display" xml:id="nbc.divBV2.part9.appendix.appnote115.para2.eq1"><latex>S_{adj} = S_{table} \times (D_{red}/D_{table})^{2}</latex></equation>where<list type="variable"><item><variable>S<sub>adj</sub></variable><description>= adjusted nail spacing ≥ 20 × nail diameter,</description></item><item><variable>S<sub>table</sub></variable><description>= nail spacing required by <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art4.table1" display-type="long"/> or 9.23.3.5.-A to 9.23.3.5.-C,</description></item><item><variable>D<sub>red</sub></variable><description>= nail diameter smaller than that required by <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art1.table1" display-type="long"/>, or 9.23.3.5.-C, and</description></item><item><variable>D<sub>table</sub></variable><description>= nail diameter required by <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art1.table1" display-type="long"/> or 9.23.3.5.-C.</description></item></list></paragraph>
-                        <!-- CLAUDE-AUTOFIX CF-08081 | issue 6195 | The display equation had no id, so the website could not find it and showed nothing; with an id it renders its LaTeX as in the PDF. -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote115.para3">The number of nails can be increased using the following equation:<equation type="display" xml:id="nbc.divBV2.part9.appendix.appnote115.para3.eq1"><latex>N_{adj} = N_{table} \times (D_{table}/D_{red})^{2}</latex></equation>where<list type="variable"><item><variable>N<sub>adj</sub></variable><description>= adjusted number of nails,</description></item><item><variable>N<sub>table</sub></variable><description>= number of nails required by <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art4.table1" display-type="long"/> or 9.23.3.5.-A to 9.23.3.5.-C,</description></item><item><variable>D<sub>table</sub></variable><description>= nail diameter required by <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art1.table1" display-type="long"/> or 9.23.3.5.-C, and</description></item><item><variable>D<sub>red</sub></variable><description>= nail diameter smaller than that required by <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art1.table1" display-type="long"/> or 9.23.3.5.-C.</description></item></list></paragraph>
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote115.para4">Note that nails should be spaced no less than <measurement units="metric">55 mm</measurement> apart—to avoid splitting of framing lumber.</paragraph>
                     </application-note>
@@ -756,7 +744,6 @@
                                 <colspec colname="col6" colwidth="*"/>
                                 <colspec colname="col7" colwidth="*"/>
                                 <colspec colname="col8" colwidth="*"/>
-                                <!-- CLAUDE-AUTOFIX CF-08089 | issue 5131 | Header cells span two rows and Minimum Specification of Fasteners spans its two sub-columns once; the GWB fastener cells span the GWB-O to GWB-D rows once, as in the PDF. -->
                                 <thead>
                                     <row>
                                         <entry align="center" rowspan="2">Reference Framing Type</entry>
@@ -925,7 +912,6 @@
                                 <item xml:id="nbc.divBV2.part9.appendix.appnote127.list1.item1">A short-term load duration factor, K<sub>D</sub>, of 1.25 was used for the calculation of resistance to wind and seismic shear forces.</item>
                                 <item xml:id="nbc.divBV2.part9.appendix.appnote127.list1.item2">The ductility- and overstrength-related seismic force modification factors, R<sub>d</sub> and R<sub>o</sub>, were assumed to have the values listed in the following table:</item>
                             </list></paragraph>
-                        <!-- CLAUDE-AUTOFIX CF-10784 | issue 551 | The PDF prints this table without a number or title (it follows 'listed in the following table:'), so the table has no title (also CF-08176). -->
                         <table xml:id="nbc.divBV2.part9.appendix.appnote127.table1">
                             <tgroup cols="3">
                                 <colspec colname="col1" colwidth="3*"/>
@@ -1101,7 +1087,6 @@
                         <number>9.23.13.4.</number>
                         <title>Braced Wall Bands</title>
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote130.para1"><ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art4" display-type="long"/> specifies the required characteristics of braced wall bands and their position in the building. <ref type="internal" target="nbc.divBV2.part9.appendix.appnote130.figure1" display-type="long" pretext="Figures"/><ref type="internal" target="nbc.divBV2.part9.appendix.appnote130.figure2" display-type="long" pretext=","/><ref type="internal" target="nbc.divBV2.part9.appendix.appnote130.figure3" display-type="long" pretext="and"/> illustrate these requirements.</paragraph>
-                        <!-- CLAUDE-AUTOFIX CF-10401 | issue 1644 | The title of Figure A-9.23.13.4.-A lists Clauses 9.23.13.4.(1)(b), (c) and (d), as in the PDF. -->
                         <figure xml:id="nbc.divBV2.part9.appendix.appnote130.figure1">
                             <title>Braced wall bands in an example building section [<ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art4.sent1.clause2" display-type="long" pretext="Clauses"/>, (c) <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art4.sent1.clause4" display-type="short" pretext="and"/>]</title>
                             <graphic src="graphics/eg/006/eg00682a" alt="Braced wall bands in an example building section [Clauses 9.23.13.4.(1)(a), (b), (c) and (d)]"/>
@@ -1136,10 +1121,6 @@
                             <title>Identifying and Spacing Adjacent Non-Parallel Braced Wall Bands</title>
                             <paragraph xml:id="nbc.divBV2.part9.appendix.appnote131.div1.para1">Identifying the adjacent braced wall band and the spacing between braced wall bands is more complicated where the building plan is not orthogonal.</paragraph>
                             <paragraph xml:id="nbc.divBV2.part9.appendix.appnote131.div1.para2">Where the plan is triangular, all braced wall bands intersect with the subject braced wall band. The prescriptive requirements in Part 9 do not apply to these cases and the building must be designed according to Part 4 with respect to lateral load resistance.</paragraph>
-                            <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:5209 Reference 3cd4c9f3d9 -->
-                            <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:5210 Reference 6000cf10bd -->
-                            <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:5211 Reference 1474960750 -->
-                            <!-- CLAUDE-AUTOFIX base32-683 | issue 683 | The list numbers 1. to 4. come from the numbered list only; the typed "1.", "2.", "3.", "4." are removed so each prints once, as in the PDF. -->
                             <paragraph xml:id="nbc.divBV2.part9.appendix.appnote131.div1.para3">Where the braced wall bands are not parallel, the adjacent band is identified as follows using <ref type="internal" target="nbc.divBV2.part9.appendix.appnote131.figure2" display-type="long">Figure Table A-9.23.13.5.-B</ref> as an example: <list type="numbered">
                                     <item xml:id="nbc.divBV2.part9.appendix.appnote131.div1.para3.item1">Determine the mid-point of the centre line of the subject braced wall band (A);</item>
                                     <item xml:id="nbc.divBV2.part9.appendix.appnote131.div1.para3.item2">Project a perpendicular line from this mid-point (B);</item>
@@ -1177,9 +1158,7 @@
                     <application-note xml:id="nbc.divBV2.part9.appendix.appnote133a">
                         <number>9.23.13.5.(3) and (4)</number>
                         <title>Connection of Braced Wall Panels to Roof Framing</title>
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:5215 Incorrect Content fd9fa6ec9a -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote133a.para1">Braced wall panels that are sheathed with gypsum board alone have a significantly lower lateral resistance than woodsheathed braced wall panels. For gypsum-sheathed braced wall panels, the typical lateral bracing of trusses is usually adequate to transfer the lateral loads from the bottom chords to the top chords of the truss.</paragraph>
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9168 Punctuation 78bc075280 -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote133a.para2">The connection of interior gypsum-sheathed braced wall panels to trusses also needs to accommodate vertical movement of the roof framing in order to facilitate “truss uplift” and to prevent the gypsum board from cracking.</paragraph>
                         <figure xml:id="nbc.divBV2.part9.appendix.appnote133a.figure1">
                             <title>Wood-sheathed braced wall panel to roof framing connection details (Sentence 9.23.13.5.(3)(a) and (b))</title>
@@ -1205,9 +1184,6 @@
                     <application-note xml:id="nbc.divBV2.part9.appendix.appnote133b">
                         <number>9.23.13.6.(1)</number>
                         <title>Materials in Braced Wall Panels</title>
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:5216 Incorrect Content fcd544e249 -->
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9995 Punctuation 4903f13a1a -->
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9996 Punctuation 8a558fea1c -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote133b.para1">Clause 9.23.13.6.(1)(a) describes wood-based exterior braced wall panels, which includes gypsum board on the interior, ‘regularly attached’ according to Subsection 9.29.5. This corresponds with framing types WSP-A, WSP-B, WSP-C, WSP-D, WSP F and DWB, with GWB-O on the interior, as described in 9.23.3.5.(3). Clause 9.23.13.6.(1)(b) describes exterior braced wall panels sheathed with gypsum board only, typically applied to the interior side of the exterior walls, accommodating the option of no wood-based structural sheathing on the exterior side of the braced walls. This corresponds to framing types GWB-O, GWB-A, GWB-B, GWB-F, and GWB-H.</paragraph>
                     </application-note>
                 </new-content>
@@ -1251,8 +1227,6 @@
                     <application-note xml:id="nbc.divBV2.part9.appendix.appnote134a">
                         <number>9.23.13.6.(5)</number>
                         <title>Mixed Braced Wall Panel Framing Types in Braced Wall Bands</title>
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9997 Punctuation dbcecebf64 -->
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9998 Punctuation 70bd5a2fc7 -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote134a.para1">The primary reason for mixed braced wall panel framing types is to accommodate where an interior GWB-sheathed braced wall panel framing type aligns with an exterior WSP braced wall panel framing type, along the same braced wall panel as shown in the plan view below. This permission is restricted to GWB- and ‘low strength’ WSP-sheathed framing types A and B. Mixing high strength or very stiff walls with low strength or less stiff walls has not been sufficiently studied and therefore requires analysis based on engineering principles.</paragraph>
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote134a.para2">This appendix note provides examples of complying with the requirements of Sentence 9.23.13.6.(5) when mixed braced wall panels are present along a braced wall band. Example 1 is the reference case without mixed sheathing types. Compliance to requirements in Clause 9.23.13.6.(5)(a) is demonstrated in Example 2, for the same braced wall band in Example 1.</paragraph>
                         <note-division xml:id="nbc.divBV2.part9.appendix.appnote134a.div1">
@@ -1529,12 +1503,7 @@
                     <application-note xml:id="nbc.divBV2.part9.appendix.appnote134d">
                         <number>9.23.13.8.</number>
                         <title>Foundation Cripple Walls</title>
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9779 Punctuation 9b62b0b83e -->
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9780 Punctuation fdb59114e2 -->
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9781 Punctuation 5a11dae43e -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote134d.para1">Cripple walls are also known as “pony walls” or “knee walls.” In Section 9.23., the term “cripple walls” refers to short wood-frame stud walls extending from the top of the foundation wall to the underside of the lowest floor framing.</paragraph>
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9782 Punctuation ee1a2a3cba -->
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:10052 Punctuation 935bb56dcb -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote134d.para2">Studies have demonstrated that wood-frame foundation walls with low racking resistance, such as unbraced or insufficiently braced cripple walls, do not have adequate capacity to resist seismic loading. Such walls have led to the failure of buildings in earthquakes. Where cripple walls do not meet the conditions of Sentences 9.23.13.8.(2) to (4), they need to be considered as an additional storey, or designed in accordance with Part 4 to ensure that they resist both in-plane and out-of-plane forces. Information on cripple walls can be found in the Commentary entitled Design for Seismic Effects in the “Structural Commentaries (User’s Guide – NBC 2020: Part 4 of Division B).”</paragraph>
                     </application-note>
                 </new-content>
@@ -1932,7 +1901,6 @@
                                         <entry align="center">NAFFVA</entry>
                                         <entry align="center">Non-NAFFVA</entry>
                                     </row>
-                                    <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:5280 Incorrect Content 0fe75ce2d5 -->
                                     <row xml:id="nbc.divBV2.part9.appendix.appnote199a.tableA.row3">
                                         <entry align="center">9.32.4.1.(1)</entry>
                                         <entry align="center">No</entry>
@@ -2281,7 +2249,6 @@
                 <new-content source="bc">
                     <table xml:id="nbc.divBV2.part9.appendix.appnote215.table1">
                         <title>Energy Efficiency Compliance Options for Part 9 Buildings</title>
-                        <!-- CLAUDE-AUTOFIX CF-04705 | issue 1456 | "Forming Part of ..." line under the title, as in the PDF. -->
                         <forming-part>
                             <ref type="internal" target="nbc.divBV2.part9.appendix.appnote215" display-type="long"/>
                         </forming-part>
@@ -2298,13 +2265,9 @@
                                 </row>
                                 <row xml:id="nbc.divBV2.part9.appendix.appnote215.table1.rowh2">
                                     <entry align="center"/>
-                                    <!-- CLAUDE-AUTOFIX CF-06087 | issue 3222 | References to Section 9.37/9.38 elements that do not exist now point to the matching 9.36 element, as in the PDF (9.36 = Energy Efficiency). -->
                                     <entry align="center">NBC <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2" display-type="number"/><ref type="internal" target="nbc.divBV2.part9.sect36.subsect4" display-type="long" pretext="to"/> (Prescriptive)</entry>
-                                    <!-- CLAUDE-AUTOFIX CF-06087 | issue 3222 | References to Section 9.37/9.38 elements that do not exist now point to the matching 9.36 element, as in the PDF (9.36 = Energy Efficiency). -->
                                     <entry align="center">NBC <ref type="internal" target="nbc.divBV2.part9.sect36.subsect5" display-type="number"/> (Performance)</entry>
-                                    <!-- CLAUDE-AUTOFIX CF-06087 | issue 3222 | References to Section 9.37/9.38 elements that do not exist now point to the matching 9.36 element, as in the PDF (9.36 = Energy Efficiency). -->
                                     <entry align="center"><ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long"/> (Energy Step Code)</entry>
-                                    <!-- CLAUDE-AUTOFIX CF-08397 | issue 5318 | The NECB column header of Table A-9.36.1.3. prints 'NECB', as in the PDF, not the full standard title. -->
                                     <entry align="center"><ref type="standard" target="nrcc-necb" standardId="nrcc-necb" ref-style="abbr"/></entry>
                                 </row>
                             </thead>
@@ -2352,7 +2315,6 @@
                         </tgroup>
                         <table-notes>
                             <note>(1) The walls that enclose a common space are excluded from the calculation of floor area of that common space.</note>
-                            <!-- CLAUDE-AUTOFIX CF-06087 | issue 3222 | References to Section 9.37/9.38 elements that do not exist now point to the matching 9.36 element, as in the PDF (9.36 = Energy Efficiency). -->
                             <note>(2) For <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2" display-type="long" pretext="Subsection"/> to <ref type="internal" target="nbc.divBV2.part9.sect36.subsect4" display-type="number"/> compliance option, see <ref type="internal" target="nbc.divBV2.part9.sect36.subsect1.art3.sent7" display-type="long"/> and <ref type="internal" target="nbc.divBV2.part9.sect36.subsect1.art3.sent8" display-type="number"/>.</note>
                         </table-notes>
                     </table>
@@ -2397,7 +2359,6 @@
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote236.para1"/>
             <replace preserve-references="false">
                 <new-content source="bc">
-                    <!-- CLAUDE-AUTOFIX CF-06087 | issue 3222 | References to Section 9.37/9.38 elements that do not exist now point to the matching 9.36 element, as in the PDF (9.36 = Energy Efficiency). -->
                     <paragraph xml:id="nbc.divBV2.part9.appendix.appnote236.para1">Site-built windows are often installed in custom-built homes or in unique configurations for which manufactured units are not available. <ref type="internal" target="nbc.divBV2.part9.sect7.subsect4.art1" display-type="long"/> requires windows, doors and skylights to conform to either the standards referenced in <ref type="internal" target="nbc.divBV2.part9.sect7.subsect4.art2" display-type="long"/> or to Part 5. Regardless of the compliance path chosen, the requirements of <ref type="internal" target="nbc.divBV2.part9.sect7" display-type="long" pretext="Section"/> and <ref type="internal" target="nbc.divBV2.part9.sect37" display-type="number"/> must also be met. Windows, doors and skylights and other glazed products that comply with Part 5 and are installed in a Part 9 building may use the site-built provisions of <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2.art7.sent3" display-type="long"/> rather than complying with the requirements in <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2.art7.sent1" display-type="long"/>.</paragraph>
                 </new-content>
             </replace>
@@ -2442,13 +2403,7 @@
                     <application-note xml:id="nbc.divBV2.part9.appendix.appnote295a">
                         <number>9.36.6.2.</number>
                         <title>Floor Area in the Energy Step Code</title>
-                        <!-- CLAUDE-AUTOFIX CF-08592 | issue 5452 | The PDF prints this paragraph without a final period. -->
-                        <!-- CLAUDE-AUTOFIX CF-06087 | issue 3222 | References to Section 9.37/9.38 elements that do not exist now point to the matching 9.36 element, as in the PDF (9.36 = Energy Efficiency). -->
-                        <!-- CLAUDE-AUTOFIX CF-10669 | issue 762 | "Sentence 10.2.3.2.(2) of Division B, and Sentence 2.2.8.3.(3) of Division C", as in the PDF. -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote295a.para1">The words floor area, as used in <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6.art2.sent1" display-type="long"/>, <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6.art2.sent3" display-type="long"/>, <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6.art3.sent1" display-type="long"/>, <ref type="internal" target="nbc.divB.part10.sect2.subsect3.art2.sent1" display-type="long"/>, and <ref type="internal" target="nbc.divB.part10.sect2.subsect3.art2.sent2" display-type="long"/> of Division B, and <ref type="internal" target="nbc.divC.part2.sect2.subsect8.art3.sent3" display-type="long"/> are not italicized, to differentiate them from the defined term <ref type="term" target="flr-r">floor area</ref> in <ref type="internal" target="nbc.divA.part1.sect4.subsect1.art2" display-type="long"/></paragraph>
-                        <!-- CLAUDE-AUTOFIX CF-08592 | issue 5458 | The PDF prints this paragraph without a final period. -->
-                        <!-- CLAUDE-AUTOFIX CF-06087 | issue 3222 | References to Section 9.37/9.38 elements that do not exist now point to the matching 9.36 element, as in the PDF (9.36 = Energy Efficiency). -->
-                        <!-- CLAUDE-AUTOFIX CF-10669 | issue 762 | "Sentence 10.2.3.2.(2) of Division B, and Sentence 2.2.8.3.(3) of Division C", as in the PDF. -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote295a.para2">Different modelling approaches identify the applicable floor area in various ways (e.g. modelled floor area, heated floor area, treated floor area, etc.) and the use of the words floor area in <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6.art2.sent1" display-type="long"/>, <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6.art2.sent3" display-type="long"/>, <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6.art3.sent1" display-type="long"/>, <ref type="internal" target="nbc.divB.part10.sect2.subsect3.art2.sent1" display-type="long"/>, and <ref type="internal" target="nbc.divB.part10.sect2.subsect3.art2.sent2" display-type="long"/> of Division B, and <ref type="internal" target="nbc.divC.part2.sect2.subsect8.art3.sent3" display-type="long"/> is intended to accommodate the various modelling approaches</paragraph>
                     </application-note>
                 </new-content>
@@ -2470,7 +2425,6 @@
                     <application-note xml:id="nbc.divBV2.part9.appendix.appnote295b">
                         <number>9.36.6.2.(1)(f)</number>
                         <title>Auxiliary HVAC Equipment</title>
-                        <!-- CLAUDE-AUTOFIX CF-08599 | issue 5459 | Note A-9.36.6.2.(1)(f) ends 'of the NECB' without a final period, as in the PDF, not with the full standard title. -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote295b.para1">This category of equipment generally includes cooling tower fans, humidifiers and other devices that do not directly fall under one of the other categories listed in Sentence 8.4.2.2.(1) of the <ref type="standard" target="nrcc-necb" standardId="nrcc-necb" ref-style="abbr"/></paragraph>
                     </application-note>
                 </new-content>
@@ -2512,7 +2466,6 @@
                     <application-note xml:id="nbc.divBV2.part9.appendix.appnote295c">
                         <number>9.36.6.2.(2)</number>
                         <title>Term "House"</title>
-                        <!-- CLAUDE-AUTOFIX CF-06087 | issue 3222 | References to Section 9.37/9.38 elements that do not exist now point to the matching 9.36 element, as in the PDF (9.36 = Energy Efficiency). -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote295c.para1">The term "house" is used for consistency and is intended to be applied to both houses and buildings within the scope of <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long"/> and <ref type="internal" target="nbc.divBV2.part9.sect38" display-type="long"/>. Except for houses with a <ref type="term" target="scndrst">secondary suite</ref>, when a building contains more than one house or suite, the requirements of <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long"/> and <ref type="internal" target="nbc.divBV2.part9.sect38" display-type="long"/> apply to the entire building.</paragraph>
                     </application-note>
                 </new-content>
@@ -2538,7 +2491,6 @@
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote295d.para2">Tables 9.36.6.3.-A to 9.36.6.3.-F are organized in ranges of degree-days below 18°C, beginning from lower degree-days below 18°C to higher. In order to calculate the adjusted thermal energy demand intensity requirement, it is necessary to use values from other Tables as variables. For buildings in locations where the degree-days below 18°C value is less than 6999, the applicable thermal energy demand intensity value is subtracted from the higher thermal energy demand intensity value in a subsequent Table, for the same step. For buildings in locations where the degree-days below 18°C value is equal to or greater than 7000, the lower thermal energy demand intensity value in the preceding Table is subtracted from the applicable thermal energy demand intensity value, for the same step. The lowest degree-days below 18°C value is the value at the lowest end of the range, for example using Table 9.36.6.3.-C, the lowest degree-days below 18°C value to which the Table applies is 4000.</paragraph>
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote295d.para3">Table A-9.36.6.3.(4) provides thermal energy demand intensity values calculated using the formulas provided listed by degree-days below 18°C in increments of 100.</paragraph>
                         <table xml:id="nbc.divBV2.part9.appendix.appnote295d.table1">
-                            <!-- CLAUDE-AUTOFIX CF-08606 | issue 10293 | The PDF title has no "Table A-9.36.6.3.(4)" prefix; the website already prints the table label above it. -->
                             <title>Thermal Energy Demand Intensity Budgets by 100 Degree-Days Below 18°C Increments</title>
                             <tgroup cols="5">
                                 <colspec colname="col1" colwidth="1*"/>
@@ -2639,7 +2591,6 @@
                     <application-note xml:id="nbc.divBV2.part9.appendix.appnote295e">
                         <number>9.36.6.3.(5)(b)</number>
                         <title>Percent Improvement</title>
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:9799 Punctuation 85c0ec316c -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote295e.para1">The term “percent improvement” expresses the energy performance of the proposed house relative to the reference house in terms of the energy use of the house or building for space heating, hot water and ventilation.</paragraph>
                     </application-note>
                 </new-content>
@@ -2703,7 +2654,6 @@
                     <application-note xml:id="nbc.divBV2.part9.appendix.appnote295h">
                         <number>9.36.6.5.(1)</number>
                         <title>Reference House and Proposed House</title>
-                        <!-- CLAUDE-AUTOFIX CF-06087 | issue 3222 | References to Section 9.37/9.38 elements that do not exist now point to the matching 9.36 element, as in the PDF (9.36 = Energy Efficiency). -->
                         <paragraph xml:id="nbc.divBV2.part9.appendix.appnote295h.para1">The terms "reference house" and "proposed house" have the same meanings as in <ref type="internal" target="nbc.divBV2.part9.sect36.subsect5" display-type="long"/> and they apply to energy models for both houses and multi-unit residential buildings. The term "house" is used for consistency and is intended to be applied to both houses and buildings within the scope of <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long"/>.</paragraph>
                     </application-note>
                 </new-content>
@@ -2891,7 +2841,7 @@ storey.</item>
             </replace>
         </amendment>
 
-        <amendment id="bc-qa-4321f71b64" sequence="686" description="Issue 5234 Formatting at B.A-9.25.5.1.(1).Tbl1#Row1.Col2">
+        <amendment id="bc-2586" sequence="686" description="Correct formatting at B.A-9.25.5.1.(1).Tbl1#Row1.Col2">
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote152.table1.row1"/>
             <replace preserve-references="true">
                 <new-content source="bc">
@@ -2904,7 +2854,7 @@ storey.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-6cbf4e5524" sequence="710" description="Issue 5125 Incorrect Content at B.A-9.17.2.2.(2)">
+        <amendment id="bc-2587" sequence="710" description="Correct content at B.A-9.17.2.2.(2)">
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote98.para1"/>
             <replace preserve-references="true">
                 <new-content source="bc">
@@ -2920,7 +2870,7 @@ storey.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-7fbee11edc" sequence="711" description="Issue 5243 Incorrect Content at B.A-9.27.2.2">
+        <amendment id="bc-2588" sequence="711" description="Correct content at B.A-9.27.2.2">
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote163.para1"/>
             <replace preserve-references="true">
                 <new-content source="bc">
@@ -2941,7 +2891,7 @@ storey.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-7b47ce4f06" sequence="741" description="Issue 10000 Punctuation at B.A-9.36.2.11">
+        <amendment id="bc-2589" sequence="741" description="Correct punctuation at B.A-9.36.2.11">
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote249.div1.para1"/>
             <replace preserve-references="true">
                 <new-content source="bc">
@@ -2959,8 +2909,7 @@ storey.</item>
                 </new-content>
             </replace>
         </amendment>
-        <!-- CLAUDE-AUTOFIX CF-09998 | issue 2672 | Note A-9.32.3.1.(1), Prescriptive Approach: "included in the British Columbia Building Code" instead of "the NBC", as in the PDF. -->
-        <amendment id="bc-autofix-cf09998" sequence="742" description="Replace NBC with British Columbia Building Code in Note A-9.32.3.1.(1) Prescriptive Approach">
+        <amendment id="bc-2590" sequence="742" description="Replace NBC with British Columbia Building Code in Note A-9.32.3.1.(1) Prescriptive Approach">
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote188.div2.para1"/>
             <modify>
                 <text-change xpath-within-target="text()">
@@ -2971,8 +2920,7 @@ storey.</item>
                 </text-change>
             </modify>
         </amendment>
-        <!-- CLAUDE-AUTOFIX CF-08461 | issue 6248 | Figure A-9.36.2.5.(5)-A caption cites Sentence 9.36.2.5.(5), as in the PDF (the base text had 9.38.2.5.(5)). -->
-        <amendment id="bc-autofix-cf08461-fig1" sequence="743" description="Correct Sentence reference 9.36.2.5.(5) in caption of Figure A-9.36.2.5.(5)-A">
+        <amendment id="bc-2591" sequence="743" description="Correct Sentence reference 9.36.2.5.(5) in caption of Figure A-9.36.2.5.(5)-A">
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote229.figure1"/>
             <replace preserve-references="true">
                 <new-content source="bc">
@@ -2983,8 +2931,7 @@ storey.</item>
                 </new-content>
             </replace>
         </amendment>
-        <!-- CLAUDE-AUTOFIX CF-08462 | issue 6249 | Figure A-9.36.2.5.(5)-B caption cites Sentence 9.36.2.5.(5), as in the PDF (the base text had 9.38.2.5.(5)). -->
-        <amendment id="bc-autofix-cf08461-fig2" sequence="744" description="Correct Sentence reference 9.36.2.5.(5) in caption of Figure A-9.36.2.5.(5)-B">
+        <amendment id="bc-2592" sequence="744" description="Correct Sentence reference 9.36.2.5.(5) in caption of Figure A-9.36.2.5.(5)-B">
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote229.figure2"/>
             <replace preserve-references="true">
                 <new-content source="bc">

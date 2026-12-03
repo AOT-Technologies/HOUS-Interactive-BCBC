@@ -31,6 +31,7 @@ import {
 } from '../../lib/stores/appendix-store';
 import { useSpectablesStore, type Spectables } from '../../lib/stores/spectables-store';
 import { useFrontMatterStore } from '../../lib/stores/front-matter-store';
+import { showPartSeeAlsoOnSectionPage } from '../../lib/part-see-also';
 import { useIndexConversionsStore } from '../../lib/stores/index-conversions-store';
 import { useNavigationStore, NavigationNode } from '../../stores/navigation-store';
 import { useEquationStore } from '../../stores/equation-store';
@@ -1339,7 +1340,6 @@ export const ReadingView: React.FC<ReadingViewProps> = ({
     return 'Note';
   };
 
-  // CLAUDE-AUTOFIX CF-08312 | issue 5261 | Figure numbers the PDF prints for appendix Notes whose figures are numbered by Sentence (in figure order).
   const APPENDIX_NOTE_FIGURE_NUMBERS: Record<string, string[]> = {
     'A-9.32.3.4.': [
       'A-9.32.3.4.(2)',
@@ -1427,7 +1427,6 @@ export const ReadingView: React.FC<ReadingViewProps> = ({
 
     appendBlockNumbers(note);
 
-    // CLAUDE-AUTOFIX CF-08312 | issue 5261 | The PDF numbers the 6 figures of Note A-9.32.3.4. by the Sentence they illustrate, not -A to -F.
     const pdfFigureNumbers = APPENDIX_NOTE_FIGURE_NUMBERS[noteNumber];
     if (pdfFigureNumbers) {
       Array.from(figureNumberById.keys()).forEach((id, index) => {
@@ -1694,12 +1693,17 @@ export const ReadingView: React.FC<ReadingViewProps> = ({
       kind: 'application-note',
       referenceId: note.id,
     };
+    const noteTitle = note.title?.trim() || '';
+    const displayNoteTitle =
+      noteTitle && note.id.startsWith('nbc.divB.part1.appendix.') && !/[.?!:]$/.test(noteTitle)
+        ? `${noteTitle}.`
+        : noteTitle;
 
     return (
       <article key={note.id} id={note.id} className="reading-view__appendix-note">
         <h3 className="reading-view__appendix-note-title">
           {noteLabel}
-          {note.title ? ` ${note.title}` : ''}
+          {displayNoteTitle ? ` ${displayNoteTitle}` : ''}
         </h3>
         <div className="reading-view__appendix-note-content">
           {renderAppendixBlock(note, interactive, numberOverrides, noteContext)}
@@ -1744,7 +1748,7 @@ export const ReadingView: React.FC<ReadingViewProps> = ({
     }
 
     if (modalData.mode === 'part' && modalData.part) {
-      return <PartRenderer part={modalData.part} queryString={queryString} />;
+      return <PartRenderer part={modalData.part} queryString={queryString} effectiveDate={effectiveDate} />;
     }
 
     if (modalData.mode === 'appnote' && modalData.note) {
@@ -1961,6 +1965,7 @@ export const ReadingView: React.FC<ReadingViewProps> = ({
             <PartRenderer
               part={currentPartNode}
               queryString={queryString}
+              effectiveDate={effectiveDate}
             />
           </div>
           <PrintFooter />
@@ -2256,6 +2261,7 @@ export const ReadingView: React.FC<ReadingViewProps> = ({
         ? `${divisionLabel} - ${sectionNumberPrefix}.${subtree.subsection.number} ${subtree.subsection.title} PDF`
         : `${divisionLabel} - ${sectionNumberPrefix} ${resolvedSection.title} PDF`;
   const sectionViewPartTitle = currentPartNode?.title || slug[1];
+  const showPartSeeAlso = showPartSeeAlsoOnSectionPage(currentPartNode, resolvedSection.id, subtree.mode);
 
   return (
     <CrossReferenceContext.Provider
@@ -2264,7 +2270,13 @@ export const ReadingView: React.FC<ReadingViewProps> = ({
       <div className="reading-view" ref={contentContainerRef}>
         <ReadingViewHeader pdfLabel={pdfLabel} />
         <div className="reading-view__content">
-          <PartTitle title={sectionViewPartTitle} />
+          <PartTitle
+            title={sectionViewPartTitle}
+            seeAlso={showPartSeeAlso ? currentPartNode?.see_also : undefined}
+            seeAlsoRevisions={showPartSeeAlso ? currentPartNode?.see_also_revisions : undefined}
+            effectiveDate={effectiveDate}
+            partId={currentPartNode?.id}
+          />
           {subtree.mode === 'section' && (
             <SectionRenderer
               section={resolvedSection}

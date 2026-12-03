@@ -17,7 +17,7 @@
     </metadata>
 
     <!-- ================================================================== -->
-    <!-- GLOBAL TEXT REPLACEMENTS (BBC-329)                                 -->
+    <!-- GLOBAL TEXT REPLACEMENTS                                           -->
     <!-- The NBC source wraps every inline formula in <f>, which reaches    -->
     <!-- the canonical MathML as a literal <mtext>[f]</mtext> marker shown  -->
     <!-- on the website (e.g. "peak factor calculated as [f] ..."). The     -->
@@ -83,7 +83,6 @@
                    description="Add CSA A344.2 reference for steel pallet storage racks in Article 4.1.8.18.(13)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art18.sent13"/>
             <modify>
-                <!-- CLAUDE-AUTOFIX CF-02385 | issue 1273 | Restored "the" in "Standard for the design" and "provided the design", as in the PDF. -->
                 <element-replace element="text">
                     <new-content source="bc">
                         <text>Free-standing steel pallet storage racks are permitted to be designed according to CSA A344.2, "Standard for the design and construction of steel storage racks," and to resist earthquake effects using rational analysis, provided the design achieves the minimum performance level required by <ref type="internal"
@@ -113,8 +112,7 @@
             </modify>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-02954 | issue 291 | The list in Note A-4.1.8.19.(2) is lettered (a) to (e), as in the PDF, not bulleted. -->
-        <amendment id="bc-autofix-a41819-2-list" sequence="4.5"
+        <amendment id="bc-054" sequence="4.5"
                    description="Note A-4.1.8.19.(2): lettered list as in the BC PDF">
             <target type="canonical-id" id="nbc.divB.part4.appendix.appnote111.para1"/>
             <replace preserve-references="true">
@@ -137,8 +135,7 @@ system components.</item>
             </replace>
         </amendment>
 
-        <!-- CLAUDE-AUTOFIX CF-10640 | issue 364 | Table 4.1.6.10., Case I, Cw column reads 'As stated in 4.1.6.2.(3) and (4)' without the word Sentence, as in the PDF. -->
-        <amendment id="bc-autofix-t41610-case1" sequence="4.6"
+        <amendment id="bc-055" sequence="4.6"
                    description="Table 4.1.6.10.: Case I Cw cell reads 'As stated in 4.1.6.2.(3) and (4)' as in the PDF">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect6.art10.table1.row4"/>
             <modify>
@@ -227,7 +224,6 @@ system components.</item>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- CLAUDE-AUTOFIX CF-03424 | issue 1919 | The title of CSA A440S1 reads '...A440, North American...' here, as in the PDF; the standards table title has 'A440-17'. -->
                         <text>except as permitted in <ref type="internal" target="nbc.divB.part5.sect9.subsect2.art2.sent4" display-type="short"/>, <ref type="standard" target="csaa440S1" standardId="csaa440S1" ref-style="notitle"/>, “Canadian Supplement to AAMA/WDMA/CSA 101/I.S.2/A440, North American Fenestration Standard/Specification for windows, doors, and skylights.”</text>
                     </new-content>
                 </element-replace>
@@ -247,8 +243,6 @@ system components.</item>
             <insert>
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part5.sect9.subsect2.art2.sent4" number="4">
-                        <!-- CLAUDE-AUTOFIX CF-03431 | issue 9956 | The PDF prints Section 5.2 without a final period here, so the reference carries its own label. -->
-                        <!-- CLAUDE-AUTOFIX CF-03430 | issue 1923 | The Note reference reads Note 5.9.2.2.(4), as in the PDF (was 5.8.2.2.(4)). -->
                         <text>For the purposes of conformance with <ref type="internal" target="nbc.divB.part5.sect9.subsect2.art2.sent1.clause2" display-type="medium"/>, loads and procedures from <ref type="internal" target="nbc.divB.part5.sect2" display-type="long">Section 5.2</ref> may be used instead of the loads and procedures set out in the standard. (See Note 5.9.2.2.(4).)</text>
                     </sentence>
                 </new-content>
@@ -291,15 +285,13 @@ system components.</item>
             <target type="canonical-id" id="nbc.divB.part5.sect9.subsect2.art3.sent1"/>
             <replace preserve-references="true">
                 <new-content source="bc">
-                    <!-- CLAUDE-AUTOFIX CF-03433 | issue 1924 | References Subsection 5.1.4. and Note A-5.9.2.3.(1) as in the PDF (was Article 5.1.4.1. and Note A-5.9.2.2.). -->
                     <sentence xml:id="nbc.divB.part5.sect9.subsect2.art3.sent1" number="1">
                         <text>Windows, doors, skylights and their components that do not conform to <ref type="internal" target="nbc.divB.part5.sect9.subsect2.art2" display-type="long"/> shall be designed and constructed in accordance with <ref type="internal" target="nbc.divB.part5.sect1.subsect4" display-type="long"/>, <ref type="internal" target="nbc.divB.part5.sect4" display-type="long"/> and <ref type="internal" target="nbc.divB.part5.sect6" display-type="long"/> (See <ref type="internal" target="nbc.divB.part5.appendix.appnote45" display-type="short"/>.)</text>
                     </sentence>
                 </new-content>
             </replace>
         </amendment>
-        <!-- CLAUDE-AUTOFIX CF-03437 | issue 1928 | Sentence 5.9.3.2.(1) refers to Subsection 5.1.4. as in the PDF (NBC: Article 5.1.4.1.). -->
-        <amendment id="bc-custom-1113-5932" sequence="12"
+        <amendment id="bc-056" sequence="12"
                    description="Sentence 5.9.3.2.(1) refers to Subsection 5.1.4. as in the BC Building Code">
             <target type="canonical-id" id="nbc.divB.part5.sect9.subsect3.art2.sent1"/>
             <modify>
@@ -315,7 +307,6 @@ system components.</item>
         <!-- Amendment 013: Add sentence about fire-protection rating          -->
         <!-- Article 5.8.3.1 - General                                         -->
         <!-- ================================================================== -->
-        <!-- CLAUDE-AUTOFIX CF-03135 | issue 7385 | Disabled bc-013: it added a second Sentence 5.9.3.1.(2) (with the wrong id part5.sect8...) next to the one from bc-qa-68c9562179, so the website showed Sentence (2) twice; the PDF has it once. -->
         <!-- <amendment id="bc-013" sequence="13"
                    description="Add sentence (2) about fire-protection rating in Article 5.8.3.1">
             <target type="position" 
@@ -330,8 +321,7 @@ system components.</item>
             </insert>
         </amendment> -->
         
-        <!-- CLAUDE-AUTOFIX CF-09902 | issue 308 | Note A-5.9.2.2., Design Values: the Canadian Supplement title reads "AAMA/WDMA/CSA 101/I.S.2/A440" without "-17", as in the PDF. -->
-        <amendment id="bc-autofix-a5922-div1" sequence="13.9"
+        <amendment id="bc-057" sequence="13.9"
                    description="Note A-5.9.2.2. Design Values paragraph: standard title as in the PDF">
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote44.div1.para1"/>
             <replace preserve-references="true">
@@ -368,8 +358,6 @@ system components.</item>
             <modify>
                 <element-replace element="paragraph" position="6">
                     <new-content source="bc">
-                        <!-- CLAUDE-AUTOFIX CF-10098 | issue 304 | CSA S478 without its title, as in the PDF. -->
-                        <!-- CLAUDE-AUTOFIX CF-10098 | issue 303 | CSA S478 without its title, as in the PDF. -->
                         <paragraph xml:id="nbc.divB.part5.appendix.appnote8.para6">It is also noted that CSA S478 contains requirements
                             for actions beyond the scope of the British Columbia Building Code, which may not be the responsibility
                             of the designer, builder or authority having jurisdiction. These include
@@ -432,7 +420,6 @@ system components.</item>
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote43"/>
             <replace preserve-references="true">
                 <new-content source="bc">
-                    <!-- CLAUDE-AUTOFIX CF-03670 | issue 7389 | The PDF numbers this Note A-5.9.2.1.(3) (it sits between A-Table 5.9.1.1. and A-5.9.2.2.); the old Part 5 Section 8 number 5.8.2.1.(3) is not in the PDF. -->
                     <application-note xml:id="nbc.divB.part5.appendix.appnote43" vendor-id="en001183" refs="es007991">
                         <number>5.9.2.1.(3)</number>
                         <title>Airtightness and Watertightness of Windows, Doors, Skylights, Other Fenestration Assemblies and their Components Required to have a Fire-Protection Rating</title>
@@ -450,7 +437,6 @@ system components.</item>
                    description="Add ASTM E 331 and E 547 standards to Note A-5.8.3">
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote47"/>
             <modify>
-                <!-- CLAUDE-AUTOFIX CF-09894 | issue 1155 | The merge engine has no element-change/add-child, so the two ASTM items were never added; the paragraph is now replaced (NBC text unchanged) with ASTM E 331 and E 547 added at the end of the list, as in the PDF. -->
                 <element-replace element="paragraph">
                     <new-content source="bc">
                         <paragraph xml:id="nbc.divB.part5.appendix.appnote47.para1"><ref type="internal" target="nbc.divB.part5.sect9.subsect3" display-type="long"/> references ASTM test methods. The following AAMA standards can also be used to evaluate the performance characteristics of other fenestration assemblies:<list type="bulleted"><item><ref type="standard" target="aama501" standardId="aama501" ref-style="default" ref-punc="comma"/></item><item><ref type="standard" target="aama501.1" standardId="aama501.1" ref-style="default" ref-punc="comma"/></item><item><ref type="standard" target="aama501.2" standardId="aama501.2" ref-style="default" ref-punc="comma"/></item><item><ref type="standard" target="aama501.4" standardId="aama501.4" ref-style="default" ref-punc="comma"/></item><item><ref type="standard" target="aama501.5" standardId="aama501.5" ref-style="default" ref-punc="comma"/> and</item><item><ref type="standard" target="aama501.6" standardId="aama501.6" ref-style="default" ref-punc="period"/></item><item>ASTM E 331, “Water Penetration of Exterior Windows, Skylights, Doors, and Curtain Walls by Uniform Static Air Pressure Difference.”</item><item>ASTM E 547, “Water Penetration of Exterior Windows, Skylights, Doors, and Curtain Walls by Cyclic Static Air Pressure Difference.”</item></list></paragraph>
@@ -539,7 +525,6 @@ system components.</item>
             <insert>
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part6.sect2.subsect1.art5.sent2" number="2">
-                        <!-- CLAUDE-AUTOFIX CF-10095 | issue 312 | The standard is printed as in the PDF (CAN/CSA-B365). -->
                         <text>A solid-fuel burning boiler accepted for use under section 10 of the Safety Standards Act satisfies section 4.1 of CAN/CSA-B365, “Installation Code for Solid-Fuel-Burning Appliances and Equipment.”</text>
                     </sentence>
                 </new-content>
@@ -558,14 +543,13 @@ system components.</item>
             <insert>
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part6.sect3.subsect1.art1.sent5" number="5">
-                        <text>For suites in <ref type="term" target="bldng">buildings</ref> conforming to <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long"/> or <ref type="internal" target="nbc.divB.part10.sect2.subsect3" display-type="number"/>, the outdoor air required by <ref type="internal" target="nbc.divB.part6.sect3.subsect1.art1.sent2" display-type="short"/> shall be supplied directly to each suite by mechanical ventilation through ducting.</text>
+                        <text>For suites in buildings conforming to <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long"/> or <ref type="internal" target="nbc.divB.part10.sect2.subsect3" display-type="number"/>, the outdoor air required by <ref type="internal" target="nbc.divB.part6.sect3.subsect1.art1.sent2" display-type="short"/> shall be supplied directly to each suite by mechanical ventilation through ducting. (See <ref type="internal" target="nbc.divB.part6.appendix.appnote5a" display-type="short"/>.)</text>
                     </sentence>
                 </new-content>
             </insert>
         </amendment>
         
-        <!-- CLAUDE-AUTOFIX CF-10641 | issue 314 | Clause 6.3.2.9.(2)(a) reads "reserved", as in the PDF (it referred to the Reserved Sentences 6.2.1.2.(2) and (3)). -->
-        <amendment id="bc-autofix-6329-2a" sequence="25.1"
+        <amendment id="bc-058" sequence="25.1"
                    description="Replace Clause 6.3.2.9.(2)(a) with reserved">
             <target type="canonical-id" id="nbc.divB.part6.sect3.subsect2.art9.sent2.clause1"/>
             <replace preserve-references="false">
@@ -601,7 +585,18 @@ system components.</item>
              </insert>
              </amendment>
         -->
-        
+        <amendment id="bc-104" sequence="26"
+                   description="Correct Article 6.3.2.14 to Reserved">
+            <target type="canonical-id" id="nbc.divB.part6.sect3.subsect2.art14"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <article xml:id="nbc.divB.part6.sect3.subsect2.art14" number="14">
+                        <title>Reserved</title>
+                    </article>
+                </new-content>
+            </replace>
+        </amendment>
+
         <!-- ================================================================== -->
         <!-- Amendment 027: Replace NPC reference with BC code reference        -->
         <!-- Article 6.3.2.15.(8) - Evaporative Heat Rejection Systems         -->
@@ -625,7 +620,6 @@ system components.</item>
         <!-- Amendment 028: Replace NPC reference with BC code reference        -->
         <!-- Article 6.3.2.15.(10) - Evaporative Heat Rejection Systems        -->
         <!-- ================================================================== -->
-        <!-- CLAUDE-AUTOFIX CL-055 CF-10484 | issue 666 | The whole text is replaced so the NPC reference is really removed, as in the PDF (the find-replace for it never matched: the reference has ref-style and ref-punc). -->
         <amendment id="bc-028" sequence="28"
                    description="Replace National Plumbing Code reference with BC code reference in Article 6.3.2.15.(10)">
             <target type="canonical-id" id="nbc.divB.part6.sect3.subsect2.art15.sent10"/>
@@ -726,8 +720,6 @@ system components.</item>
                             <text>except as provided in <ref type="internal" target="nbc.divB.part6.sect3.subsect4.art4.sent2" display-type="short" pretext="Sentences"/> and <ref type="internal" target="nbc.divB.part6.sect3.subsect4.art4.sent3" display-type="short"/>, be constructed of <ref type="term" target="ncmbtbl">noncombustible</ref> materials compatible with and chemically resistant to the <ref type="term" target="dngr-gd">dangerous goods</ref> vapours and particles being exhausted, and</text>
                         </clause>
                         <clause xml:id="nbc.divB.part6.sect3.subsect4.art4.sent1.clause2" letter="b">
-                            <!-- CLAUDE-AUTOFIX CF-03750 | issue 9962 | The PDF reads exhaust ducts (the defined term plus s), not exhaust duct system. -->
-                            <!-- CLAUDE-AUTOFIX CF-10389 | issue 5303 | The PDF shows the whole word exhaust ducts as the defined term (italic), so the term reference carries the plural s. -->
                             <text>be provided with access doors to permit inspection and maintenance of the fan assembly and <ref type="term" target="xht-dct">exhaust ducts</ref>.</text>
                         </clause>
                     </sentence>
@@ -772,11 +764,6 @@ system components.</item>
                     <article xml:id="nbc.divB.part6.sect9.subsect3.art1" number="1">
                         <title>Carbon Monoxide Alarms</title>
                         <sentence xml:id="nbc.divB.part6.sect9.subsect3.art1.sent1" number="1">
-                            <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:6430 Formatting 021fc44649 -->
-                            <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:6431 Formatting 7e6d050661 -->
-                            <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:6432 Formatting aab33dd0c0 -->
-                            <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:6433 Formatting 5dbf758bd8 -->
-                            <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:6434 Formatting 31488f52bd -->
                             <text>This Article applies to every <ref type="term" target="bldng">building</ref> that contains an <ref type="term" target="mbl-ccpn">assembly occupancy</ref>, a <ref type="term" target="ca-cc">care occupancy</ref> with individual <ref type="term" target="t">suites</ref> or containing sleeping rooms or bed spaces not within a <ref type="term" target="t">suite</ref>, a <ref type="term" target="rdntl-cc">residential occupancy</ref>, a <ref type="term" target="bn-nd-pr">business and personal services occupancy</ref>, or a <ref type="term" target="mrcntl-c">mercantile occupancy</ref>, and that</text>
                             <clause xml:id="nbc.divB.part6.sect9.subsect3.art1.sent1.clause1" letter="a">
                                 <text>is served by or contains a fuel-burning <ref type="term" target="pplnc">appliance</ref>, or</text>
@@ -786,7 +773,6 @@ system components.</item>
                             </clause>
                         </sentence>
                         <sentence xml:id="nbc.divB.part6.sect9.subsect3.art1.sent2" number="2">
-                            <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:6435 Formatting ded2568ca5 -->
                             <text>Carbon monoxide (CO) alarms installed in a <ref type="term" target="rdntl-cc">residential occupancy</ref> or a <ref type="term" target="ca-cc">care occupancy</ref> as required by this Article shall</text>
                             <clause xml:id="nbc.divB.part6.sect9.subsect3.art1.sent2.clause1" letter="a">
                                 <text>conform to <ref type="standard" target="csa6.19" standardId="csa6.19"/>,</text>
@@ -811,7 +797,6 @@ system components.</item>
                             </clause>
                         </sentence>
                         <sentence xml:id="nbc.divB.part6.sect9.subsect3.art1.sent4" number="4">
-                            <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:6436 Formatting dffce7e9e0 -->
                             <text>Except as permitted by <ref type="internal" target="nbc.divB.part6.sect9.subsect3.art1.sent9" display-type="short"/>, where a fuel-burning <ref type="term" target="pplnc">appliance</ref> serves a <ref type="term" target="rdntl-cc">residential occupancy</ref> or a <ref type="term" target="ca-cc">care occupancy</ref> and is installed in a <ref type="term" target="rvc-rm">service room</ref> that is not in a <ref type="term" target="t">suite</ref> of <ref type="term" target="rdntl-cc">residential occupancy</ref> nor in a <ref type="term" target="t">suite</ref> of <ref type="term" target="ca-cc">care occupancy</ref>, a CO alarm shall be installed</text>
                             <clause xml:id="nbc.divB.part6.sect9.subsect3.art1.sent4.clause1" letter="a">
                                 <text>either inside each sleeping room or bed space, or if outside, within <measurement units="metric">5 m</measurement> of each door serving a sleeping room or bed space, measured following corridors and doorways, in every <ref type="term" target="t">suite</ref> of <ref type="term" target="rdntl-cc">residential occupancy</ref> or <ref type="term" target="t">suite</ref> of <ref type="term" target="ca-cc">care occupancy</ref> that shares a wall or floor/ceiling assembly with the <ref type="term" target="rvc-rm">service room</ref>, and</text>
@@ -830,67 +815,45 @@ system components.</item>
                             </clause>
                         </sentence>
                         <sentence xml:id="nbc.divB.part6.sect9.subsect3.art1.sent6" number="6">
-                            <!-- CLAUDE-AUTOFIX CF-03767 | issue 7274 | Restored defined-term italic on the three occupancies to match the PDF (also CF-03768, CF-03769). -->
                             <text>CO alarms installed in an <ref type="term" target="mbl-ccpn">assembly occupancy</ref>, a <ref type="term" target="bn-nd-pr">business and personal services occupancy</ref>, or a <ref type="term" target="mrcntl-c">mercantile occupancy</ref> as required by this Article shall conform to</text>
                             <clause xml:id="nbc.divB.part6.sect9.subsect3.art1.sent6.clause1" letter="a">
-                                <!-- CLAUDE-AUTOFIX CF-10095 | issue 315 | The standard is printed as in the PDF (CAN/CSA-6.19, title case). -->
                                 <text>CAN/CSA-6.19, “Residential Carbon Monoxide Alarming Devices,” notwithstanding the scope of that standard,</text>
                             </clause>
                             <clause xml:id="nbc.divB.part6.sect9.subsect3.art1.sent6.clause2" letter="b">
-                                <!-- CLAUDE-AUTOFIX CF-03773 | issue 2075 | UL 2034 is not in Table 1.3.1.2., so the reference printed its id 'ul2034'; it now prints the number and title as in the PDF. -->
                                 <text><ref type="standard" target="ul2034" standardId="ul2034">UL 2034</ref>, “Standard for Single and Multiple Station Carbon Monoxide Alarms,” notwithstanding the scope of that standard, or</text>
                             </clause>
                             <clause xml:id="nbc.divB.part6.sect9.subsect3.art1.sent6.clause3" letter="c">
                                 <text>good engineering practice.</text>
                             </clause>
-                            <!-- CLAUDE-AUTOFIX CF-01505 | issue 6366 | The PDF prints "(See Note A-6.9.3.1.(6).)" after the Clauses of this BC Sentence; the Sentence had no see-also. -->
                             <see-also xml:id="nbc.divB.part6.sect9.subsect3.art1.sent6.seealso">(See <ref type="internal" target="nbc.divB.part6.appendix.appnote23a" display-type="short">Note A-6.9.3.1.(6)</ref>.)</see-also>
                         </sentence>
                         <sentence xml:id="nbc.divB.part6.sect9.subsect3.art1.sent7" number="7">
-                            <!-- CLAUDE-AUTOFIX CF-03775 | issue 7277 | Restored defined-term italic on appliance and the three occupancies to match the PDF (also CF-03776, CF-03777). -->
                             <text>Except as permitted by <ref type="internal" target="nbc.divB.part6.sect9.subsect3.art1.sent9" display-type="short"/>, where a fuel-burning <ref type="term" target="pplnc">appliance</ref> serves an <ref type="term" target="mbl-ccpn">assembly occupancy</ref>, <ref type="term" target="bn-nd-pr">business and personal services occupancy</ref>, or <ref type="term" target="mrcntl-c">mercantile occupancy</ref>, a CO alarm shall be,</text>
                             <clause xml:id="nbc.divB.part6.sect9.subsect3.art1.sent7.clause1" letter="a">
-                                <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:6439 Formatting 8a4190c429 -->
-                                <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:6440 Formatting 4606cbbdc8 -->
-                                <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:6441 Formatting 02d68969f3 -->
-                                <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:6442 Formatting 413b461dc9 -->
                                 <text>where the fuel-burning <ref type="term" target="pplnc">appliance</ref> is part of a system that could circulate or distribute CO to a <ref type="term" target="t">suite</ref> of <ref type="term" target="mbl-ccpn">assembly occupancy</ref>, <ref type="term" target="bn-nd-pr">business and personal services occupancy</ref> or <ref type="term" target="mrcntl-c">mercantile occupancy</ref>, installed</text>
                                 <subclause xml:id="nbc.divB.part6.sect9.subsect3.art1.sent7.clause1.subclause1" number="1">
-                                    <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:2076 Formatting 10c10e7102 -->
-                                    <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:2077 Formatting 154c92f756 -->
                                     <text>on each <ref type="term" target="tr">storey</ref> of each <ref type="term" target="t">suite</ref> that may be exposed, and</text>
                                 </subclause>
                                 <subclause xml:id="nbc.divB.part6.sect9.subsect3.art1.sent7.clause1.subclause2" number="2">
-                                    <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:2078 Formatting 0e921d48d0 -->
-                                    <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:2079 Formatting 3481c71947 -->
                                     <text>in a <ref type="term" target="t">suite</ref> containing an <emphasis style="italic">assembly major occupancy</emphasis>, each classroom and dedicated gathering room or space, and</text>
                                 </subclause>
                             </clause>
                             <clause xml:id="nbc.divB.part6.sect9.subsect3.art1.sent7.clause2" letter="b">
-                                <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:2080 Formatting cc49eafa77 -->
                                 <text>installed in the room or space in which the fuel-burning <ref type="term" target="pplnc">appliance</ref> is located.</text>
                             </clause>
-                            <!-- CLAUDE-AUTOFIX CF-01505 | issue 6366 | The PDF prints "(See Note A-6.9.3.1.(7).)" after the Clauses of this BC Sentence; the Sentence had no see-also. -->
                             <see-also xml:id="nbc.divB.part6.sect9.subsect3.art1.sent7.seealso">(See <ref type="internal" target="nbc.divB.part6.appendix.appnote23b" display-type="short">Note A-6.9.3.1.(7)</ref>.)</see-also>
                         </sentence>
                         <sentence xml:id="nbc.divB.part6.sect9.subsect3.art1.sent8" number="8">
-                            <!-- CLAUDE-AUTOFIX CF-03779 | issue 7280 | Restored defined-term italic on suite, occupancies and appliance to match the PDF (also CF-03780 to CF-03783). -->
                             <text>Except as permitted by <ref type="internal" target="nbc.divB.part6.sect9.subsect3.art1.sent9" display-type="short"/>, for each <ref type="term" target="t">suite</ref> of <ref type="term" target="mbl-ccpn">assembly occupancy</ref>, <ref type="term" target="bn-nd-pr">business and personal services occupancy</ref>, or <ref type="term" target="mrcntl-c">mercantile occupancy</ref> that shares a wall or floor/ceiling assembly with either a <ref type="term" target="trg-grg">storage garage</ref> or a <ref type="term" target="rvc-rm">service room</ref> containing a fuel-burning <ref type="term" target="pplnc">appliance</ref>, or that is adjacent to either an attic or crawl space to which the <ref type="term" target="trg-grg">storage garage</ref> or a <ref type="term" target="rvc-rm">service room</ref> containing a fuel-burning <ref type="term" target="pplnc">appliance</ref> is also adjacent, a CO alarm shall be installed</text>
                             <clause xml:id="nbc.divB.part6.sect9.subsect3.art1.sent8.clause1" letter="a">
-                                <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:2081 Formatting db82de1f25 -->
-                                <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:2082 Formatting 75ca91b68d -->
                                 <text>on each <ref type="term" target="tr">storey</ref> of the adjacent <ref type="term" target="t">suite</ref>,</text>
                             </clause>
                             <clause xml:id="nbc.divB.part6.sect9.subsect3.art1.sent8.clause2" letter="b">
-                                <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:2083 Formatting 01f8ce2ce6 -->
-                                <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:2084 Formatting 5ed4fb1f3d -->
                                 <text>where the adjacent <ref type="term" target="t">suite</ref> contains an <emphasis style="italic">assembly major occupancy</emphasis>, each classroom and dedicated room or space, and</text>
                             </clause>
                             <clause xml:id="nbc.divB.part6.sect9.subsect3.art1.sent8.clause3" letter="c">
-                                <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:2085 Formatting 7c6c12fc5b -->
                                 <text>in each <ref type="term" target="rvc-rm">service room</ref> containing a fuel-burning <ref type="term" target="pplnc">appliance</ref>.</text>
                             </clause>
-                            <!-- CLAUDE-AUTOFIX CF-01505 | issue 6366 | The PDF prints "(See Note A-6.9.3.1.(8).)" after the Clauses of this BC Sentence; the Sentence had no see-also. -->
                             <see-also xml:id="nbc.divB.part6.sect9.subsect3.art1.sent8.seealso">(See <ref type="internal" target="nbc.divB.part6.appendix.appnote23c" display-type="short">Note A-6.9.3.1.(8)</ref>.)</see-also>
                         </sentence>
                         <sentence xml:id="nbc.divB.part6.sect9.subsect3.art1.sent9" number="9">
@@ -899,7 +862,6 @@ system components.</item>
                                 <text>sound audible signals within the location they serve, as described in <ref type="internal" target="nbc.divB.part6.sect9.subsect3.art1.sent3" display-type="short" pretext="Sentences"/> to <ref type="internal" target="nbc.divB.part6.sect9.subsect3.art1.sent5" display-type="number"/>, <ref type="internal" target="nbc.divB.part6.sect9.subsect3.art1.sent7" display-type="number"/> and <ref type="internal" target="nbc.divB.part6.sect9.subsect3.art1.sent8" display-type="number"/>,</text>
                             </clause>
                             <clause xml:id="nbc.divB.part6.sect9.subsect3.art1.sent9.clause2" letter="b">
-                                <!-- CLAUDE-AUTOFIX CF-10098 | issue 316 | Printed as in the PDF (“Installation of Fire Alarm Systems”). -->
                                 <text>are installed in conformance with CAN/ULC-S524, “Installation of Fire Alarm Systems,” and</text>
                             </clause>
                             <clause xml:id="nbc.divB.part6.sect9.subsect3.art1.sent9.clause3" letter="c">
@@ -948,20 +910,18 @@ system components.</item>
                     <application-note xml:id="nbc.divB.part6.appendix.appnote1a">
                         <number>6.2.1.2.(1)</number>
                         <title>Outdoor Design Conditions</title>
-                        <!-- CLAUDE-AUTOFIX CF-03858 CF-03859 | issue 10134 | Curly apostrophes in building’s and occupants’, as in the PDF. -->
                         <paragraph>In the past, the practice of ventilating buildings with outdoor air assumed that the outdoor air was of better quality than the indoor air. It has become evident that the outdoor air in some areas of Canada may not be of an acceptable quality for ventilating buildings unless certain particles and gases are first removed or reduced. In order to manage the air quality of a building’s indoor environment, thus reducing the potential for adverse effects on occupants’ health, the quality of outdoor air for building ventilation purposes must be addressed.</paragraph>
                     </application-note>
                 </new-content>
             </insert>
         </amendment>
         
-        <!-- CLAUDE-AUTOFIX CF-03913 CF-03914 | issue 7400 | BC repealed Sentences 6.2.1.2.(2) and (3) (both "Reserved" in the PDF) and replaced their guidance by BC Note A-6.2.1.2.(1) (bc-036); the PDF has no Notes A-6.2.1.2.(2) or (3), and nothing refers to them, so the two NBC Notes are deleted. -->
-        <amendment id="bc-autofix-6212-2" sequence="36.1"
+        <amendment id="bc-059" sequence="36.1"
                    description="Delete NBC Note A-6.2.1.2.(2) (Sentence 6.2.1.2.(2) is Reserved in the BC code)">
             <target type="canonical-id" id="nbc.divB.part6.appendix.appnote2"/>
             <delete/>
         </amendment>
-        <amendment id="bc-autofix-6212-3" sequence="36.2"
+        <amendment id="bc-060" sequence="36.2"
                    description="Delete NBC Note A-6.2.1.2.(3) (Sentence 6.2.1.2.(3) is Reserved in the BC code)">
             <target type="canonical-id" id="nbc.divB.part6.appendix.appnote3"/>
             <delete/>
@@ -1037,8 +997,6 @@ system components.</item>
                     <application-note xml:id="nbc.divB.part6.appendix.appnote23a">
                         <number>6.9.3.1.(6)</number>
                         <title>Carbon Monoxide Devices</title>
-                        <!-- CLAUDE-AUTOFIX CF-03773 | issue 2075 | UL 2034 prints its number and title, as in the PDF, not the id 'ul2034'. -->
-                        <!-- CLAUDE-AUTOFIX CF-10095 | issue 321 | The standard is printed as in the PDF (CAN/CSA-6.19, title case). -->
                         <paragraph>Although the scope of CAN/CSA-6.19, “Residential Carbon Monoxide Alarming Devices,” and <ref type="standard" target="ul2034" standardId="ul2034">UL 2034</ref>, “Standard for Single and Multiple Station Carbon Monoxide Alarms,” is limited to carbon monoxide alarms for residential applications, their use may be appropriate in some other locations where they are not subject to excessive contaminants or risk of damage, such as in classrooms and meeting spaces. The designer is also given the option to follow good engineering practice. For example, some carbon monoxide devices used in storage garages may be suitable for use in other applications.</paragraph>
                     </application-note>
                     <application-note xml:id="nbc.divB.part6.appendix.appnote23b">
@@ -1122,7 +1080,7 @@ system components.</item>
         </amendment>
         
         <!-- ================================================================== -->
-        <!-- Amendment 044: Rewrite equation as LaTeX (BBC-329)                 -->
+        <!-- Amendment 044: Rewrite equation as LaTeX                           -->
         <!-- Article 4.1.7.8.(2) - Ce subscript and 0.28 superscript rendered   -->
         <!-- below the line (NBC MathML attaches them to an empty base)        -->
         <!-- ================================================================== -->
@@ -1132,7 +1090,6 @@ system components.</item>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part4.sect1.subsect7.art8.sent2" number="2">
-                        <!-- CLAUDE-AUTOFIX CF-10426 | issue 2089 | Removed the MathJax mpadded wrappers that raised every subscript to the baseline, so Ce, Cg, gp etc. print as subscripts as in the PDF. -->
                         <text>For <ref type="term" target="bldng">buildings</ref> in open terrain, as defined in <ref type="internal" target="nbc.divB.part4.sect1.subsect7.art3.sent5.clause1" display-type="long"/>, the value of C<sub>e</sub> for the design of the main structural system shall be calculated as follows:<equation type="display" xml:id="nbc.divB.part4.sect1.subsect7.art8.sent2.eq1"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow xmlns=""><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>e</mi></mrow></mrow></msub><mo>=</mo><msup><mrow data-mjx-texclass="INNER"><mo data-mjx-texclass="OPEN">(</mo><mfrac><mi>h</mi><mn>10</mn></mfrac><mo data-mjx-texclass="CLOSE">)</mo></mrow><mrow data-mjx-texclass="ORD"><mn>0.28</mn></mrow></msup><mo>,</mo><mstyle scriptlevel="0"><mspace width="1em"></mspace></mstyle><mtext>but</mtext><mtext>&#xA0;</mtext><mn>1.0</mn><mo>&#x2264;</mo><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>e</mi></mrow></mrow></msub><mo>&#x2264;</mo><mn>2.5</mn></mrow></math></equation></text>
                         <see-also xml:id="nbc.divB.part4.sect1.subsect7.art8.sent2.seealso">(See <ref type="internal" target="nbc.divB.part4.appendix.appnote58" display-type="short"/>.)</see-also>
                     </sentence>
@@ -1141,7 +1098,7 @@ system components.</item>
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- Amendment 045: Rewrite equation as LaTeX (BBC-329)                 -->
+        <!-- Amendment 045: Rewrite equation as LaTeX                           -->
         <!-- Article 4.1.7.8.(3) - Ce subscript and 0.50 superscript           -->
         <!-- ================================================================== -->
         <amendment id="bc-045" sequence="45"
@@ -1150,7 +1107,6 @@ system components.</item>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part4.sect1.subsect7.art8.sent3" number="3">
-                        <!-- CLAUDE-AUTOFIX CF-10426 | issue 2089 | Removed the MathJax mpadded wrappers that raised every subscript to the baseline, so Ce, Cg, gp etc. print as subscripts as in the PDF. -->
                         <text>For <ref type="term" target="bldng">buildings</ref> in rough terrain, as defined in <ref type="internal" target="nbc.divB.part4.sect1.subsect7.art3.sent5.clause2" display-type="long"/>, the value of C<sub>e</sub> for the design of the main structural system shall be calculated as follows:<equation type="display" xml:id="nbc.divB.part4.sect1.subsect7.art8.sent3.eq1"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow xmlns=""><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>e</mi></mrow></mrow></msub><mo>=</mo><mn>0.5</mn><msup><mrow data-mjx-texclass="INNER"><mo data-mjx-texclass="OPEN">(</mo><mfrac><mi>h</mi><mn>12.7</mn></mfrac><mo data-mjx-texclass="CLOSE">)</mo></mrow><mrow data-mjx-texclass="ORD"><mn>0.50</mn></mrow></msup><mo>,</mo><mstyle scriptlevel="0"><mspace width="1em"></mspace></mstyle><mtext>but</mtext><mtext>&#xA0;</mtext><mn>0.5</mn><mo>&#x2264;</mo><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>e</mi></mrow></mrow></msub><mo>&#x2264;</mo><mn>2.5</mn></mrow></math></equation></text>
                         <see-also xml:id="nbc.divB.part4.sect1.subsect7.art8.sent3.seealso">(See <ref type="internal" target="nbc.divB.part4.appendix.appnote58" display-type="short"/>.)</see-also>
                     </sentence>
@@ -1159,7 +1115,7 @@ system components.</item>
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- Amendment 046: Rewrite equations as LaTeX (BBC-329)                -->
+        <!-- Amendment 046: Rewrite equations as LaTeX                          -->
         <!-- Article 4.1.7.8.(4) - Cg/gp subscripts, injected "[f]"/"[a]"      -->
         <!-- markers in inline formulas, extra space in "10 m ,"               -->
         <!-- ================================================================== -->
@@ -1169,8 +1125,6 @@ system components.</item>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part4.sect1.subsect7.art8.sent4" number="4">
-                        <!-- CLAUDE-AUTOFIX CF-10426 | issue 2089 | Removed the MathJax mpadded wrappers that raised every subscript to the baseline, so Ce, Cg, gp etc. print as subscripts as in the PDF. -->
-                        <!-- CLAUDE-AUTOFIX CF-10432 | issue 2095 | The size reduction factor s in 4.1.7.8.(4) uses square brackets around both fractions, as in the PDF. -->
                         <text>For the design of the main structural system, C<sub>g</sub> shall be calculated as follows:<equation type="display" xml:id="nbc.divB.part4.sect1.subsect7.art8.sent4.eq1"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow xmlns=""><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>g</mi></mrow></mrow></msub><mo>=</mo><mn>1</mn><mo>+</mo><msub><mi>g</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>p</mi></mrow></mrow></msub><mfrac><mi>&#x3C3;</mi><mi>&#x3BC;</mi></mfrac></mrow></math></equation>where<list type="variable"><item><variable>g<sub>p</sub></variable><description>= peak factor calculated as <equation type="inline" xml:id="nbc.divB.part4.sect1.subsect7.art8.sent4.eq2"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow xmlns=""><msqrt><mn>2</mn><mi>ln</mi><mo data-mjx-texclass="NONE">&#x2061;</mo><mo stretchy="false">(</mo><mi>&#x3BD;</mi><mi>T</mi><mo stretchy="false">)</mo></msqrt><mo>+</mo><mfrac><mn>0.577</mn><msqrt><mn>2</mn><mi>ln</mi><mo data-mjx-texclass="NONE">&#x2061;</mo><mo stretchy="false">(</mo><mi>&#x3BD;</mi><mi>T</mi><mo stretchy="false">)</mo></msqrt></mfrac></mrow></math></equation>, and</description></item><item><variable>σ/μ</variable><description>= <equation type="inline" xml:id="nbc.divB.part4.sect1.subsect7.art8.sent4.eq3"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow xmlns=""><msqrt><mfrac><mi>K</mi><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>e</mi><mi>H</mi></mrow></mrow></msub></mfrac><mrow data-mjx-texclass="INNER"><mo data-mjx-texclass="OPEN">(</mo><mi>B</mi><mo>+</mo><mfrac><mrow><mi>s</mi><mi>F</mi></mrow><mi>&#x3B2;</mi></mfrac><mo data-mjx-texclass="CLOSE">)</mo></mrow></msqrt></mrow></math></equation>,</description></item></list>where<list type="variable"><item><variable>ν</variable><description>= average fluctuation rate calculated as <equation type="inline" xml:id="nbc.divB.part4.sect1.subsect7.art8.sent4.eq4"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow xmlns=""><msub><mi>f</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>n</mi><mi>D</mi></mrow></mrow></msub><msqrt><mfrac><mrow><mi>s</mi><mi>F</mi></mrow><mrow><mi>s</mi><mi>F</mi><mo>+</mo><mi>&#x3B2;</mi><mi>B</mi></mrow></mfrac></msqrt></mrow></math></equation>,</description></item><item><variable>T</variable><description>= 3 600 s,</description></item><item><variable>K</variable><description>= 0.08 for open terrain and 0.10 for rough terrain,</description></item><item><variable>C<sub>eH</sub></variable><description>= exposure factor evaluated at reference height h = H,</description></item><item><variable>B</variable><description>= background turbulence factor, a function of w/H determined from <ref type="internal" target="nbc.divB.part4.sect1.subsect7.art8.figure1" display-type="long"/>,</description></item><item><variable>s</variable><description>= size reduction factor calculated as <equation type="inline" xml:id="nbc.divB.part4.sect1.subsect7.art8.sent4.eq5"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow xmlns=""><mfrac><mi>&#x3C0;</mi><mn>3</mn></mfrac><mrow data-mjx-texclass="INNER"><mo data-mjx-texclass="OPEN">[</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>+</mo><mfrac><mrow><mn>8</mn><msub><mi>f</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>n</mi><mi>D</mi></mrow></mrow></msub><mi>H</mi></mrow><mrow><mn>3</mn><msub><mi>V</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>H</mi></mrow></mrow></msub></mrow></mfrac></mrow></mfrac><mo data-mjx-texclass="CLOSE">]</mo></mrow><mrow data-mjx-texclass="INNER"><mo data-mjx-texclass="OPEN">[</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>+</mo><mfrac><mrow><mn>10</mn><msub><mi>f</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>n</mi><mi>D</mi></mrow></mrow></msub><mi>w</mi></mrow><msub><mi>V</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>H</mi></mrow></mrow></msub></mfrac></mrow></mfrac><mo data-mjx-texclass="CLOSE">]</mo></mrow></mrow></math></equation>,</description></item><item><variable>F</variable><description>= gust energy ratio calculated as <equation type="inline" xml:id="nbc.divB.part4.sect1.subsect7.art8.sent4.eq6"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow xmlns=""><mfrac><msubsup><mi>x</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mn>0</mn></mrow></mrow><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msubsup><mrow><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><msubsup><mi>x</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mn>0</mn></mrow></mrow><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msubsup><msup><mo stretchy="false">)</mo><mrow data-mjx-texclass="ORD"><mn>4</mn><mrow data-mjx-texclass="ORD"><mo>/</mo></mrow><mn>3</mn></mrow></msup></mrow></mfrac></mrow></math></equation>, where x<sub>0</sub> = (1 220f<sub>nD</sub>/V<sub>H</sub>), and</description></item><item><variable>β</variable><description>= damping ratio, which shall be determined by a rational method, or may be taken to be 0.01 for steel structures, 0.02 for concrete structures, and 0.015 for composite structures,</description></item></list>where<list type="variable"><item><variable>f<sub>nD</sub></variable><description>= natural frequency of vibration of the <ref type="term" target="bldng">building</ref> in the along-wind direction, in Hz,</description></item><item><variable>H</variable><description>= height of the <ref type="term" target="bldng">building</ref>,</description></item><item><variable>w</variable><description>= effective width of windward face of the <ref type="term" target="bldng">building</ref> calculated as <equation type="inline" xml:id="nbc.divB.part4.sect1.subsect7.art8.sent4.eq7"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow xmlns=""><mfrac><mrow><mo data-mjx-texclass="OP">&#x2211;</mo><msub><mi>h</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>i</mi></mrow></mrow></msub><msub><mi>w</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>i</mi></mrow></mrow></msub></mrow><mrow><mo data-mjx-texclass="OP">&#x2211;</mo><msub><mi>h</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>i</mi></mrow></mrow></msub></mrow></mfrac></mrow></math></equation>, where w<sub>i</sub> = width normal to wind direction at height h<sub>i</sub>, and</description></item><item><variable>V<sub>H</sub></variable><description>= mean wind speed at the top of the structure, in m/s, calculated as <equation type="inline" xml:id="nbc.divB.part4.sect1.subsect7.art8.sent4.eq8"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow xmlns=""><mrow data-mjx-texclass="ORD"><mover><mi>V</mi><mo stretchy="false">&#xAF;</mo></mover></mrow><msqrt><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>e</mi><mi>H</mi></mrow></mrow></msub></msqrt></mrow></math></equation>,</description></item></list>where<list type="variable"><item><variable><equation type="inline" xml:id="nbc.divB.part4.sect1.subsect7.art8.sent4.eq9"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow xmlns=""><mrow data-mjx-texclass="ORD"><mover><mi>V</mi><mo stretchy="false">&#xAF;</mo></mover></mrow></mrow></math></equation></variable><description>= reference wind speed at a height of 10 m, in m/s, calculated as <equation type="inline" xml:id="nbc.divB.part4.sect1.subsect7.art8.sent4.eq10"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow xmlns=""><msqrt><mfrac><mrow><mn>2</mn><msub><mi>I</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>W</mi></mrow></mrow></msub><mi>q</mi></mrow><mi>&#x3C1;</mi></mfrac></msqrt></mrow></math></equation>,</description></item></list>where<list type="variable"><item><variable>I<sub>W</sub></variable><description>= importance factor for wind load, as provided in <ref type="internal" target="nbc.divB.part4.sect1.subsect7.art3.table1" display-type="long"/>,</description></item><item><variable>q</variable><description>= reference velocity pressure, in Pa, and</description></item><item><variable>ρ</variable><description>= air density = 1.2929 kg/m<super>3</super>.</description></item></list></text>
                         <see-also xml:id="nbc.divB.part4.sect1.subsect7.art8.sent4.seealso">(See <ref type="internal" target="nbc.divB.part4.appendix.appnote59" display-type="short"/>.)</see-also>
                     </sentence>
@@ -1179,7 +1133,7 @@ system components.</item>
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- Amendment 047: Remove extra space before comma (BBC-329)           -->
+        <!-- Amendment 047: Remove extra space before comma                     -->
         <!-- Notes to Figure 4.1.7.12.-A, Note (2) - "6 m ," -> "6 m,"          -->
         <!-- (a <measurement> followed by punctuation gets a trailing space in  -->
         <!-- the JSON, so the value is written as plain text)                   -->
@@ -1195,7 +1149,7 @@ system components.</item>
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- Amendment 048: Fix range reference (BBC-329)                       -->
+        <!-- Amendment 048: Fix range reference                                 -->
         <!-- Article 4.1.7.13.(1) - "Sentences (2) to Sentence (7)" ->          -->
         <!-- "Sentences (2) to (7)"                                             -->
         <!-- ================================================================== -->
@@ -1212,7 +1166,7 @@ system components.</item>
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- Amendment 052: Remove extra space before comma (BBC-329)           -->
+        <!-- Amendment 052: Remove extra space before comma                     -->
         <!-- Clauses 4.1.7.13.(5)(a) and (b) - "1.2 m ," -> "1.2 m,"            -->
         <!-- ================================================================== -->
         <amendment id="bc-052" sequence="52"
@@ -1240,7 +1194,7 @@ system components.</item>
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- Amendment 049: Rewrite equation as LaTeX (BBC-329)                 -->
+        <!-- Amendment 049: Rewrite equation as LaTeX                           -->
         <!-- Article 4.1.7.13.(2) - IW, Ce, Ct, Cg, Cp, γa subscripts and       -->
         <!-- extra space in "6 mm ,"                                            -->
         <!-- ================================================================== -->
@@ -1250,7 +1204,6 @@ system components.</item>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part4.sect1.subsect7.art13.sent2" number="2">
-                        <!-- CLAUDE-AUTOFIX CF-10426 | issue 2089 | Removed the MathJax mpadded wrappers that raised every subscript to the baseline, so Ce, Cg, gp etc. print as subscripts as in the PDF. -->
                         <text>For an array of solar panels where the panels are installed close and parallel to the roof surface with their upper surface not more than <measurement units="metric">250 mm</measurement> above the roof surface and with gaps around the panels of not less than 6 mm, the net positive or negative pressure difference between the upper and lower surfaces of a panel or the array shall be calculated as follows:<equation type="display" xml:id="es013704q1"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow xmlns=""><mi>p</mi><mo>=</mo><msub><mi>I</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>W</mi></mrow></mrow></msub><mi>q</mi><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>e</mi></mrow></mrow></msub><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>t</mi></mrow></mrow></msub><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>g</mi></mrow></mrow></msub><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>p</mi></mrow></mrow></msub><mi>E</mi><msub><mi>&#x3B3;</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>a</mi></mrow></mrow></msub></mrow></math></equation>where<list type="variable"><item><variable><equation type="inline" xml:id="nbc.divB.part4.sect1.subsect7.art13.sent2.eq2"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow xmlns=""><msub><mi>I</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>W</mi></mrow></mrow></msub><mo>,</mo><mtext>&#xA0;</mtext><mi>q</mi><mo>,</mo><mtext>&#xA0;</mtext><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>e</mi></mrow></mrow></msub><mo>,</mo><mtext>&#xA0;</mtext><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>t</mi></mrow></mrow></msub><mo>,</mo><mtext>&#xA0;</mtext><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>g</mi></mrow></mrow></msub><mo>,</mo><mtext>&#xA0;</mtext><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>p</mi></mrow></mrow></msub></mrow></math></equation></variable><description>= as defined in <ref type="internal" target="nbc.divB.part4.sect1.subsect7.art3.sent1" display-type="long"/>, determined in the same manner as for the roof cladding,</description></item><item><variable>E</variable><description>= edge factor, as provided in <ref type="internal" target="nbc.divB.part4.sect1.subsect7.art13.sent4" display-type="short"/>, and</description></item><item><variable>γ<sub>a</sub></variable><description>= pressure equalization factor, as provided in <ref type="internal" target="nbc.divB.part4.sect1.subsect7.art13.sent3" display-type="short"/>.</description></item></list></text>
                     </sentence>
                 </new-content>
@@ -1258,7 +1211,7 @@ system components.</item>
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- Amendment 050: Rewrite equation as LaTeX (BBC-329)                 -->
+        <!-- Amendment 050: Rewrite equation as LaTeX                           -->
         <!-- Article 4.1.7.13.(6) - pnet, IW, Ce, Ct, (CgCp)net subscripts and  -->
         <!-- extra space in "2 m ,", "0.6 m ,", "1.2 m ,"                       -->
         <!-- ================================================================== -->
@@ -1268,7 +1221,6 @@ system components.</item>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part4.sect1.subsect7.art13.sent6" number="6">
-                        <!-- CLAUDE-AUTOFIX CF-10426 | issue 2089 | Removed the MathJax mpadded wrappers that raised every subscript to the baseline, so Ce, Cg, gp etc. print as subscripts as in the PDF. -->
                         <text>For an array of solar panels mounted on a roof with a slope, α, less than or equal to 7°, where the panels are tilted relative to the roof surface, have a chord length, L<sub>p</sub>, not greater than 2 m, and are installed such that the height of their lowest point above the roof surface, h<sub>1</sub>, is not greater than 0.6 m, the height of their highest point above the roof surface, h<sub>2</sub>, is not greater than 1.2 m, and their tilt angle relative to the roof surface, ω, is not greater than 35°, or where the panels are installed parallel to the roof surface with their upper surface greater than <measurement units="metric">250 mm</measurement> above the roof surface and with gaps not less than <measurement units="metric">6 mm</measurement> between the panels, the net positive or negative pressure difference between the upper and the lower surfaces of a panel or the array shall be calculated as follows:<equation type="display" xml:id="es013708q1"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow xmlns=""><msub><mi>p</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>n</mi><mi>e</mi><mi>t</mi></mrow></mrow></msub><mo>=</mo><msub><mi>I</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>W</mi></mrow></mrow></msub><mi>q</mi><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>e</mi></mrow></mrow></msub><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>t</mi></mrow></mrow></msub><mo stretchy="false">(</mo><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>g</mi></mrow></mrow></msub><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>p</mi></mrow></mrow></msub><msub><mo stretchy="false">)</mo><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>n</mi><mi>e</mi><mi>t</mi></mrow></mrow></msub></mrow></math></equation>where<list type="variable"><item><variable><equation type="inline" xml:id="nbc.divB.part4.sect1.subsect7.art13.sent6.eq2"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow xmlns=""><msub><mi>I</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>W</mi></mrow></mrow></msub><mo>,</mo><mtext>&#xA0;</mtext><mi>q</mi><mo>,</mo><mtext>&#xA0;</mtext><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>e</mi></mrow></mrow></msub><mo>,</mo><mtext>&#xA0;</mtext><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>t</mi></mrow></mrow></msub></mrow></math></equation></variable><description>= as defined in <ref type="internal" target="nbc.divB.part4.sect1.subsect7.art3.sent1" display-type="long"/>, determined in the same manner as for the roof cladding, and</description></item><item><variable>(C<sub>g</sub>C<sub>p</sub>)<sub>net</sub></variable><description>= net gust pressure coefficient, as provided in <ref type="internal" target="nbc.divB.part4.sect1.subsect7.art13.sent7" display-type="short"/>.</description></item></list></text>
                     </sentence>
                 </new-content>
@@ -1276,7 +1228,7 @@ system components.</item>
         </amendment>
 
         <!-- ================================================================== -->
-        <!-- Amendment 051: Rewrite equations as LaTeX (BBC-329)                -->
+        <!-- Amendment 051: Rewrite equations as LaTeX                          -->
         <!-- Article 4.1.7.13.(7) - (CgCp)net subscripts, missing space after   -->
         <!-- "±", injected "[f]" markers, extra space before comma             -->
         <!-- ================================================================== -->
@@ -1286,7 +1238,6 @@ system components.</item>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part4.sect1.subsect7.art13.sent7" number="7">
-                        <!-- CLAUDE-AUTOFIX CF-10426 | issue 2089 | Removed the MathJax mpadded wrappers that raised every subscript to the baseline, so Ce, Cg, gp etc. print as subscripts as in the PDF. -->
                         <text>The net gust pressure coefficient, (C<sub>g</sub>C<sub>p</sub>)<sub>net</sub>, in <ref type="internal" target="nbc.divB.part4.sect1.subsect7.art13.sent6" display-type="short"/> shall be calculated as follows:<equation type="display" xml:id="es013709q1"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow xmlns=""><mo stretchy="false">(</mo><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>g</mi></mrow></mrow></msub><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>p</mi></mrow></mrow></msub><msub><mo stretchy="false">)</mo><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>n</mi><mi>e</mi><mi>t</mi></mrow></mrow></msub><mo>=</mo><mo>&#xB1;</mo><mstyle scriptlevel="0"><mspace width="0.167em"></mspace></mstyle><msub><mi>&#x3B3;</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>p</mi></mrow></mrow></msub><msub><mi>&#x3B3;</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>c</mi></mrow></mrow></msub><mi>E</mi><mo stretchy="false">(</mo><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>g</mi></mrow></mrow></msub><msub><mi>C</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>p</mi></mrow></mrow></msub><msub><mo stretchy="false">)</mo><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>n</mi></mrow></mrow></msub></mrow></math></equation>where<list type="variable"><item><variable>γ<sub>p</sub></variable><description>= parapet factor, determined as the lesser of 1.2 and (0.9 + h<sub>pt</sub>/h),</description></item><item><variable>γ<sub>c</sub></variable><description>= chord factor, determined as the greater of (0.6 + 0.2L<sub>p</sub>) and 0.8,</description></item><item><variable>E</variable><description>= as defined in <ref type="internal" target="nbc.divB.part4.sect1.subsect7.art13.sent2" display-type="short"/>, and</description></item><item><variable>(C<sub>g</sub>C<sub>p</sub>)<sub>n</sub></variable><description>= normalized gust pressure coefficient, determined from <ref type="internal" target="nbc.divB.part4.sect1.subsect7.art13.figure2" display-type="long"/> based on ω and A<sub>N</sub>,</description></item></list>where<list type="variable"><item><variable>h<sub>pt</sub></variable><description>= height of the parapet above the roof surface, in m,</description></item><item><variable>h</variable><description>= reference height of the roof, in m,</description></item><item><variable>L<sub>p</sub></variable><description>= panel chord length, in m,</description></item><item><variable>ω</variable><description>= panel tilt angle relative to the roof surface, and</description></item><item><variable>A<sub>N</sub></variable><description>= normalized panel or array area, calculated as <equation type="inline" xml:id="es013709q3"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow xmlns=""><msub><mi>A</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>N</mi></mrow></mrow></msub><mo>=</mo><mfrac><mrow><mn>1</mn><mstyle scriptlevel="0"><mspace width="0.167em"></mspace></mstyle><mn>000</mn><mi>A</mi></mrow><mrow><mo data-mjx-texclass="OP" movablelimits="true">max</mo><mo stretchy="false">(</mo><msubsup><mi>L</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>b</mi></mrow></mrow><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msubsup><mo>,</mo><mn>25</mn><mo stretchy="false">)</mo></mrow></mfrac></mrow></math></equation></description></item></list>where<list type="variable"><item><variable>A</variable><description>= panel or array area over which the wind load is being calculated, in m<super>2</super>, and</description></item><item><variable>L<sub>b</sub></variable><description>= normalized <ref type="term" target="bldng">building</ref> length, in m, determined as the lesser of <equation type="inline" xml:id="es013709q4"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow xmlns=""><mo stretchy="false">(</mo><mn>0.4</mn><msqrt><mi>h</mi><msub><mi>W</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>L</mi></mrow></mrow></msub></msqrt><mo stretchy="false">)</mo></mrow></math></equation>, h and W<sub>S</sub>,</description></item></list>where<list type="variable"><item><variable>W<sub>L</sub></variable><description>= longest horizontal dimension of the <ref type="term" target="bldng">building</ref>, in m, and</description></item><item><variable>W<sub>S</sub></variable><description>= smallest horizontal dimension of the <ref type="term" target="bldng">building</ref>, in m.</description></item></list></text>
                     </sentence>
                 </new-content>
@@ -1296,7 +1247,7 @@ system components.</item>
         <!-- ================================================================== -->
         <!-- END OF AMENDMENTS                                                  -->
         <!-- ================================================================== -->
-        <amendment id="bc-qa-0daab08625" sequence="698" description="Issue 2019 Incorrect Content at B.A-5.5.1.1">
+        <amendment id="bc-061" sequence="698" description="Correct content at B.A-5.5.1.1">
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote27.para3"/>
             <replace preserve-references="true">
                 <new-content source="bc">
@@ -1307,7 +1258,7 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-b05a3e4bdc" sequence="699" description="Issue 2157 Incorrect Content at B.A-6.3.1.3.(1)">
+        <amendment id="bc-062" sequence="699" description="Correct content at B.A-6.3.1.3.(1)">
             <target type="canonical-id" id="nbc.divB.part6.appendix.appnote7.para1"/>
             <replace preserve-references="true">
                 <new-content source="bc">
@@ -1316,15 +1267,13 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-e749dff102" sequence="721" description="Issue 1145 Incorrect Content at B.4.1.3.2.(9)">
+        <amendment id="bc-063" sequence="721" description="Correct content at B.4.1.3.2.(9)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect3.art2.sent9"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part4.sect1.subsect3.art2.sent9"
                                                    number="9"
                                                    vendor-id="es016009">
-                                            <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1145 Incorrect Content e749dff102 -->
-                        <!-- CLAUDE-AUTOFIX CL-018 CF-01980 | issue 1135 | Removed the hand-typed table/figure suffix after the reference; the reference now carries the number itself, as in the PDF. -->
                         <text>A principal-load factor of 1.5 shall be applied to the weight
                     of saturated <ref type="term" target="l">soil</ref> used in load combination
                     case 1 of <ref type="internal"
@@ -1334,15 +1283,13 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-240a549eb7" sequence="722" description="Issue 1195 Incorrect Content at B.4.1.7.6.(3)">
+        <amendment id="bc-064" sequence="722" description="Correct content at B.4.1.7.6.(3)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect7.art6.sent3"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part4.sect1.subsect7.art6.sent3"
                                                    number="3"
                                                    vendor-id="es014442">
-                                            <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1195 Incorrect Content 240a549eb7 -->
-                        <!-- CLAUDE-AUTOFIX CL-018 CF-01980 | issue 1135 | Removed the hand-typed table/figure suffix after the reference; the reference now carries the number itself, as in the PDF. -->
                         <text>For the design of individual walls and wall cladding, the values
                     of C<sub>g</sub>C<sub>p</sub> are provided in <ref type="internal"
                                                     target="nbc.divB.part4.sect1.subsect7.art6.figure2"
@@ -1351,15 +1298,13 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-b8e1bc04b3" sequence="723" description="Issue 1196 Incorrect Content at B.4.1.7.6.(4)">
+        <amendment id="bc-065" sequence="723" description="Correct content at B.4.1.7.6.(4)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect7.art6.sent4"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part4.sect1.subsect7.art6.sent4"
                                                    number="4"
                                                    vendor-id="es014443">
-                                            <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1196 Incorrect Content b8e1bc04b3 -->
-                        <!-- CLAUDE-AUTOFIX CL-018 CF-01980 | issue 1135 | Removed the hand-typed table/figure suffix after the reference; the reference now carries the number itself, as in the PDF. -->
                         <text>For the design of roofs with a slope less than or equal to 7°,
                     the values of C<sub>g</sub>C<sub>p</sub> are provided in <ref type="internal"
                                                     target="nbc.divB.part4.sect1.subsect7.art6.figure3"
@@ -1368,15 +1313,13 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-27fd52b06e" sequence="724" description="Issue 1197 Incorrect Content at B.4.1.7.6.(5)">
+        <amendment id="bc-066" sequence="724" description="Correct content at B.4.1.7.6.(5)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect7.art6.sent5"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part4.sect1.subsect7.art6.sent5"
                                                    number="5"
                                                    vendor-id="es014444">
-                                            <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1197 Incorrect Content 27fd52b06e -->
-                        <!-- CLAUDE-AUTOFIX CL-018 CF-01980 | issue 1135 | Removed the hand-typed table/figure suffix after the reference; the reference now carries the number itself, as in the PDF. -->
                         <text>For the design of flat roofs with steps in elevation, the values
                     of C<sub>g</sub>C<sub>p</sub> are provided in <ref type="internal"
                                                     target="nbc.divB.part4.sect1.subsect7.art6.figure4"
@@ -1385,15 +1328,13 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-7c9ee12602" sequence="725" description="Issue 1198 Incorrect Content at B.4.1.7.6.(6)">
+        <amendment id="bc-067" sequence="725" description="Correct content at B.4.1.7.6.(6)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect7.art6.sent6"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part4.sect1.subsect7.art6.sent6"
                                                    number="6"
                                                    vendor-id="es014445">
-                                            <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1198 Incorrect Content 7c9ee12602 -->
-                        <!-- CLAUDE-AUTOFIX CL-018 CF-01980 | issue 1135 | Removed the hand-typed table/figure suffix after the reference; the reference now carries the number itself, as in the PDF. -->
                         <text>For the design of gabled or hipped, single-ridge roofs with
                     a slope greater than 7°, the values of C<sub>g</sub>C<sub>p</sub> are
                     provided in <ref type="internal"
@@ -1403,14 +1344,13 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-e58c2f7aa6" sequence="726" description="Issue 6410 Incorrect Content at B.4.1.8.11.(4)">
+        <amendment id="bc-068" sequence="726" description="Correct content at B.4.1.8.11.(4)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art11.sent4"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part4.sect1.subsect8.art11.sent4"
                                                    number="4"
                                                    vendor-id="es014479">
-                                            <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:6410 Incorrect Content e58c2f7aa6 -->
                         <text>For single-<ref type="term" target="tr">storey</ref>
                                                <ref type="term" target="bldng">buildings</ref> with steel deck or wood roof diaphragms, the fundamental
                     lateral period, T<sub>a</sub>, in the direction under consideration
@@ -1448,14 +1388,13 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-1cb8ed0f2c" sequence="727" description="Issue 10123 Punctuation at B.4.2.5.4.(1)">
+        <amendment id="bc-069" sequence="727" description="Correct punctuation at B.4.2.5.4.(1)">
             <target type="canonical-id" id="nbc.divB.part4.sect2.subsect5.art4.sent1"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part4.sect2.subsect5.art4.sent1"
                                                    number="1"
                                                    vendor-id="es001553">
-                                            <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:10123 Punctuation 1cb8ed0f2c -->
                         <text>The sides of an <ref type="term" target="xcvtn"> excavation</ref> in <ref type="term" target="l">soil</ref> or <ref type="term" target="rck">rock </ref> may be unsupported
                     where a design is prepared in conformance with the requirements of <ref type="internal"
                                                     target="nbc.divB.part4.sect2.subsect5.art1"
@@ -1468,26 +1407,23 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-68c9562179" sequence="728" description="Issue 1927 Missing Content at B.5.9.3.1.(2)">
+        <amendment id="bc-070" sequence="728" description="Add missing content at B.5.9.3.1.(2)">
             <target type="position" parent-id="nbc.divB.part5.sect9.subsect3.art1" position="after" reference-id="nbc.divB.part5.sect9.subsect3.art1.sent1"/>
             <insert>
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part5.sect9.subsect3.art1.sent2" number="2">
-                        <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1927 Missing Content 68c9562179 -->
-                        <!-- CLAUDE-AUTOFIX CF-03135 | issue 7385 | Defined term 'fire-protection rating' as an italic term link and the See-Note as a link to Note A-5.9.2.1.(3) (taken from the disabled duplicate bc-013), as in the PDF. -->
                         <text>Other fenestration assemblies and their components that are required to have a <ref type="term" target="fr-prtn">fire-protection rating</ref> need not conform to the requirements of this Subsection. (See <ref type="internal" target="nbc.divB.part5.appendix.appnote43" display-type="short"/>.)</text>
                     </sentence>
                 </new-content>
             </insert>
         </amendment>
-        <amendment id="bc-qa-fe03c8333c" sequence="790" description="Issue 1128 Incorrect Content at B.4.1.3.1.(1)(g)">
+        <amendment id="bc-071" sequence="790" description="Correct content at B.4.1.3.1.(1)(g)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect3.art1.sent1.clause7"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part4.sect1.subsect3.art1.sent1.clause7"
                                                     letter="g"
                                                     vendor-id="es007809j">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1128 Incorrect Content fe03c8333c -->
                         <text>companion-load factor means a factor that, when applied to a
                     companion load in the load combination, gives the probable magnitude
                     of a companion load acting simultaneously with the factored principal
@@ -1496,14 +1432,13 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-f91b878b8a" sequence="791" description="Issue 1129 Incorrect Content at B.4.1.3.1.(1)(h)">
+        <amendment id="bc-072" sequence="791" description="Correct content at B.4.1.3.1.(1)(h)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect3.art1.sent1.clause8"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part4.sect1.subsect3.art1.sent1.clause8"
                                                     letter="h"
                                                     vendor-id="es007809k">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1129 Incorrect Content f91b878b8a -->
                         <text>importance factor, I, means a factor applied in <ref type="internal"
                                                        target="nbc.divB.part4.sect1.subsect6"
                                                        display-type="long"
@@ -1521,42 +1456,39 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-e4b57d98b5" sequence="792" description="Issue 1130 Incorrect Content at B.4.1.3.1.(1)(i)">
+        <amendment id="bc-073" sequence="792" description="Correct content at B.4.1.3.1.(1)(i)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect3.art1.sent1.clause9"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part4.sect1.subsect3.art1.sent1.clause9"
                                                     letter="i"
                                                     vendor-id="es007809l">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1130 Incorrect Content e4b57d98b5 -->
                         <text>factored load means the product of a specified load and its
                     principal-load factor or companion-load factor,</text>
                                             </clause>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-337a74aed0" sequence="793" description="Issue 1131 Incorrect Content at B.4.1.3.1.(1)(j)">
+        <amendment id="bc-074" sequence="793" description="Correct content at B.4.1.3.1.(1)(j)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect3.art1.sent1.clause10"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part4.sect1.subsect3.art1.sent1.clause10"
                                                     letter="j"
                                                     vendor-id="es007809m">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1131 Incorrect Content 337a74aed0 -->
                         <text>effects refers to forces, moments, deformations or vibrations
                     that occur in the structure,</text>
                                             </clause>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-4282ca4f3f" sequence="794" description="Issue 1132 Incorrect Content at B.4.1.3.1.(1)(k)">
+        <amendment id="bc-075" sequence="794" description="Correct content at B.4.1.3.1.(1)(k)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect3.art1.sent1.clause11"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part4.sect1.subsect3.art1.sent1.clause11"
                                                     letter="k"
                                                     vendor-id="es007809g">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1132 Incorrect Content 4282ca4f3f -->
                         <text>nominal resistance, R, of a member, connection or structure,
                     is based on the geometry and on the specified properties of the structural
                     materials,</text>
@@ -1564,14 +1496,13 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-310b49a4fd" sequence="795" description="Issue 1133 Incorrect Content at B.4.1.3.1.(1)(l)">
+        <amendment id="bc-076" sequence="795" description="Correct content at B.4.1.3.1.(1)(l)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect3.art1.sent1.clause12"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part4.sect1.subsect3.art1.sent1.clause12"
                                                     letter="l"
                                                     vendor-id="es007809h">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1133 Incorrect Content 310b49a4fd -->
                         <text>resistance factor, φ, means a factor applied to a specified
                     material property or to the resistance of a member, connection or
                     structure, and that, for the limit state under consideration, takes
@@ -1582,29 +1513,26 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-bd24680931" sequence="796" description="Issue 1134 Incorrect Content at B.4.1.3.1.(1)(m)">
+        <amendment id="bc-077" sequence="796" description="Correct content at B.4.1.3.1.(1)(m)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect3.art1.sent1.clause13"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part4.sect1.subsect3.art1.sent1.clause13"
                                                     letter="m"
                                                     vendor-id="es007809i">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1134 Incorrect Content bd24680931 -->
                         <text>factored resistance, φR, means the product of nominal resistance
                     and the applicable resistance factor.</text>
                                             </clause>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-8f085249a8" sequence="797" description="Issue 1136 Incorrect Content at B.4.1.3.2.(2)(b)">
+        <amendment id="bc-078" sequence="797" description="Correct content at B.4.1.3.2.(2)(b)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect3.art2.sent2.clause2"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part4.sect1.subsect3.art2.sent2.clause2"
                                                     letter="b"
                                                     vendor-id="es007811b">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1136 Incorrect Content 8f085249a8 -->
-                        <!-- CLAUDE-AUTOFIX CL-018 CF-01980 | issue 1135 | Removed the hand-typed table/figure suffix after the reference; the reference now carries the number itself, as in the PDF. -->
                         <text>for load cases with crane loads, the load combinations listed
                     in <ref type="internal"
                                                        target="nbc.divB.part4.sect1.subsect3.art2.table2"
@@ -1613,14 +1541,13 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-a5a262be3a" sequence="798" description="Issue 10092 Punctuation at B.4.1.7.5.(2)(a)">
+        <amendment id="bc-079" sequence="798" description="Correct punctuation at B.4.1.7.5.(2)(a)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect7.art5.sent2.clause1"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part4.sect1.subsect7.art5.sent2.clause1"
                                                     letter="a"
                                                     vendor-id="es014436a">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:10092 Punctuation a5a262be3a -->
                         <text>on the windward face,<list type="variable">
                                                      <item>
                                                         <variable>C<sub>p</sub>
@@ -1633,14 +1560,13 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-53664e3d7c" sequence="799" description="Issue 10093 Punctuation at B.4.1.7.5.(2)(b)">
+        <amendment id="bc-080" sequence="799" description="Correct punctuation at B.4.1.7.5.(2)(b)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect7.art5.sent2.clause2"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part4.sect1.subsect7.art5.sent2.clause2"
                                                     letter="b"
                                                     vendor-id="es014436b">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:10093 Punctuation 53664e3d7c -->
                         <text>on the leeward face,<list type="variable">
                                                      <item>
                                                         <variable>C<sub>p</sub>
@@ -1653,14 +1579,13 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-460e56f3ad" sequence="800" description="Issue 10094 Punctuation at B.4.1.7.5.(3)(b)">
+        <amendment id="bc-081" sequence="800" description="Correct punctuation at B.4.1.7.5.(3)(b)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect7.art5.sent3.clause2"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part4.sect1.subsect7.art5.sent3.clause2"
                                                     letter="b"
                                                     vendor-id="es014437b">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:10094 Punctuation 460e56f3ad -->
                         <text>for H/D &lt; 1.0,<list type="variable">
                                                      <item>
                                                         <variable>C<sub>p</sub>
@@ -1673,14 +1598,13 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-ff7d9ea05b" sequence="801" description="Issue 6412 Incorrect Content at B.4.1.8.18.(7)(d)">
+        <amendment id="bc-082" sequence="801" description="Correct content at B.4.1.8.18.(7)(d)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art18.sent7.clause4"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part4.sect1.subsect8.art18.sent7.clause4"
                                                     letter="d"
                                                     vendor-id="es007958h">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:6412 Incorrect Content ff7d9ea05b -->
                         <text>post-installed mechanical, drop-in and adhesive anchors in concrete
                     shall be pre-qualified for seismic applications by cyclic load testing
                     in accordance with</text>
@@ -1700,14 +1624,13 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-69bc06d3ec" sequence="802" description="Issue 1277 Incorrect Content at B.4.1.8.19.(1)(a)">
+        <amendment id="bc-083" sequence="802" description="Correct content at B.4.1.8.19.(1)(a)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art19.sent1.clause1"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part4.sect1.subsect8.art19.sent1.clause1"
                                                     letter="a"
                                                     vendor-id="es014493d">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1277 Incorrect Content 69bc06d3ec -->
                         <text>“seismic isolation” is an alternative seismic design concept
                     that consists of installing an isolation system with low horizontal
                     stiffness, thereby substantially increasing the fundamental period
@@ -1716,14 +1639,13 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-d36d606d21" sequence="803" description="Issue 1278 Incorrect Content at B.4.1.8.19.(1)(c)">
+        <amendment id="bc-084" sequence="803" description="Correct content at B.4.1.8.19.(1)(c)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art19.sent1.clause3"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part4.sect1.subsect8.art19.sent1.clause3"
                                                     letter="c"
                                                     vendor-id="es014493e">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1278 Incorrect Content d36d606d21 -->
                         <text>“seismically isolated structure” includes the upper portion
                     of the structure above the isolation system, the isolation system,
                     and the portion of the structure below the isolation system;</text>
@@ -1731,14 +1653,13 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-2555c47bf7" sequence="804" description="Issue 1279 Incorrect Content at B.4.1.8.19.(1)(d)">
+        <amendment id="bc-085" sequence="804" description="Correct content at B.4.1.8.19.(1)(d)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art19.sent1.clause4"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part4.sect1.subsect8.art19.sent1.clause4"
                                                     letter="d"
                                                     vendor-id="es014493c">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1279 Incorrect Content 2555c47bf7 -->
                         <text>“isolator unit” is a structural element of the isolation system
                     that permits large lateral deformations under lateral earthquake forces
                     and is characterized by vertical-load-carrying capability combined
@@ -1750,14 +1671,13 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-1e79e9142c" sequence="805" description="Issue 1280 Incorrect Content at B.4.1.8.19.(1)(e)">
+        <amendment id="bc-086" sequence="805" description="Correct content at B.4.1.8.19.(1)(e)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art19.sent1.clause5"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part4.sect1.subsect8.art19.sent1.clause5"
                                                     letter="e"
                                                     vendor-id="es014493a">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1280 Incorrect Content 1e79e9142c -->
                         <text>“isolation interface” is the boundary between the isolated upper
                     portion of the structure above the isolation system and the lower
                     portion of the structure below the isolation system; and</text>
@@ -1765,28 +1685,26 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-55753209ad" sequence="806" description="Issue 1581 Incorrect Content at B.5.2.2.1.(2)(d)">
+        <amendment id="bc-087" sequence="806" description="Correct content at B.5.2.2.1.(2)(d)">
             <target type="canonical-id" id="nbc.divB.part5.sect2.subsect2.art1.sent2.clause4"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part5.sect2.subsect2.art1.sent2.clause4"
                                                     letter="d"
                                                     vendor-id="es007995c">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1581 Incorrect Content 55753209ad -->
                         <text>
                                                   <ref type="term" target="lv-ld">live loads</ref> due to use and <ref type="term" target="ccpnc">occupancy</ref>, and</text>
                                             </clause>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-605d800b6f" sequence="807" description="Issue 1582 Incorrect Content at B.5.2.2.1.(2)(e)">
+        <amendment id="bc-088" sequence="807" description="Correct content at B.5.2.2.1.(2)(e)">
             <target type="canonical-id" id="nbc.divB.part5.sect2.subsect2.art1.sent2.clause5"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part5.sect2.subsect2.art1.sent2.clause5"
                                                     letter="e"
                                                     vendor-id="es007995d">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1582 Incorrect Content 605d800b6f -->
                         <text>loads due to thermal or moisture-related expansion and contraction,
                     deflection, deformation, creep, shrinkage, settlement, and differential
                     movement.</text>
@@ -1794,41 +1712,48 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-2d9ba03f20" sequence="808" description="Issue 1586 Incorrect Content at B.5.4.1.1.(1)(e)">
+        <amendment id="bc-089" sequence="808" description="Correct content at B.5.4.1.1.(1)(e)">
             <target type="canonical-id" id="nbc.divB.part5.sect4.subsect1.art1.sent1.clause5"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part5.sect4.subsect1.art1.sent1.clause5"
                                                     letter="e"
                                                     vendor-id="es008003f">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1586 Incorrect Content 2d9ba03f20 -->
                         <text>minimize the ingress of airborne radon and other <ref type="term" target="l">soil</ref> gases from the ground with an aim to controlling the indoor concentrations
                     of these gases to an acceptable level, and</text>
                                             </clause>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-3fcae52d26" sequence="809" description="Issue 1587 Incorrect Content at B.5.4.1.1.(1)(f)">
+        <amendment id="bc-090" sequence="809" description="Correct content at B.5.4.1.1.(1)(f)">
             <target type="canonical-id" id="nbc.divB.part5.sect4.subsect1.art1.sent1.clause6"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part5.sect4.subsect1.art1.sent1.clause6"
                                                     letter="f"
                                                     vendor-id="es008003e">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1587 Incorrect Content 3fcae52d26 -->
                         <text>not compromise the operation of <ref type="term" target="bldng">building</ref> services.</text>
                                             </clause>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-1adf916bbc" sequence="810" description="Issue 2171 Incorrect Content at B.8.2.4.3.(1)(c)">
+        <amendment id="bc-106" sequence="809.5" description="Correct content at B.5.8.1.5.(5)(a)">
+            <target type="canonical-id" id="nbc.divB.part5.sect8.subsect1.art5.sent5.clause1"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <clause xml:id="nbc.divB.part5.sect8.subsect1.art5.sent5.clause1" letter="a" vendor-id="es008824a">
+                        <text>for a separating wall or floor assembly with lightweight wood or steel framing and connected flanking assemblies with lightweight wood or steel framing, the index shall be taken as equal to the weighted normalized flanking level difference re-normalized for the <ref type="term" target="astc">ASTC</ref> field situation in accordance with Annex F of <ref type="standard" target="iso15712-1" standardId="iso15712-1" ref-style="default" ref-punc="none"/> ;</text>
+                    </clause>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-091" sequence="810" description="Correct content at B.8.2.4.3.(1)(c)">
             <target type="canonical-id" id="nbc.divB.part8.sect2.subsect4.art3.sent1.clause3"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part8.sect2.subsect4.art3.sent1.clause3"
                                                     letter="c"
                                                     vendor-id="es001880c">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:2171 Incorrect Content 1adf916bbc -->
                         <text>red on one side with black corner areas so that the red area
                     is a regular 8-sided figure, and with the word “STOP” in
                     clearly distinguishable white letters not less than <measurement units="metric">150 mm</measurement> high located centrally on the sign,</text>
@@ -1836,14 +1761,13 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-63c1ae7ce8" sequence="811" description="Issue 2172 Incorrect Content at B.8.2.4.3.(1)(d)">
+        <amendment id="bc-092" sequence="811" description="Correct content at B.8.2.4.3.(1)(d)">
             <target type="canonical-id" id="nbc.divB.part8.sect2.subsect4.art3.sent1.clause4"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <clause xml:id="nbc.divB.part8.sect2.subsect4.art3.sent1.clause4"
                                                     letter="d"
                                                     vendor-id="es001880d">
-                                               <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:2172 Incorrect Content 63c1ae7ce8 -->
                         <text>yellow on the other side with the word “SLOW”
                     in clearly distinguishable black letters not less than <measurement units="metric">150 mm</measurement> high located centrally on the sign, or symbols recognized by the
                     International Traffic Code, and</text>
@@ -1851,21 +1775,19 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-qa-7a26617dc8" sequence="833" description="Issue 1243 Incorrect Content at B.4.1.8.11.(11)(a)(ii)">
+        <amendment id="bc-093" sequence="833" description="Correct content at B.4.1.8.11.(11)(a)(ii)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art11.sent11.clause1.subclause2"/>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <subclause xml:id="nbc.divB.part4.sect1.subsect8.art11.sent11.clause1.subclause2"
                                                           number="2"
                                                           vendor-id="es007920a2">
-                                                  <!-- bcbc-xml-fix: 6007748e21284c80a727572a66e16506:1243 Incorrect Content 7a26617dc8 -->
                         <text>T<sub>x</sub> = F<sub>x</sub>(e<sub>x</sub> − 0.10D<sub>nx</sub>) where Fx is determined in accordance with Sentence (7) and where each element of the <ref type="term" target="bldng">building</ref> is designed for the most severe effect of the above load cases, or</text>
                                                </subclause>
                 </new-content>
             </replace>
         </amendment>
-        <!-- CLAUDE-AUTOFIX CF-03687 | issue 2055 | Added the note reference that the PDF prints at the end of Sentence 6.2.1.2.(1). -->
-        <amendment id="bc-custom-6-2-1-2-1" sequence="834"
+        <amendment id="bc-094" sequence="834"
                    description="Add note reference to Sentence 6.2.1.2.(1)">
             <target type="canonical-id" id="nbc.divB.part6.sect2.subsect1.art2.sent1"/>
             <modify>
@@ -1876,8 +1798,7 @@ system components.</item>
                 </element-replace>
             </modify>
         </amendment>
-        <!-- CLAUDE-AUTOFIX CF-03791 | issue 2091 | Table 6.10.1.1 shows RESERVED for the Reserved Sentence 6.2.1.2.(2), as in the PDF. -->
-        <amendment id="bc-custom-6-10-1-1-row9" sequence="835"
+        <amendment id="bc-095" sequence="835"
                    description="Table 6.10.1.1: Sentence 6.2.1.2.(2) is RESERVED">
             <target type="canonical-id" id="nbc.divB.part6.sect10.subsect1.art1.table1.row9"/>
             <replace preserve-references="false">
@@ -1889,73 +1810,76 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <!-- CLAUDE-AUTOFIX CF-03791 | issue 2091 | Table 6.10.1.1 shows RESERVED for the Reserved Sentence 6.2.1.2.(3), as in the PDF. -->
-        <amendment id="bc-custom-6-10-1-1-row10" sequence="836"
+        <amendment id="bc-096" sequence="836"
                    description="Table 6.10.1.1: Sentence 6.2.1.2.(3) is RESERVED">
             <target type="canonical-id" id="nbc.divB.part6.sect10.subsect1.art1.table1.row10"/>
             <replace preserve-references="false">
                 <new-content source="bc">
                     <row xml:id="nbc.divB.part6.sect10.subsect1.art1.table1.row10" rowsep="1">
-                        <entry><ref type="internal" target="nbc.divB.part6.sect2.subsect1.art2.sent3" display-type="shortNum"/></entry>
+                        <entry rowspan="2"><ref type="internal" target="nbc.divB.part6.sect2.subsect1.art2.sent3" display-type="shortNum"/></entry>
                         <entry>RESERVED</entry>
                     </row>
                 </new-content>
             </replace>
         </amendment>
-        <!-- CLAUDE-AUTOFIX CF-03791 | issue 2091 | The PDF has only an empty row after 6.2.1.2.(3) RESERVED, no [F44-OS3.4] attribution. -->
-        <amendment id="bc-custom-6-10-1-1-row11" sequence="837"
+        <amendment id="bc-097" sequence="837"
                    description="Table 6.10.1.1: empty row after Sentence 6.2.1.2.(3)">
             <target type="canonical-id" id="nbc.divB.part6.sect10.subsect1.art1.table1.row11"/>
             <replace preserve-references="false">
                 <new-content source="bc">
                     <row xml:id="nbc.divB.part6.sect10.subsect1.art1.table1.row11" rowsep="1">
                         <entry/>
-                        <entry/>
                     </row>
                 </new-content>
             </replace>
         </amendment>
-        <!-- CLAUDE-AUTOFIX CF-10641 | issue 317 | Table 6.10.1.1 shows RESERVED for Sentence 6.3.2.14.(1), as in the PDF. -->
-        <amendment id="bc-autofix-6-10-1-1-row128" sequence="837.1"
+        <amendment id="bc-105" sequence="837.05"
+                   description="Correct Table 6.10.1.1 heading for Article 6.3.2.14">
+            <target type="canonical-id" id="nbc.divB.part6.sect10.subsect1.art1.table1.row127"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part6.sect10.subsect1.art1.table1.row127" rowsep="1">
+                        <entry colspan="2"><emphasis style="bold">6.3.2.14. Cleaning Devices</emphasis></entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-098" sequence="837.1"
                    description="Table 6.10.1.1: Sentence 6.3.2.14.(1) is RESERVED">
             <target type="canonical-id" id="nbc.divB.part6.sect10.subsect1.art1.table1.row128"/>
             <replace preserve-references="false">
                 <new-content source="bc">
                     <row xml:id="nbc.divB.part6.sect10.subsect1.art1.table1.row128" rowsep="1">
-                        <entry><ref type="internal" target="nbc.divB.part6.sect3.subsect2.art14.sent1" display-type="shortNum"/></entry>
+                        <entry>(1)</entry>
                         <entry>RESERVED</entry>
                     </row>
                 </new-content>
             </replace>
         </amendment>
-        <!-- CLAUDE-AUTOFIX CF-10641 | issue 318 | Table 6.10.1.1 shows RESERVED for Sentence 6.3.2.14.(2), as in the PDF. -->
-        <amendment id="bc-autofix-6-10-1-1-row129" sequence="837.2"
+        <amendment id="bc-099" sequence="837.2"
                    description="Table 6.10.1.1: Sentence 6.3.2.14.(2) is RESERVED">
             <target type="canonical-id" id="nbc.divB.part6.sect10.subsect1.art1.table1.row129"/>
             <replace preserve-references="false">
                 <new-content source="bc">
                     <row xml:id="nbc.divB.part6.sect10.subsect1.art1.table1.row129" rowsep="1">
-                        <entry><ref type="internal" target="nbc.divB.part6.sect3.subsect2.art14.sent2" display-type="shortNum"/></entry>
+                        <entry rowspan="2">(2)</entry>
                         <entry>RESERVED</entry>
                     </row>
                 </new-content>
             </replace>
         </amendment>
-        <!-- CLAUDE-AUTOFIX CF-10641 | issue 318 | The PDF has only an empty row after 6.3.2.14.(2) RESERVED, no [F44-OS3.4] attribution. -->
-        <amendment id="bc-autofix-6-10-1-1-row130" sequence="837.3"
+        <amendment id="bc-100" sequence="837.3"
                    description="Table 6.10.1.1: empty row after Sentence 6.3.2.14.(2)">
             <target type="canonical-id" id="nbc.divB.part6.sect10.subsect1.art1.table1.row130"/>
             <replace preserve-references="false">
                 <new-content source="bc">
                     <row xml:id="nbc.divB.part6.sect10.subsect1.art1.table1.row130" rowsep="1">
                         <entry/>
-                        <entry/>
                     </row>
                 </new-content>
             </replace>
         </amendment>
-        <!-- CLAUDE-AUTOFIX CF-03541 | issue 2002 | Note A-5.4.1.1.: "required in certain regions to reduce the radon concentration", as in the PDF (without "of Canada"). -->
-        <amendment id="bc-custom-a-5-4-1-1-para3" sequence="2349"
+        <amendment id="bc-101" sequence="2349"
                    description="Note A-5.4.1.1.: 'other measures may be required in certain regions to reduce the radon concentration'">
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote20.para3"/>
             <modify>
@@ -1967,8 +1891,7 @@ system components.</item>
                 </text-change>
             </modify>
         </amendment>
-        <!-- CLAUDE-AUTOFIX CF-09868 | issue 5347 | Note (1) to Table 4.1.5.11. reads "See the Safety Standards Act and pursuant regulations.", as in the PDF (bc-001 replaces the row, but the note text lives in the table-notes). -->
-        <amendment id="bc-custom-t4-1-5-11-n1" sequence="2354"
+        <amendment id="bc-102" sequence="2354"
                    description="Note (1) to Table 4.1.5.11.: Safety Standards Act instead of ASME A17.1/CSA B44">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect5.art11.table1.note1"/>
             <replace preserve-references="false">
@@ -1977,13 +1900,172 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <!-- CLAUDE-AUTOFIX CF-09868 | issue 5347 | Note (3) to Table 4.1.8.18. reads "See also the Safety Standards Act and pursuant regulations.", as in the PDF (also CF-09873). -->
-        <amendment id="bc-custom-t4-1-8-18-n3" sequence="2355"
+        <amendment id="bc-103" sequence="2355"
                    description="Note (3) to Table 4.1.8.18.: Safety Standards Act instead of ASME A17.1/CSA B44">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art18.table1.note3"/>
             <replace preserve-references="false">
                 <new-content source="bc">
                     <note xml:id="nbc.divB.part4.sect1.subsect8.art18.table1.note3" vendor-id="et001041-3">See also the Safety Standards Act and pursuant regulations.</note>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-107" sequence="2356" description="Correct alignment in Table 6.3.2.9 row1">
+            <target type="canonical-id" id="nbc.divB.part6.sect3.subsect2.art9.table1.row1"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part6.sect3.subsect2.art9.table1.row1"><entry align="left" valign="top">Source of Contaminants</entry><entry align="left" valign="top">Minimum Distance of Outdoor Air Intake, m</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-108" sequence="2357" description="Correct alignment in Table 6.3.2.9 row2">
+            <target type="canonical-id" id="nbc.divB.part6.sect3.subsect2.art9.table1.row2"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part6.sect3.subsect2.art9.table1.row2"><entry rowsep="0">Garage entry of a garage for 5 or more motor vehicles, automobile loading area and drive-in queue</entry><entry align="left" rowsep="0">4.5</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-109" sequence="2358" description="Correct alignment in Table 6.3.2.9 row3">
+            <target type="canonical-id" id="nbc.divB.part6.sect3.subsect2.art9.table1.row3"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part6.sect3.subsect2.art9.table1.row3"><entry rowsep="0">Truck loading area or dock, and bus parking</entry><entry align="left" rowsep="0">7.6</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-110" sequence="2359" description="Correct alignment in Table 6.3.2.9 row4">
+            <target type="canonical-id" id="nbc.divB.part6.sect3.subsect2.art9.table1.row4"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part6.sect3.subsect2.art9.table1.row4"><entry rowsep="0">Driveway, <ref type="term" target="trt">street</ref>, and parking space</entry><entry align="left" rowsep="0">1.5</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-111" sequence="2360" description="Correct alignment in Table 6.3.2.9 row5">
+            <target type="canonical-id" id="nbc.divB.part6.sect3.subsect2.art9.table1.row5"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part6.sect3.subsect2.art9.table1.row5"><entry rowsep="0">Thoroughfare, arterial road, freeway, and highway </entry><entry align="left" rowsep="0">7.6</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-112" sequence="2361" description="Correct alignment in Table 6.3.2.9 row6">
+            <target type="canonical-id" id="nbc.divB.part6.sect3.subsect2.art9.table1.row6"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part6.sect3.subsect2.art9.table1.row6"><entry rowsep="0">Garbage storage/pick-up area and dumpsters</entry><entry align="left" rowsep="0">4.5</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-113" sequence="2362" description="Correct alignment in Table 6.3.2.9 row7">
+            <target type="canonical-id" id="nbc.divB.part6.sect3.subsect2.art9.table1.row7"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part6.sect3.subsect2.art9.table1.row7"><entry rowsep="0">Discharge from evaporative heat rejection systems</entry><entry align="left" rowsep="0">7.6</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-114" sequence="2363" description="Correct alignment in Table 6.3.2.9 row8">
+            <target type="canonical-id" id="nbc.divB.part6.sect3.subsect2.art9.table1.row8"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part6.sect3.subsect2.art9.table1.row8"><entry rowsep="0">Sanitary vent</entry><entry align="left" rowsep="0">3.5</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-115" sequence="2364" description="Correct alignment in Table 6.3.2.9 row9">
+            <target type="canonical-id" id="nbc.divB.part6.sect3.subsect2.art9.table1.row9"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part6.sect3.subsect2.art9.table1.row9"><entry rowsep="0">Kitchen cooking exhaust</entry><entry align="left" rowsep="0">3.0</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-116" sequence="2365" description="Correct alignment in Table 6.3.2.9 row10">
+            <target type="canonical-id" id="nbc.divB.part6.sect3.subsect2.art9.table1.row10"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part6.sect3.subsect2.art9.table1.row10"><entry>Vent for combustion products</entry><entry align="left">3.0</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-117" sequence="2366" description="Correct alignment in Table 6.7.1.2 row1">
+            <target type="canonical-id" id="nbc.divB.part6.sect7.subsect1.art2.table1.row1"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part6.sect7.subsect1.art2.table1.row1"><entry align="left" valign="middle">Steam or Water Temperature, °C</entry><entry align="left" valign="middle">Minimum Clearance, mm</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-118" sequence="2367" description="Correct alignment in Table 6.7.1.2 row2">
+            <target type="canonical-id" id="nbc.divB.part6.sect7.subsect1.art2.table1.row2"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part6.sect7.subsect1.art2.table1.row2"><entry align="left" valign="middle" rowsep="0" colname="tbody1">Up to 95</entry><entry align="left" valign="middle" rowsep="0" colname="tbody2">No clearance</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-119" sequence="2368" description="Correct alignment in Table 6.7.1.2 row3">
+            <target type="canonical-id" id="nbc.divB.part6.sect7.subsect1.art2.table1.row3"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part6.sect7.subsect1.art2.table1.row3" rowsep="0"><entry align="left" valign="middle">Above 95 to 120</entry><entry align="left" valign="middle">15</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-120" sequence="2369" description="Correct alignment in Table 6.7.1.2 row4">
+            <target type="canonical-id" id="nbc.divB.part6.sect7.subsect1.art2.table1.row4"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part6.sect7.subsect1.art2.table1.row4"><entry align="left" valign="middle">Above 120</entry><entry align="left" valign="middle">25</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-121" sequence="2370" description="Correct alignment in Table 5.4.1.1 row1">
+            <target type="canonical-id" id="nbc.divB.part5.sect4.subsect1.art1.table1.row1"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect4.subsect1.art1.table1.row1"><entry align="left" valign="top">Performance Class</entry><entry align="left" valign="top">Maximum Air Leakage Rate, L/(s×m<super>2</super>), at a Pressure Differential of <measurement units="metric">75 Pa</measurement></entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-122" sequence="2371" description="Correct alignment in Table 5.4.1.1 row2">
+            <target type="canonical-id" id="nbc.divB.part5.sect4.subsect1.art1.table1.row2"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect4.subsect1.art1.table1.row2"><entry align="left" valign="middle" rowsep="0">1</entry><entry align="left" rowsep="0">0.05</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-123" sequence="2372" description="Correct alignment in Table 5.4.1.1 row3">
+            <target type="canonical-id" id="nbc.divB.part5.sect4.subsect1.art1.table1.row3"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect4.subsect1.art1.table1.row3"><entry align="left" rowsep="0">2</entry><entry align="left" rowsep="0">0.10</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-124" sequence="2373" description="Correct alignment in Table 5.4.1.1 row4">
+            <target type="canonical-id" id="nbc.divB.part5.sect4.subsect1.art1.table1.row4"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect4.subsect1.art1.table1.row4"><entry align="left" rowsep="0">3</entry><entry align="left" rowsep="0">0.15</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-125" sequence="2374" description="Correct alignment in Table 5.4.1.1 row5">
+            <target type="canonical-id" id="nbc.divB.part5.sect4.subsect1.art1.table1.row5"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect4.subsect1.art1.table1.row5"><entry align="left" rowsep="0">4</entry><entry align="left" rowsep="0">0.20</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-126" sequence="2375" description="Correct alignment in Table 5.4.1.1 row6">
+            <target type="canonical-id" id="nbc.divB.part5.sect4.subsect1.art1.table1.row6"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect4.subsect1.art1.table1.row6"><entry align="left">5</entry><entry align="left">0.50</entry></row>
                 </new-content>
             </replace>
         </amendment>
