@@ -33,7 +33,6 @@ export const SubsectionBlock: React.FC<SubsectionBlockProps> = ({
     titleText = '';
   }
 
-  // AOT: Show "(See Note ...)" after the subsection title; the source data stores it in the see_also field.
   const seeAlsoText = (subsection as Subsection & { see_also?: string }).see_also?.trim();
 
   return (

@@ -60,7 +60,6 @@ export const EquationBlock: React.FC<EquationBlockProps> = ({
     resolvedMathml.trim().length > 0 &&
     !isMalformedMathml(resolvedMathml);
 
-  // AOT: A word equation supplied only as plain text (e.g. "Ss = smooth normalized SL + bZ") is rendered as text, matching the printed Code, rather than typeset as math, which runs the words together in italics.
   const plainWordEquation =
     !hasMathml &&
     !repairedLatex &&

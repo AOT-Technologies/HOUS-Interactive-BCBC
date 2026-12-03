@@ -14,7 +14,6 @@
   list-style-type: none;
 }
 
-/* AOT: List labels such as "(a)", "(1)" and "1." are rendered as text, hung in the left margin like the CSS markers they replace. */
 .structuredList--labelled {
   list-style-type: none;
   padding-left: 2.25rem;
@@ -52,7 +51,6 @@
   margin: 0;
 }
 
-/* AOT: Defined terms are italic, not bold, matching the printed Code. */
 .structuredList--definition .structuredList__term {
   font-weight: var(--typography-font-weights-regular);
   font-style: italic;
@@ -105,7 +103,6 @@ li .structuredList--symbol .structuredList__row--variable {
   display: contents;
 }
 
-/* AOT: Each organization is shown as a plain line, matching the printed Code. */
 .structuredList__organization-row {
   margin: 0 0 0.75rem;
   text-indent: 1.5rem;

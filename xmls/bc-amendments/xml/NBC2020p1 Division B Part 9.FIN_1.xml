@@ -82,7 +82,6 @@
                 <new-content source="bc">
                     <article xml:id="nbc.divBV2.part9.sect4.subsect2.art5" number="5">
                         <title>Seismic Design Parameter</title>
-                        <!-- AOT: The PDF prints "(See Note A-9.4.2.5.)" after the Article title; the BC Article had no see-also. -->
                         <see-also xml:id="nbc.divBV2.part9.sect4.subsect2.art5.seealso">(See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote12a" display-type="short"/>)</see-also>
                         <sentence xml:id="nbc.divBV2.part9.sect4.subsect2.art5.sent1" number="1">
                             <text>Except as provided in Sentence (2) and unless otherwise indicated, the value of the seismic design parameter, Smax, at a location listed in Table C-3 of Appendix C shall be taken as Smax for unknown Site Class. (See Note A-9.4.2.5.(1).)</text>
@@ -143,7 +142,6 @@
             <target type="canonical-id" id="nbc.divBV2.part9.sect5.subsect2.art2"/>
             <modify>
                 <text-change xpath-within-target=".//title">
-                    <!-- AOT: Title reads "with an Accessible Path of Travel" as in the PDF (the article "a" before the new word is changed too). -->
                     <find-replace>
                         <find>a Barrier-Free Path of Travel</find>
                         <replace>an Accessible Path of Travel</replace>
@@ -181,7 +179,6 @@
                     <article xml:id="nbc.divBV2.part9.sect5.subsect2.art3" number="3">
                         <title>Apartment Buildings</title>
                         <sentence xml:id="nbc.divBV2.part9.sect5.subsect2.art3.sent1" number="1">
-                            <!-- AOT: Linked defined terms access, accessible and adaptable dwelling units (italic in the PDF). -->
                             <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect5.subsect2.art3.sent2" display-type="short"/>, in a <ref type="term" target="bldng">building</ref> of <ref type="term" target="rdntl-cc">residential occupancy</ref> that contains multiple <ref type="term" target="dwllng-n">dwelling units</ref> and common interior space served by a common <ref type="term" target="bldng">building</ref> entrance, <ref type="term" target="bc-cc-t-ccbl">access</ref> described in <ref type="internal" target="nbc.divB.part3.sect8" display-type="long"/> shall be provided from the entrances, required by <ref type="internal" target="nbc.divB.part3.sect2.subsect1.art1.sent1" display-type="long"/> to be <ref type="term" target="bc-cc-t-ccbl">accessible</ref>, throughout all common spaces of entrance <ref type="term" target="tr">storeys</ref> and within all other common spaces including rooftop <ref type="term" target="ccpnc">occupancies</ref> serving <ref type="term" target="bc-dptbl-dwllng-nt">adaptable dwelling units</ref>.</text>
                         </sentence>
                         <sentence xml:id="nbc.divBV2.part9.sect5.subsect2.art3.sent2" number="2">
@@ -319,7 +316,6 @@
                         <clause xml:id="nbc.divBV2.part9.sect6.subsect1.art1.sent1.clause5" letter="e">
                             <text>glazed panels and partitions.</text>
                         </clause>
-                        <!-- AOT: A <text> after the Clauses is merged into the Sentence text and shown before the Clauses; as a see-also it prints after the Clauses, as in the PDF. -->
                         <see-also xml:id="nbc.divBV2.part9.sect6.subsect1.art1.sent1.seealso">(See Note A-9.6.1.1.(1).)</see-also>
                     </sentence>
                 </new-content>
@@ -364,7 +360,6 @@
         <!-- ================================================================== -->
         <amendment id="bc-018" sequence="18"
                    description="Add new Sentence 9.6.1.3.(3) on glass area for doors">
-            <!-- AOT: BC Sentence 9.6.1.3.(3) replaces the NBC Sentence (3); inserted after (2) it was shown next to the NBC text as a second Sentence (3). -->
             <target type="canonical-id" id="nbc.divBV2.part9.sect6.subsect1.art3.sent3"/>
             <replace preserve-references="true">
                 <new-content source="bc">
@@ -374,7 +369,6 @@
                 </new-content>
             </replace>
         </amendment>
-        <!-- AOT: Tables 9.6.1.3.-A to -F form part of NBC Sentence 9.6.1.3.(2), which is Reserved in BC; the PDF prints only Table 9.6.1.3. (Glass Area for Doors). -->
         <amendment id="bc-018-t1" sequence="18.1"
                    description="Delete NBC Table 9.6.1.3. table1 (forms part of Reserved Sentence 9.6.1.3.(2))">
             <target type="canonical-id" id="nbc.divBV2.part9.sect6.subsect1.art3.table1"/>
@@ -418,7 +412,6 @@
                     reference-id="nbc.divBV2.part9.sect7.subsect1"/>
             <insert>
                 <new-content source="bc">
-                    <!-- AOT: Insert the pointer as the section see-also (a note element is never shown) so the site prints it under the Section 9.7 title as the PDF does. -->
                     <see-also xml:id="nbc.divBV2.part9.sect7.seealso">(See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote20a" display-type="short">Note A-9.7.</ref> and <ref type="internal" target="nbc.divBV2.part9.appendix.appnote21a" display-type="short">Note A-9.7.4.</ref>)</see-also>
                 </new-content>
             </insert>
@@ -670,7 +663,6 @@ incorporate a thermal break.</find>
             <delete/>
         </amendment>
 
-        <!-- AOT: Clause 9.4.1.1.(1)(b) prints "the CWC, “Engineering Guide for Wood Frame Construction,”" without the year 2014, as in the PDF. -->
         <amendment id="bc-2331" sequence="33.9"
                    description="Clause 9.4.1.1.(1)(b): CWC guide printed as in the PDF (no year)">
             <target type="canonical-id" id="nbc.divBV2.part9.sect4.subsect1.art1.sent1.clause2"/>
@@ -717,10 +709,8 @@ incorporate a thermal break.</find>
                                     <text><ref type="standard" target="csa101a440"/> (Harmonized Standard), and</text>
                                 </clause>
                                 <clause xml:id="nbc.divBV2.part9.sect7.subsect4.art2.sent1.clause2" letter="b">
-                                    <!-- AOT: Printed as in the PDF (AAMA/WDMA/CSA 101/I.S.2/A440 without "-17"). -->
                                     <text>CSA A440S1, “Canadian Supplement to AAMA/WDMA/CSA 101/I.S.2/A440, North American Fenestration Standard/Specification for windows, doors, and skylights,”</text>
                                 </clause>
-                                <!-- AOT: A <text> after the Clauses is merged into the Sentence text and shown before the Clauses; as a see-also it prints after the Clauses, as in the PDF. -->
                                 <see-also xml:id="nbc.divBV2.part9.sect7.subsect4.art2.sent1.seealso">(See Note A-9.7.4.2.(1).)</see-also>
                             </sentence>
                             <sentence xml:id="nbc.divBV2.part9.sect7.subsect4.art2.sent2" number="2">
@@ -831,8 +821,6 @@ incorporate a thermal break.</find>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: Space between 25 and mm, as in the PDF. -->
-                        <!-- AOT: The NBC Sentence already prints this note reference after its Clauses (see-also), so it is not repeated in the text, as in the PDF. -->
                         <text>a bolt throw not less than <measurement units="metric">25 mm</measurement> long, protected
                             with a solid or hardened free-turning ring or beveled cylinder housing.</text>
                     </new-content>
@@ -850,7 +838,6 @@ incorporate a thermal break.</find>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: The NBC Sentence already prints this note reference after its Clauses (see-also), so it is not repeated in the text, as in the PDF. -->
                         <text>to metal doors and metal frames with machine screws not smaller
                             than No. 10 and not less than <measurement units="metric">10 mm</measurement> long.</text>
                     </new-content>
@@ -868,7 +855,6 @@ incorporate a thermal break.</find>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: The NBC Sentence already prints this note reference after its Clauses (see-also), so it is not repeated in the text, as in the PDF. -->
                         <text>to metal frames with machine screws not smaller than No. 8 and
                             not less than <measurement units="metric">10 mm</measurement> long.</text>
                     </new-content>
@@ -1154,7 +1140,6 @@ incorporate a thermal break.</find>
                         <replace>garages that serve houses described in Clause a) or b).</replace>
                     </find-replace>
                 </text-change>
-                <!-- AOT: Table title reads 'Tapered Treads (Including Winders)' as in the PDF. -->
                 <text-change xpath-within-target=".//text()">
                     <find-replace>
                         <find>Tapered Treads and Winders</find>
@@ -1300,7 +1285,6 @@ shall turn through an angle of</find>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: Linked the defined term "accessible" (italic in the PDF). -->
                         <text>This Subsection applies to pedestrian <ref type="term" target="rmp">ramps</ref>, except <ref type="term" target="rmp">ramps</ref> in an <ref type="term" target="bc-cc-t-ccbl">accessible</ref> path of travel.</text>
                     </new-content>
                 </element-replace>
@@ -1317,7 +1301,6 @@ shall turn through an angle of</find>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: Linked the defined term "accessible" (italic in the PDF). -->
                         <text>
                             <ref type="term" target="rmp">Ramps</ref> in an <ref type="term" target="bc-cc-t-ccbl">accessible</ref> path of travel shall conform to the requirements in <ref type="internal"
                                                                                                                                                 target="nbc.divB.part3.sect8.subsect3.art5"
@@ -1339,7 +1322,6 @@ shall turn through an angle of</find>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: Linked the defined term "accessible" (italic in the PDF). -->
                         <text>This Subsection applies to landings, except landings for <ref type="term" target="rmp">ramps</ref> in an <ref type="term" target="bc-cc-t-ccbl">accessible</ref> path of travel.</text>
                     </new-content>
                 </element-replace>
@@ -1356,7 +1338,6 @@ shall turn through an angle of</find>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: Linked the defined term "accessible" (italic in the PDF). -->
                         <text>Landings for <ref type="term" target="rmp">ramps</ref> in an <ref type="term" target="bc-cc-t-ccbl">accessible</ref> path of travel shall conform to
                             the requirements in <ref type="internal"
                                                      target="nbc.divB.part3.sect8.subsect3.art5"
@@ -1394,7 +1375,6 @@ shall turn through an angle of</find>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: Linked the defined term "secondary suite" (italic in the PDF). -->
                         <text>
                             <measurement units="metric">900 mm</measurement> for stairs or <ref type="term" target="rmp">ramps</ref> serving a single <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, and</text>
                     </new-content>
@@ -1756,7 +1736,6 @@ shall turn through an angle of</find>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: Comma after common spaces, as in the PDF. -->
                         <text>Doorways serving a single <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, need
                             not comply with <ref type="internal"
                                                  target="nbc.divBV2.part9.sect9.subsect6.art3.sent2"
@@ -1843,7 +1822,6 @@ shall turn through an angle of</find>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: Linked the defined term "accessible" (italic in the PDF). -->
                         <text>Every <ref type="term" target="xt">exit</ref> door, except doors serving
                             a single <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with
                             a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, shall be designed and
@@ -2133,7 +2111,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <text>public washrooms that are equipped to serve more than one person at a time,</text>
                         </clause>
                         <clause xml:id="nbc.divBV2.part9.sect9.subsect12.art3.sent1.clause7" letter="g">
-                            <!-- AOT: Printed "Clauses 3.4.6.16.(5)(k) and (6)(g)", as in the PDF (as the Part 3 copy of this Clause). -->
                             <text>locations where doors are equipped with an electromagnetic lock as described in Clauses <ref type="internal" target="nbc.divB.part3.sect4.subsect6.art16.sent5.clause11" display-type="number">3.4.6.16.(5)(k)</ref> and <ref type="internal" target="nbc.divB.part3.sect4.subsect6.art16.sent6.clause7" display-type="number">(6)(g)</ref>, and</text>
                         </clause>
                         <clause xml:id="nbc.divBV2.part9.sect9.subsect12.art3.sent1.clause8" letter="h">
@@ -2207,7 +2184,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                     <article xml:id="nbc.divBV2.part9.sect10.subsect2.art5" number="5">
                         <title>Group A, Division 2, Low Occupant Load</title>
                         <sentence xml:id="nbc.divBV2.part9.sect10.subsect2.art5.sent1" number="1">
-                            <!-- AOT: Added "of Division A" after the reference to Sentence 1.3.3.3.(1), as in the PDF. -->
                             <text>This Part may apply to a Group A, Division 2 <ref type="term" target="mbl-ccpn">assembly occupancy</ref> that is permitted by <ref type="internal" target="nbc.divB.part3.sect1.subsect2.art7" display-type="long"/> to be classified as a Group D, <ref type="term" target="bn-nd-pr">business and personal services occupancy</ref>, provided the <ref type="term" target="bldng">building</ref> in which the <ref type="term" target="mbl-ccpn">assembly occupancy</ref> is located complies with <ref type="internal" target="nbc.divA.part1.sect3.subsect3.art3.sent1" display-type="long"/> of Division A. (See Note A-3.1.2.7.)</text>
                         </sentence>
                     </article>
@@ -2275,25 +2251,18 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         <clause xml:id="nbc.divBV2.part9.sect10.subsect3.art1.sent3.clause2" letter="b">
                             <text>joist spaces filled with</text>
                             <subclause xml:id="nbc.divBV2.part9.sect10.subsect3.art1.sent3.clause2.subclause1" number="1">
-                                <!-- AOT: The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
-                                <!-- AOT: This standard is CAN/ULC-S702 (rock or slag fibres), not S702.1, as in the PDF. -->
                                 <text>preformed insulation of rock or slag fibres conforming to CAN/ULC-S702, "Mineral Fibre Thermal Insulation for Buildings," having a mass per unit area of not less than <measurement units="metric">1.22 kg/m<super>2</super></measurement> of floor surface, or</text>
                             </subclause>
                             <subclause xml:id="nbc.divBV2.part9.sect10.subsect3.art1.sent3.clause2.subclause2" number="2">
-                                <!-- AOT: The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
                                 <text>wet-blown cellulose fibres conforming to <ref type="standard" target="ulcs703" ref-style="notitle"/>, "Cellulose Fibre Insulation for Buildings," having a density of not less than <measurement units="metric">50 kg/m<super>3</super></measurement> to a minimum depth of <measurement units="metric">90 mm</measurement> on the underside of the subfloor and the sides of the structural members,</text>
                             </subclause>
                         </clause>
                         <clause xml:id="nbc.divBV2.part9.sect10.subsect3.art1.sent3.clause3" letter="c">
                             <text>stud spaces of</text>
                             <subclause xml:id="nbc.divBV2.part9.sect10.subsect3.art1.sent3.clause3.subclause1" number="1">
-                                <!-- AOT: The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
-                                <!-- AOT: Standard target ulcs702.1 is not a known id; ulcs702 is CAN/ULC-S702.1, so it prints as in the PDF. -->
                                 <text><ref type="term" target="ldbrng">non-loadbearing</ref> assemblies filled with preformed insulation of glass fibres conforming to <ref type="standard" target="ulcs702" ref-style="notitle"/>, "Standard for Mineral Fibre Thermal Insulation for Buildings, Part 1: Material Specification," having a mass per unit area of not less than <measurement units="metric">0.6 kg/m<super>2</super></measurement> of wall surface, and</text>
                             </subclause>
                             <subclause xml:id="nbc.divBV2.part9.sect10.subsect3.art1.sent3.clause3.subclause2" number="2">
-                                <!-- AOT: The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
-                                <!-- AOT: Standard target ulcs702.1 is not a known id; ulcs702 is CAN/ULC-S702.1, so it prints as in the PDF. -->
                                 <text><ref type="term" target="ldbrng">loadbearing</ref> assemblies filled with preformed insulation of rock or slag fibres conforming to <ref type="standard" target="ulcs702" ref-style="notitle"/>, "Standard for Mineral Fibre Thermal Insulation for Buildings, Part 1: Material Specification," having a mass per unit area of not less than <measurement units="metric">1.22 kg/m<super>2</super></measurement> of wall surface, or filled with insulation of cellulose fibres conforming to <ref type="standard" target="ulcs703" ref-style="notitle"/>, "Standard for Cellulose Fibre Insulation (CFI) for Buildings," having a density of not less than <measurement units="metric">50 kg/m<super>3</super></measurement>,</text>
                             </subclause>
                         </clause>
@@ -2419,7 +2388,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
         <!-- Amendment 107: Remove smoke-tight barrier reference               -->
         <!-- Article 9.10.9.2.(3) - Continuous Barrier                         -->
         <!-- ================================================================== -->
-        <!-- AOT: Sentence 9.10.9.2.(3) ends with one See-Note, (See Note A-3.1.8.3.(2).), as in the PDF; removed the reference to the missing Note A-9.10.9.2.(3) shown as Note B-9. -->
         <amendment id="bc-107" sequence="107"
                    description="Remove 'or smoke-tight barrier' reference from Article 9.10.9.2.(3)">
             <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect9.art2.sent3"/>
@@ -2480,7 +2448,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         <clause xml:id="nbc.divBV2.part9.sect10.subsect9.art3.sent2.clause2" letter="b">
                             <text>have a self-closing device.</text>
                         </clause>
-                        <!-- AOT: A <text> after the Clauses is merged into the Sentence text and shown before the Clauses; as a see-also it prints after the Clauses, as in the PDF. -->
                         <see-also xml:id="nbc.divBV2.part9.sect10.subsect9.art3.sent2.seealso">(See <ref type="internal" target="nbc.divBV2.part9.sect10.subsect13" display-type="long"/> and Note A-9.10.9.3.(2).)</see-also>
                     </sentence>
                 </new-content>
@@ -2742,7 +2709,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: No comma after Sentence (5), as in the PDF. -->
                         <text>Except as permitted by Sentence (5) the area of an <ref type="term" target="xpng-bld">exposing building face</ref> shall be</text>
                     </new-content>
                 </element-replace>
@@ -2890,7 +2856,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: The NBC Sentence already prints this note reference after its Clauses (see-also), so it is not repeated in the text, as in the PDF. -->
                         <text>Except as provided in <ref type="internal"
                                                              target="nbc.divBV2.part9.sect11.subsect1.art1.sent2"
                                                              display-type="short"
@@ -3249,7 +3214,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
                         <text>hot-dipped, zinc-coated galvanized steel with a coating weight
                             not less than Z550 conforming to <ref type="standard" target="astma653m" standardId="astma653m" ref-style="notitle"/>, "Standard Specification for Steel Sheet, Zinc-Coated (Galvanized) or Zinc-Iron Alloy-Coated (Galvannealed) by the Hot-Dip Process,"
                         </text>
@@ -3268,7 +3232,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
                         <text>galvanized steel coated with zinc in accordance with <ref type="standard" target="astma153m" standardId="astma153m" ref-style="notitle"/>, "Standard Specification for Zinc Coating (Hot-Dip) on Iron and Steel Hardware," or </text>
                     </new-content>
                 </element-replace>
@@ -3287,11 +3250,9 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                     <sentence xml:id="nbc.divBV2.part9.sect23.subsect3.art1.sent1" number="1">
                         <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art1.sent2" display-type="short"/> and unless otherwise indicated, nails specified in this Section shall be common steel wire nails or common spiral nails conforming to</text>
                         <clause xml:id="nbc.divBV2.part9.sect23.subsect3.art1.sent1.clause1" letter="a">
-                            <!-- AOT: The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
                             <text><ref type="standard" target="astmf1667" ref-style="notitle"/>, "Standard Specification for Driven Fasteners: Nails, Spikes, and Staples," or</text>
                         </clause>
                         <clause xml:id="nbc.divBV2.part9.sect23.subsect3.art1.sent1.clause2" letter="b">
-                            <!-- AOT: The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
                             <text><ref type="standard" target="csab111" ref-style="notitle"/>, "Wire Nails, Spikes and Staples."</text>
                         </clause>
                     </sentence>
@@ -3333,7 +3294,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 <new-content source="bc">
                     <table xml:id="nbc.divBV2.part9.sect23.subsect3.art1.table1">
                         <title>Diameter of Nails</title>
-                        <!-- AOT: "Forming Part of ..." line under the title, as in the PDF. -->
                         <forming-part>
                             <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art1.sent2" display-type="long"/>
                         </forming-part>
@@ -3421,7 +3381,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 <new-content source="bc">
                     <table xml:id="nbc.divBV2.part9.sect23.subsect3.art4.table1">
                         <title>Nailing for Framing</title>
-                        <!-- AOT: "Forming Part of ..." line under the title, as in the PDF. -->
                         <forming-part>
                             <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art4.sent1" display-type="long"/>
                             <ref type="internal" target="nbc.divBV2.part9.sect23.subsect14.art4.sent2" display-type="long"/>
@@ -3664,11 +3623,9 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <text>See <ref type="internal" target="nbc.divBV2.part9.sect23.subsect11.art4" display-type="long"/> for requirements on the nailing of top plates splices in <ref type="term" target="br-wl-bnd">braced wall bands</ref>.</text>
                         </note>
                         <note xml:id="nbc.divBV2.part9.sect23.subsect3.art4.table1.note3">
-                            <!-- AOT: Printed "See Sentence 9.23.3.4.(2)." with the full number, as in the PDF. -->
                             <text>See <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art4.sent2" display-type="long"/>.</text>
                         </note>
                         <note xml:id="nbc.divBV2.part9.sect23.subsect3.art4.table1.note4">
-                            <!-- AOT: Printed "See Sentence 9.23.3.4.(3)." with the full number, as in the PDF. -->
                             <text>See <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art4.sent3" display-type="long"/>.</text>
                         </note>
                         <note xml:id="nbc.divBV2.part9.sect23.subsect3.art4.table1.note5">
@@ -3704,7 +3661,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         </sentence>
                         <table xml:id="nbc.divBV2.part9.sect23.subsect3.art5.table1">
                             <title>Fastening of Subflooring, Wall Sheathing Not in a Required Braced Wall Panel, and Roof Sheathing Where HWP ≤ 0.6 kPa and S<sub>max</sub> for Site Class C ≤ 0.47</title>
-                            <!-- AOT: "Forming Part of ..." line under the title, as in the PDF. -->
                             <forming-part>
                                 <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art5.sent1" display-type="long"/>
                             </forming-part>
@@ -3715,7 +3671,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <colspec colname="4" colwidth="60*"/>
                                 <colspec colname="5" colwidth="60*"/>
                                 <colspec colname="6" colwidth="100*"/>
-                                <!-- AOT: Element and Minimum Number header cells span two rows, Minimum Length of Fasteners spans the four fastener columns, and the 150 mm o.c. cell spans the five sheathing rows once, as in the PDF. -->
                                 <thead>
                                     <row xml:id="nbc.divBV2.part9.sect23.subsect3.art5.table1.rowh1">
                                         <entry align="center" rowspan="2">Element</entry>
@@ -3801,7 +3756,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         </sentence>
                         <table xml:id="nbc.divBV2.part9.sect23.subsect3.art5.table2">
                             <title>Fastening of Roof Sheathing Where 0.6 kPa &lt; HWP ≤ 1.2 kPa or Where S<sub>max</sub> for Site Class C &gt; 0.47 and S<sub>max</sub> ≤ 2.6</title>
-                            <!-- AOT: "Forming Part of ..." line under the title, as in the PDF. -->
                             <forming-part>
                                 <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art5.sent2" display-type="long"/>
                             </forming-part>
@@ -3887,7 +3841,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         </sentence>
                         <table xml:id="nbc.divBV2.part9.sect23.subsect3.art5.table3">
                             <title>Fastening of Wall Sheathing in Required Braced Wall Panels Where HWP ≤ 1.2kPa and S<sub>max</sub> ≤ 2.6</title>
-                            <!-- AOT: "Forming Part of ..." line under the title, as in the PDF. -->
                             <forming-part>
                                 <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art5.sent3" display-type="long"/>
                             </forming-part>
@@ -3897,7 +3850,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <colspec colname="3" colwidth="80*"/>
                                 <colspec colname="4" colwidth="80*"/>
                                 <colspec colname="5" colwidth="120*"/>
-                                <!-- AOT: Header cells span as in the PDF; the GWB nail and screw cells span the five GWB rows, NP spans WSP-A to WSP-E, and WSP-C and WSP-D get their missing 3.25 mm x 63 mm nail cell, as in the PDF. -->
                                 <thead>
                                     <row xml:id="nbc.divBV2.part9.sect23.subsect3.art5.table3.rowh1">
                                         <entry align="center" rowspan="2">Reference framing type<super>(1)</super></entry>
@@ -4028,7 +3980,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                     <text>clad at full height with stone veneer.</text>
                                 </subclause>
                             </clause>
-                            <!-- AOT: The PDF prints this see-also after the last Clause; the BC Sentence had none. -->
                             <see-also xml:id="nbc.divBV2.part9.sect23.subsect3.art5.sent4.seealso">(See Sentence 9.23.13.2.(3).)</see-also>
                         </sentence>
                         <note xml:id="nbc.divBV2.part9.sect23.subsect3.art5.appnote14">
@@ -4058,7 +4009,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
                         <text>Beams described in <ref type="internal"
                                                           target="nbc.divBV2.part9.sect23.subsect4.art3.sent1"
                                                           display-type="short"/> shall
@@ -4098,7 +4048,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect6.art1.sent3.clause1" letter="a">
                                 <text>there are not less than two anchor bolts per <ref type="term" target="br-wl-pnl">braced wall panel</ref>, located at opposite ends of the <ref type="term" target="br-wl-pnl">braced wall panel</ref> within <measurement units="metric">0.5 m</measurement> of the <ref type="term" target="fndtn">foundation</ref> end or within <measurement units="metric">0.3 m</measurement> of the end of the <ref type="term" target="br-wl-pnl">braced wall panel</ref>, and</text>
                             </clause>
-                            <!-- AOT: The See-Note of Clause 9.23.6.1.(3)(b) points at Note A-9.23.6.1.(3) as in the PDF (was A-9.23.4.4.). -->
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect6.art1.sent3.clause2" letter="b">
                                 <text>anchor bolts spaced in accordance with <ref type="internal" target="nbc.divBV2.part9.sect23.subsect6.art1.table1" display-type="long"/>. (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote123a" display-type="short"/>.)</text>
                             </clause>
@@ -4271,7 +4220,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <colspec colname="col3" colwidth="1*"/>
                                 <colspec colname="col4" colwidth="1*"/>
                                 <colspec colname="col5" colwidth="1*"/>
-                                <!-- AOT: Header cells span rows/columns explicitly (no empty filler cell) so the third header row shows as in the PDF. -->
                                 <thead>
                                     <row>
                                         <entry align="center" rowspan="3">S<sub>max</sub><ref type="internal" target="nbc.divBV2.part9.sect23.subsect11.art4.table1.note1"/></entry>
@@ -4282,14 +4230,12 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                     </row>
                                     <row>
                                         <entry align="center">Normal-Weight Construction</entry>
-                                        <!-- AOT: Header cell reads 'Heavyweight construction' (lower-case c), as in the PDF. -->
                                         <entry align="center">Heavyweight construction<note xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table1.note4">(4)</note></entry>
                                         <entry align="center">Masonry Veneer (on one or more <ref type="term" target="bldng">building</ref> faces)<ref type="internal" target="nbc.divBV2.part9.sect23.subsect11.art4.table1.note4"/><note xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table1.note5">(5)</note></entry>
                                         <entry align="center">Stone Veneer (on one or more <ref type="term" target="bldng">building</ref> faces)<ref type="internal" target="nbc.divBV2.part9.sect23.subsect11.art4.table1.note4"/><ref type="internal" target="nbc.divBV2.part9.sect23.subsect11.art4.table1.note5"/></entry>
                                     </row>
                                 </thead>
                                 <tbody>
-                                    <!-- AOT: In this and the next 5 body rows Smax is bold, as in the PDF. -->
                                     <row xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table1.row1">
                                         <entry align="center"><emphasis style="bold">S<sub>max</sub></emphasis> ≤ 0.60</entry>
                                         <entry align="center">4</entry>
@@ -4448,7 +4394,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <text>clad with stone veneer.</text>
                             </subclause>
                         </clause>
-                        <!-- AOT: The PDF prints this reference as "(see Sentence 9.23.13.2.(3))." (lower-case see, period after the parenthesis). -->
                         <see-also xml:id="nbc.divBV2.part9.sect23.subsect11.art4.sent7.seealso1">
                             (see <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art2.sent3" display-type="short"/>).
                         </see-also>
@@ -4513,7 +4458,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <text>Part 4, or</text>
                             </clause>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect13.art1.sent2.clause4" letter="d">
-                                <!-- AOT: Printed as in the PDF (CWC "Engineering Guide ..." without the year 2014). -->
                                 <text>good engineering practice such as that provided in CWC “Engineering Guide for Wood Frame Construction.”</text>
                             </clause>
                         </sentence>
@@ -4563,7 +4507,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <text>Part 4, or</text>
                             </clause>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect13.art2.sent2.clause3" letter="c">
-                                <!-- AOT: Printed as in the PDF (CWC "Engineering Guide ..." without the year 2014). -->
                                 <text>good engineering practice such as that provided in CWC “Engineering Guide for Wood Frame Construction.”</text>
                             </clause>
                         </sentence>
@@ -4597,7 +4540,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <text>in a <ref type="term" target="bldng">building</ref> clad with masonry veneer, the average dead weight of the masonry veneer shall not exceed <measurement units="metric">1.9 kPa</measurement>, and</text>
                             </clause>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect13.art2.sent3.clause4" letter="d">
-                                <!-- AOT: The PDF prints kPa.(See with no space after the period. -->
                                 <text>in a <ref type="term" target="bldng">building</ref> clad with stone veneer, the average dead weight of the stone veneer shall not exceed <measurement units="metric">3.2 kPa</measurement>.(See Note A-9.23.13.2.(3).)</text>
                             </clause>
                         </sentence>
@@ -4638,7 +4580,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <text>Part 4, or</text>
                             </clause>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect13.art3.sent2.clause2" letter="b">
-                                <!-- AOT: Printed as in the PDF (CWC "Engineering Guide ..." without the year 2014). -->
                                 <text>good engineering practice such as that provided in the CWC “Engineering Guide for Wood Frame Construction.”</text>
                             </clause>
                         </sentence>
@@ -4702,7 +4643,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                     <article xml:id="nbc.divBV2.part9.sect23.subsect13.art5" number="5">
                         <title>Braced Wall Panels in Braced Wall Bands</title>
                         <sentence xml:id="nbc.divBV2.part9.sect23.subsect13.art5.sent1" number="1">
-                            <!-- AOT: The words "9.23.13.10.(2) to (4)" are the reference text, not its pretext, so the website no longer adds "Sentence 9.23.13.10.(2)" after them; as in the PDF. -->
                             <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art5.sent2" display-type="short" pretext="Sentences"/> and <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art10.sent2" display-type="medium">9.23.13.10.(2) to (4)</ref> and <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art7" display-type="long"/>, <ref type="term" target="br-wl-pnl">braced wall panels</ref> shall</text>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect13.art5.sent1.clause1" letter="a">
                                 <text>be located within <ref type="term" target="br-wl-bnd">braced wall bands</ref>,</text>
@@ -4800,7 +4740,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                     <text><measurement units="metric">15 m</measurement> from adjacent <ref type="term" target="br-wl-bnd">braced wall bands</ref> constructed with <ref type="term" target="br-wl-pnl">braced wall panels</ref>.</text>
                                 </subclause>
                             </clause>
-                            <!-- AOT: A <text> after the Clauses is merged into the Sentence text and shown before the Clauses; as a see-also it prints after the Clauses, as in the PDF. -->
                             <see-also xml:id="nbc.divBV2.part9.sect23.subsect13.art5.sent2.seealso">(See Note A-9.23.13.5.(2).)</see-also>
                         </sentence>
                         <sentence xml:id="nbc.divBV2.part9.sect23.subsect13.art5.sent3" number="3">
@@ -4820,7 +4759,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                     <text>rafters, joists or trusses by using methods of lateral load transfer designed in accordance with good engineering practice.</text>
                                 </subclause>
                             </clause>
-                            <!-- AOT: A <text> after the Clauses is merged into the Sentence text and shown before the Clauses; as a see-also it prints after the Clauses, as in the PDF. -->
                             <see-also xml:id="nbc.divBV2.part9.sect23.subsect13.art5.sent3.seealso">(See Note A-9.23.13.5.(3) and (4).)</see-also>
                         </sentence>
                         <sentence xml:id="nbc.divBV2.part9.sect23.subsect13.art5.sent4" number="4">
@@ -4881,7 +4819,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect13.art6.sent5.clause2" letter="b">
                                 <text>the lengths of the <ref type="term" target="br-wl-pnl">braced wall panels</ref> of mixed framing types are based on accepted engineering principles.</text>
                             </clause>
-                            <!-- AOT: A <text> after the Clauses is merged into the Sentence text and shown before the Clauses; as a see-also it prints after the Clauses, as in the PDF. -->
                             <see-also xml:id="nbc.divBV2.part9.sect23.subsect13.art6.sent5.seealso">(See Note A-9.23.13.6.(5).)</see-also>
                         </sentence>
                     </article>
@@ -4965,7 +4902,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <colspec colname="col10" colwidth="8*"/>
                             <colspec colname="col11" colwidth="8*"/>
                             <colspec colname="col12" colwidth="8*"/>
-                            <!-- AOT: HWP and Storey header cells span the three header rows and the missing DWB header cell is added, as in the PDF. -->
                             <thead>
                                 <row>
                                     <entry rowspan="3" align="center">HWP</entry>
@@ -5316,7 +5252,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 </row>
                             </tbody>
                         </tgroup>
-                        <!-- AOT: Removed the "(n)" label typed at the start of each table note; the website numbers the notes itself, so the label showed twice ("(1)(1)") instead of once as in the PDF. -->
                         <table-notes>
                             <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table1.note1">Notes to Table 9.23.13.7.-A:</note>
                             <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table1.note2">Unadjusted minimum total braced wall panel lengths are for the applicable conditions corresponding to an adjustment factor of 1 in the equation for L<subscript>w</subscript>.</note>
@@ -5519,7 +5454,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             </tbody>
                         </tgroup>
                         
-                        <!-- AOT: Removed the "(n)" label typed at the start of each table note; the website numbers the notes itself, so the label showed twice ("(1)(1)") instead of once as in the PDF. -->
                         <table-notes>
                             <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table2.note1">Notes to Table 9.23.13.7.-B:</note>
                             <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table2.note2">K<sub>exp</sub> is determined based on the terrain. Rough terrain is suburban, urban, or wooded terrain extending upwind from the <ref type="term" target="bldng">building</ref> uninterrupted for at least 1 km. Open terrain is level terrain with only scattered trees, <ref type="term" target="bldng">buildings</ref> or other obstructions, open water or shorelines.</note>
@@ -5585,7 +5519,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art7.sent4"/>
                         </forming-part>
                         
-                        <!-- AOT: Table has 13 columns as in the PDF (was 12, which shifted the header rows and dropped the Diagonal-Lumber-Sheathed and WSP-E header cells). -->
                         <tgroup cols="13">
                             <colspec colname="col1" colwidth="8.00*"/>
                             <colspec colname="col2" colwidth="8.00*"/>
@@ -5699,7 +5632,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table3.row5">
                                     <entry>15.2</entry>
                                     <entry>0.24</entry>
-                                    <!-- AOT: Decimal point restored: 1.81, as in the PDF. -->
                                     <entry>1.81</entry>
                                     <entry>1.05</entry>
                                     <entry>0.78</entry>
@@ -6160,7 +6092,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 
                                 <!-- 3-storey building (SMALLEST values) -->
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table3.row37">
-                                    <!-- AOT: The PDF prints 0.4< Smax with no space between 0.4 and <. -->
                                     <entry rowspan="18">0.4&lt; S<sub>max</sub> ≤ 0.6</entry>
                                     <entry rowspan="6">
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table3.row37.figure07">
@@ -7717,7 +7648,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             </tbody>
                         </tgroup>
                         
-                        <!-- AOT: Removed the "(n)" label typed at the start of each table note; the website numbers the notes itself, so the label showed twice ("(1)(1)") instead of once as in the PDF. -->
                         <table-notes>
                             <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table3.note1">Notes to Table 9.23.13.7.-C:</note>
                             <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table3.note2">Unadjusted minimum total <ref type="term" target="br-wl-pnl">braced wall panel</ref> lengths are for the applicable conditions corresponding to an adjustment factor of 1 in the equation for L<sub>s</sub>.</note>
@@ -7780,7 +7710,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 
                                 <!-- Heavy construction - Storey supporting roof only -->
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row2">
-                                    <!-- AOT: The PDF prints this text without the usual space (Heavy construction:apply factor), so it is typed the same way. -->
                                     <entry rowspan="18">Heavy construction:apply factor corresponding to Lwl separately to each <ref type="term" target="tr">storey</ref>
                                         
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row2.figure25">
@@ -7866,22 +7795,18 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                     <entry colspan="2">1.97</entry>
                                 </row>
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row15">
-                                    <!-- AOT: The PDF prints this text without the usual space (Lwl =6.1 m), so it is typed the same way. -->
                                     <entry>Lwl =6.1 m</entry>
                                     <entry colspan="2">1.76</entry>
                                 </row>
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row16">
-                                    <!-- AOT: The PDF prints this text without the usual space (Lwl =9.1 m), so it is typed the same way. -->
                                     <entry>Lwl =9.1 m</entry>
                                     <entry colspan="2">1.67</entry>
                                 </row>
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row17">
-                                    <!-- AOT: The PDF prints this text without the usual space (Lwl =12.2 m), so it is typed the same way. -->
                                     <entry>Lwl =12.2 m</entry>
                                     <entry colspan="2">1.61</entry>
                                 </row>
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row18">
-                                    <!-- AOT: The PDF prints this text without the usual space (Lwl =15.2 m), so it is typed the same way. -->
                                     <entry>Lwl =15.2 m</entry>
                                     <entry colspan="2">1.58</entry>
                                 </row>
@@ -8026,7 +7951,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row39">
                                     <entry rowspan="18">Masonry veneer cladding perpendicular to <ref type="term" target="br-wl-bnd">braced wall band</ref>, partially clad: <super>(3)</super> apply factor corresponding to Lwl for one <ref type="term" target="bldng">building</ref> face (or two <ref type="term" target="bldng">building</ref> faces)
                                         
-                                        <!-- AOT: Shows the two building-depth diagrams EG02964A1/EG02965A1, as in the PDF (p.905), not the storey icon GG00556A. -->
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row39.figure33">
                                             <graphic src="bc-graphics/figure-9-23-13-7-d-row3" alt="Building depth diagram for masonry veneer partially clad"/>
                                         </figure>
@@ -8149,9 +8073,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 
                                 <!-- Masonry veneer cladding perpendicular - 2-storey height, partially clad - Storey supporting roof and 1 floor -->
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row57">
-                                    <!-- AOT: One closing bracket too many removed after building faces, as in the PDF. -->
-                                    <!-- AOT: No space between 1- or 2- and storey, as in the PDF (1-storey height, 2-storey height). -->
-                                    <!-- AOT: Space moved before the bracket: "building face (or two building faces)", as in the PDF. -->
                                     <entry rowspan="12">Masonry veneer cladding perpendicular to the <ref type="term" target="br-wl-bnd">braced wall band</ref>, 2-<ref type="term" target="tr">storey</ref> height, partially clad: <super>(3)</super> apply factor corresponding to Lwl for one <ref type="term" target="bldng">building</ref> face (or two <ref type="term" target="bldng">building</ref> faces)
                                         
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row57.figure37">
@@ -8196,7 +8117,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 </row>
                                 
                                 <!-- Masonry veneer cladding perpendicular - 2-storey height, partially clad - Storey supporting roof and 2 floors -->
-                                <!-- AOT: This row label reads 'Storey supporting roof and 2 floors', as in the PDF (p.905), not 'Supporting roof + 2 floors'. -->
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row63">
                                     <entry rowspan="6">
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row63.figure39">
@@ -8237,8 +8157,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 
                                 <!-- Masonry veneer cladding perpendicular - 1-storey height, partially clad - Storey supporting roof and 1 floor -->
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row69">
-                                    <!-- AOT: One closing bracket too many removed after building faces, as in the PDF. -->
-                                    <!-- AOT: No space between 1- or 2- and storey, as in the PDF (1-storey height, 2-storey height). -->
                                     <entry rowspan="12">Masonry veneer cladding perpendicular to the <ref type="term" target="br-wl-bnd">braced wall band</ref>, 1-<ref type="term" target="tr">storey</ref> height, partially clad: <super>(3)</super> apply factor corresponding to Lwl for one <ref type="term" target="bldng">building</ref> face (or two <ref type="term" target="bldng">building</ref> faces)
                                         
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row69.figure40">
@@ -8285,7 +8203,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <!-- Masonry veneer cladding perpendicular - 1-storey height, partially clad - Supporting roof + 2 floors -->
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row75">
                                     <entry rowspan="6">
-                                        <!-- AOT: Shows drawing GG00557A1 (3 storeys, lower storey clad, Lwl marks), as in the PDF (p.906). -->
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row75.figure42">
                                             <graphic src="bc-graphics/figure-9-23-13-7-d-roof_and_2floor_orange" alt="One storey building - 1-storey masonry veneer"/>
                                         </figure>
@@ -8324,7 +8241,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 
                                 <!-- Masonry veneer cladding perpendicular - 2-storey height, fully clad - Supporting roof + 1 floor -->
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row81">
-                                    <!-- AOT: No space between 1- or 2- and storey, as in the PDF (1-storey height, 2-storey height). -->
                                     <entry rowspan="12">Masonry veneer cladding perpendicular to the <ref type="term" target="br-wl-bnd">braced wall band</ref>, 2-<ref type="term" target="tr">storey</ref> height, fully clad:
                                         Apply factor corresponding to <ref type="term" target="bldng">building</ref> depth Lwl in the direction of the <ref type="term" target="br-wl-bnd">braced wall band</ref> for one or two <ref type="term" target="bldng">building</ref> face(s)
                                         
@@ -8333,7 +8249,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                         </figure>
                                     </entry>
                                     <entry rowspan="6">
-                                        <!-- AOT: Shows drawing GG00558A1 (2 storeys, lower storey clad, Lwl marks), as in the PDF (p.906). -->
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row81.figure44">
                                             <graphic src="bc-graphics/figure-9-23-13-7-d-roof_and_1floor_orange" alt="Two storey building - 2-storey fully clad"/>
                                         </figure>
@@ -8373,7 +8288,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <!-- Masonry veneer cladding perpendicular - 2-storey height, fully clad - Supporting roof + 2 floors -->
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row87">
                                     <entry rowspan="6">
-                                        <!-- AOT: Shows drawing GG00557A1 (3 storeys, lower storey clad, Lwl marks), as in the PDF (p.906). -->
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row87.figure45">
                                             <graphic src="bc-graphics/figure-9-23-13-7-d-roof_and_2floor_orange" alt="One storey building - 2-storey fully clad"/>
                                         </figure>
@@ -8412,7 +8326,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 
                                 <!-- Masonry veneer cladding perpendicular - 1-storey height, fully clad - Supporting roof + 1 floor -->
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row93">
-                                    <!-- AOT: No space between 1- or 2- and storey, as in the PDF (1-storey height, 2-storey height). -->
                                     <entry rowspan="12">Masonry veneer cladding perpendicular to the <ref type="term" target="br-wl-bnd">braced wall band</ref>, 1-<ref type="term" target="tr">storey</ref> height, fully clad:
                                         Apply factor corresponding to <ref type="term" target="bldng">building</ref> depth Lwl in the direction of the <ref type="term" target="br-wl-bnd">braced wall band</ref> for one or two <ref type="term" target="bldng">building</ref> face(s)
                                         
@@ -8655,7 +8568,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                     </entry>
                                     <entry>≤ 3.1 m</entry>
                                     <entry>1.44</entry>
-                                    <!-- AOT: Stone veneer partially clad, supporting roof only, building depth <= 3.1 m: 1.94 as in the PDF (was 2.95). -->
                                     <entry>1.94</entry>
                                 </row>
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row126">
@@ -8772,7 +8684,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                         </figure>
                                     </entry>
                                     <entry rowspan="6">
-                                        <!-- AOT: Shows drawing GG00558A1 (2 storeys, lower storey clad, Lwl marks), as in the PDF (p.908). -->
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row143.figure58">
                                             <graphic src="bc-graphics/figure-9-23-13-7-d-roof_and_1floor_orange" alt="Two storey building - 1-storey stone veneer with openings"/>
                                         </figure>
@@ -8810,10 +8721,8 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 </row>
                                 
                                 <!-- Stone veneer cladding perpendicular - 1-storey height with openings - Supporting roof + 2 floors -->
-                                <!-- AOT: Restored the PDF values of the Supporting roof + 2 floors rows (1.12/1.25 to 1.02/1.05) for 1-storey stone veneer with openings in Table 9.23.13.7.-D; they repeated the 2-storey values. -->
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row149">
                                     <entry rowspan="6">
-                                        <!-- AOT: Shows drawing GG00557A1 (3 storeys, lower storey clad, Lwl marks), as in the PDF (p.908). -->
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row149.figure59">
                                             <graphic src="bc-graphics/figure-9-23-13-7-d-roof_and_2floor_orange" alt="One storey building - 1-storey stone veneer with openings"/>
                                         </figure>
@@ -8859,7 +8768,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                         </figure>
                                     </entry>
                                     <entry rowspan="6">
-                                        <!-- AOT: Shows drawing GG00560A1 (3 storeys, middle storey clad, Lwl marks), as in the PDF (p.908). -->
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row155.figure61">
                                             <graphic src="bc-graphics/figure-9-23-13-7-d-roof_and_1floor_orange2" alt="Two storey building - 2-storey stone veneer with openings"/>
                                         </figure>
@@ -8944,7 +8852,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                         </figure>
                                     </entry>
                                     <entry rowspan="6">
-                                        <!-- AOT: Shows drawing GG00558A1 (2 storeys, lower storey clad, Lwl marks), as in the PDF (p.909). -->
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row167.figure64">
                                             <graphic src="bc-graphics/figure-9-23-13-7-d-roof_and_1floor_orange" alt="Two storey building - 1-storey stone veneer fully clad"/>
                                         </figure>
@@ -9029,7 +8936,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                         </figure>
                                     </entry>
                                     <entry rowspan="6">
-                                        <!-- AOT: Shows drawing GG00560A1 (3 storeys, middle storey clad, Lwl marks), as in the PDF (p.909). -->
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row179.figure67">
                                             <graphic src="bc-graphics/figure-9-23-13-7-d-roof_and_1floor_orange2" alt="Two storey building - 2-storey stone veneer fully clad"/>
                                         </figure>
@@ -9110,7 +9016,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <!-- ============================================================ -->
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row191">
                                     <entry rowspan="15">K<sub>snow</sub> <super>(4)</super></entry>
-                                    <!-- AOT: The K_snow description reads "Roof snow load: apply factor in accordance with the specified roof snow load", with no depth diagram, as in the PDF (p.909); the stone veneer text was copied from the row above. -->
                                     <entry rowspan="15">Roof snow load: apply factor in accordance with the specified roof snow load</entry>
                                     <entry rowspan="5">
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row191.figure70">
@@ -9277,14 +9182,12 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             </tbody>
                         </tgroup>
                         
-                        <!-- AOT: Removed the "(n)" label typed at the start of each table note; the website numbers the notes itself, so the label showed twice ("(1)(1)") instead of once as in the PDF. -->
                         <table-notes>
                             <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.note1">Notes to Table 9.23.13.7.-D:</note>
                             <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.note2">See Sentence 9.23.13.2.(3).</note>
                             <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.note3">For K<sub>weight</sub>, linear interpolation between Lwl values and between fully clad and partially clad veneer conditions is permitted.</note>
                             <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.note4">"Fully clad" means that there are no openings, and "partially clad" means 50% or less coverage of an elevation.</note>
                             <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.note5">For K<sub>snow</sub>, linear interpolation between roof snow loads is permitted.</note>
-                            <!-- AOT: Note (5) of Table 9.23.13.7.-D names K Sspacing, as in the PDF. -->
                             <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.note6">For K<sub>Sspacing</sub>, linear interpolation between <ref type="term" target="br-wl-bnd">braced wall band</ref> spacings is permitted.</note>
                             <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.note7">An average <ref type="term" target="br-wl-bnd">braced wall band</ref> spacing is permitted to be used for the determination of KSspacing. See Sentence 9.23.13.2.(3).</note>
                             <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.note8">A <ref type="term" target="br-wl-bnd">braced wall band</ref> spacing of 15 m is only permitted in <ref type="term" target="bmnt">basements</ref> and crawl spaces.</note>
@@ -9310,7 +9213,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         <text>For 3 or more parallel <ref type="term" target="br-wl-bnd">braced wall bands</ref> that are not evenly spaced, an average <ref type="term" target="br-wl-bnd">braced wall band</ref> spacing is permitted to be used for the determination of K<sub>Wspacing</sub> or K<sub>Sspacing</sub>, provided that no single <ref type="term" target="br-wl-bnd">braced wall band</ref> spacing exceeds <measurement units="metric">10.6 m</measurement>, except as provided in <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art6.sent3" display-type="short"/>.</text>
                     </sentence>
                     <sentence xml:id="nbc.divBV2.part9.sect23.subsect13.art7.sent6" number="6">
-                        <!-- AOT: The PDF prints 'Sentence 9.23.13.7.(3) or (4)' here (singular, full number). -->
                         <text>Where <ref type="term" target="br-wl-pnl">braced wall panels</ref> of a gypsum-sheathed framing type have gypsum board installed on both sides, the minimum total length of the <ref type="term" target="br-wl-pnl">braced wall panels</ref> determined in <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art7.sent3" display-type="long" pretext="Sentence"/><ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art7.sent4" display-type="short" pretext="or"/> is permitted to be reduced by 50%.</text>
                     </sentence>
                 </new-content>
@@ -9364,7 +9266,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect13.art8.sent2.clause4" letter="d">
                                 <text>do not support heavyweight construction, masonry or stone veneer.</text>
                             </clause>
-                            <!-- AOT: The PDF prints "(See Note A-9.23.13.8.(2).)" after the Clauses of this BC Sentence; the Sentence had no see-also. -->
                             <see-also xml:id="nbc.divBV2.part9.sect23.subsect13.art8.sent2.seealso">(See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote134e" display-type="short">Note A-9.23.13.8.(2)</ref>.)</see-also>
                         </sentence>
                         <note xml:id="nbc.divBV2.part9.sect23.subsect13.art8.sent2.appnote1">
@@ -9373,7 +9274,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         <sentence xml:id="nbc.divBV2.part9.sect23.subsect13.art8.sent3" number="3">
                             <text>Where the seismic design parameter, S<sub>max</sub>, is greater than 0.60, <ref type="term" target="fndtn">foundation</ref> cripple walls need not comply with <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art8.sent1" display-type="short"/>, provided they</text>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect13.art8.sent3.clause1" letter="a">
-                                <!-- AOT: Clause 9.23.13.8.(3)(a) prints "Clauses (2)(c) and (d)" as in the PDF, not "Clauses 9.23.13.8.(2)(c)". -->
                                 <text>comply with <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art8.sent2.clause3" display-type="long" pretext="Clauses">(2)(c)</ref> <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art8.sent2.clause4" display-type="short" pretext="and"/>,</text>
                             </clause>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect13.art8.sent3.clause2" letter="b">
@@ -9382,7 +9282,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect13.art8.sent3.clause3" letter="c">
                                 <text>are not more than <measurement units="metric">5 m</measurement> length,</text>
                             </clause>
-                            <!-- AOT: The PDF prints "(See Note A-9.23.13.8.(3).)" after the Clauses of this BC Sentence; the Sentence had no see-also. -->
                             <see-also xml:id="nbc.divBV2.part9.sect23.subsect13.art8.sent3.seealso">(See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote134f" display-type="short">Note A-9.23.13.8.(3)</ref>.)</see-also>
                         </sentence>
                         <note xml:id="nbc.divBV2.part9.sect23.subsect13.art8.sent3.appnote1">
@@ -9422,7 +9321,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect13.art9.sent1.clause3" letter="c">
                                 <text>anchor bolts are located not more than <measurement units="metric">300 mm</measurement> and <measurement units="metric">900 mm</measurement> from the step in the <ref type="term" target="fndtn">foundation</ref>.</text>
                             </clause>
-                            <!-- AOT: The PDF prints "(See Note A-9.23.13.9.(1).)" after the Clauses of this BC Sentence; the Sentence had no see-also. -->
                             <see-also xml:id="nbc.divBV2.part9.sect23.subsect13.art9.sent1.seealso">(See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote134g" display-type="short">Note A-9.23.13.9.(1)</ref>.)</see-also>
                         </sentence>
                         <note xml:id="nbc.divBV2.part9.sect23.subsect13.art9.sent1.appnote1">
@@ -9483,7 +9381,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect13.art10.sent2.clause4" letter="d">
                                 <text>the end-joists or end-rafters for the roof of the space are fastened to a 3-ply, <measurement units="metric">38 mm × 140 mm</measurement> built-up column or a 5-ply, <measurement units="metric">38 mm × 89 mm</measurement> built-up column that is integral with the wall framing.</text>
                             </clause>
-                            <!-- AOT: The PDF prints "(See Note A-9.23.13.10.(2).)" after the Clauses of this BC Sentence; the Sentence had no see-also. -->
                             <see-also xml:id="nbc.divBV2.part9.sect23.subsect13.art10.sent2.seealso">(See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote134h" display-type="short">Note A-9.23.13.10.(2)</ref>.)</see-also>
                         </sentence>
                         <note xml:id="nbc.divBV2.part9.sect23.subsect13.art10.sent2.appnote1">
@@ -9566,7 +9463,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <text>the 1-in-50-year hourly wind pressure (HWP) is not greater than <measurement units="metric">0.60 kPa</measurement>,</text>
                             </clause>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect13.art11.sent1.clause3" letter="c">
-                                <!-- AOT: The PDF prints these article numbers without the final period (and without repeating the word Articles), so the references carry their own labels. -->
                                 <text>the specified roof snow load, as calculated in accordance with <ref type="internal" target="nbc.divBV2.part9.sect4.subsect2.art2" display-type="long">Article 9.4.2.2</ref>, is not greater than <measurement units="metric">2 kPa</measurement>,</text>
                             </clause>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect13.art11.sent1.clause4" letter="d">
@@ -9591,11 +9487,9 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         <sentence xml:id="nbc.divBV2.part9.sect23.subsect13.art11.sent2" number="2">
                             <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art11.sent3" display-type="short"/>, the minimum total length of all <ref type="term" target="br-wl-pnl">braced wall panels</ref> in each direction shall be determined in accordance with</text>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect13.art11.sent2.clause1" letter="a">
-                                <!-- AOT: The PDF prints Table 9.23.13.11-X without a period before the letter (and no final period after -D), so the reference carries its own label. -->
                                 <text><ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art11.table1" display-type="long">Table 9.23.13.11-A</ref> where the seismic design parameter, S<sub>max</sub>, is not greater than 0.3 and the 1-in-50-year hourly wind pressure (HWP) is not greater than <measurement units="metric">0.5 kPa</measurement>, or</text>
                             </clause>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect13.art11.sent2.clause2" letter="b">
-                                <!-- AOT: The PDF prints Table 9.23.13.11-X without a period before the letter (and no final period after -D), so the reference carries its own label. -->
                                 <text><ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art11.table2" display-type="long">Table 9.23.13.11-B</ref>.</text>
                             </clause>
                         </sentence>
@@ -9641,7 +9535,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                         <entry>WSP-E</entry>
                                     </row>
                                 </thead>
-                                <!-- AOT: Removed the figure titles of the building-configuration images in the Storey column; the PDF shows the images without a caption. -->
                                 <tbody>
                                     <row>
                                         <entry><figure xml:id="nbc.divBV2.part9.sect23.subsect13.art11.table1.rowh3.figure23"><graphic src="bc-graphics/gg00556a" alt="Single storey building configuration"/></figure></entry>
@@ -9686,7 +9579,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             </tgroup>
                             <table-notes>
                                 <note xml:id="nbc.divBV2.part9.sect23.subsect13.art11.table1.note1">
-                                    <!-- AOT: Table note prints "See Sentence 9.23.3.5.(3)" (full number) as in the PDF, not "See Sentence (3)". -->
                                     <text>See <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art5.sent3" display-type="long"/> for a description of framing types and fastening requirements.</text>
                                 </note>
                                 <note xml:id="nbc.divBV2.part9.sect23.subsect13.art11.table1.note2">
@@ -9737,7 +9629,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                         <entry>WSP-E</entry>
                                     </row>
                                 </thead>
-                                <!-- AOT: Removed the figure titles of the building-configuration images in the Storey column; the PDF shows the images without a caption. -->
                                 <tbody>
                                     <row>
                                         <entry><figure xml:id="nbc.divBV2.part9.sect23.subsect13.art11.table2.rowh3.figure25"><graphic src="bc-graphics/gg00556a" alt="Single storey building configuration"/></figure></entry>
@@ -9752,7 +9643,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                         <entry>1.67</entry>
                                         <entry>1.51</entry>
                                     </row>
-                                    <!-- AOT: Restored the missing WSP-C value 3.76 in the two-storey row, as in the PDF. -->
                                     <row>
                                         <entry><figure xml:id="nbc.divBV2.part9.sect23.subsect13.art11.table2.rowh3.figure16"><graphic src="bc-graphics/gg00556a" alt="Two storey building configuration"/></figure></entry>
                                         <entry>4.66</entry>
@@ -9783,7 +9673,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             </tgroup>
                             <table-notes>
                                 <note xml:id="nbc.divBV2.part9.sect23.subsect13.art11.table2.note1">
-                                    <!-- AOT: Table note prints "See Sentence 9.23.3.5.(3)" (full number) as in the PDF, not "See Sentence (3)". -->
                                     <text>See <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art5.sent3" display-type="long"/> for a description of framing types and fastening requirements.</text>
                                 </note>
                                 <note xml:id="nbc.divBV2.part9.sect23.subsect13.art11.table2.note2">
@@ -9795,11 +9684,9 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         <sentence xml:id="nbc.divBV2.part9.sect23.subsect13.art11.sent3" number="3">
                             <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art11.sent4" display-type="short"/>, the minimum total length of all <ref type="term" target="br-wl-pnl">braced wall panels</ref> in each <ref type="term" target="br-wl-bnd">braced wall band</ref> in the direction perpendicular to a single <ref type="term" target="bldng">building</ref> face partially clad with masonry veneer shall be determined in accordance with</text>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect13.art11.sent3.clause1" letter="a">
-                                <!-- AOT: The PDF prints Table 9.23.13.11-X without a period before the letter (and no final period after -D), so the reference carries its own label. -->
                                 <text><ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art11.table3" display-type="long">Table 9.23.13.11-C</ref> where the seismic design parameter, S<sub>max</sub>, is not greater than 0.3 and the 1-in-50-year hourly wind pressure (HWP) is not greater than <measurement units="metric">0.50 kPa</measurement>, or</text>
                             </clause>
                             <clause xml:id="nbc.divBV2.part9.sect23.subsect13.art11.sent3.clause2" letter="b">
-                                <!-- AOT: The PDF prints Table 9.23.13.11-X without a period before the letter (and no final period after -D), so the reference carries its own label. -->
                                 <text><ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art11.table4" display-type="long">Table 9.23.13.11-D</ref></text>
                             </clause>
                         </sentence>
@@ -9845,7 +9732,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                         <entry>WSP-E</entry>
                                     </row>
                                 </thead>
-                                <!-- AOT: Removed the figure titles of the building-configuration images in the Storey column; the PDF shows the images without a caption. -->
                                 <tbody>
                                     <row>
                                         <entry><figure xml:id="nbc.divBV2.part9.sect23.subsect13.art11.table3.rowh3.figure27"><graphic src="bc-graphics/gg00556a" alt="Single storey building configuration"/></figure></entry>
@@ -9860,7 +9746,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                         <entry>1.39</entry>
                                         <entry>1.26</entry>
                                     </row>
-                                    <!-- AOT: Removed the duplicated DWB value 3.89 that shifted the two-storey masonry veneer row one column right; the PDF has 3.89 once. -->
                                     <row>
                                         <entry><figure xml:id="nbc.divBV2.part9.sect23.subsect13.art11.table3.rowh3.figure8"><graphic src="bc-graphics/gg00555a" alt="Two storey building with masonry veneer configuration"/></figure></entry>
                                         <entry>3.89</entry>
@@ -9891,7 +9776,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             </tgroup>
                             <table-notes>
                                 <note xml:id="nbc.divBV2.part9.sect23.subsect13.art11.table3.note1">
-                                    <!-- AOT: Table note prints "See Sentence 9.23.3.5.(3)" (full number) as in the PDF, not "See Sentence (3)". -->
                                     <text>See <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art5.sent3" display-type="long"/> for a description of framing types and fastening requirements.</text>
                                 </note>
                                 <note xml:id="nbc.divBV2.part9.sect23.subsect13.art11.table3.note2">
@@ -9942,7 +9826,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                         <entry>WSP-E</entry>
                                     </row>
                                 </thead>
-                                <!-- AOT: Removed the figure titles of the building-configuration images in the Storey column; the PDF shows the images without a caption. -->
                                 <tbody>
                                     <row>
                                         <entry><figure xml:id="nbc.divBV2.part9.sect23.subsect13.art11.table4.rowh3.figure29"><graphic src="bc-graphics/gg00556a" alt="Single storey building configuration"/></figure></entry>
@@ -9987,7 +9870,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             </tgroup>
                             <table-notes>
                                 <note xml:id="nbc.divBV2.part9.sect23.subsect13.art11.table4.note1">
-                                    <!-- AOT: Table note prints "See Sentence 9.23.3.5.(3)" (full number) as in the PDF, not "See Sentence (3)". -->
                                     <text>See <ref type="internal" target="nbc.divBV2.part9.sect23.subsect3.art5.sent3" display-type="long"/> for a description of framing types and fastening requirements.</text>
                                 </note>
                                 <note xml:id="nbc.divBV2.part9.sect23.subsect13.art11.table4.note2">
@@ -10000,7 +9882,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <text>Wall portions clad with masonry veneer that are located both perpendicular to a <ref type="term" target="br-wl-bnd">braced wall band</ref> and within a <ref type="term" target="br-wl-bnd">braced wall band</ref> are permitted to be considered as normal-weight construction.</text>
                         </sentence>
                         <sentence xml:id="nbc.divBV2.part9.sect23.subsect13.art11.sent5" number="5">
-                            <!-- AOT: The PDF prints these article numbers without the final period (and without repeating the word Articles), so the references carry their own labels. -->
                             <text>Bracing to resist lateral loads shall be designed and constructed in accordance with <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art4" display-type="long">Articles 9.23.13.4</ref> to <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art6" display-type="long">9.23.13.6</ref> and <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art8" display-type="long">9.23.13.8</ref> to <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art10" display-type="long">9.23.13.10</ref>.</text>
                         </sentence>
                     </article>
@@ -10167,7 +10048,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 <new-content source="bc">
                     <table xml:id="nbc.divBV2.part9.sect23.subsect15.art5.table1">
                         <title>Thickness of Subflooring</title>
-                        <!-- AOT: "Forming Part of ..." line under the title, as in the PDF. -->
                         <forming-part>
                             <ref type="internal" target="nbc.divBV2.part9.sect23.subsect15.art5.sent1" display-type="long"/>
                             <ref type="internal" target="nbc.divBV2.part9.sect23.subsect16.art7.sent1" display-type="long"/>
@@ -10230,7 +10110,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 <new-content source="bc">
                     <table xml:id="nbc.divBV2.part9.sect23.subsect15.art5.table2">
                         <title>Rating for Subfloor when Applying CSA O325</title>
-                        <!-- AOT: "Forming Part of ..." line under the title, as in the PDF. -->
                         <forming-part>
                             <ref type="internal" target="nbc.divBV2.part9.sect23.subsect15.art5.sent1" display-type="long"/>
                             <ref type="internal" target="nbc.divBV2.part9.sect23.subsect16.art7.sent1" display-type="long"/>
@@ -10355,7 +10234,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 </element-replace>
             </modify>
         </amendment>
-        <!-- AOT: Clause 9.23.16.5.(2)(b) reads "1-in-50-year hourly wind pressure (HWP) ... less than 1.2 kPa" as in the PDF. -->
         <amendment id="bc-2332" sequence="203"
                    description="Clause wording of Article 9.23.16.5 as in the BC Building Code">
             <target type="canonical-id" id="nbc.divBV2.part9.sect23.subsect16.art5.sent2.clause2"/>
@@ -10367,7 +10245,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 </element-replace>
             </modify>
         </amendment>
-        <!-- AOT: Clause 9.23.16.5.(3)(a) uses the seismic design parameter Smax for Site Class C, greater than 0.8, as in the PDF. -->
         <amendment id="bc-2333" sequence="203"
                    description="Clause wording of Article 9.23.16.5 as in the BC Building Code">
             <target type="canonical-id" id="nbc.divBV2.part9.sect23.subsect16.art5.sent3.clause1"/>
@@ -10379,7 +10256,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 </element-replace>
             </modify>
         </amendment>
-        <!-- AOT: Clause 9.23.16.5.(3)(b) reads "1-in-50-year hourly wind pressure (HWP) ... 1.2 kPa" as in the PDF. -->
         <amendment id="bc-2334" sequence="203"
                    description="Clause wording of Article 9.23.16.5 as in the BC Building Code">
             <target type="canonical-id" id="nbc.divBV2.part9.sect23.subsect16.art5.sent3.clause2"/>
@@ -10422,7 +10298,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 <new-content source="bc">
                     <table xml:id="nbc.divBV2.part9.sect23.subsect16.art7.table1">
                         <title>Thickness of Roof Sheathing</title>
-                        <!-- AOT: "Forming Part of ..." line under the title, as in the PDF. -->
                         <forming-part>
                             <ref type="internal" target="nbc.divBV2.part9.sect23.subsect16.art7.sent2" display-type="long"/>
                         </forming-part>
@@ -10493,7 +10368,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 <new-content source="bc">
                     <table xml:id="nbc.divBV2.part9.sect23.subsect16.art7.table2">
                         <title>Rating for Roof Sheathing When Applying CSA O325</title>
-                        <!-- AOT: "Forming Part of ..." line under the title, as in the PDF. -->
                         <forming-part>
                             <ref type="internal" target="nbc.divBV2.part9.sect23.subsect16.art7.sent2" display-type="long"/>
                         </forming-part>
@@ -10568,7 +10442,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 <new-content source="bc">
                     <table xml:id="nbc.divBV2.part9.sect23.subsect17.art2.table1">
                         <title>Wall Sheathing Thickness and Specifications</title>
-                        <!-- AOT: "Forming Part of ..." line under the title, as in the PDF. -->
                         <forming-part>
                             <ref type="internal" target="nbc.divBV2.part9.sect23.subsect17.art2.sent1" display-type="long"/>
                         </forming-part>
@@ -10789,7 +10662,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 <new-content source="bc">
                     <table xml:id="nbc.divBV2.part9.sect28.subsect2.art2.table1" vendor-id="et000210">
                         <title>Aggregate Grading for Stucco</title>
-                        <!-- AOT: "Forming Part of ..." line under the title, as in the PDF. -->
                         <forming-part>
                             <ref type="internal" target="nbc.divBV2.part9.sect28.subsect2.art2.sent2" display-type="long"/>
                         </forming-part>
@@ -10854,7 +10726,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <target type="canonical-id" id="nbc.divBV2.part9.sect28.subsect4.art3.table1"/>
             <replace preserve-references="true">
                 <new-content source="bc">
-                    <!-- AOT: Restored the Forming Part line, the row spans and table note (1) (See Note A-Table 9.28.4.3.) that the BC replacement of Table 9.28.4.3. dropped, as in the PDF. -->
                     <table xml:id="nbc.divBV2.part9.sect28.subsect4.art3.table1" vendor-id="et000211">
                         <number>Table 9.28.4.3.</number>
                         <title>Stucco Lath</title>
@@ -10936,7 +10807,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 <new-content source="bc">
                     <table xml:id="nbc.divBV2.part9.sect29.subsect3.art1.table1" vendor-id="et000213">
                         <title>Size and Spacing of Furring</title>
-                        <!-- AOT: "Forming Part of ..." line under the title, as in the PDF. -->
                         <forming-part>
                             <ref type="internal" target="nbc.divBV2.part9.sect29.subsect3.art1.sent1" display-type="long"/>
                         </forming-part>
@@ -10996,7 +10866,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 <new-content source="bc">
                     <table xml:id="nbc.divBV2.part9.sect29.subsect5.art5.table1" vendor-id="et000215">
                         <title>Fastener Penetration into Wood Supports</title>
-                        <!-- AOT: "Forming Part of ..." line under the title, as in the PDF. -->
                         <forming-part>
                             <ref type="internal" target="nbc.divBV2.part9.sect29.subsect5.art5.sent1" display-type="long"/>
                         </forming-part>
@@ -11072,7 +10941,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         <sentence xml:id="nbc.divBV2.part9.sect29.subsect6.art1.sent1" number="1">
                             <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect29.subsect6.art1.sent2" display-type="short" pretext="Sentences"/><ref type="internal" target="nbc.divBV2.part9.sect29.subsect6.art1.sent3" display-type="short" pretext="and"/>, the minimum thickness of plywood interior finish shall conform to <ref type="internal" target="nbc.divBV2.part9.sect29.subsect6.art1.table1" display-type="long"/></text>
                         </sentence>
-                        <!-- AOT: Restored the Forming Part line and table note (1) of Table 9.29.6.1. that the BC replacement Article dropped, as in the PDF. -->
                         <table xml:id="nbc.divBV2.part9.sect29.subsect6.art1.table1" vendor-id="et000216">
                             <title>Thickness of Plywood Interior Finish</title>
                             <forming-part>
@@ -11205,7 +11073,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 <new-content source="bc">
                     <table xml:id="nbc.divBV2.part9.sect30.subsect3.art1.table1" vendor-id="et000217">
                         <title>Thickness of Wood Strip Flooring</title>
-                        <!-- AOT: "Forming Part of ..." line under the title, as in the PDF. -->
                         <forming-part>
                             <ref type="internal" target="nbc.divBV2.part9.sect30.subsect3.art1.sent1" display-type="long"/>
                         </forming-part>
@@ -11278,7 +11145,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <target type="canonical-id" id="nbc.divBV2.part9.sect30.subsect3.art3.table1"/>
             <replace preserve-references="true">
                 <new-content source="bc">
-                    <!-- AOT: Restored the Forming Part line and table note (1) (See Article 9.30.3.4.) that the BC replacement of Table 9.30.3.3. dropped; the 38 mm cell shows the note mark (1) instead of the Article reference, as in the PDF. -->
                     <table xml:id="nbc.divBV2.part9.sect30.subsect3.art3.table1" vendor-id="et000218">
                         <number>Table 9.30.3.3.</number>
                         <title>Nailing of Wood Strip Flooring</title>
@@ -11371,7 +11237,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <text>the Safety Standards Act and pursuant regulations,</text>
                         </clause>
                         <clause xml:id="nbc.divBV2.part9.sect31.subsect6.art2.sent2.clause2" letter="b">
-                            <!-- AOT: Printed as in the PDF (CSA B139 Series, title once). -->
                             <text>CSA B139 Series, “Installation code for oil-burning equipment,”</text>
                         </clause>
                         <clause xml:id="nbc.divBV2.part9.sect31.subsect6.art2.sent2.clause3" letter="c">
@@ -11464,7 +11329,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             </clause>
                         </sentence>
                         <sentence xml:id="nbc.divBV2.part9.sect32.subsect1.art2.sent2" number="2">
-                            <!-- AOT: Note reference points to A-9.32.1.2.(2) (appnote185 = vendor en001526, as its vendor-target says), as in the PDF. -->
                             <text>A self-contained heating-season ventilation system serving a single <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces shall comply with <ref type="internal" target="nbc.divBV2.part9.sect32.subsect3" display-type="long"/> (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote185" vendor-target="en001526" display-type="short"/>.)</text>
                         </sentence>
                         <sentence xml:id="nbc.divBV2.part9.sect32.subsect1.art2.sent3" number="3">
@@ -11478,7 +11342,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect1.art2.sent3.clause3" letter="c">
                                 <text>ancillary spaces that are not within a <ref type="term" target="dwllng-n">dwelling unit</ref>, except as provided in <ref type="internal" target="nbc.divBV2.part9.sect32.subsect1.art2.sent4" display-type="short"/>.</text>
                             </clause>
-                            <!-- AOT: The PDF prints this see-also after the last Clause; the BC Sentence had none. -->
                             <see-also xml:id="nbc.divBV2.part9.sect32.subsect1.art2.sent3.seealso">(See Note A-9.32.1.2.(2).)</see-also>
                         </sentence>
                         <sentence xml:id="nbc.divBV2.part9.sect32.subsect1.art2.sent4" number="4">
@@ -11553,7 +11416,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         <sentence xml:id="nbc.divBV2.part9.sect32.subsect3.art1.sent1" number="1">
                             <text>Every <ref type="term" target="dwllng-n">dwelling unit</ref> that is supplied with electrical power shall be provided by a mechanical ventilation system that conforms to</text>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect3.art1.sent1.clause1" letter="a">
-                                <!-- AOT: The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
                                 <text><ref type="standard" target="csaf326" ref-style="notitle"/>, "Residential Mechanical Ventilation Systems,"</text>
                             </clause>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect3.art1.sent1.clause2" letter="b">
@@ -11562,7 +11424,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect3.art1.sent1.clause3" letter="c">
                                 <text>for ducted mechanical ventilation systems serving more than one <ref type="term" target="dwllng-n">dwelling unit</ref> in a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, the mechanical ventilation system shall comply with this Subsection or Part 6.</text>
                             </clause>
-                            <!-- AOT: The PDF prints "(See Note A-9.32.3.1.(1).)" after the Clauses of this BC Sentence; the Sentence had no see-also. -->
                             <see-also xml:id="nbc.divBV2.part9.sect32.subsect3.art1.sent1.seealso">(See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote188" display-type="short">Note A-9.32.3.1.(1)</ref>.)</see-also>
                         </sentence>
                     </article>
@@ -11582,7 +11443,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                     <article xml:id="nbc.divBV2.part9.sect32.subsect3.art2" number="2">
                         <title>Design and Installation</title>
                         <sentence xml:id="nbc.divBV2.part9.sect32.subsect3.art2.sent1" number="1">
-                            <!-- AOT: Reads 'the HRAI Digest,' as in the PDF; the standard reference printed '2017 Edition, "HRAI Digest"' from the standards map. -->
                             <text>Aspects of mechanical ventilation systems not specifically described in this Subsection shall be designed, constructed and installed in accordance with good practice such as that described in the ASHRAE Handbooks and Standards, the HRAI Digest, the HRAI Residential Mechanical Ventilation Manual, the Hydronics Institute Manuals and the SMACNA Manuals.</text>
                         </sentence>
                         <sentence xml:id="nbc.divBV2.part9.sect32.subsect3.art2.sent2" number="2">
@@ -11647,7 +11507,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 <new-content source="bc">
                     <article xml:id="nbc.divBV2.part9.sect32.subsect3.art4" number="4">
                         <title>Ventilation System Supply Air</title>
-                        <!-- AOT: The PDF prints "(See Note A-9.32.3.4.)" after the Article title; the BC Article had no see-also. -->
                         <see-also xml:id="nbc.divBV2.part9.sect32.subsect3.art4.seealso">(See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote193a" display-type="short"/>)</see-also>
                         <sentence xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent1" number="1">
                             <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect32.subsect3.art4.sent6" display-type="short"/>, a principal ventilation system shall mechanically provide supply air in accordance with <ref type="internal" target="nbc.divBV2.part9.sect32.subsect3.art4.sent2" display-type="short"/>, <ref type="internal" target="nbc.divBV2.part9.sect32.subsect3.art4.sent3" display-type="short"/>, <ref type="internal" target="nbc.divBV2.part9.sect32.subsect3.art4.sent4" display-type="short"/> or <ref type="internal" target="nbc.divBV2.part9.sect32.subsect3.art4.sent5" display-type="short"/>.</text>
@@ -11667,7 +11526,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 </subclause>
                             </clause>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent2.clause2" letter="b">
-                                <!-- AOT: Printed "Clause (d)" (same Sentence), as in the PDF. -->
                                 <text>draw supply air from an outdoor inlet that is connected to the cabinet containing the furnace air circulating fan required by <ref type="internal" target="nbc.divBV2.part9.sect32.subsect3.art4.sent2.clause4" display-type="short"/> by ducting that measures, from that cabinet to the point at which the ducting intersects the return air plenum,</text>
                                 <subclause xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent2.clause2.subclause1" number="1">
                                     <text>between 3 m and 4.5 m in length, or</text>
@@ -11692,7 +11550,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         <sentence xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent3" number="3">
                             <text>Where the principal ventilation system is a ducted forced-air heating system used in combination with a heat-recovery ventilator,</text>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent3.clause1" letter="a">
-                                <!-- AOT: Printed "Clauses (2)(a), (c) and (d)", as in the PDF. -->
                                 <text>the ducted forced-air heating system shall conform to <ref type="internal" target="nbc.divBV2.part9.sect32.subsect3.art4.sent2.clause1" display-type="medium" pretext="Clauses">(2)(a)</ref>, <ref type="internal" target="nbc.divBV2.part9.sect32.subsect3.art4.sent2.clause3" display-type="short"/> and <ref type="internal" target="nbc.divBV2.part9.sect32.subsect3.art4.sent2.clause4" display-type="short"/>,</text>
                             </clause>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent3.clause2" letter="b">
@@ -11719,7 +11576,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                     <text>each floor level without a bedroom, and</text>
                                 </subclause>
                                 <subclause xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent4.clause1.subclause3" number="3">
-                                    <!-- AOT: The reference prints 'Subclause (2)(a)(iii)', as in the PDF, not 'Subclause (iii)'. -->
                                     <text>each ancillary space described in <ref type="internal" target="nbc.divBV2.part9.sect32.subsect3.art4.sent2.clause1.subclause3" display-type="medium">Subclause (2)(a)(iii)</ref>, and</text>
                                 </subclause>
                             </clause>
@@ -11748,7 +11604,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 </subclause>
                             </clause>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent5.clause3" letter="c">
-                                <!-- AOT: The reference prints 'Subclause (2)(a)(iii)', as in the PDF, not 'Subclause (iii)'. -->
                                 <text>deliver air to each ancillary space described in <ref type="internal" target="nbc.divBV2.part9.sect32.subsect3.art4.sent2.clause1.subclause3" display-type="medium">Subclause (2)(a)(iii)</ref>.</text>
                             </clause>
                         </sentence>
@@ -11967,7 +11822,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         </sentence>
                         <table xml:id="nbc.divBV2.part9.sect32.subsect3.art6.table1">
                             <title>Kitchen/Bathroom Exhaust Fan Minimum Air-flow Rate</title>
-                            <!-- AOT: "Forming Part of ..." line under the title, as in the PDF. -->
                             <forming-part>
                                 <ref type="internal" target="nbc.divBV2.part9.sect32.subsect3.art6.sent1" display-type="long"/>
                             </forming-part>
@@ -12375,7 +12229,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         <title>Carbon Monoxide Alarms</title>
                         <see-also xml:id="nbc.divBV2.part9.sect32.subsect4.art2.seealso1">(See Note A-9.32.4.2.)</see-also>
                         <sentence xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent1" number="1">
-                            <!-- AOT: Business and personal services occupancy and mercantile occupancy are defined terms (italic), as in the PDF. -->
                             <text>This Article applies to every <ref type="term" target="bldng">building</ref> that contains a <ref type="term" target="rdntl-cc">residential occupancy</ref>, a <ref type="term" target="bn-nd-pr">business and personal services occupancy</ref>, or a <ref type="term" target="mrcntl-c">mercantile occupancy</ref> and that</text>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent1.clause1" letter="a">
                                 <text>is served by or contains a fuel-burning <ref type="term" target="pplnc">appliance</ref>, or</text>
@@ -12400,7 +12253,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             </clause>
                         </sentence>
                         <sentence xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent3" number="3">
-                            <!-- AOT: Restored defined-term italic on "residential occupancy" to match the PDF. -->
                             <text>Where a room in a <ref type="term" target="rdntl-cc">residential occupancy</ref> contains a solid-fuel-burning <ref type="term" target="pplnc">appliance</ref>, a CO alarm conforming to <ref type="standard" target="csa6.19"/> shall be</text>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent3.clause1" letter="a">
                                 <text>installed as recommended by the manufacturer where these instructions specifically mention solid-fuel-burning <ref type="term" target="pplnc">appliances</ref>, or</text>
@@ -12440,7 +12292,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <text>Where CO alarms are installed in a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, the CO alarms shall be interconnected so that the actuation of any one CO alarm causes all CO alarms within the house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces to sound.</text>
                         </sentence>
                         <sentence xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent8" number="8">
-                            <!-- AOT: Restored defined-term italic on "business and personal services occupancy" and "mercantile occupancy" to match the PDF. -->
                             <text>CO alarms installed in a <ref type="term" target="bn-nd-pr">business and personal services occupancy</ref>, or a <ref type="term" target="mrcntl-c">mercantile occupancy</ref> as required by this Article shall conform to</text>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent8.clause1" letter="a">
                                 <text>CAN/CSA-6.19, “Residential carbon monoxide alarming devices,” notwithstanding the scope of that standard,</text>
@@ -12456,7 +12307,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         
                         
                         <sentence xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent9" number="9">
-                            <!-- AOT: Restored defined-term italic on "appliance", "business and personal services occupancy", "mercantile occupancy" to match the PDF. -->
                             <text>Where a fuel-burning <ref type="term" target="pplnc">appliance</ref> serves a <ref type="term" target="bn-nd-pr">business and personal services occupancy</ref>, or <ref type="term" target="mrcntl-c">mercantile occupancy</ref>, a CO alarm shall be,</text>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent9.clause1" letter="a">
                                 <text>where the fuel-burning <ref type="term" target="pplnc">appliance</ref> is part of a system that could circulate or distribute CO to a <ref type="term" target="t">suite</ref> of <ref type="term" target="bn-nd-pr">business and personal services occupancy</ref> or <ref type="term" target="mrcntl-c">mercantile occupancy</ref>, installed on each <ref type="term" target="tr">storey</ref> of each <ref type="term" target="t">suite</ref> that may be exposed, and</text>
@@ -12468,7 +12318,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         </sentence>
                         
                         <sentence xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent10" number="10">
-                            <!-- AOT: Restored defined-term italic on suite, occupancies, storage garage, service room, appliance to match the PDF. -->
                             <text>For each <ref type="term" target="t">suite</ref> of <ref type="term" target="bn-nd-pr">business and personal services occupancy</ref> or <ref type="term" target="mrcntl-c">mercantile occupancy</ref> that shares a wall or floor/ceiling assembly with either a <ref type="term" target="trg-grg">storage garage</ref>, or a <ref type="term" target="rvc-rm">service room</ref> containing a fuel-burning <ref type="term" target="pplnc">appliance</ref>, or that is adjacent to an attic or crawl space to which either a <ref type="term" target="trg-grg">storage garage</ref>, or a <ref type="term" target="rvc-rm">service room</ref> containing a fuel-burning <ref type="term" target="pplnc">appliance</ref> is also adjacent, a CO alarm shall be installed</text>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent10.clause1" letter="a">
                                 <text>on each <ref type="term" target="tr">storey</ref> of the adjacent <ref type="term" target="t">suite</ref>, and</text>
@@ -12517,7 +12366,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
         <!-- Amendment 243: Remove linear interpolation sentence               -->
         <!-- Article 9.32.3.4 - Remove sentence 4 about linear interpolation  -->
         <!-- ================================================================== -->
-        <!-- AOT: Disabled bc-243: it deleted Sentence 9.32.3.4.(4) (heat-recovery ventilator) of the BC replacement Article from bc-235, which the PDF shows; the NBC linear-interpolation Sentence it aimed at is already gone with the replacement. -->
         <!-- <amendment id="bc-243" sequence="243"
                    description="Remove sentence about linear interpolation from Article 9.32.3.4">
             <target type="canonical-id" id="nbc.divBV2.part9.sect32.subsect3.art4.sent4"/>
@@ -12651,7 +12499,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divBV2.part9.sect33.subsect4.art1.sent1" number="1">
-                        <!-- AOT: Reads 'the HRAI Digest,' as in the PDF; the standard reference printed '2017 Edition, "HRAI Digest"' from the standards map. -->
                         <text>Aspects of heating and air-conditioning systems not specifically addressed in this Subsection, including ducting, and mechanical heating and refrigeration equipment, shall be designed, constructed and installed in accordance with good practice such as that described in the ASHRAE Handbooks and Standards, the HRAI Digest, the CHC Handbook on Hydronic Heating Systems, the Hydronics Institute Manuals, the SMACNA Manuals and the TECA Quality First Manuals. (See also <ref type="internal" target="nbc.divBV2.part9.sect32.subsect3" display-type="long"/> for the design of systems that also provide ventilation.)</text>
                     </sentence>
                 </new-content>
@@ -12790,7 +12637,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <insert>
                 <new-content source="bc">
                     <sentence xml:id="nbc.divBV2.part9.sect33.subsect5.art3.sent2" number="2">
-                        <!-- AOT: The standard is printed as in the PDF (CAN/CSA-B365, no comma). -->
                         <text>For the purposes of <ref type="internal" target="nbc.divBV2.part9.sect33.subsect5.art3.sent1" display-type="short"/>, solid-fuel-burning boiler <ref type="term" target="pplnc">appliances</ref> that are approved for use under section 10 of the Safety Standards Act satisfy section 4.1 of CAN/CSA-B365 “Installation Code for Solid-Fuel-Burning Appliances and Equipment.” (See also Subclause 9.33.5.2.(1)(a)(ii).)</text>
                     </sentence>
                 </new-content>
@@ -12807,7 +12653,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
                         <text>Tape used for sealing duct joints in air ducts, <ref type="term" target="plnm">plenums</ref> and other parts of air duct systems shall meet the
                             flame-resistance requirements for fabric in <ref type="standard" target="ulcs109" standardId="ulcs109" ref-style="notitle"/>, "Standard Method for Flame Tests of Flame-Resistant Fabrics and Films."
                         </text>
@@ -12826,7 +12671,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
                         <text>
                             <ref type="term" target="cmbtbl">Combustible </ref> coverings, linings
                             and foamed plastic insulation described in <ref type="internal"
@@ -12858,8 +12702,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
-                        <!-- AOT: The PDF prints an en dash in the SMACNA title (Standards – Metal and Flexible). -->
                         <text>The design of fittings for ducts shall conform to <ref type="standard" target="smacna006" standardId="smacna006" ref-style="notitle"/>, "HVAC Duct Construction Standards – Metal and Flexible," except that metal thicknesses
                             shall conform to <ref type="internal"
                                                   target="nbc.divBV2.part9.sect33.subsect6.art5.table1"
@@ -12974,7 +12816,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
                         <text>shall not flame, glow, smoulder or smoke when tested in accordance
                             with <ref type="standard" target="astmc411" standardId="astmc411" ref-style="notitle"/>, "Standard Specification for Hot-Surface Performance of High-Temperature Thermal Insulation," at the maximum temperature to
                             which such insulation or covering is to be exposed in service.</text>
@@ -13010,7 +12851,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: The title is typed out after the standard reference, so the reference prints only agency and number (no second title in straight quotes). -->
                         <text>
                             <ref type="term" target="fctr-blt">Factory-built chimneys</ref> serving
                             solid-fuel-burning <ref type="term" target="pplnc">appliances</ref>, and their
@@ -13030,7 +12870,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <!-- AOT: Final period after pursuant regulations, as in the PDF. -->
                         <text>Electrical installations, including the service capacity of
                             the installation and the number and distribution of circuits and receptacles,
                             shall meet the requirements of the appropriate provincial, territorial
@@ -13048,7 +12887,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
         <!-- ================================================================== -->
         <amendment id="bc-269" sequence="269"
                    description="Add new sentence (4) regarding illumination for rooms and spaces used by the public in Article 9.34.2.7">
-            <!-- AOT: Sentence (4) is inserted after Table 9.34.2.7., which the PDF prints after Sentence (3). -->
             <target type="position" 
                     parent-id="nbc.divBV2.part9.sect34.subsect2.art7"
                     position="after"
@@ -13066,7 +12904,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
         <!-- Amendment 270: Add note reference to Article 9.35.2.2.(1)        -->
         <!-- Article 9.35.2.2 - Garage Floor                                  -->
         <!-- ================================================================== -->
-        <!-- AOT: Removed amendment bc-271: its inserted text merged into the Sentence text before the Clauses and repeated the NBC see-also (See Note A-9.35.2.2.(1).), which the PDF prints once after the Clauses. -->
         
         <!-- ================================================================== -->
         <!-- Amendment 271: Replace Table 9.34.2.7 to add row for combustible refuse storage -->
@@ -16577,7 +16414,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                     <sentence xml:id="nbc.divBV2.part9.sect10.subsect9.art18.sent4"
                                                    number="4"
                                                    vendor-id="es005876">
-                        <!-- AOT: The note reference is moved from the Sentence text to a see-also after the Clauses, where the PDF prints it. -->
                         <text>Except as provided in <ref type="internal"
                                                     target="nbc.divBV2.part9.sect10.subsect9.art18.sent5"
                                                     display-type="short"/>, where a <ref type="term" target="trg-grg">storage garage </ref> is attached
@@ -16599,7 +16435,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                                        display-type="long"/>
                                                </text>
                                             </clause>
-                                            <!-- AOT: Note reference after the Clauses, as in the PDF. -->
                                             <see-also xml:id="nbc.divBV2.part9.sect10.subsect9.art18.sent4.seealso">(See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote65" display-type="short"/>.)</see-also>
                                          </sentence>
                 </new-content>
@@ -16710,7 +16545,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                                     vendor-id="es000044b">
                                                <text>Part 5.</text>
                                             </clause>
-                                             <!-- AOT: The Note reference follows the Clauses (see-also), as in the PDF and the NBC structure, instead of sitting in the opening text. -->
                                              <see-also xml:id="nbc.divBV2.part9.sect27.subsect1.art1.sent5.seealso">(See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote160" display-type="short"/>.)</see-also>
                                          </sentence>
                 </new-content>
@@ -16723,7 +16557,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                     <sentence xml:id="nbc.divBV2.part9.sect27.subsect3.art5.sent3"
                                                    number="3"
                                                    vendor-id="es003038">
-                        <!-- AOT: Removed the hand-typed table/figure suffix after the reference; the reference now carries the number itself, as in the PDF. -->
                         <text>Wall sheathing is permitted to be used in lieu of one layer
                     of sheathing membrane required in <ref type="internal"
                                                     target="nbc.divBV2.part9.sect27.subsect3.art5.sent1"
@@ -17041,7 +16874,6 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 </new-content>
             </insert>
         </amendment>
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2060" sequence="2060" description="Restore note marks in Part 9 Span Table 1 row 4">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row4"/>
             <replace preserve-references="true">
@@ -17061,7 +16893,6 @@ X gypsum board<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2061" sequence="2061" description="Restore note marks in Part 9 Span Table 1 row 6">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row6"/>
             <replace preserve-references="true">
@@ -17079,7 +16910,6 @@ X gypsum board<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2062" sequence="2062" description="Restore note marks in Part 9 Span Table 1 row 16">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row16"/>
             <replace preserve-references="true">
@@ -17101,7 +16931,6 @@ on each side</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2063" sequence="2063" description="Restore note marks in Part 9 Span Table 1 row 20">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row20"/>
             <replace preserve-references="true">
@@ -17124,7 +16953,6 @@ of gypsum board on other side</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2064" sequence="2064" description="Restore note marks in Part 9 Span Table 1 row 25">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row25"/>
             <replace preserve-references="true">
@@ -17147,7 +16975,6 @@ of gypsum board on other side</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2065" sequence="2065" description="Restore note marks in Part 9 Span Table 1 row 32">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row32"/>
             <replace preserve-references="true">
@@ -17166,7 +16993,6 @@ studs spaced 400 mm or 600 mm o.c. with blocking at mid-height<ref type="table-
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2066" sequence="2066" description="Restore note marks in Part 9 Span Table 1 row 33">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row33"/>
             <replace preserve-references="true">
@@ -17184,7 +17010,6 @@ studs spaced 400 mm o.c. with blocking at mid-height<ref type="table-note" targe
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2067" sequence="2067" description="Restore note marks in Part 9 Span Table 1 row 41">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row41"/>
             <replace preserve-references="true">
@@ -17208,7 +17033,6 @@ side</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2068" sequence="2068" description="Restore note marks in Part 9 Span Table 1 row 44">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row44"/>
             <replace preserve-references="true">
@@ -17226,7 +17050,6 @@ min</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2069" sequence="2069" description="Restore note marks in Part 9 Span Table 1 row 45">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row45"/>
             <replace preserve-references="true">
@@ -17250,7 +17073,6 @@ on other side</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2070" sequence="2070" description="Restore note marks in Part 9 Span Table 1 row 65">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row65"/>
             <replace preserve-references="true">
@@ -17268,7 +17090,6 @@ on other side</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2071" sequence="2071" description="Restore note marks in Part 9 Span Table 1 row 66">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row66"/>
             <replace preserve-references="true">
@@ -17285,7 +17106,6 @@ on other side</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2072" sequence="2072" description="Restore note marks in Part 9 Span Table 1 row 67">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row67"/>
             <replace preserve-references="true">
@@ -17302,7 +17122,6 @@ on other side</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2073" sequence="2073" description="Restore note marks in Part 9 Span Table 1 row 68">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row68"/>
             <replace preserve-references="true">
@@ -17320,7 +17139,6 @@ on other side</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2074" sequence="2074" description="Restore note marks in Part 9 Span Table 1 row 72">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row72"/>
             <replace preserve-references="true">
@@ -17339,7 +17157,6 @@ board<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1.note7"/>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2075" sequence="2075" description="Restore note marks in Part 9 Span Table 1 row 73">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row73"/>
             <replace preserve-references="true">
@@ -17358,7 +17175,6 @@ Type X gypsum board<ref type="table-note" target="nbc.divBV2.part9.spectables1.t
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2076" sequence="2076" description="Restore note marks in Part 9 Span Table 1 row 74">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row74"/>
             <replace preserve-references="true">
@@ -17376,7 +17192,6 @@ Type X gypsum board<ref type="table-note" target="nbc.divBV2.part9.spectables1.t
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2077" sequence="2077" description="Restore note marks in Part 9 Span Table 1 row 75">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row75"/>
             <replace preserve-references="true">
@@ -17393,7 +17208,6 @@ Type X gypsum board<ref type="table-note" target="nbc.divBV2.part9.spectables1.t
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2078" sequence="2078" description="Restore note marks in Part 9 Span Table 1 row 79">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row79"/>
             <replace preserve-references="true">
@@ -17412,7 +17226,6 @@ Type X gypsum board<ref type="table-note" target="nbc.divBV2.part9.spectables1.t
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2079" sequence="2079" description="Restore note marks in Part 9 Span Table 1 row 80">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row80"/>
             <replace preserve-references="true">
@@ -17431,7 +17244,6 @@ Type X gypsum board<ref type="table-note" target="nbc.divBV2.part9.spectables1.t
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2080" sequence="2080" description="Restore note marks in Part 9 Span Table 1 row 81">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row81"/>
             <replace preserve-references="true">
@@ -17450,7 +17262,6 @@ regular gypsum board<ref type="table-note" target="nbc.divBV2.part9.spectables1.
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2081" sequence="2081" description="Restore note marks in Part 9 Span Table 1 row 82">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row82"/>
             <replace preserve-references="true">
@@ -17468,7 +17279,6 @@ regular gypsum board<ref type="table-note" target="nbc.divBV2.part9.spectables1.
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2082" sequence="2082" description="Restore note marks in Part 9 Span Table 1 row 83">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row83"/>
             <replace preserve-references="true">
@@ -17485,7 +17295,6 @@ regular gypsum board<ref type="table-note" target="nbc.divBV2.part9.spectables1.
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2083" sequence="2083" description="Restore note marks in Part 9 Span Table 1 row 84">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row84"/>
             <replace preserve-references="true">
@@ -17502,7 +17311,6 @@ regular gypsum board<ref type="table-note" target="nbc.divBV2.part9.spectables1.
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2084" sequence="2084" description="Restore note marks in Part 9 Span Table 1 row 89">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row89"/>
             <replace preserve-references="true">
@@ -17520,7 +17328,6 @@ side<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1.note6"/><
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2085" sequence="2085" description="Restore note marks in Part 9 Span Table 1 row 90">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row90"/>
             <replace preserve-references="true">
@@ -17539,7 +17346,6 @@ channels on one side spaced<measurement units="metric"> 400 mm</measurement> o.c
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2086" sequence="2086" description="Restore note marks in Part 9 Span Table 1 row 91">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row91"/>
             <replace preserve-references="true">
@@ -17557,7 +17363,6 @@ side<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1.note6"/><
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2087" sequence="2087" description="Restore note marks in Part 9 Span Table 1 row 92">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row92"/>
             <replace preserve-references="true">
@@ -17575,7 +17380,6 @@ side only<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1.note
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2088" sequence="2088" description="Restore note marks in Part 9 Span Table 1 row 93">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row93"/>
             <replace preserve-references="true">
@@ -17593,7 +17397,6 @@ side only<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1.note
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2089" sequence="2089" description="Restore note marks in Part 9 Span Table 1 row 96">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row96"/>
             <replace preserve-references="true">
@@ -17615,7 +17418,6 @@ sheathing and cladding</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2090" sequence="2090" description="Restore note marks in Part 9 Span Table 1 row 97">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row97"/>
             <replace preserve-references="true">
@@ -17638,7 +17440,6 @@ X gypsum board<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2091" sequence="2091" description="Restore note marks in Part 9 Span Table 1 row 98">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row98"/>
             <replace preserve-references="true">
@@ -17658,7 +17459,6 @@ gypsum sheathing<ref type="table-note" target="nbc.divBV2.part9.spectables1.tabl
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2092" sequence="2092" description="Restore note marks in Part 9 Span Table 1 row 99">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row99"/>
             <replace preserve-references="true">
@@ -17678,7 +17478,6 @@ sheathing<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1.note
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2093" sequence="2093" description="Restore note marks in Part 9 Span Table 1 row 100">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row100"/>
             <replace preserve-references="true">
@@ -17698,7 +17497,6 @@ sheathing<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1.note
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2094" sequence="2094" description="Restore note marks in Part 9 Span Table 1 row 101">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row101"/>
             <replace preserve-references="true">
@@ -17724,7 +17522,6 @@ min</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2095" sequence="2095" description="Restore note marks in Part 9 Span Table 1 row 102">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row102"/>
             <replace preserve-references="true">
@@ -17743,7 +17540,6 @@ min</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2096" sequence="2096" description="Restore note marks in Part 9 Span Table 1 row 103">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row103"/>
             <replace preserve-references="true">
@@ -17761,7 +17557,6 @@ exterior gypsum sheathing<ref type="table-note" target="nbc.divBV2.part9.spectab
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2097" sequence="2097" description="Restore note marks in Part 9 Span Table 1 row 104">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row104"/>
             <replace preserve-references="true">
@@ -17781,7 +17576,6 @@ sheathing<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1.note
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2098" sequence="2098" description="Restore note marks in Part 9 Span Table 1 row 105">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row105"/>
             <replace preserve-references="true">
@@ -17799,7 +17593,6 @@ o.c.• 15.9 mm Type X gypsum board<ref type="table-note" target="nbc.divBV2.pa
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2099" sequence="2099" description="Restore note marks in Part 9 Span Table 1 row 106">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row106"/>
             <replace preserve-references="true">
@@ -17817,7 +17610,6 @@ o.c.• 15.9 mm Type X gypsum board<ref type="table-note" target="nbc.divBV2.pa
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2100" sequence="2100" description="Restore note marks in Part 9 Span Table 1 row 107">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row107"/>
             <replace preserve-references="true">
@@ -17835,7 +17627,6 @@ o.c.• 15.9 mm Type X gypsum board<ref type="table-note" target="nbc.divBV2.pa
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2101" sequence="2101" description="Restore note marks in Part 9 Span Table 1 row 108">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row108"/>
             <replace preserve-references="true">
@@ -17854,7 +17645,6 @@ plywood sheathing<ref type="table-note" target="nbc.divBV2.part9.spectables1.tab
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2102" sequence="2102" description="Restore note marks in Part 9 Span Table 1 row 109">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row109"/>
             <replace preserve-references="true">
@@ -17873,7 +17663,6 @@ plywood sheathing<ref type="table-note" target="nbc.divBV2.part9.spectables1.tab
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2103" sequence="2103" description="Restore note marks in Part 9 Span Table 1 row 110">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row110"/>
             <replace preserve-references="true">
@@ -17892,7 +17681,6 @@ sheathing<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1.note
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2104" sequence="2104" description="Restore note marks in Part 9 Span Table 1 row 111">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row111"/>
             <replace preserve-references="true">
@@ -17910,7 +17698,6 @@ o.c.• 12.7 mm Type X gypsum board<ref type="table-note" target="nbc.divBV2.pa
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2105" sequence="2105" description="Restore note marks in Part 9 Span Table 1 row 112">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row112"/>
             <replace preserve-references="true">
@@ -17934,7 +17721,6 @@ min</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2106" sequence="2106" description="Restore note marks in Part 9 Span Table 1 row 113">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row113"/>
             <replace preserve-references="true">
@@ -17954,7 +17740,6 @@ cellulose fibre insulation<ref type="table-note" target="nbc.divBV2.part9.specta
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2107" sequence="2107" description="Restore note marks in Part 9 Span Table 1 row 114">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row114"/>
             <replace preserve-references="true">
@@ -17974,7 +17759,6 @@ sheathing<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1.note
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2108" sequence="2108" description="Restore note marks in Part 9 Span Table 1 row 115">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row115"/>
             <replace preserve-references="true">
@@ -17993,7 +17777,6 @@ plywood sheathing<ref type="table-note" target="nbc.divBV2.part9.spectables1.tab
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2109" sequence="2109" description="Restore note marks in Part 9 Span Table 1 row 116">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row116"/>
             <replace preserve-references="true">
@@ -18012,7 +17795,6 @@ sheathing<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1.note
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2110" sequence="2110" description="Restore note marks in Part 9 Span Table 1 row 117">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row117"/>
             <replace preserve-references="true">
@@ -18031,7 +17813,6 @@ cladding<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1.note1
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2111" sequence="2111" description="Restore note marks in Part 9 Span Table 1 row 118">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row118"/>
             <replace preserve-references="true">
@@ -18049,7 +17830,6 @@ o.c.• 15.9 mm Type X gypsum board<ref type="table-note" target="nbc.divBV2.pa
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2112" sequence="2112" description="Restore note marks in Part 9 Span Table 1 row 119">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row119"/>
             <replace preserve-references="true">
@@ -18069,7 +17849,6 @@ sheathing<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1.note
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2113" sequence="2113" description="Restore note marks in Part 9 Span Table 1 row 120">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row120"/>
             <replace preserve-references="true">
@@ -18088,7 +17867,6 @@ plywood sheathing<ref type="table-note" target="nbc.divBV2.part9.spectables1.tab
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2114" sequence="2114" description="Restore note marks in Part 9 Span Table 1 row 121">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row121"/>
             <replace preserve-references="true">
@@ -18107,7 +17885,6 @@ sheathing<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1.note
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2115" sequence="2115" description="Restore note marks in Part 9 Span Table 1 row 122">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row122"/>
             <replace preserve-references="true">
@@ -18126,7 +17903,6 @@ cladding<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1.note1
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2116" sequence="2116" description="Restore note marks in Part 9 Span Table 1 row 123">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row123"/>
             <replace preserve-references="true">
@@ -18144,7 +17920,6 @@ o.c.• 12.7 mm Type X gypsum board<ref type="table-note" target="nbc.divBV2.pa
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2117" sequence="2117" description="Restore note marks in Part 9 Span Table 1 row 124">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row124"/>
             <replace preserve-references="true">
@@ -18165,7 +17940,6 @@ min </entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2118" sequence="2118" description="Restore note marks in Part 9 Span Table 1 row 250">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row250"/>
             <replace preserve-references="true">
@@ -18188,7 +17962,6 @@ layer gypsum board on each side</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2119" sequence="2119" description="Restore note marks in Part 9 Span Table 1 row 252">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row252"/>
             <replace preserve-references="true">
@@ -18207,7 +17980,6 @@ gypsum board<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1.n
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2120" sequence="2120" description="Restore note marks in Part 9 Span Table 1 row 255">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row255"/>
             <replace preserve-references="true">
@@ -18227,7 +17999,6 @@ h</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2121" sequence="2121" description="Restore note marks in Part 9 Span Table 1 row 258">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row258"/>
             <replace preserve-references="true">
@@ -18246,7 +18017,6 @@ gypsum board<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1.n
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2122" sequence="2122" description="Restore note marks in Part 9 Span Table 1 row 261">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row261"/>
             <replace preserve-references="true">
@@ -18266,7 +18036,6 @@ h</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2123" sequence="2123" description="Restore note marks in Part 9 Span Table 1 row 265">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row265"/>
             <replace preserve-references="true">
@@ -18286,7 +18055,6 @@ h</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2124" sequence="2124" description="Restore note marks in Part 9 Span Table 1 row 266">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row266"/>
             <replace preserve-references="true">
@@ -18309,7 +18077,6 @@ space on each side<ref type="table-note" target="nbc.divBV2.part9.spectables1.ta
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2125" sequence="2125" description="Restore note marks in Part 9 Span Table 1 row 268">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row268"/>
             <replace preserve-references="true">
@@ -18328,7 +18095,6 @@ gypsum board<ref type="table-note" target="nbc.divBV2.part9.spectables1.table1.n
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2126" sequence="2126" description="Restore note marks in Part 9 Span Table 1 row 271">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row271"/>
             <replace preserve-references="true">
@@ -18348,7 +18114,6 @@ h</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2127" sequence="2127" description="Restore note marks in Part 9 Span Table 1 row 272">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row272"/>
             <replace preserve-references="true">
@@ -18370,7 +18135,6 @@ on each side</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2128" sequence="2128" description="Restore note marks in Part 9 Span Table 1 row 275">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row275"/>
             <replace preserve-references="true">
@@ -18389,7 +18153,6 @@ h</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2129" sequence="2129" description="Restore note marks in Part 9 Span Table 1 row 276">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row276"/>
             <replace preserve-references="true">
@@ -18411,7 +18174,6 @@ material filling stud space on each side<ref type="table-note" target="nbc.divBV
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2130" sequence="2130" description="Restore note marks in Part 9 Span Table 1 row 279">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row279"/>
             <replace preserve-references="true">
@@ -18430,7 +18192,6 @@ h</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2131" sequence="2131" description="Restore note marks in Part 9 Span Table 1 row 280">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row280"/>
             <replace preserve-references="true">
@@ -18453,7 +18214,6 @@ on each side</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2132" sequence="2132" description="Restore note marks in Part 9 Span Table 1 row 283">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row283"/>
             <replace preserve-references="true">
@@ -18473,7 +18233,6 @@ h</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2133" sequence="2133" description="Restore note marks in Part 9 Span Table 1 row 284">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row284"/>
             <replace preserve-references="true">
@@ -18496,7 +18255,6 @@ on one side only</entry>
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2134" sequence="2134" description="Restore note marks in Part 9 Span Table 1 row 58">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row58"/>
             <replace preserve-references="true">
@@ -18519,7 +18277,6 @@ channels on one side spaced 400 mm or 600 mm o.c.• 2 layers of gypsum board 
             </replace>
         </amendment>
 
-        <!-- AOT: Note marks in this cell restored as in the PDF. -->
         <amendment id="bc-2135" sequence="2135" description="Restore note marks in Part 9 Span Table 1 row 61">
             <target type="canonical-id" id="nbc.divBV2.part9.spectables1.table1.row61"/>
             <replace preserve-references="true">
@@ -18542,7 +18299,6 @@ channels on one side spaced 400 mm or 600 mm o.c.• 1 layer of gypsum board o
             </replace>
         </amendment>
 
-        <!-- AOT: 9.10.20.4.(1) and 9.10.21.8.(1) end with "the British Columbia Fire Code", as in the PDF, not the NBC's NFC. -->
         <amendment id="bc-2562" sequence="2136"
                    description="Sentence 9.10.20.4.(1) refers to the British Columbia Fire Code">
             <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect20.art4.sent1"/>
@@ -18565,7 +18321,6 @@ channels on one side spaced 400 mm or 600 mm o.c.• 1 layer of gypsum board o
                 </element-replace>
             </modify>
         </amendment>
-        <!-- AOT: Sentence 9.10.22.1.(1) refers to the Safety Standards Act and pursuant regulations, as in the PDF. -->
         <amendment id="bc-2564" sequence="2137.5"
                    description="Sentence 9.10.22.1.(1) refers to the Safety Standards Act and pursuant regulations">
             <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect22.art1.sent1"/>
@@ -18577,7 +18332,6 @@ channels on one side spaced 400 mm or 600 mm o.c.• 1 layer of gypsum board o
                 </element-replace>
             </modify>
         </amendment>
-        <!-- AOT: 9.36.3.11.(2) refers to Book II (Plumbing Systems) of this Code, as in the PDF, not the NBC's NPC. -->
         <amendment id="bc-2565" sequence="2138"
                    description="Sentence 9.36.3.11.(2) refers to Book II (Plumbing Systems) of this Code">
             <target type="canonical-id" id="nbc.divBV2.part9.sect36.subsect3.art11.sent2"/>
@@ -18589,7 +18343,6 @@ channels on one side spaced 400 mm or 600 mm o.c.• 1 layer of gypsum board o
                 </element-replace>
             </modify>
         </amendment>
-        <!-- AOT: Added BC Article 9.10.9.22. Multiple Tenant Self Storage Warehouses, which the PDF shows after 9.10.9.21. -->
         <amendment id="bc-2566" sequence="2343"
                    description="Add Article 9.10.9.22. Multiple Tenant Self Storage Warehouses">
             <target type="position"
@@ -18607,7 +18360,6 @@ channels on one side spaced 400 mm or 600 mm o.c.• 1 layer of gypsum board o
                 </new-content>
             </insert>
         </amendment>
-        <!-- AOT: Clause 9.32.1.3.(3)(c) refers to Article 9.32.4.1. (make-up air), as in the PDF; BC replaced NBC Article 9.32.3.8. with Air Ducts. -->
         <amendment id="bc-2567" sequence="2344"
                    description="Clause 9.32.1.3.(3)(c) refers to Article 9.32.4.1.">
             <target type="canonical-id" id="nbc.divBV2.part9.sect32.subsect1.art3.sent3.clause3"/>
@@ -18619,7 +18371,6 @@ channels on one side spaced 400 mm or 600 mm o.c.• 1 layer of gypsum board o
                 </element-replace>
             </modify>
         </amendment>
-        <!-- AOT: Sentence 9.9.6.1.(4) reads 'Doors serving a single dwelling unit need not comply with Sentences (2) and (3).', as in the PDF. -->
         <amendment id="bc-2568" sequence="2346"
                    description="Sentence 9.9.6.1.(4): doors serving a single dwelling unit">
             <target type="canonical-id" id="nbc.divBV2.part9.sect9.subsect6.art1.sent4"/>

@@ -335,7 +335,6 @@
                                     select="title/node()"
                                     mode="rich-text"
                                 /></title>
-              <!-- AOT: Keep the section "(See Note A-3.3.)" pointer that the PDF prints under the section title (part and subsection already keep theirs). -->
               <xsl:if test="seealso">
                 <see-also xml:id="{$sect-id}.seealso">
                   <xsl:apply-templates select="seealso/node()" mode="rich-text" />
@@ -910,7 +909,6 @@
                     name="clause-id"
                     select="concat($sentence-id, '.clause', position())"
                 />
-        <!-- AOT: Clause letter from the clause's position, as printed in the PDF, not from the last character of the NBC id. -->
         <clause
                     xml:id="{$clause-id}"
                     letter="{substring('abcdefghijklmnopqrstuvwxyz', position(), 1)}"
@@ -1322,7 +1320,6 @@
     <xsl:value-of select="replace(., '\\s+', ' ')" />
   </xsl:template>
 
-  <!-- AOT: A line break in the NBC base (<?Pub _newline?>) between two words becomes a space, so the words are not glued together as they are not in the PDF. -->
   <xsl:template match="processing-instruction('Pub')[normalize-space(.) = '_newline']" mode="rich-text entry-content">
     <xsl:if test="matches(string(preceding-sibling::node()[1][self::text()]), '[^\s\-]$') and not(matches(string(preceding-sibling::node()[1][self::text()]), '\S/$')) and matches(string(following-sibling::node()[1][self::text()]), '^\S')">
       <xsl:text> </xsl:text>
@@ -1381,7 +1378,6 @@
   </xsl:template>
 
   <xsl:template match="ref.stand" mode="rich-text">
-    <!-- AOT: Keep the style and punctuation of standard references so the website output can print them as the PDF does. -->
     <ref type="standard" target="{@StandID}" standardId="{@StandID}" ref-style="{(@style, 'default')[1]}" ref-punc="{(@punc, 'default')[1]}">
       <xsl:apply-templates select="node()" mode="rich-text" />
     </ref>
@@ -1419,7 +1415,6 @@
   <!-- Change tracking: IGNORE markers (no redline in canonical) -->
   <xsl:template match="change-begin | change-end" mode="rich-text" />
 
-  <!-- AOT: A table note written, or referred to, inside a list or paragraph of a table cell becomes a table-note mark, instead of its text printed inline or the mark being dropped, as in the PDF. -->
   <xsl:template match="note[@id][ancestor::entry][not(ancestor::note)]" mode="rich-text"><ref type="table-note" target="{@id}" /></xsl:template>
   <xsl:template match="ref.note[ancestor::entry][not(ancestor::note)]" mode="rich-text"><ref type="table-note" target="{@refid}" /></xsl:template>
 
@@ -1529,11 +1524,6 @@
     </mi>
   </xsl:template>
 
-  <!-- AOT: Superscript (sup) / subscript (inf) attached to their base.
-       The base is the character just before the script (last letter, or trailing number),
-       or the element just before it (Greek letter g, fence fen, accent a, it, bf, rad).
-       A sup directly followed by an inf (or the reverse) becomes one msubsup.
-       Previously the base was an empty mrow, so MathJax drew the script detached from the letter. -->
   <xsl:function name="bc:script-role" as="xs:string">
     <xsl:param name="s" as="element()" />
     <xsl:variable name="p" select="$s/preceding-sibling::node()[1]" />
@@ -1591,7 +1581,6 @@
     </xsl:if>
   </xsl:template>
 
-  <!-- AOT: an element used as a script base is written by the script template, not here -->
   <xsl:template match="*[self::g or self::fen or self::it or self::bf or self::a or self::rad][following-sibling::node()[1][self::sup or self::inf]]" mode="mathml" xmlns="http://www.w3.org/1998/Math/MathML" priority="10">
     <xsl:param name="as-base" select="false()" />
     <xsl:if test="$as-base">
@@ -1599,12 +1588,10 @@
     </xsl:if>
   </xsl:template>
 
-  <!-- AOT: <f> is the inline-formula wrapper; output its content only (was shown as "[f]") -->
   <xsl:template match="f" mode="mathml" xmlns="http://www.w3.org/1998/Math/MathML">
     <xsl:apply-templates select="node()" mode="mathml" />
   </xsl:template>
 
-  <!-- AOT: <a> accent group, e.g. <a><ac>N</ac><ac>&#x304;</ac></a> = N with a bar (was shown as "[a]") -->
   <xsl:template match="a" mode="mathml" xmlns="http://www.w3.org/1998/Math/MathML">
     <xsl:choose>
       <xsl:when test="count(ac) = 2">
@@ -1647,7 +1634,6 @@
   </xsl:template>
 
   <!-- Summation -->
-  <!-- AOT: limits (ll/ul) attached to the summation sign (were detached empty-base scripts) -->
   <xsl:template match="sum" mode="mathml" xmlns="http://www.w3.org/1998/Math/MathML">
     <xsl:choose>
       <xsl:when test="ll and ul">
@@ -1740,7 +1726,6 @@
           <xsl:when test="@lp='par'">(</xsl:when>
           <xsl:when test="@lp='bra'">[</xsl:when>
           <xsl:when test="@lp='brc'">{</xsl:when>
-          <!-- AOT: The NBC source names its fences sqb, cub and vb: they open with [, { and |, as in the PDF (they fell back to a round bracket). -->
           <xsl:when test="@lp='sqb'">[</xsl:when>
           <xsl:when test="@lp='cub'">{</xsl:when>
           <xsl:when test="@lp='vb'">|</xsl:when>
@@ -1772,7 +1757,6 @@
         <xsl:when test="@post='par'">)</xsl:when>
         <xsl:when test="@post='bra'">]</xsl:when>
         <xsl:when test="@post='brc'">}</xsl:when>
-        <!-- AOT: Closing fences sqb, cub and vb print ], } and |, as in the PDF. -->
         <xsl:when test="@post='sqb'">]</xsl:when>
         <xsl:when test="@post='cub'">}</xsl:when>
         <xsl:when test="@post='vb'">|</xsl:when>
@@ -1791,7 +1775,6 @@
   </xsl:template>
 
   <!-- Vertical mark (vmk, vmkr) - typically for absolute value or norms -->
-  <!-- AOT: vmk/vmkr are alignment marks between equation lines (id/rid), not printed bars: they print nothing, as in the PDF. -->
   <xsl:template match="vmk | vmkr" mode="mathml" xmlns="http://www.w3.org/1998/Math/MathML">
   </xsl:template>
 
@@ -1813,7 +1796,6 @@
   </xsl:template>
 
   <!-- Text nodes in MathML - wrap in appropriate elements -->
-  <!-- AOT: when a sup/inf follows, its base character is written by the script template -->
   <xsl:template match="text()" mode="mathml" xmlns="http://www.w3.org/1998/Math/MathML">
     <xsl:variable name="next" select="following-sibling::node()[1]" />
     <xsl:variable name="t" select="string(.)" />
@@ -1826,7 +1808,6 @@
 
   <xsl:template name="math-text" xmlns="http://www.w3.org/1998/Math/MathML">
     <xsl:param name="raw" as="xs:string" />
-    <!-- AOT: The NBC source writes some brackets as private-use characters U+F8D2 and U+F8D7, which show as blanks: they are ( and ), as in the PDF (4.1.6.5. and 4.1.6.10. equations). -->
     <xsl:variable name="text" select="normalize-space(translate($raw, '&#xF8D2;&#xF8D7;', '()'))" />
     <xsl:if test="$text != ''">
       <xsl:choose>
@@ -1870,8 +1851,7 @@
     </xsl:if>
   </xsl:template>
 
-  <!-- Default: unknown equation elements - keep their content, drop the tag.
-       AOT: previously printed the tag name as text ("[f]", "[a]"); now logged in the build output. -->
+  <!-- Default: unknown equation elements - keep their content, drop the tag. -->
   <xsl:template match="*" mode="mathml" xmlns="http://www.w3.org/1998/Math/MathML">
     <xsl:message>[nbc-to-canonical] No MathML template for &lt;<xsl:value-of select="local-name()" />&gt; - content kept, tag dropped</xsl:message>
     <xsl:apply-templates select="node()" mode="mathml" />
@@ -2065,7 +2045,6 @@
     <!-- Process the title as emphasized text in a paragraph -->
     <xsl:if test="title and normalize-space(title)">
       <paragraph xml:id="{$example-id}">
-        <!-- AOT: An example title that starts with a dash ("– Trading RSI values ...") gets its number, "Example 1 – ...", as in the PDF. -->
         <emphasis style="bold"><xsl:if test="starts-with(normalize-space(string(title)), '&#8211;')"><xsl:value-of select="concat('Example ', count(preceding::example intersect ancestor::*[number][1]//example) + 1, ' ')" /></xsl:if><xsl:apply-templates select="title/node()" mode="rich-text" /></emphasis>
       </paragraph>
     </xsl:if>

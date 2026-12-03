@@ -19,7 +19,6 @@ interface CrossReferenceLinkProps {
   interactive?: boolean;
   preserveDisplayText?: boolean;
   currentDivision?: string;
-  // AOT: True when the source text puts a period right after the reference, e.g. "(See Note A-9.4.1.1.)".
   followedByPeriod?: boolean;
 }
 
@@ -183,7 +182,6 @@ export const CrossReferenceLink: React.FC<CrossReferenceLinkProps> = ({
         : matchedNote.title && matchedNote.title.trim()
           ? `${noteLabel} ${matchedNote.title.trim()}`
           : noteLabel;
-      // AOT: A Note reference in "number" format, or one whose text already says "Note" (e.g. "See Notes ..."), shows only the note number A-x.x.x.x., matching the printed Code.
       const omitNoteWord = format === 'number' || !/^Note\b/i.test(displayText.trim());
       const nextText = omitNoteWord ? prefixedNumber : format === 'long' ? longLabel : noteLabel;
 
@@ -297,7 +295,6 @@ export const CrossReferenceLink: React.FC<CrossReferenceLinkProps> = ({
   const effectiveDisplayText = standardsDisplayText
     || spectableDisplayText
     || (appnoteDisplayText
-      // AOT: When the text already supplies the closing period, drop the trailing period from the resolved Note label so the page does not show "Note A-9.4.1.1..".
       ? `${followedByPeriod && !trailingClauseQualifier && appnoteDisplayText.endsWith('.') ? appnoteDisplayText.slice(0, -1) : appnoteDisplayText}${trailingClauseQualifier ? ` ${trailingClauseQualifier}` : ''}`
       : resolvedDisplayText);
 

@@ -138,7 +138,6 @@ describe('resolveSectionForEffectiveDate', () => {
     expect(clause.number).toBe('a');
   });
 
-  // AOT: Clauses added by a later revision are not shown before it, matching the printed Code.
   it('shows no clauses before the revision that added them, and the clauses from then on', () => {
     const clauses = [
       { id: 'clause-1', type: 'clause', letter: 'a', text: 'first clause' },

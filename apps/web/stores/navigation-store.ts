@@ -179,7 +179,6 @@ export const useNavigationStore = create<NavigationStore>()(
                   title: node.title,
                   type: node.type,
                   path,
-                  // AOT: Part "(See Note A-x.)" shown under the Part title.
                   ...(typeof node.see_also === 'string' && node.see_also.trim() ? { see_also: node.see_also } : {}),
                   ...(Array.isArray(node.see_also_revisions) && node.see_also_revisions.length ? { see_also_revisions: node.see_also_revisions } : {}),
                   children: node.children ? addPathToNodes(node.children, path) : undefined,

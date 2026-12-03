@@ -343,9 +343,7 @@ export interface Definition {
   id: string;
   term: string;
   definition: string;
-  /** AOT: true when a revision (Ministerial Order) changed this definition. */
   revised?: boolean;
-  /** AOT: dated versions of the definition (original first, then revisions). */
   revisions?: DefinitionRevision[];
 }
 
