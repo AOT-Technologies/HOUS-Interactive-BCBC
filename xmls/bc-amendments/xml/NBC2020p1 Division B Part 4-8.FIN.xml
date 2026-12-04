@@ -2069,6 +2069,42 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
+        <amendment id="bc-127" sequence="2376" description="Correct content at Sentence 5.9.3.5.(2)">
+            <target type="canonical-id" id="nbc.divB.part5.sect9.subsect3.art5.sent2"/>
+            <delete/>
+        </amendment>
+        <amendment id="bc-128" sequence="2377" description="Correct content at Sentence 5.9.3.5.(3)">
+            <target type="canonical-id" id="nbc.divB.part5.sect9.subsect3.art5.sent3"/>
+            <delete/>
+        </amendment>
+        <amendment id="bc-129" sequence="2378" description="Correct content at Sentence 5.9.3.5.(4)">
+            <target type="canonical-id" id="nbc.divB.part5.sect9.subsect3.art5.sent4"/>
+            <delete/>
+        </amendment>
+        <amendment id="bc-130" sequence="2379" description="Correct content at Table 5.10.1.1 row189">
+            <target type="canonical-id" id="nbc.divB.part5.sect10.subsect1.art1.table1.row189"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect10.subsect1.art1.table1.row189" rowsep="1"><entry colspan="2"/></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-131" sequence="2380" description="Correct content at Table 5.10.1.1 row190">
+            <target type="canonical-id" id="nbc.divB.part5.sect10.subsect1.art1.table1.row190"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect10.subsect1.art1.table1.row190" rowsep="1"><entry rowspan="2"/><entry/></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-132" sequence="2381" description="Correct content at Table 5.10.1.1 row191">
+            <target type="canonical-id" id="nbc.divB.part5.sect10.subsect1.art1.table1.row191"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect10.subsect1.art1.table1.row191" rowsep="1"><entry/></row>
+                </new-content>
+            </replace>
+        </amendment>
     </amendments>
     
 </bc-overlay>
