@@ -367,6 +367,7 @@ function resolveContentNode(node: ContentNode, effectiveDate?: string): ContentN
 }
 
 function resolveArticle(node: ContentNode, effectiveDate?: string): ContentNode | null {
+  if (isAddedByLaterRevision(node, effectiveDate)) return null;
   const resolved = applyRevision(node, effectiveDate);
   if (!resolved) return null;
 
@@ -387,6 +388,7 @@ function resolveArticle(node: ContentNode, effectiveDate?: string): ContentNode 
 }
 
 function resolveSubsection(node: ContentNode, effectiveDate?: string): ContentNode | null {
+  if (isAddedByLaterRevision(node, effectiveDate)) return null;
   const resolved = applyRevision(node, effectiveDate);
   if (!resolved) return null;
 
