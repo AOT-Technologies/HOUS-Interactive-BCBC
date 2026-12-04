@@ -189,6 +189,72 @@ describe('resolveSectionForEffectiveDate', () => {
     expect(after.content.map((c: any) => c.number)).toEqual(['a', 'b']);
   });
 
+  it('shows no subsection or article before the revision that added it, and shows them from then on', () => {
+    const addedArticle = {
+      id: 'art-2',
+      type: 'article',
+      number: 2,
+      title: 'Added Article',
+      content: [{ id: 'art-2-sent-1', type: 'sentence', number: 1, text: 'added text' }],
+    };
+    const makeSection = () =>
+      ({
+        id: 'sec-1',
+        type: 'section',
+        number: 1,
+        title: 'Section',
+        subsections: [
+          {
+            id: 'sub-1',
+            type: 'subsection',
+            number: 1,
+            title: 'Subsection',
+            articles: [
+              { id: 'art-1', type: 'article', number: 1, title: 'Article', content: [] },
+              {
+                ...addedArticle,
+                revisions: [
+                  { type: 'original', effective_date: '2024-03-08', title: '', content: [] },
+                  { type: 'revision', effective_date: '2024-04-05', ...addedArticle },
+                ],
+              },
+            ],
+          },
+          {
+            id: 'sub-2',
+            type: 'subsection',
+            number: 2,
+            title: 'Added Subsection',
+            see_also: '(See Note A-1.2.)',
+            articles: [addedArticle],
+            revisions: [
+              { type: 'original', effective_date: '2024-03-08', title: '', articles: [] },
+              {
+                type: 'revision',
+                effective_date: '2024-08-27',
+                title: 'Added Subsection',
+                see_also: '(See Note A-1.2.)',
+                articles: [addedArticle],
+              },
+            ],
+          },
+        ],
+      }) as any;
+
+    const base = resolveSectionForEffectiveDate(makeSection(), '2024-03-08');
+    expect(base.subsections.map((s: any) => s.id)).toEqual(['sub-1']);
+    expect(base.subsections[0].articles.map((a: any) => a.id)).toEqual(['art-1']);
+
+    const revision1 = resolveSectionForEffectiveDate(makeSection(), '2024-04-05');
+    expect(revision1.subsections.map((s: any) => s.id)).toEqual(['sub-1']);
+    expect(revision1.subsections[0].articles.map((a: any) => a.id)).toEqual(['art-1', 'art-2']);
+
+    const revision3 = resolveSectionForEffectiveDate(makeSection(), '2024-08-27');
+    expect(revision3.subsections.map((s: any) => s.id)).toEqual(['sub-1', 'sub-2']);
+    expect(revision3.subsections[1].title).toBe('Added Subsection');
+    expect(revision3.subsections[1].articles.map((a: any) => a.id)).toEqual(['art-2']);
+  });
+
   it('keeps the clauses of a revision that has its own clauses', () => {
     const early = [{ id: 'clause-1', type: 'clause', letter: 'a', text: 'early clause' }];
     const late = [{ id: 'clause-1', type: 'clause', letter: 'a', text: 'late clause' }];
