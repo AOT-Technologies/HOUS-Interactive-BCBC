@@ -5621,6 +5621,90 @@ or a distinctive pattern to demarcate</find>
                 </new-content>
             </replace>
         </amendment>
+
+        <amendment id="bc-658" sequence="78.1"
+                   description="Correct alignment at Table 3.5.3.1. header row">
+            <target type="canonical-id" id="nbc.divB.part3.sect5.subsect3.art1.table1.row1"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect5.subsect3.art1.table1.row1" rowsep="1">
+                        <entry align="left" valign="middle"><ref type="term" target="fr-rtnc-">Fire-Resistance Rating</ref> of <ref type="term" target="fr-prtn">Fire Separation</ref> Required for Floor Assembly</entry>
+                        <entry align="left" valign="middle">Minimum <ref type="term" target="fr-rtnc-">Fire-Resistance Rating</ref> of <ref type="term" target="vrtcl-rv">Vertical Service Space</ref> for Elevator Hoistway</entry>
+                        <entry align="left" valign="middle">Minimum <ref type="term" target="fr-rtnc-">Fire-Resistance Rating</ref> of <ref type="term" target="vrtcl-rv">Vertical Service Space</ref> for Dumbwaiters</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-659" sequence="78.2"
+                   description="Correct alignment at Table 3.5.3.1. row 2">
+            <target type="canonical-id" id="nbc.divB.part3.sect5.subsect3.art1.table1.row2"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect5.subsect3.art1.table1.row2">
+                        <entry align="left" valign="middle">less than 45 min</entry>
+                        <entry align="left" valign="middle">45 min</entry>
+                        <entry align="left" valign="middle">—</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-660" sequence="78.3"
+                   description="Correct alignment at Table 3.5.3.1. row 3">
+            <target type="canonical-id" id="nbc.divB.part3.sect5.subsect3.art1.table1.row3"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect5.subsect3.art1.table1.row3">
+                        <entry align="left" valign="middle">45 min</entry>
+                        <entry align="left" valign="middle">45 min</entry>
+                        <entry align="left" valign="middle">45 min</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-661" sequence="78.4"
+                   description="Correct alignment at Table 3.5.3.1. row 4">
+            <target type="canonical-id" id="nbc.divB.part3.sect5.subsect3.art1.table1.row4"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect5.subsect3.art1.table1.row4">
+                        <entry align="left" valign="middle">1 h</entry>
+                        <entry align="left" valign="middle">1 h</entry>
+                        <entry align="left" valign="middle">45 min</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-662" sequence="78.5"
+                   description="Correct alignment at Table 3.5.3.1. row 5">
+            <target type="canonical-id" id="nbc.divB.part3.sect5.subsect3.art1.table1.row5"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect5.subsect3.art1.table1.row5">
+                        <entry align="left" valign="middle">1.5 h</entry>
+                        <entry align="left" valign="middle">1.5 h</entry>
+                        <entry align="left" valign="middle">1 h</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-663" sequence="78.6"
+                   description="Correct alignment at Table 3.5.3.1. row 6">
+            <target type="canonical-id" id="nbc.divB.part3.sect5.subsect3.art1.table1.row6"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect5.subsect3.art1.table1.row6">
+                        <entry align="left" valign="middle">2 h or more</entry>
+                        <entry align="left" valign="middle">2 h</entry>
+                        <entry align="left" valign="middle">1 h</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
         
         <!-- ================================================================== -->
         <!-- Amendment 87: Replace electrical wiring requirements               -->
