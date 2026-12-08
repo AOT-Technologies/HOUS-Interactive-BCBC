@@ -489,8 +489,19 @@
 .table-block[id="nbc.divB.part5.sect10.subsect1.art1.table1"] .table-block__notes-title,
 .table-block[id="nbc.divB.part5.sect9.subsect1.art1.table1"] .table-block__notes-title,
 .table-block[id="nbc.divB.part4.sect5.subsect1.art1.table1"] .table-block__notes-title,
-.table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] .table-block__notes-title {
+.table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] .table-block__notes-title,
+.table-block[id="nbc.divBV2.part9.sect20.subsect16.art1.table1"] .table-block__notes-title {
   font-weight: var(--typography-font-weights-bold, 700);
+}
+.table-block[id="nbc.divBV2.part9.sect20.subsect2.art7.table1"] :is(.table-block__header-cell, .table-block__cell),
+.table-block[id="nbc.divBV2.part9.sect20.subsect3.art2.table1"] :is(.table-block__header-cell, .table-block__cell),
+.table-block[id="nbc.divBV2.part9.sect20.subsect3.art2.table2"] :is(.table-block__header-cell, .table-block__cell),
+.table-block[id="nbc.divBV2.part9.sect20.subsect5.art2.table1"] :is(.table-block__header-cell, .table-block__cell),
+.table-block[id="nbc.divBV2.part9.sect20.subsect9.art5.table1"] :is(.table-block__header-cell, .table-block__cell),
+.table-block[id="nbc.divBV2.part9.sect20.subsect13.art1.table1"] :is(.table-block__header-cell, .table-block__cell),
+.table-block[id="nbc.divBV2.part9.sect20.subsect16.art1.table1"] :is(.table-block__header-cell, .table-block__cell),
+.table-block[id="nbc.divBV2.part9.sect20.subsect17.art5.table1"] :is(.table-block__header-cell, .table-block__cell) {
+  text-align: left;
 }
 .table-block[id="nbc.divB.part5.sect10.subsect1.art1.table1"] .table-block__title,
 .table-block[id="nbc.divB.part4.sect5.subsect1.art1.table1"] .table-block__title {

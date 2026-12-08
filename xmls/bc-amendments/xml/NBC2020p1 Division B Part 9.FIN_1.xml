@@ -3123,6 +3123,11 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 </new-content>
             </insert>
         </amendment>
+        <amendment id="bc-142-1" sequence="142.1"
+                   description="Delete NBC see-also (See Note A-9.20.1.2.) in Article 9.20.1.2">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect20.subsect1.art2.seealso"/>
+            <delete/>
+        </amendment>
         
         <!-- ================================================================== -->
         <!-- Amendment 143: Change seismic parameter terminology and threshold  -->
@@ -16794,8 +16799,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                                           vendor-id="es002718g1">
                                                   <text>corrosion-resistant wood screws conforming to <ref type="internal"
                                                           target="nbc.divBV2.part9.sect23.subsect3.art1.sent3"
-                                                          display-type="long"/> that have a minimum diameter of <measurement units="metric">4.16 mm</measurement>
-                                                     <measurement units="metric">(No. 8)</measurement> and a wood penetration of not less than <measurement units="metric">38 mm</measurement>, or</text>
+                                                          display-type="long"/> that have a minimum diameter of <measurement units="metric">4.16 mm</measurement> (No. 8) and a wood penetration of not less than <measurement units="metric">38 mm</measurement>, or</text>
                                                </subclause>
                                                <subclause xml:id="nbc.divBV2.part9.sect20.subsect9.art5.sent1.clause6.subclause2"
                                                           number="2"
