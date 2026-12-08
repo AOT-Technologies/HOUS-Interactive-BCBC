@@ -6,7 +6,7 @@ import { useNavigationStore, NavigationNode } from '@/stores/navigation-store';
 import { useAmendmentDateStore } from '@/stores/amendment-date-store';
 import { TESTID_NAV_TREE, TESTID_NAV_NODE } from '@repo/constants/src/testids';
 import { formatNavigationNodeTitle } from '../../lib/title-formatting';
-import { navigationNodesInForce } from '../../lib/navigation-dates';
+import { navigationNodesInForce } from '../../lib/revision-resolver';
 import './NavigationTree.css';
 
 interface NavigationTreeProps {
