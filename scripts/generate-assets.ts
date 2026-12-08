@@ -56,7 +56,7 @@ import {
 import {
   collectAddedNodeDates,
   markNavigationNodesWithEffectiveDates,
-} from '../apps/web/lib/navigation-dates.js';
+} from '../apps/web/lib/revision-resolver.js';
 
 // Get directory paths
 const __filename = fileURLToPath(import.meta.url);
