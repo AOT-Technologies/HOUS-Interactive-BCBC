@@ -7,7 +7,7 @@ import { useNavigationStore, NavigationNode } from '@/stores/navigation-store';
 import { useAmendmentDateStore } from '@/stores/amendment-date-store';
 import { TESTID_PREV_BUTTON, TESTID_NEXT_BUTTON } from '@repo/constants/src/testids';
 import { formatNavigationNodeTitle } from '../../lib/title-formatting';
-import { navigationNodesInForce } from '../../lib/navigation-dates';
+import { navigationNodesInForce } from '../../lib/revision-resolver';
 import './PrevNextNav.css';
 
 interface PrevNextNavProps {
