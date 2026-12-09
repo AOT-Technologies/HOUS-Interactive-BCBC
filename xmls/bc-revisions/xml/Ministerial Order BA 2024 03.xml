@@ -183,7 +183,7 @@
                         <text>are not more than six <ref type="term" target="tr">storeys</ref> in <ref type="term" target="bldng-hg">building height</ref>,</text>
                       </clause>
                       <clause xml:id="nbc.divB.part3.sect2.subsect10.art1.sent1.clause2" letter="b">
-                        <text>have a height not more than <measurement units="metric">18 m</measurement> measured between the floor of the <ref type="term" target="frt-tr">first storey</ref> and the uppermost floor level, excluding any floor level within a rooftop <ref type="term" target="ncls">enclosure</ref> that is not considered as a <ref type="term" target="tr">storey</ref> in calculating <ref type="term" target="bldng-hg">building height</ref> in accordance with <ref type="internal" target="nbc.divB.part3.sect2.subsect1.art1.sent1" display-type="long"/>,</text>
+                        <text>have a height not more than <measurement units="metric">18 m</measurement> measured between the floor of the <ref type="term" target="frt-tr">first storey</ref> and the uppermost floor level, excluding any floor level within a rooftop enclosure that is not considered as a <ref type="term" target="tr">storey</ref> in calculating <ref type="term" target="bldng-hg">building height</ref> in accordance with <ref type="internal" target="nbc.divB.part3.sect2.subsect1.art1.sent1" display-type="long"/>,</text>
                       </clause>
                       <clause xml:id="nbc.divB.part3.sect2.subsect10.art1.sent1.clause3" letter="c">
                         <text>contain not more than four <ref type="term" target="dwllng-n">dwelling units</ref> on each floor,</text>
@@ -192,7 +192,7 @@
                         <text>does not exceed an <ref type="term" target="ccpnt-ld">occupant load</ref> of <measurement units="metric">24 persons</measurement> per floor, and</text>
                       </clause>
                       <clause xml:id="nbc.divB.part3.sect2.subsect10.art1.sent1.clause5" letter="e">
-                        <text>have a <ref type="term" target="trvl-dst">travel distance</ref> from</text>
+                        <text>have a travel distance from</text>
                         <subclause xml:id="nbc.divB.part3.sect2.subsect10.art1.sent1.clause5.subclause1" number="1">
                           <text>any part of the <ref type="term" target="flr-r">floor area</ref> to an <ref type="term" target="xt">exit</ref> not more than <measurement units="metric">25 m</measurement>, and</text>
                         </subclause>
@@ -416,7 +416,7 @@
     <!-- ================================================================== -->
     <amendment id="bc-mo-2024-03-008" sequence="1007"
                description="Add rows to Table 3.10.1.1 for Subsection 3.2.10 requirements">
-      <target type="position" parent-id="nbc.divB.part3.sect10.subsect1.art1.table1" position="last-child"/>
+      <target type="position" parent-id="nbc.divB.part3.sect10.subsect1.art1.table1.row1005" position="after"/>
       <insert>
         <new-content source="bc">
           <!-- 3.2.4.1 row (7) - Sentence reference -->
@@ -453,7 +453,15 @@
               </revision>
             </revision-history>
           </row>
-          
+        </new-content>
+      </insert>
+    </amendment>
+
+    <amendment id="bc-mo-2024-03-013" sequence="1007.5"
+               description="Add rows to Table 3.10.1.1 for Subsection 3.2.10 after Article 3.2.9.1">
+      <target type="position" parent-id="nbc.divB.part3.sect10.subsect1.art1.table1.row1408" position="after"/>
+      <insert>
+        <new-content source="bc">
           <!-- 3.2.10.1 title row -->
           <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.bcrow003" revised="yes">
             <revision-history>
@@ -462,9 +470,7 @@
               </original>
               <revision seq="1" type="amendment" effective-date="2024-08-27" id="bc-mo-2024-03-008" status="current">
                 <content>
-                  <entry>
-                    <ref type="internal" target="nbc.divB.part3.sect2.subsect10.art1" display-type="title"/>
-                  </entry>
+                  <entry colspan="2"><emphasis style="bold"><ref type="internal" target="nbc.divB.part3.sect2.subsect10.art1" display-type="title"/></emphasis></entry>
                 </content>
                 <change-summary>Added title row for Article 3.2.10.1 Application</change-summary>
                 <note>Ministerial Order BA 2024 03</note>
@@ -498,9 +504,7 @@
               </original>
               <revision seq="1" type="amendment" effective-date="2024-08-27" id="bc-mo-2024-03-008" status="current">
                 <content>
-                  <entry>
-                    <ref type="internal" target="nbc.divB.part3.sect2.subsect10.art2" display-type="title"/>
-                  </entry>
+                  <entry colspan="2"><emphasis style="bold"><ref type="internal" target="nbc.divB.part3.sect2.subsect10.art2" display-type="title"/></emphasis></entry>
                 </content>
                 <change-summary>Added title row for Article 3.2.10.2 Building Construction</change-summary>
                 <note>Ministerial Order BA 2024 03</note>
@@ -730,7 +734,7 @@
               <original effective-date="2024-03-08"><!-- This row did not exist in NBC 2020 --></original>
               <revision seq="1" type="amendment" effective-date="2024-08-27" id="bc-mo-2024-03-008" status="current">
                 <content>
-                  <entry><ref type="internal" target="nbc.divB.part3.sect2.subsect10.art3" display-type="title"/></entry>
+                  <entry colspan="2"><emphasis style="bold"><ref type="internal" target="nbc.divB.part3.sect2.subsect10.art3" display-type="title"/></emphasis></entry>
                 </content>
                 <change-summary>Added title row for Article 3.2.10.3 Limits to Smoke Movement</change-summary>
                 <note>Ministerial Order BA 2024 03</note>
@@ -870,7 +874,7 @@
               <original effective-date="2024-03-08"><!-- This row did not exist in NBC 2020 --></original>
               <revision seq="1" type="amendment" effective-date="2024-08-27" id="bc-mo-2024-03-008" status="current">
                 <content>
-                  <entry><ref type="internal" target="nbc.divB.part3.sect2.subsect10.art4" display-type="title"/></entry>
+                  <entry colspan="2"><emphasis style="bold"><ref type="internal" target="nbc.divB.part3.sect2.subsect10.art4" display-type="title"/></emphasis></entry>
                 </content>
                 <change-summary>Added title row for Article 3.2.10.4 Doors in Public Corridors and Suite Entry Doors</change-summary>
                 <note>Ministerial Order BA 2024 03</note>
