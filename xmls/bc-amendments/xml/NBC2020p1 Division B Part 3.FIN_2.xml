@@ -1700,14 +1700,13 @@
                         <entry colspan="2"><emphasis style="bold">3.3.2.18. Daycare Facilities with Children under 30 Months</emphasis></entry>
                     </row>
                     <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row1595b">
-                        <entry>
+                        <entry rowspan="2">
                             <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent1" display-type="shortNum"/>
                         </entry>
                         <entry>
                             <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent1.clause1" display-type="shortNum"/> [<ref type="functional-statement" target="fs02"/>,<ref type="functional-statement" target="fs03"/>,<ref type="functional-statement" target="fs05"/>-<ref type="sub-objective" target="nbc-obj-os1.2"/>,<ref type="sub-objective" target="nbc-obj-os1.3"/>]</entry>
                     </row>
                     <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row1595c">
-                        <entry/>
                         <entry>
                             <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent1.clause2" display-type="shortNum"/> [<ref type="functional-statement" target="fs10"/>-<ref type="sub-objective" target="nbc-obj-os1.5"/>]</entry>
                     </row>
@@ -1724,27 +1723,34 @@
                         <entry>[<ref type="functional-statement" target="fs11"/>-<ref type="sub-objective" target="nbc-obj-os1.5"/>]</entry>
                     </row>
                     <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row1595f">
-                        <entry>
+                        <entry rowspan="2">
                             <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent4" display-type="shortNum"/>
                         </entry>
                         <entry>[<ref type="functional-statement" target="fs11"/>-<ref type="sub-objective" target="nbc-obj-os1.5"/>]</entry>
                     </row>
                     <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row1595g">
-                        <entry/>
                         <entry>[<ref type="functional-statement" target="fs81"/>-<ref type="sub-objective" target="nbc-obj-os1.4"/>]</entry>
                     </row>
                     <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row1595h">
-                        <entry>
+                        <entry rowspan="2">
                             <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent5" display-type="shortNum"/>
                         </entry>
                         <entry>[<ref type="functional-statement" target="fs11"/>-<ref type="sub-objective" target="nbc-obj-os1.5"/>]</entry>
                     </row>
                     <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row1595i">
-                        <entry/>
                         <entry>[<ref type="functional-statement" target="fs81"/>-<ref type="sub-objective" target="nbc-obj-os1.4"/>]</entry>
                     </row>
                 </new-content>
             </insert>
+        </amendment>
+        <amendment id="bc-153-1" sequence="142.5"
+                   description="Table 3.10.1.1 note (1): link to Parts 2 and 3 of Division A">
+            <target type="canonical-id" id="nbc.divB.part3.sect10.subsect1.art1.table1.note1"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <note xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.note1" vendor-id="et001099-1">See <ref type="internal" target="nbc.divA.part2" display-type="long">Parts 2 and 3 of Division A</ref>.</note>
+                </new-content>
+            </replace>
         </amendment>
         <!-- ================================================================== -->
         <!-- Amendment 154: Add Daycare Facilities for Children to Note A-3    -->
