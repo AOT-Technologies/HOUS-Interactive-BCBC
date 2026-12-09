@@ -2,7 +2,7 @@
  { "document_type" : "bc_building_code",
   "version" : "2020",
   "canonical_version" : "1.0",
-  "generated_timestamp" : "2026-12-09T12:42:54.0872603+05:30",
+  "generated_timestamp" : "2026-12-09T17:33:49.7155073+05:30",
   "metadata" : 
   { "title" : "National Building Code of Canada 2020",
    "subtitle" : "Volume 1",
@@ -89763,8 +89763,7 @@
                 "table_notes" : 
                 [ 
                  { "id" : "nbc.divB.part3.sect10.subsect1.art1.table1.note1",
-                  "vendor_id" : "et001099-1",
-                  "content" : "See Parts 2 and 3 of Division A." } ],
+                  "content" : "See [REF:internal:nbc.divA.part2:long:Parts 2 and 3 of Division A] ." } ],
                 "structure" : 
                 { "columns" : 2,
                  "colsep" : "1",
@@ -111349,7 +111348,8 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "[REF:internal:nbc.divB.part3.sect3.subsect2.art18.sent1:shortNum]" } ] },
+                       "value" : "[REF:internal:nbc.divB.part3.sect3.subsect2.art18.sent1:shortNum]" } ],
+                     "rowspan" : 2 },
                     
                     { "content" : 
                      [ 
@@ -111360,11 +111360,6 @@
                    "type" : "body_row",
                    "cells" : 
                    [ 
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "" } ] },
-                    
                     { "content" : 
                      [ 
                       { "type" : "text",
@@ -111405,7 +111400,8 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "[REF:internal:nbc.divB.part3.sect3.subsect2.art18.sent4:shortNum]" } ] },
+                       "value" : "[REF:internal:nbc.divB.part3.sect3.subsect2.art18.sent4:shortNum]" } ],
+                     "rowspan" : 2 },
                     
                     { "content" : 
                      [ 
@@ -111419,11 +111415,6 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "" } ] },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
                        "value" : "[ [REF:functional-statement:fs81] - [REF:sub-objective:nbc-obj-os1.4] ]" } ] } ] },
                   
                   { "id" : "nbc.divB.part3.sect10.subsect1.art1.table1.row1595h",
@@ -111433,7 +111424,8 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "[REF:internal:nbc.divB.part3.sect3.subsect2.art18.sent5:shortNum]" } ] },
+                       "value" : "[REF:internal:nbc.divB.part3.sect3.subsect2.art18.sent5:shortNum]" } ],
+                     "rowspan" : 2 },
                     
                     { "content" : 
                      [ 
@@ -111444,11 +111436,6 @@
                    "type" : "body_row",
                    "cells" : 
                    [ 
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "" } ] },
-                    
                     { "content" : 
                      [ 
                       { "type" : "text",
