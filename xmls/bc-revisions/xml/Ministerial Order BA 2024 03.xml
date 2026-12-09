@@ -416,7 +416,7 @@
     <!-- ================================================================== -->
     <amendment id="bc-mo-2024-03-008" sequence="1007"
                description="Add rows to Table 3.10.1.1 for Subsection 3.2.10 requirements">
-      <target type="position" parent-id="nbc.divB.part3.sect10.subsect1.art1.table1" position="last-child"/>
+      <target type="position" parent-id="nbc.divB.part3.sect10.subsect1.art1.table1.row1005" position="after"/>
       <insert>
         <new-content source="bc">
           <!-- 3.2.4.1 row (7) - Sentence reference -->
@@ -453,7 +453,15 @@
               </revision>
             </revision-history>
           </row>
-          
+        </new-content>
+      </insert>
+    </amendment>
+
+    <amendment id="bc-mo-2024-03-013" sequence="1007.5"
+               description="Add rows to Table 3.10.1.1 for Subsection 3.2.10 after Article 3.2.9.1">
+      <target type="position" parent-id="nbc.divB.part3.sect10.subsect1.art1.table1.row1408" position="after"/>
+      <insert>
+        <new-content source="bc">
           <!-- 3.2.10.1 title row -->
           <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.bcrow003" revised="yes">
             <revision-history>
@@ -462,9 +470,7 @@
               </original>
               <revision seq="1" type="amendment" effective-date="2024-08-27" id="bc-mo-2024-03-008" status="current">
                 <content>
-                  <entry>
-                    <ref type="internal" target="nbc.divB.part3.sect2.subsect10.art1" display-type="title"/>
-                  </entry>
+                  <entry colspan="2"><emphasis style="bold"><ref type="internal" target="nbc.divB.part3.sect2.subsect10.art1" display-type="title"/></emphasis></entry>
                 </content>
                 <change-summary>Added title row for Article 3.2.10.1 Application</change-summary>
                 <note>Ministerial Order BA 2024 03</note>
@@ -498,9 +504,7 @@
               </original>
               <revision seq="1" type="amendment" effective-date="2024-08-27" id="bc-mo-2024-03-008" status="current">
                 <content>
-                  <entry>
-                    <ref type="internal" target="nbc.divB.part3.sect2.subsect10.art2" display-type="title"/>
-                  </entry>
+                  <entry colspan="2"><emphasis style="bold"><ref type="internal" target="nbc.divB.part3.sect2.subsect10.art2" display-type="title"/></emphasis></entry>
                 </content>
                 <change-summary>Added title row for Article 3.2.10.2 Building Construction</change-summary>
                 <note>Ministerial Order BA 2024 03</note>
@@ -730,7 +734,7 @@
               <original effective-date="2024-03-08"><!-- This row did not exist in NBC 2020 --></original>
               <revision seq="1" type="amendment" effective-date="2024-08-27" id="bc-mo-2024-03-008" status="current">
                 <content>
-                  <entry><ref type="internal" target="nbc.divB.part3.sect2.subsect10.art3" display-type="title"/></entry>
+                  <entry colspan="2"><emphasis style="bold"><ref type="internal" target="nbc.divB.part3.sect2.subsect10.art3" display-type="title"/></emphasis></entry>
                 </content>
                 <change-summary>Added title row for Article 3.2.10.3 Limits to Smoke Movement</change-summary>
                 <note>Ministerial Order BA 2024 03</note>
@@ -870,7 +874,7 @@
               <original effective-date="2024-03-08"><!-- This row did not exist in NBC 2020 --></original>
               <revision seq="1" type="amendment" effective-date="2024-08-27" id="bc-mo-2024-03-008" status="current">
                 <content>
-                  <entry><ref type="internal" target="nbc.divB.part3.sect2.subsect10.art4" display-type="title"/></entry>
+                  <entry colspan="2"><emphasis style="bold"><ref type="internal" target="nbc.divB.part3.sect2.subsect10.art4" display-type="title"/></emphasis></entry>
                 </content>
                 <change-summary>Added title row for Article 3.2.10.4 Doors in Public Corridors and Suite Entry Doors</change-summary>
                 <note>Ministerial Order BA 2024 03</note>
