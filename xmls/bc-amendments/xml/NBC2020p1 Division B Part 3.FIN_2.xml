@@ -1697,37 +1697,35 @@
             <insert>
                 <new-content source="bc">
                     <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row1595a">
-                        <entry>
-                            <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18" display-type="long"/>
-                        </entry>
+                        <entry colspan="2"><emphasis style="bold">3.3.2.18. Daycare Facilities with Children under 30 Months</emphasis></entry>
                     </row>
                     <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row1595b">
                         <entry>
-                            <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent1" display-type="number"/>
+                            <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent1" display-type="shortNum"/>
                         </entry>
                         <entry>
-                            <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent1.clause1" display-type="number"/> [<ref type="functional-statement" target="fs02"/>,<ref type="functional-statement" target="fs03"/>,<ref type="functional-statement" target="fs05"/>-<ref type="sub-objective" target="nbc-obj-os1.2"/>,<ref type="sub-objective" target="nbc-obj-os1.3"/>]</entry>
+                            <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent1.clause1" display-type="shortNum"/> [<ref type="functional-statement" target="fs02"/>,<ref type="functional-statement" target="fs03"/>,<ref type="functional-statement" target="fs05"/>-<ref type="sub-objective" target="nbc-obj-os1.2"/>,<ref type="sub-objective" target="nbc-obj-os1.3"/>]</entry>
                     </row>
                     <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row1595c">
                         <entry/>
                         <entry>
-                            <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent1.clause2" display-type="number"/> [<ref type="functional-statement" target="fs10"/>-<ref type="sub-objective" target="nbc-obj-os1.5"/>]</entry>
+                            <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent1.clause2" display-type="shortNum"/> [<ref type="functional-statement" target="fs10"/>-<ref type="sub-objective" target="nbc-obj-os1.5"/>]</entry>
                     </row>
                     <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row1595d">
                         <entry>
-                            <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent2" display-type="number"/>
+                            <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent2" display-type="shortNum"/>
                         </entry>
                         <entry>[<ref type="functional-statement" target="fs11"/>-<ref type="sub-objective" target="nbc-obj-os1.5"/>]</entry>
                     </row>
                     <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row1595e">
                         <entry>
-                            <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent3" display-type="number"/>
+                            <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent3" display-type="shortNum"/>
                         </entry>
                         <entry>[<ref type="functional-statement" target="fs11"/>-<ref type="sub-objective" target="nbc-obj-os1.5"/>]</entry>
                     </row>
                     <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row1595f">
                         <entry>
-                            <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent4" display-type="number"/>
+                            <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent4" display-type="shortNum"/>
                         </entry>
                         <entry>[<ref type="functional-statement" target="fs11"/>-<ref type="sub-objective" target="nbc-obj-os1.5"/>]</entry>
                     </row>
@@ -1737,7 +1735,7 @@
                     </row>
                     <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row1595h">
                         <entry>
-                            <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent5" display-type="number"/>
+                            <ref type="internal" target="nbc.divB.part3.sect3.subsect2.art18.sent5" display-type="shortNum"/>
                         </entry>
                         <entry>[<ref type="functional-statement" target="fs11"/>-<ref type="sub-objective" target="nbc-obj-os1.5"/>]</entry>
                     </row>
@@ -4299,6 +4297,94 @@ solvents or cleaners</item>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <paragraph xml:id="nbc.divB.part3.appendix.appnote158.para1">An external lighting source is required to properly charge photoluminescent signs. In addition to being continuously illuminated as required by <ref type="internal" target="nbc.divB.part3.sect4.subsect5.art1.sent4" display-type="long"/>, these types of signs must be lit in conformance with the charging requirements indicated on the exit signs in accordance with <ref type="standard" target="ulcs572" standardId="ulcs572" ref-style="noagency" ref-punc="period"/></paragraph>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-658" sequence="2354"
+                   description="Table 3.10.1.1 heading for Article 3.2.2.18 as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect10.subsect1.art1.table1.row406"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row406" rowsep="1">
+                        <entry colspan="2"><emphasis style="bold">3.2.2.18. Automatic Sprinkler System Required</emphasis></entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-659" sequence="2355"
+                   description="Table 3.10.1.1 heading for Article 3.2.2.48 as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect10.subsect1.art1.table1.row608"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row608" rowsep="1">
+                        <entry colspan="2"><emphasis style="bold">3.2.2.48. Group C, up to 12 storeys, Sprinklered</emphasis></entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-660" sequence="2356"
+                   description="Table 3.10.1.1 heading for Article 3.3.1.7 as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect10.subsect1.art1.table1.row1442"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row1442" rowsep="1">
+                        <entry colspan="2"><emphasis style="bold">3.3.1.7. Protection on Floor Areas with a Barrier-Free Path of Travel</emphasis></entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-661" sequence="2357"
+                   description="Table 3.10.1.1 heading for Article 3.8.2.3 as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect10.subsect1.art1.table1.row2213"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row2213" rowsep="1">
+                        <entry colspan="2"><emphasis style="bold">3.8.2.3. Areas Requiring a Barrier-Free Path of Travel</emphasis></entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-662" sequence="2358"
+                   description="Table 3.10.1.1 heading for Article 3.8.2.5 as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect10.subsect1.art1.table1.row2223"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row2223" rowsep="1">
+                        <entry colspan="2"><emphasis style="bold">3.8.2.5. Exterior Barrier-Free Paths of Travel to Building Entrances and Exterior Passenger-Loading Zones</emphasis></entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-663" sequence="2359"
+                   description="Table 3.10.1.1 heading for Article 3.8.3.2 as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect10.subsect1.art1.table1.row2248"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row2248" rowsep="1">
+                        <entry colspan="2"><emphasis style="bold">3.8.3.2. Barrier-Free Path of Travel</emphasis></entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-664" sequence="2360"
+                   description="Table 3.10.1.1 heading for Article 3.8.3.4 as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect10.subsect1.art1.table1.row2263"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row2263" rowsep="1">
+                        <entry colspan="2"><emphasis style="bold">3.8.3.4. Exterior Passenger-Loading Zones</emphasis></entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-665" sequence="2361"
+                   description="Table 3.10.1.1 heading for Article 3.8.3.8 as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect10.subsect1.art1.table1.row2301"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row2301" rowsep="1">
+                        <entry colspan="2"><emphasis style="bold">3.8.3.8. Controls</emphasis></entry>
+                    </row>
                 </new-content>
             </replace>
         </amendment>
