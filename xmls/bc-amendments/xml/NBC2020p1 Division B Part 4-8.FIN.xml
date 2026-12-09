@@ -2105,6 +2105,28 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
+        <amendment id="bc-133" sequence="2382" description="Correct content at Table 7.2.1.1 row2">
+            <target type="canonical-id" id="nbc.divB.part7.sect2.subsect1.art1.table1.row2"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part7.sect2.subsect1.art1.table1.row2" rowsep="1"><entry colspan="2"><ref type="internal" target="nbc.divB.part7.sect1.subsect2.art1" display-type="title">7.1.2.1. Conformance with Regulations or National Plumbing Code</ref></entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-134" sequence="2383" description="Correct content at Notes to Part 8 introduction">
+            <target type="child-element" parent-id="nbc.divB.part8.appendix" element-name="introduction" position="1"/>
+            <delete/>
+        </amendment>
+        <amendment id="bc-135" sequence="2384" description="Correct reference at Note A-5.9.3.5.(4)">
+            <target type="canonical-id" id="nbc.divB.part5.appendix.appnote55.para1"/>
+            <replace>
+                <new-content source="bc">
+                    <paragraph xml:id="nbc.divB.part5.appendix.appnote55.para1">The systems listed in Sentence 5.9.3.5.(4) perform different functions than other fenestration
+assemblies and are therefore exempted from complying with the water
+penetration requirements.</paragraph>
+                </new-content>
+            </replace>
+        </amendment>
     </amendments>
     
 </bc-overlay>
