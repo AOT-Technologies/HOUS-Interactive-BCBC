@@ -2537,6 +2537,18 @@
             <xsl:text>:</xsl:text>
             <xsl:value-of select="if ($is-range-end) then (if (@display-type = 'short') then 'shortNum' else 'number') else @display-type"/>
         </xsl:if>
+        <xsl:if test="@type = 'internal' and @display-type = 'short' and @pretext and normalize-space(@pretext) = '' and normalize-space(.) = '' and matches(@target, '\.clause[^.]+(\.subclause[^.]+)?$') and exists(id(@target))">
+            <xsl:variable name="bare-target" select="id(@target)[1]"/>
+            <xsl:variable name="bare-clause" select="($bare-target/ancestor-or-self::clause)[last()]"/>
+            <xsl:text>:(</xsl:text>
+            <xsl:value-of select="$bare-clause/@letter"/>
+            <xsl:text>)</xsl:text>
+            <xsl:if test="$bare-target/self::subclause">
+                <xsl:text>(</xsl:text>
+                <xsl:value-of select="if (matches(string($bare-target/@number), '^\d+$')) then format-integer(xs:integer($bare-target/@number), 'i') else string($bare-target/@number)"/>
+                <xsl:text>)</xsl:text>
+            </xsl:if>
+        </xsl:if>
         <xsl:if test="not(@display-type) and @type = 'internal' and normalize-space(.) = '' and matches(@target, '\.table\d+\.note\d+$')">
             <xsl:text>:short</xsl:text>
         </xsl:if>
