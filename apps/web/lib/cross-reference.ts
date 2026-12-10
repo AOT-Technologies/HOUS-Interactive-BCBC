@@ -202,6 +202,16 @@ export function getSectionFetchPath(version: string, referenceId: string): strin
 const ALWAYS_LINKED_REFERENCE_IDS = new Set([
   'nbc.divB.part7.sect2.subsect1.art1.table1',
   'nbc.divB.part8.sect3.subsect1.art1.table1',
+  'nbc.divB.part3.sect10.subsect1.art1.table1',
+  'nbc.divBV2.part9.sect20.subsect2.art7.table1',
+  'nbc.divBV2.part9.sect20.subsect3.art2.table1',
+  'nbc.divBV2.part9.sect20.subsect3.art2.table2',
+  'nbc.divBV2.part9.sect20.subsect3.art2.table3',
+  'nbc.divBV2.part9.sect20.subsect5.art2.table1',
+  'nbc.divBV2.part9.sect20.subsect9.art5.table1',
+  'nbc.divBV2.part9.sect20.subsect13.art1.table1',
+  'nbc.divBV2.part9.sect20.subsect16.art1.table1',
+  'nbc.divBV2.part9.sect20.subsect17.art5.table1',
 ]);
 
 export function shouldSuppressReferenceInContext(
