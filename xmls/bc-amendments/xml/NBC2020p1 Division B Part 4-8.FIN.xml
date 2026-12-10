@@ -2204,6 +2204,22 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
+        <amendment id="bc-143" sequence="2392" description="Note A-5.1.4.2.: link to Part 4 of Division B in the Structural Commentaries title">
+            <target type="canonical-id" id="nbc.divB.part5.appendix.appnote8.para3"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <paragraph xml:id="nbc.divB.part5.appendix.appnote8.para3">Information on the effects of deformations in building elements can be found in the Commentary entitled Effects of Deformations in Building Components in the “Structural Commentaries (User's Guide – NBC 2020: <ref type="internal" target="nbc.divB.part4" display-type="long">Part 4 of Division B</ref>).”</paragraph>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-144" sequence="2393" description="Note A-5.2.2.2.(4): link to Part 4 of Division B in the Structural Commentaries title">
+            <target type="canonical-id" id="nbc.divB.part5.appendix.appnote13.para1"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <paragraph xml:id="nbc.divB.part5.appendix.appnote13.para1">Wind loads for membrane roofing systems must be calculated in accordance with Part 4. The tested uplift resistance and factored load should satisfy the requirements of the Commentary entitled Limit States Design in the “Structural Commentaries (User's Guide – NBC 2020: <ref type="internal" target="nbc.divB.part4" display-type="long">Part 4 of Division B</ref>).”</paragraph>
+                </new-content>
+            </replace>
+        </amendment>
     </amendments>
     
 </bc-overlay>
