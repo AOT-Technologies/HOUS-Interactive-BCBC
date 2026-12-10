@@ -94,6 +94,20 @@ describe('shouldSuppressReferenceInContext', () => {
     ).toBe(true);
   });
 
+  it('links Clause 1.2.1.1.(1)(b) in Sentence 1.2.1.1.(2), as asked by QA', () => {
+    const context = {
+      kind: 'article' as const,
+      referenceId: 'nbc.divA.part1.sect2.subsect1.art1',
+    };
+
+    expect(
+      shouldSuppressReferenceInContext('nbc.divA.part1.sect2.subsect1.art1.sent1.clause2', context)
+    ).toBe(false);
+    expect(
+      shouldSuppressReferenceInContext('nbc.divA.part1.sect2.subsect1.art1.sent1.clause1', context)
+    ).toBe(true);
+  });
+
   it('keeps different-article references interactive', () => {
     const context = {
       kind: 'article' as const,

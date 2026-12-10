@@ -212,6 +212,7 @@ const ALWAYS_LINKED_REFERENCE_IDS = new Set([
   'nbc.divBV2.part9.sect20.subsect13.art1.table1',
   'nbc.divBV2.part9.sect20.subsect16.art1.table1',
   'nbc.divBV2.part9.sect20.subsect17.art5.table1',
+  'nbc.divA.part1.sect2.subsect1.art1.sent1.clause2',
 ]);
 
 export function shouldSuppressReferenceInContext(
