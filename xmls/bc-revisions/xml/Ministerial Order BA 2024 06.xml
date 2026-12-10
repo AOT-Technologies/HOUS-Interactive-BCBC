@@ -3306,7 +3306,22 @@
       description="Delete Notes to Part 5 Environmental Separation, A-5.9.3.5 Water Penetration in its entirety"
       >
       <target type="canonical-id" id="nbc.divB.part5.appendix.appnote54" />
-      <delete />
+      <replace preserve-references="false">
+        <new-content source="bc">
+          <application-note xml:id="nbc.divB.part5.appendix.appnote54" revised="yes" deleted="yes">
+            <revision-history>
+              <original effective-date="2024-03-08">
+              </original>
+              <revision seq="1" type="amendment" effective-date="2025-06-16" id="bc-mo-2024-06-068" status="current">
+                <content>
+                </content>
+                <change-summary>Note deleted - A-5.9.3.5. Water Penetration removed</change-summary>
+                <note>Ministerial Order BA 2024 06</note>
+              </revision>
+            </revision-history>
+          </application-note>
+        </new-content>
+      </replace>
     </amendment>
     
     <!-- ================================================================== -->
