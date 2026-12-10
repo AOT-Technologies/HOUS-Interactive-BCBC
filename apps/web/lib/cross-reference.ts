@@ -199,11 +199,20 @@ export function getSectionFetchPath(version: string, referenceId: string): strin
   return `/data/${version}/content/${transformedDivision}/part-${parsed.part}/section-${parsed.section}.json`;
 }
 
+const ALWAYS_LINKED_REFERENCE_IDS = new Set([
+  'nbc.divB.part7.sect2.subsect1.art1.table1',
+  'nbc.divB.part8.sect3.subsect1.art1.table1',
+]);
+
 export function shouldSuppressReferenceInContext(
   targetReferenceId: string,
   context?: ReferenceRenderContext
 ): boolean {
-  if (!context || /^(standard|external):/i.test(targetReferenceId)) {
+  if (
+    !context ||
+    /^(standard|external):/i.test(targetReferenceId) ||
+    ALWAYS_LINKED_REFERENCE_IDS.has(targetReferenceId)
+  ) {
     return false;
   }
 
