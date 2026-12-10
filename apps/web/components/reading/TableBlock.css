@@ -436,15 +436,15 @@
 .table-block[id="nbc.divBV2.part9.spectables2.table5"] thead > tr:nth-child(3) > :nth-child(3) .cross-reference-link {
   font-weight: var(--typography-font-weights-regular, 400);
 }
-.table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] thead > tr:nth-child(1) > :nth-child(2) .cross-reference-link,
-.table-block[id="nbc.divB.part7.sect2.subsect1.art1.table1"] thead > tr:nth-child(1) > :nth-child(2) .cross-reference-link,
-.table-block[id="nbc.divB.part8.sect3.subsect1.art1.table1"] thead > tr:nth-child(1) > :nth-child(2) .cross-reference-link {
+.table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] thead > tr:nth-child(1) > :nth-child(2) .cross-reference-link {
   font-size: 0.75em;
   line-height: 0;
   vertical-align: super;
 }
 .table-block[id="nbc.divB.part5.sect10.subsect1.art1.table1"] thead > tr:nth-child(1) > :nth-child(2) .cross-reference-link,
 .table-block[id="nbc.divB.part4.sect5.subsect1.art1.table1"] thead > tr:nth-child(1) > :nth-child(2) .cross-reference-link,
+.table-block[id="nbc.divB.part7.sect2.subsect1.art1.table1"] thead > tr:nth-child(1) > :nth-child(2) .cross-reference-link,
+.table-block[id="nbc.divB.part8.sect3.subsect1.art1.table1"] thead > tr:nth-child(1) > :nth-child(2) .cross-reference-link,
 .table-block[id="nbc.divB.part5.sect9.subsect1.art1.table1"] tbody .cross-reference-link,
 .table-block[id="nbc.divBV2.part9.sect20.subsect16.art1.table1"] tbody .cross-reference-link,
 .table-block[id="nbc.divB.part3.sect10.subsect1.art1.table1"] thead > tr:nth-child(1) > :nth-child(2) .cross-reference-link {
@@ -458,24 +458,32 @@
 .table-block[id="nbc.divB.part5.sect10.subsect1.art1.table1"] .compound-ref::before,
 .table-block[id="nbc.divB.part4.sect5.subsect1.art1.table1"] .compound-ref::before,
 .table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] .compound-ref::before,
+.table-block[id="nbc.divB.part7.sect2.subsect1.art1.table1"] .compound-ref::before,
+.table-block[id="nbc.divB.part8.sect3.subsect1.art1.table1"] .compound-ref::before,
 .table-block[id="nbc.divB.part3.sect10.subsect1.art1.table1"] .compound-ref::before {
   content: '[';
 }
 .table-block[id="nbc.divB.part5.sect10.subsect1.art1.table1"] .compound-ref::after,
 .table-block[id="nbc.divB.part4.sect5.subsect1.art1.table1"] .compound-ref::after,
 .table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] .compound-ref::after,
+.table-block[id="nbc.divB.part7.sect2.subsect1.art1.table1"] .compound-ref::after,
+.table-block[id="nbc.divB.part8.sect3.subsect1.art1.table1"] .compound-ref::after,
 .table-block[id="nbc.divB.part3.sect10.subsect1.art1.table1"] .compound-ref::after {
   content: ']';
 }
 .table-block[id="nbc.divB.part5.sect10.subsect1.art1.table1"] .compound-ref__space,
 .table-block[id="nbc.divB.part4.sect5.subsect1.art1.table1"] .compound-ref__space,
 .table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] .compound-ref__space,
+.table-block[id="nbc.divB.part7.sect2.subsect1.art1.table1"] .compound-ref__space,
+.table-block[id="nbc.divB.part8.sect3.subsect1.art1.table1"] .compound-ref__space,
 .table-block[id="nbc.divB.part3.sect10.subsect1.art1.table1"] .compound-ref__space {
   display: none;
 }
 .table-block[id="nbc.divB.part5.sect10.subsect1.art1.table1"] .cross-reference-list__space,
 .table-block[id="nbc.divB.part4.sect5.subsect1.art1.table1"] .cross-reference-list__space,
 .table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] .cross-reference-list__space,
+.table-block[id="nbc.divB.part7.sect2.subsect1.art1.table1"] .cross-reference-list__space,
+.table-block[id="nbc.divB.part8.sect3.subsect1.art1.table1"] .cross-reference-list__space,
 .table-block[id="nbc.divB.part3.sect10.subsect1.art1.table1"] .cross-reference-list__space {
   display: none;
 }
@@ -512,7 +520,7 @@
   font-size: 0.75em;
   line-height: 0;
   vertical-align: super;
-  margin-right: 0.15em;
+  margin-right: 0.35em;
 }
 .table-block[id="nbc.divBV2.part9.sect20.subsect2.art7.table1"] :is(.table-block__header-cell, .table-block__cell),
 .table-block[id="nbc.divBV2.part9.sect20.subsect3.art2.table1"] :is(.table-block__header-cell, .table-block__cell),

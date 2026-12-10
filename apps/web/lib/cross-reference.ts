@@ -199,7 +199,9 @@ export function getSectionFetchPath(version: string, referenceId: string): strin
   return `/data/${version}/content/${transformedDivision}/part-${parsed.part}/section-${parsed.section}.json`;
 }
 
-const SAME_ARTICLE_LINKED_TABLE_IDS = new Set([
+const ALWAYS_LINKED_REFERENCE_IDS = new Set([
+  'nbc.divB.part7.sect2.subsect1.art1.table1',
+  'nbc.divB.part8.sect3.subsect1.art1.table1',
   'nbc.divB.part3.sect10.subsect1.art1.table1',
   'nbc.divBV2.part9.sect20.subsect2.art7.table1',
   'nbc.divBV2.part9.sect20.subsect3.art2.table1',
@@ -216,11 +218,11 @@ export function shouldSuppressReferenceInContext(
   targetReferenceId: string,
   context?: ReferenceRenderContext
 ): boolean {
-  if (!context || /^(standard|external):/i.test(targetReferenceId)) {
-    return false;
-  }
-
-  if (SAME_ARTICLE_LINKED_TABLE_IDS.has(targetReferenceId)) {
+  if (
+    !context ||
+    /^(standard|external):/i.test(targetReferenceId) ||
+    ALWAYS_LINKED_REFERENCE_IDS.has(targetReferenceId)
+  ) {
     return false;
   }
 
