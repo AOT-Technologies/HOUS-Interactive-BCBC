@@ -2184,7 +2184,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                     <article xml:id="nbc.divBV2.part9.sect10.subsect2.art5" number="5">
                         <title>Group A, Division 2, Low Occupant Load</title>
                         <sentence xml:id="nbc.divBV2.part9.sect10.subsect2.art5.sent1" number="1">
-                            <text>This Part may apply to a Group A, Division 2 <ref type="term" target="mbl-ccpn">assembly occupancy</ref> that is permitted by <ref type="internal" target="nbc.divB.part3.sect1.subsect2.art7" display-type="long"/> to be classified as a Group D, <ref type="term" target="bn-nd-pr">business and personal services occupancy</ref>, provided the <ref type="term" target="bldng">building</ref> in which the <ref type="term" target="mbl-ccpn">assembly occupancy</ref> is located complies with <ref type="internal" target="nbc.divA.part1.sect3.subsect3.art3.sent1" display-type="long"/> of Division A. (See Note A-3.1.2.7.)</text>
+                            <text>This Part may apply to a Group A, Division 2 <ref type="term" target="mbl-ccpn">assembly occupancy</ref> that is permitted by <ref type="internal" target="nbc.divB.part3.sect1.subsect2.art7" display-type="long"/> to be classified as a Group D, <ref type="term" target="bn-nd-pr">business and personal services occupancy</ref>, provided the <ref type="term" target="bldng">building</ref> in which the <ref type="term" target="mbl-ccpn">assembly occupancy</ref> is located complies with <ref type="internal" target="nbc.divA.part1.sect3.subsect3.art3.sent1" display-type="long"/> of Division A. (See <ref type="internal" target="nbc.divB.part3.appendix.appnote.a3.1.2.7" display-type="short">Note A-3.1.2.7.</ref>)</text>
                         </sentence>
                     </article>
                 </new-content>
@@ -2218,12 +2218,11 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                    description="Add note reference to Article 9.10.3.1.(1)(c)">
             <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect3.art1.sent1.clause3"/>
             <modify>
-                <text-change xpath-within-target="text()">
-                    <find-replace>
-                        <find>.</find>
-                        <replace>. (See Note A-9.10.3.1.(1)(c).)</replace>
-                    </find-replace>
-                </text-change>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>the construction specifications presented in <ref type="internal" target="nbc.divBV2.part9.spectables1.table1" display-type="long" pretext="Tables"/> <ref type="internal" target="nbc.divBV2.part9.spectables1.table2" display-type="long" pretext="and"/>. (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote57" display-type="short">Note A-9.10.3.1.(1)(c)</ref>.)</text>
+                    </new-content>
+                </element-replace>
             </modify>
         </amendment>
         
@@ -18382,6 +18381,33 @@ channels on one side spaced 400 mm or 600 mm o.c.• 1 layer of gypsum board o
                 <element-replace element="text">
                     <new-content source="bc">
                         <text>Doors serving a single <ref type="term" target="dwllng-n">dwelling unit</ref> need not comply with <ref type="internal" target="nbc.divBV2.part9.sect9.subsect6.art1.sent2" display-type="short" pretext="Sentences"/> <ref type="internal" target="nbc.divBV2.part9.sect9.subsect6.art1.sent3" display-type="short" pretext="and"/>.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-2599" sequence="2347"
+                   description="Table 9.10.2.1.: delete row B 4 Home-type care occupancies, not in the BC Code">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect2.art1.table1.row2"/>
+            <delete/>
+        </amendment>
+        <amendment id="bc-2600" sequence="2348"
+                   description="Sentence 9.10.8.3.(2): secondary suite links to the BC definition">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect8.art3.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Light-frame walls, columns, arches and beams as well as <ref type="term" target="ldbrng">loadbearing</ref> steel elements that support floors between <ref type="term" target="dwllng-n">dwelling units</ref> in a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces shall be protected by not less than <measurement units="metric">12.7 mm</measurement> thick gypsum board. (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote59" display-type="short"/>.)</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-2601" sequence="2349"
+                   description="Sentence 9.10.9.4.(2): secondary suite links to the BC definition">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect9.art4.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Floor assemblies contained within <ref type="term" target="dwllng-n">dwelling units</ref> and  within houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref> need not be constructed as <ref type="term" target="fr-prtn">fire separations</ref>.</text>
                     </new-content>
                 </element-replace>
             </modify>
