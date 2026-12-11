@@ -2946,7 +2946,7 @@ storey.</item>
             <target type="canonical-id" id="nbc.divBV2.part9.sect21.subsect2.art5.table1.row2"/>
             <replace preserve-references="false">
                 <new-content source="bc">
-                    <row xml:id="nbc.divBV2.part9.sect21.subsect2.art5.table1.row2" rowsep="1"><entry align="center" valign="middle" colspan="2">3.0 to 4.5</entry><entry align="center" valign="middle" colspan="2">&gt;4.5 to 5.9</entry><entry align="center" valign="middle" colspan="2">&gt;5.9 to 8.9</entry><entry align="center" valign="middle" colspan="2">&gt;8.9 to 12</entry></row>
+                    <row xml:id="nbc.divBV2.part9.sect21.subsect2.art5.table1.row2" rowsep="1"><entry align="center" valign="middle" colspan="2">3.0 to 4.5</entry><entry align="center" valign="middle" colspan="2">&gt;4.5 to 5.9</entry><entry align="center" valign="middle" colspan="2">&gt; 5.9 to 8.9</entry><entry align="center" valign="middle" colspan="2">&gt;8.9 to 12</entry></row>
                 </new-content>
             </replace>
         </amendment>
@@ -2954,7 +2954,17 @@ storey.</item>
             <target type="canonical-id" id="nbc.divBV2.part9.sect21.subsect2.art5.table2.row2"/>
             <replace preserve-references="false">
                 <new-content source="bc">
-                    <row xml:id="nbc.divBV2.part9.sect21.subsect2.art5.table2.row2" rowsep="1"><entry align="center" valign="middle" colspan="2">3.0 to 4.5</entry><entry align="center" valign="middle" colspan="2">&gt;4.5 to 5.9</entry><entry align="center" valign="middle" colspan="2">&gt;5.9 to 8.9</entry><entry align="center" valign="middle" colspan="2">&gt;8.9 to 12</entry></row>
+                    <row xml:id="nbc.divBV2.part9.sect21.subsect2.art5.table2.row2" rowsep="1"><entry align="center" valign="middle" colspan="2">3.0 to 4.5</entry><entry align="center" valign="middle" colspan="2">&gt;4.5 to 5.9</entry><entry align="center" valign="middle" colspan="2">&gt; 5.9 to 8.9</entry><entry align="center" valign="middle" colspan="2">&gt;8.9 to 12</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-2599" sequence="747" description="Correct content at Sentence 9.21.1.2.(1)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect21.subsect1.art2.sent1"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <sentence xml:id="nbc.divBV2.part9.sect21.subsect1.art2.sent1" number="1">
+                        <text>The walls of any <ref type="term" target="chmn">chimney</ref> or <ref type="term" target="fl-pp">flue pipe</ref> shall be constructed so as to be smoke- and flame- tight.</text>
+                    </sentence>
                 </new-content>
             </replace>
         </amendment>

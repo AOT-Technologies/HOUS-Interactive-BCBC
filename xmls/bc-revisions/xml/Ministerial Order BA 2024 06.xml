@@ -7846,6 +7846,29 @@ Spaces within Buildings
         </new-content>
       </replace>
     </amendment>
-    
+
+    <amendment id="bc-mo-2024-06-185" sequence="4153"
+               description="Correct reference at Sentence 9.21.1.1.(2)">
+      <target type="canonical-id" id="nbc.divBV2.part9.sect21.subsect1.art1.sent2"/>
+      <replace preserve-references="false">
+        <new-content source="bc">
+          <sentence xml:id="nbc.divBV2.part9.sect21.subsect1.art1.sent2" number="2" revised="yes">
+            <revision-history>
+              <original effective-date="2024-03-08">
+              </original>
+              <revision seq="1" type="amendment" effective-date="2025-06-16"
+                        id="bc-mo-2024-06-185" status="current">
+                <content>
+                  <text><ref type="term" target="chmn">Chimneys</ref>, other than those described in <ref type="internal" target="nbc.divBV2.part9.sect21.subsect1.art1.sent1" display-type="short"/>, <ref type="term" target="g-vnt">gas vents</ref> and <ref type="term" target="fl-pp">flue pipes</ref> serving gas-, oil- or solid-fuel-burning <ref type="term" target="pplnc">appliances</ref> and their associated equipment, including <ref type="term" target="tv">stoves</ref>, <ref type="term" target="cktp">cooktops</ref>, ovens and <ref type="term" target="pc-htr">space heaters</ref>, covered by the standards referenced in <ref type="internal" target="nbc.divBV2.part9.sect33.subsect5.art2.sent1" display-type="long" pretext="Sentences"/> <ref type="internal" target="nbc.divBV2.part9.sect33.subsect5.art3.sent1" display-type="long" pretext="and"/> shall conform to <ref type="internal" target="nbc.divBV2.part9.sect33.subsect10" display-type="number"/></text>
+                </content>
+                <change-summary>Corrected reference to 9.33.10.</change-summary>
+                <note>Ministerial Order BA 2024 06</note>
+              </revision>
+            </revision-history>
+          </sentence>
+        </new-content>
+      </replace>
+    </amendment>
+
   </amendments>
 </bc-overlay>

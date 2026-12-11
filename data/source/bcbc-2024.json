@@ -2,7 +2,7 @@
  { "document_type" : "bc_building_code",
   "version" : "2020",
   "canonical_version" : "1.0",
-  "generated_timestamp" : "2026-12-11T14:54:06.4447538+05:30",
+  "generated_timestamp" : "2026-12-11T16:42:26.5703078+05:30",
   "metadata" : 
   { "title" : "National Building Code of Canada 2020",
    "subtitle" : "Volume 1",
@@ -296303,7 +296303,24 @@
                { "id" : "nbc.divBV2.part9.sect21.subsect1.art1.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "[REF:term:chmn:Chimneys] , other than those described in [REF:internal:nbc.divBV2.part9.sect21.subsect1.art1.sent1:short] , [REF:term:g-vnt:gas vents] and [REF:term:fl-pp:flue pipes] serving gas-, oil- or solid-fuel-burning [REF:term:pplnc:appliances] and their associated equipment, including [REF:term:tv:stoves] , [REF:term:cktp:cooktops] , ovens and [REF:term:pc-htr:space heaters] , covered by the standards referenced in  Sentences [REF:internal:nbc.divBV2.part9.sect33.subsect5.art2.sent1:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:long:9.33.5.3.(1)] shall conform to [REF:internal:nbc.divBV2.part9.sect33.subsect10:long]" },
+                "revised" : true,
+                "source" : "bc",
+                "text" : "[REF:term:chmn:Chimneys] , other than those described in [REF:internal:nbc.divBV2.part9.sect21.subsect1.art1.sent1:short] , [REF:term:g-vnt:gas vents] and [REF:term:fl-pp:flue pipes] serving gas-, oil- or solid-fuel-burning [REF:term:pplnc:appliances] and their associated equipment, including [REF:term:tv:stoves] , [REF:term:cktp:cooktops] , ovens and [REF:term:pc-htr:space heaters] , covered by the standards referenced in  Sentences [REF:internal:nbc.divBV2.part9.sect33.subsect5.art2.sent1:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:long:9.33.5.3.(1)] shall conform to [REF:internal:nbc.divBV2.part9.sect33.subsect10:number:9.33.10.]",
+                "revisions" : 
+                [ 
+                 { "type" : "original",
+                  "effective_date" : "2024-03-08",
+                  "text" : "[REF:term:chmn:Chimneys] , other than those described in [REF:internal:nbc.divBV2.part9.sect21.subsect1.art1.sent1:short] , [REF:term:g-vnt:gas vents] and [REF:term:fl-pp:flue pipes] serving gas-, oil- or solid-fuel-burning [REF:term:pplnc:appliances] and their associated equipment, including [REF:term:tv:stoves] , [REF:term:cktp:cooktops] , ovens and [REF:term:pc-htr:space heaters] , covered by the standards referenced in  Sentences [REF:internal:nbc.divBV2.part9.sect33.subsect5.art2.sent1:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:long:9.33.5.3.(1)] shall conform to [REF:internal:nbc.divBV2.part9.sect33.subsect10:long]" },
+                 
+                 { "type" : "revision",
+                  "revision_type" : "amendment",
+                  "revision_id" : "bc-mo-2024-06-185",
+                  "sequence" : 1,
+                  "effective_date" : "2025-06-16",
+                  "status" : "current",
+                  "text" : "[REF:term:chmn:Chimneys] , other than those described in [REF:internal:nbc.divBV2.part9.sect21.subsect1.art1.sent1:short] , [REF:term:g-vnt:gas vents] and [REF:term:fl-pp:flue pipes] serving gas-, oil- or solid-fuel-burning [REF:term:pplnc:appliances] and their associated equipment, including [REF:term:tv:stoves] , [REF:term:cktp:cooktops] , ovens and [REF:term:pc-htr:space heaters] , covered by the standards referenced in  Sentences [REF:internal:nbc.divBV2.part9.sect33.subsect5.art2.sent1:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:long:9.33.5.3.(1)] shall conform to [REF:internal:nbc.divBV2.part9.sect33.subsect10:number:9.33.10.]",
+                  "change_summary" : "Corrected reference to 9.33.10.",
+                  "note" : "Ministerial Order BA 2024 06" } ] },
                
                { "id" : "nbc.divBV2.part9.sect21.subsect1.art1.sent3",
                 "type" : "sentence",
@@ -296319,7 +296336,8 @@
                { "id" : "nbc.divBV2.part9.sect21.subsect1.art2.sent1",
                 "type" : "sentence",
                 "number" : 1,
-                "text" : "The walls of any [REF:term:chmn:chimney] or [REF:term:fl-pp:flue pipe] shall be constructed so as to be smoke- and flame-tight." } ] } ] },
+                "source" : "bc",
+                "text" : "The walls of any [REF:term:chmn:chimney] or [REF:term:fl-pp:flue pipe] shall be constructed so as to be smoke- and flame- tight." } ] } ] },
            
            { "id" : "nbc.divBV2.part9.sect21.subsect2",
             "type" : "subsection",
@@ -296501,7 +296519,7 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : ">5.9 to 8.9" } ],
+                       "value" : "> 5.9 to 8.9" } ],
                      "align" : "center",
                      "valign" : "middle",
                      "colspan" : 2 },
@@ -297549,7 +297567,7 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : ">5.9 to 8.9" } ],
+                       "value" : "> 5.9 to 8.9" } ],
                      "align" : "center",
                      "valign" : "middle",
                      "colspan" : 2 },
@@ -622608,6 +622626,22 @@
     "status" : "current",
     "content" : "Rough-in for a Subfloor Depressurization System",
     "change_summary" : "Struck out \"Providing for the\" from title",
+    "note" : "Ministerial Order BA 2024 06" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect21.subsect1.art1.sent2",
+    "type" : "original",
+    "effective_date" : "2024-03-08",
+    "content" : "[REF:term:chmn:Chimneys] , other than those described in [REF:internal:nbc.divBV2.part9.sect21.subsect1.art1.sent1:short] , [REF:term:g-vnt:gas vents] and [REF:term:fl-pp:flue pipes] serving gas-, oil- or solid-fuel-burning [REF:term:pplnc:appliances] and their associated equipment, including [REF:term:tv:stoves] , [REF:term:cktp:cooktops] , ovens and [REF:term:pc-htr:space heaters] , covered by the standards referenced in  Sentences [REF:internal:nbc.divBV2.part9.sect33.subsect5.art2.sent1:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:long:9.33.5.3.(1)] shall conform to [REF:internal:nbc.divBV2.part9.sect33.subsect10:long]" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect21.subsect1.art1.sent2",
+    "type" : "revision",
+    "revision_type" : "amendment",
+    "revision_id" : "bc-mo-2024-06-185",
+    "sequence" : 1,
+    "effective_date" : "2025-06-16",
+    "status" : "current",
+    "content" : "[REF:term:chmn:Chimneys] , other than those described in [REF:internal:nbc.divBV2.part9.sect21.subsect1.art1.sent1:short] , [REF:term:g-vnt:gas vents] and [REF:term:fl-pp:flue pipes] serving gas-, oil- or solid-fuel-burning [REF:term:pplnc:appliances] and their associated equipment, including [REF:term:tv:stoves] , [REF:term:cktp:cooktops] , ovens and [REF:term:pc-htr:space heaters] , covered by the standards referenced in  Sentences [REF:internal:nbc.divBV2.part9.sect33.subsect5.art2.sent1:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:long:9.33.5.3.(1)] shall conform to [REF:internal:nbc.divBV2.part9.sect33.subsect10:number:9.33.10.]",
+    "change_summary" : "Corrected reference to 9.33.10.",
     "note" : "Ministerial Order BA 2024 06" },
    
    { "location_id" : "nbc.divBV2.part9.sect23.subsect6.art1.sent2",
