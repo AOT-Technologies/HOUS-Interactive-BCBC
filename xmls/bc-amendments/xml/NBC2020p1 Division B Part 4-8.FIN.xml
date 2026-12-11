@@ -191,7 +191,7 @@ system components.</item>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part5.sect9.subsect2.art1.sent3" number="3">
-                        <text>Windows, doors and skylights, including their components, that are required to have a <ref type="term" target="fr-prtn">fire-protection rating</ref> need not conform to the requirements of this Subsection. (See <ref type="internal" target="nbc.divB.part5.appendix.appnote43" display-type="short"/>.)</text>
+                        <text>Windows, doors and skylights, including their components, that are required to have a <ref type="term" target="fr-prtct">fire-protection rating</ref> need not conform to the requirements of this Subsection. (See <ref type="internal" target="nbc.divB.part5.appendix.appnote43" display-type="short"/>.)</text>
                     </sentence>
                 </new-content>
             </replace>
@@ -315,7 +315,7 @@ system components.</item>
             <insert>
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part5.sect8.subsect3.art1.sent2" number="2">
-                        <text>Other fenestration assemblies and their components that are required to have a <ref type="term" target="fr-prtn">fire-protection rating</ref> need not conform to the requirements of this Subsection. (See <ref type="internal" target="nbc.divB.part5.appendix.appnote43" display-type="short"/>.)</text>
+                        <text>Other fenestration assemblies and their components that are required to have a <ref type="term" target="fr-prtct">fire-protection rating</ref> need not conform to the requirements of this Subsection. (See <ref type="internal" target="nbc.divB.part5.appendix.appnote43" display-type="short"/>.)</text>
                     </sentence>
                 </new-content>
             </insert>
@@ -1412,7 +1412,7 @@ system components.</item>
             <insert>
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part5.sect9.subsect3.art1.sent2" number="2">
-                        <text>Other fenestration assemblies and their components that are required to have a <ref type="term" target="fr-prtn">fire-protection rating</ref> need not conform to the requirements of this Subsection. (See <ref type="internal" target="nbc.divB.part5.appendix.appnote43" display-type="short"/>.)</text>
+                        <text>Other fenestration assemblies and their components that are required to have a <ref type="term" target="fr-prtct">fire-protection rating</ref> need not conform to the requirements of this Subsection. (See <ref type="internal" target="nbc.divB.part5.appendix.appnote43" display-type="short"/>.)</text>
                     </sentence>
                 </new-content>
             </insert>
@@ -1839,7 +1839,7 @@ system components.</item>
             <replace preserve-references="false">
                 <new-content source="bc">
                     <row xml:id="nbc.divB.part6.sect10.subsect1.art1.table1.row127" rowsep="1">
-                        <entry colspan="2"><emphasis style="bold">6.3.2.14. Cleaning Devices</emphasis></entry>
+                        <entry colspan="2"><ref type="internal" target="nbc.divB.part6.sect3.subsect2.art14" display-type="title">6.3.2.14. Cleaning Devices</ref></entry>
                     </row>
                 </new-content>
             </replace>
@@ -2121,11 +2121,11 @@ system components.</item>
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote55"/>
             <delete/>
         </amendment>
-        <amendment id="bc-136" sequence="2385" description="Correct content at Notes to Part 5 introduction">
+        <amendment id="bc-144" sequence="2393" description="Correct content at Notes to Part 5 introduction">
             <target type="child-element" parent-id="nbc.divB.part5.appendix" element-name="introduction" position="1"/>
             <delete/>
         </amendment>
-        <amendment id="bc-137" sequence="2386" description="Note A-5.4.1.2.(2): title as in the PDF">
+        <amendment id="bc-145" sequence="2394" description="Note A-5.4.1.2.(2): title as in the PDF">
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote25"/>
             <modify>
                 <element-replace element="title">
@@ -2135,7 +2135,7 @@ system components.</item>
                 </element-replace>
             </modify>
         </amendment>
-        <amendment id="bc-138" sequence="2387" description="Note A-5.6.2.1.: dash items without bullets, as in the PDF">
+        <amendment id="bc-146" sequence="2395" description="Note A-5.6.2.1.: dash items without bullets, as in the PDF">
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote32.para5"/>
             <replace preserve-references="false">
                 <new-content source="bc">
@@ -2165,7 +2165,7 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-139" sequence="2388" description="Note A-5.9.2.2.: add Two Compliance Paths, as in the PDF">
+        <amendment id="bc-147" sequence="2396" description="Note A-5.9.2.2.: add Two Compliance Paths, as in the PDF">
             <target type="position" parent-id="nbc.divB.part5.appendix.appnote44" position="before" reference-id="nbc.divB.part5.appendix.appnote44.div1"/>
             <insert>
                 <new-content source="bc">
@@ -2176,7 +2176,7 @@ system components.</item>
                 </new-content>
             </insert>
         </amendment>
-        <amendment id="bc-140" sequence="2389" description="Add Note A-5.9.2.2.(4) Loads and Procedures, as in the PDF">
+        <amendment id="bc-148" sequence="2397" description="Add Note A-5.9.2.2.(4) Loads and Procedures, as in the PDF">
             <target type="position" parent-id="nbc.divB.part5.appendix" position="after" reference-id="nbc.divB.part5.appendix.appnote44"/>
             <insert>
                 <new-content source="bc">
@@ -2188,11 +2188,11 @@ system components.</item>
                 </new-content>
             </insert>
         </amendment>
-        <amendment id="bc-141" sequence="2390" description="Delete Note A-5.9.3.5.(2): not in the BC Code (Article 5.9.3.5. has only Sentence (1))">
+        <amendment id="bc-149" sequence="2398" description="Delete Note A-5.9.3.5.(2): not in the BC Code (Article 5.9.3.5. has only Sentence (1))">
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote53"/>
             <delete/>
         </amendment>
-        <amendment id="bc-142" sequence="2391" description="Note A-5.9.3.5. Water Penetration, as in the PDF">
+        <amendment id="bc-150" sequence="2399" description="Note A-5.9.3.5. Water Penetration, as in the PDF">
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote54"/>
             <replace preserve-references="false">
                 <new-content source="bc">
@@ -2204,7 +2204,7 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-143" sequence="2392" description="Note A-5.1.4.2.: link to Part 4 of Division B in the Structural Commentaries title">
+        <amendment id="bc-151" sequence="2400" description="Note A-5.1.4.2.: link to Part 4 of Division B in the Structural Commentaries title">
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote8.para3"/>
             <replace preserve-references="false">
                 <new-content source="bc">
@@ -2212,13 +2212,77 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-144" sequence="2393" description="Note A-5.2.2.2.(4): link to Part 4 of Division B in the Structural Commentaries title">
+        <amendment id="bc-152" sequence="2401" description="Note A-5.2.2.2.(4): link to Part 4 of Division B in the Structural Commentaries title">
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote13.para1"/>
             <replace preserve-references="false">
                 <new-content source="bc">
                     <paragraph xml:id="nbc.divB.part5.appendix.appnote13.para1">Wind loads for membrane roofing systems must be calculated in accordance with Part 4. The tested uplift resistance and factored load should satisfy the requirements of the Commentary entitled Limit States Design in the “Structural Commentaries (User's Guide – NBC 2020: <ref type="internal" target="nbc.divB.part4" display-type="long">Part 4 of Division B</ref>).”</paragraph>
                 </new-content>
             </replace>
+        </amendment>
+        <amendment id="bc-136" sequence="2385" description="Correct reference at Table 4.5.1.1 row519">
+            <target type="canonical-id" id="nbc.divB.part4.sect5.subsect1.art1.table1.row519"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part4.sect5.subsect1.art1.table1.row519" rowsep="1"><entry rowspan="4"><ref type="internal" target="nbc.divB.part4.sect1.subsect8.art10.sent3" display-type="shortNum"/></entry><entry><ref type="internal" target="nbc.divB.part4.sect1.subsect8.art10.sent3.clause1" display-type="shortNum"/> [<ref type="functional-statement" target="fs20"/>-<ref type="sub-objective" target="nbc-obj-op2.3"/>] [<ref type="functional-statement" target="fs22"/>-<ref type="sub-objective" target="nbc-obj-op2.4"/>]</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-137" sequence="2386" description="Correct reference at Table 4.5.1.1 row520">
+            <target type="canonical-id" id="nbc.divB.part4.sect5.subsect1.art1.table1.row520"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part4.sect5.subsect1.art1.table1.row520" rowsep="1"><entry><ref type="internal" target="nbc.divB.part4.sect1.subsect8.art10.sent3.clause2" display-type="shortNum"/> [<ref type="functional-statement" target="fs20"/>-<ref type="sub-objective" target="nbc-obj-op2.3"/>] [<ref type="functional-statement" target="fs22"/>-<ref type="sub-objective" target="nbc-obj-op2.4"/>]</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-138" sequence="2387" description="Correct reference at Table 4.5.1.1 row521">
+            <target type="canonical-id" id="nbc.divB.part4.sect5.subsect1.art1.table1.row521"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part4.sect5.subsect1.art1.table1.row521" rowsep="1"><entry><ref type="internal" target="nbc.divB.part4.sect1.subsect8.art10.sent3.clause3" display-type="shortNum"/> [<ref type="functional-statement" target="fs20"/>-<ref type="sub-objective" target="nbc-obj-op2.3"/>] [<ref type="functional-statement" target="fs22"/>-<ref type="sub-objective" target="nbc-obj-op2.4"/>]</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-139" sequence="2388" description="Correct reference at Table 4.5.1.1 row522">
+            <target type="canonical-id" id="nbc.divB.part4.sect5.subsect1.art1.table1.row522"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part4.sect5.subsect1.art1.table1.row522" rowsep="1"><entry><ref type="internal" target="nbc.divB.part4.sect1.subsect8.art10.sent3.clause4" display-type="shortNum"/> [<ref type="functional-statement" target="fs20"/>-<ref type="sub-objective" target="nbc-obj-op2.3"/>] [<ref type="functional-statement" target="fs22"/>-<ref type="sub-objective" target="nbc-obj-op2.4"/>]</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-140" sequence="2389" description="Correct layout at Table 4.5.1.1 row27">
+            <target type="canonical-id" id="nbc.divB.part4.sect5.subsect1.art1.table1.row27"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part4.sect5.subsect1.art1.table1.row27" rowsep="1"><entry rowspan="3"><ref type="internal" target="nbc.divB.part4.sect1.subsect3.art2.sent2" display-type="shortNum"/></entry><entry>[<ref type="functional-statement" target="fs20"/>-<ref type="sub-objective" target="nbc-obj-os2.1"/>]</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-141" sequence="2390" description="Add missing content at Table 4.5.1.1 after row27">
+            <target type="position" parent-id="nbc.divB.part4.sect5.subsect1.art1.table1.row27" position="after"/>
+            <insert>
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part4.sect5.subsect1.art1.table1.bc-row-1" rowsep="1"><entry>[<ref type="functional-statement" target="fs22"/>-<ref type="sub-objective" target="nbc-obj-os2.4"/>,<ref type="sub-objective" target="nbc-obj-os2.5"/>] Applies to the stabilizing resistance of the <ref type="term" target="dd-ld">dead load</ref>.</entry></row>
+                </new-content>
+            </insert>
+        </amendment>
+        <amendment id="bc-142" sequence="2391" description="Correct layout at Table 4.5.1.1 row29">
+            <target type="canonical-id" id="nbc.divB.part4.sect5.subsect1.art1.table1.row29"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part4.sect5.subsect1.art1.table1.row29" rowsep="1"><entry rowspan="3"><ref type="internal" target="nbc.divB.part4.sect1.subsect3.art2.sent3" display-type="shortNum"/></entry><entry>[<ref type="functional-statement" target="fs20"/>-<ref type="sub-objective" target="nbc-obj-os2.1"/>]</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-143" sequence="2392" description="Add missing content at Table 4.5.1.1 after row29">
+            <target type="position" parent-id="nbc.divB.part4.sect5.subsect1.art1.table1.row29" position="after"/>
+            <insert>
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part4.sect5.subsect1.art1.table1.bc-row-2" rowsep="1"><entry>[<ref type="functional-statement" target="fs22"/>-<ref type="sub-objective" target="nbc-obj-os2.4"/>,<ref type="sub-objective" target="nbc-obj-os2.5"/>] Applies to the stabilizing resistance of the <ref type="term" target="dd-ld">dead load</ref>.</entry></row>
+                </new-content>
+            </insert>
         </amendment>
     </amendments>
     

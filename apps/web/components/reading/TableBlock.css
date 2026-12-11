@@ -523,6 +523,26 @@
   vertical-align: super;
   margin-right: 0.35em;
 }
+.table-block[id="nbc.divB.part4.sect5.subsect1.art1.table1"] tbody .table-block__cell[colspan="2"] .cross-reference-link {
+  text-align: inherit;
+}
+
+.table-block[id="nbc.divB.part4.sect5.subsect1.art1.table1"] tr[data-row-id="nbc.divB.part4.sect5.subsect1.art1.table1.row27"] > .table-block__cell:last-child,
+.table-block[id="nbc.divB.part4.sect5.subsect1.art1.table1"] tr[data-row-id="nbc.divB.part4.sect5.subsect1.art1.table1.row29"] > .table-block__cell:last-child {
+  border-bottom: 0;
+}
+
+.table-block[id="nbc.divB.part4.sect5.subsect1.art1.table1"] tr[data-row-id="nbc.divB.part4.sect5.subsect1.art1.table1.bc-row-1"] > .table-block__cell,
+.table-block[id="nbc.divB.part4.sect5.subsect1.art1.table1"] tr[data-row-id="nbc.divB.part4.sect5.subsect1.art1.table1.bc-row-2"] > .table-block__cell {
+  border-top: 0;
+}
+
+.table-block[id="nbc.divBV2.part9.sect21.subsect2.art5.table1"] thead > tr:nth-child(4) > .table-block__header-cell,
+.table-block[id="nbc.divBV2.part9.sect21.subsect2.art5.table2"] thead > tr:nth-child(4) > .table-block__header-cell,
+.table-block[id="nbc.divBV2.part9.sect21.subsect2.art5.table1"] tbody .table-block__cell,
+.table-block[id="nbc.divBV2.part9.sect21.subsect2.art5.table2"] tbody .table-block__cell {
+  text-align: left;
+}
 .table-block[id="nbc.divBV2.part9.sect20.subsect2.art7.table1"] :is(.table-block__header-cell, .table-block__cell),
 .table-block[id="nbc.divBV2.part9.sect20.subsect3.art2.table1"] :is(.table-block__header-cell, .table-block__cell),
 .table-block[id="nbc.divBV2.part9.sect20.subsect3.art2.table2"] :is(.table-block__header-cell, .table-block__cell),
