@@ -1705,7 +1705,9 @@ export const ReadingView: React.FC<ReadingViewProps> = ({
     const noteTitle = note.title?.trim() || '';
     const displayNoteTitle =
       noteTitle &&
-      (note.id.startsWith('nbc.divB.part1.appendix.') || note.id.startsWith('nbc.divB.part5.appendix.')) &&
+      (note.id.startsWith('nbc.divB.part1.appendix.') ||
+        note.id.startsWith('nbc.divB.part5.appendix.') ||
+        (note.id.startsWith('nbc.divB.part10.appendix.') && note.id !== 'nbc.divB.part10.appendix.appnote5')) &&
       !/[.?!:]$/.test(noteTitle)
         ? `${noteTitle}.`
         : noteTitle;
