@@ -382,9 +382,9 @@ system components.</item>
             <modify>
                 <element-replace element="paragraph" position="4">
                     <new-content source="bc">
-                        <paragraph xml:id="nbc.divB.part5.appendix.appnote13.para4">The wind uplift resistance obtained from the test method in <ref type="standard" target="csaa123.21" standardId="csaa123.21"/> is limited to configurations
+                        <paragraph xml:id="nbc.divB.part5.appendix.appnote13.para4">The wind uplift resistance obtained from the test method in <ref type="standard" target="csaa123.21" standardId="csaa123.21" ref-style="number" ref-punc="none"/> is limited to configurations
                             with specific fastener or adhesive patterns. To extrapolate the test
-                            data to non-tested configurations, refer to <ref type="standard" target="spriwd1" standardId="spriwd1"/> for a rational calculation procedure. However,
+                            data to non-tested configurations, refer to <ref type="standard" target="spriwd1" standardId="spriwd1" ref-style="noagency" ref-punc="default"/> for a rational calculation procedure. However,
                             in using this extrapolation procedure, wind loads should be calculated
                             in accordance with the code. NRC's guide for wind design referenced
                             above provides further guidance and examples of wind load calculations.</paragraph>
@@ -2117,13 +2117,106 @@ system components.</item>
             <target type="child-element" parent-id="nbc.divB.part8.appendix" element-name="introduction" position="1"/>
             <delete/>
         </amendment>
-        <amendment id="bc-135" sequence="2384" description="Correct reference at Note A-5.9.3.5.(4)">
-            <target type="canonical-id" id="nbc.divB.part5.appendix.appnote55.para1"/>
-            <replace>
+        <amendment id="bc-135" sequence="2384" description="Delete Note A-5.9.3.5.(4): not in the BC Code (Article 5.9.3.5. has only Sentence (1))">
+            <target type="canonical-id" id="nbc.divB.part5.appendix.appnote55"/>
+            <delete/>
+        </amendment>
+        <amendment id="bc-144" sequence="2393" description="Correct content at Notes to Part 5 introduction">
+            <target type="child-element" parent-id="nbc.divB.part5.appendix" element-name="introduction" position="1"/>
+            <delete/>
+        </amendment>
+        <amendment id="bc-145" sequence="2394" description="Note A-5.4.1.2.(2): title as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part5.appendix.appnote25"/>
+            <modify>
+                <element-replace element="title">
+                    <new-content source="bc">
+                        <title>Air Barrier Assemblies Not Evaluated in Accordance with CAN/ULC-S742</title>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-146" sequence="2395" description="Note A-5.6.2.1.: dash items without bullets, as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part5.appendix.appnote32.para5"/>
+            <replace preserve-references="false">
                 <new-content source="bc">
-                    <paragraph xml:id="nbc.divB.part5.appendix.appnote55.para1">The systems listed in Sentence 5.9.3.5.(4) perform different functions than other fenestration
-assemblies and are therefore exempted from complying with the water
-penetration requirements.</paragraph>
+                    <paragraph xml:id="nbc.divB.part5.appendix.appnote32.para5">In selecting an acceptable solution for precipitation control, it is important to consider the structural and environmental loads that are referenced in <ref type="internal" target="nbc.divB.part5.sect1.subsect4" display-type="long"/> The resistance provided by the design solution must exceed these loads and their effects. The greater the intensity of the load, the higher the performance level required to provide the necessary resistance and an acceptable level of risk. Design considerations that should be addressed include the following:<list type="bulleted">
+                        <item>intended building use(s),</item>
+                        <item>building exposure during service life (height, orientation and surrounding terrain),</item>
+                        <item>building exposure during construction,</item>
+                        <item>current and future local climate characteristics affecting wetting and drying, including<list type="none">
+                              <item>–wind loads,</item>
+                              <item>–precipitation loads (including wind-driven precipitation loads),</item>
+                              <item>–relative humidity,</item>
+                              <item>–temperature variations, and</item>
+                              <item>–solar exposure,</item>
+                           </list>
+                        </item>
+                        <item>imposed load intensity, both in isolation and in combination (type, number, magnitude, frequency and duration),</item>
+                        <item>material types and moisture tolerances,</item>
+                        <item>resistance to the mechanisms of deterioration,</item>
+                        <item>effects of deformations, displacements and deflections of the building structure, and of materials, components and assemblies,</item>
+                        <item>constructability of materials, components and assemblies,</item>
+                        <item>expected construction tolerances,</item>
+                        <item>level of maintenance required to maintain resistance to loads and deterioration,</item>
+                        <item>intended service life of materials, components and assemblies, and</item>
+                        <item>reliability of materials, components and assemblies.</item>
+                     </list>
+                    </paragraph>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-147" sequence="2396" description="Note A-5.9.2.2.: add Two Compliance Paths, as in the PDF">
+            <target type="position" parent-id="nbc.divB.part5.appendix.appnote44" position="before" reference-id="nbc.divB.part5.appendix.appnote44.div1"/>
+            <insert>
+                <new-content source="bc">
+                    <note-division xml:id="nbc.divB.part5.appendix.appnote44.div0">
+                        <title>Two Compliance Paths</title>
+                        <paragraph xml:id="nbc.divB.part5.appendix.appnote44.div0.para1">It is intended that any fenestration product that conforms to this Subsection may choose to comply with either <ref type="internal" target="nbc.divB.part5.sect9.subsect2.art2" display-type="long">Article 5.9.2.2.</ref> or <ref type="internal" target="nbc.divB.part5.sect9.subsect2.art3" display-type="long">Article 5.9.2.3.</ref> Even if a product is in scope of the standards referenced in <ref type="internal" target="nbc.divB.part5.sect9.subsect2.art2" display-type="long">Article 5.9.2.2.</ref> (NAFS and the Canadian Supplement to NAFS), the compliance path in <ref type="internal" target="nbc.divB.part5.sect9.subsect2.art3" display-type="long">Article 5.9.2.3.</ref> may be used. However, it is not intended that the compliance path in <ref type="internal" target="nbc.divB.part5.sect9.subsect2.art2" display-type="long">Article 5.9.2.2.</ref> be used where fenestration products are not within the scope of the referenced standards.</paragraph>
+                    </note-division>
+                </new-content>
+            </insert>
+        </amendment>
+        <amendment id="bc-148" sequence="2397" description="Add Note A-5.9.2.2.(4) Loads and Procedures, as in the PDF">
+            <target type="position" parent-id="nbc.divB.part5.appendix" position="after" reference-id="nbc.divB.part5.appendix.appnote44"/>
+            <insert>
+                <new-content source="bc">
+                    <application-note xml:id="nbc.divB.part5.appendix.appnote44a">
+                        <number>5.9.2.2.(4)</number>
+                        <title>Loads and Procedures</title>
+                        <paragraph xml:id="nbc.divB.part5.appendix.appnote44a.para1">For windows within the scope of the “Canadian Supplement” referred to in <ref type="internal" target="nbc.divB.part5.sect9.subsect2.art2.sent1" display-type="long">Sentence 5.9.2.2.(1)</ref>, structural and wind loads are included and may be calculated in accordance with that standard. As an alternative, structural and wind loads from <ref type="internal" target="nbc.divB.part5.sect2" display-type="long">Section 5.2.</ref> may be used to select fenestration products that are appropriate for the point of installation. Values derived from the referenced standard, which uses a simplified calculation method, are typically higher than those derived from calculations done in conformance with <ref type="internal" target="nbc.divB.part5.sect2" display-type="long">Section 5.2.</ref></paragraph>
+                    </application-note>
+                </new-content>
+            </insert>
+        </amendment>
+        <amendment id="bc-149" sequence="2398" description="Delete Note A-5.9.3.5.(2): not in the BC Code (Article 5.9.3.5. has only Sentence (1))">
+            <target type="canonical-id" id="nbc.divB.part5.appendix.appnote53"/>
+            <delete/>
+        </amendment>
+        <amendment id="bc-150" sequence="2399" description="Note A-5.9.3.5. Water Penetration, as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part5.appendix.appnote54"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <application-note xml:id="nbc.divB.part5.appendix.appnote54" vendor-id="en000933">
+                        <number>5.9.3.5.</number>
+                        <title>Water Penetration</title>
+                        <paragraph xml:id="nbc.divB.part5.appendix.appnote54.para1">Notwithstanding that other fenestration assemblies are not covered under the testing scope of CSA A440S1, “Canadian Supplement to AAMA/WDMA/CSA 101/I.S.2/A440, North American Fenestration Standard/Specification for windows, doors, and skylights,” they may be tested at the driving rain wind pressure calculated in accordance with the procedure described therein.</paragraph>
+                    </application-note>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-151" sequence="2400" description="Note A-5.1.4.2.: link to Part 4 of Division B in the Structural Commentaries title">
+            <target type="canonical-id" id="nbc.divB.part5.appendix.appnote8.para3"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <paragraph xml:id="nbc.divB.part5.appendix.appnote8.para3">Information on the effects of deformations in building elements can be found in the Commentary entitled Effects of Deformations in Building Components in the “Structural Commentaries (User's Guide – NBC 2020: <ref type="internal" target="nbc.divB.part4" display-type="long">Part 4 of Division B</ref>).”</paragraph>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-152" sequence="2401" description="Note A-5.2.2.2.(4): link to Part 4 of Division B in the Structural Commentaries title">
+            <target type="canonical-id" id="nbc.divB.part5.appendix.appnote13.para1"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <paragraph xml:id="nbc.divB.part5.appendix.appnote13.para1">Wind loads for membrane roofing systems must be calculated in accordance with Part 4. The tested uplift resistance and factored load should satisfy the requirements of the Commentary entitled Limit States Design in the “Structural Commentaries (User's Guide – NBC 2020: <ref type="internal" target="nbc.divB.part4" display-type="long">Part 4 of Division B</ref>).”</paragraph>
                 </new-content>
             </replace>
         </amendment>
