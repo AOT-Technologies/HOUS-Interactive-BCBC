@@ -2,7 +2,7 @@
  { "document_type" : "bc_building_code",
   "version" : "2020",
   "canonical_version" : "1.0",
-  "generated_timestamp" : "2026-12-11T14:54:06.4447538+05:30",
+  "generated_timestamp" : "2026-12-11T16:36:52.3943644+05:30",
   "metadata" : 
   { "title" : "National Building Code of Canada 2020",
    "subtitle" : "Volume 1",
@@ -278809,28 +278809,6 @@
                      "valign" : "middle" } ] } ],
                  "body_rows" : 
                  [ 
-                  { "id" : "nbc.divBV2.part9.sect10.subsect2.art1.table1.row2",
-                   "type" : "body_row",
-                   "cells" : 
-                   [ 
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "B" } ],
-                     "align" : "center" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "4" } ],
-                     "align" : "center" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "[REF:term:hm-tp-ccpnc:Home-type care occupancies]" } ],
-                     "align" : "left" } ] },
-                  
                   { "id" : "nbc.divBV2.part9.sect10.subsect2.art1.table1.row3",
                    "type" : "body_row",
                    "cells" : 
@@ -278996,8 +278974,9 @@
                { "id" : "nbc.divBV2.part9.sect10.subsect2.art2.sent6",
                 "type" : "sentence",
                 "number" : 6,
+                "revised" : true,
                 "source" : "bc",
-                "text" : "A care facility accepted for residential use pursuant to provincial legislation is permitted to be classified as a [REF:term:rdntl-cc:residential occupancy] , provided",
+                "text" : "A [REF:term:ca:care] facility accepted for residential use pursuant to provincial legislation is permitted to be classified as a [REF:term:rdntl-cc:residential occupancy] , provided",
                 "clauses" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect10.subsect2.art2.sent6.clause1",
@@ -279022,7 +279001,72 @@
                   "type" : "clause",
                   "letter" : "d",
                   "source" : "bc",
-                  "text" : "the [REF:term:bldng:building] is [REF:term:prnklrd:sprinklered] throughout." } ] } ] },
+                  "text" : "the [REF:term:bldng:building] is [REF:term:prnklrd:sprinklered] throughout." } ],
+                "revisions" : 
+                [ 
+                 { "type" : "original",
+                  "effective_date" : "2024-03-08",
+                  "text" : "A care facility accepted for residential use pursuant to provincial legislation is permitted to be classified as a [REF:term:rdntl-cc:residential occupancy] , provided",
+                  "clauses" : 
+                  [ 
+                   { "id" : "nbc.divBV2.part9.sect10.subsect2.art2.sent6.clause1",
+                    "type" : "clause",
+                    "letter" : "a",
+                    "source" : "bc",
+                    "text" : "occupants live as a single housekeeping unit in a [REF:term:dwllng-n:dwelling unit] with sleeping accommodation for not more than 10 persons," },
+                   
+                   { "id" : "nbc.divBV2.part9.sect10.subsect2.art2.sent6.clause2",
+                    "type" : "clause",
+                    "letter" : "b",
+                    "source" : "bc",
+                    "text" : "[REF:term:mk-lrm:smoke alarms] are installed in conformance with [REF:internal:nbc.divBV2.part9.sect10.subsect19:long] ," },
+                   
+                   { "id" : "nbc.divBV2.part9.sect10.subsect2.art2.sent6.clause3",
+                    "type" : "clause",
+                    "letter" : "c",
+                    "source" : "bc",
+                    "text" : "emergency lighting is provided in conformance with [REF:internal:nbc.divBV2.part9.sect9.subsect12.art3:long] , and" },
+                   
+                   { "id" : "nbc.divBV2.part9.sect10.subsect2.art2.sent6.clause4",
+                    "type" : "clause",
+                    "letter" : "d",
+                    "source" : "bc",
+                    "text" : "the [REF:term:bldng:building] is [REF:term:prnklrd:sprinklered] throughout." } ] },
+                 
+                 { "type" : "revision",
+                  "revision_type" : "amendment",
+                  "revision_id" : "bc-mo-2024-06-079",
+                  "sequence" : 1,
+                  "effective_date" : "2025-06-16",
+                  "status" : "current",
+                  "text" : "A [REF:term:ca:care] facility accepted for residential use pursuant to provincial legislation is permitted to be classified as a [REF:term:rdntl-cc:residential occupancy] , provided",
+                  "clauses" : 
+                  [ 
+                   { "id" : "nbc.divBV2.part9.sect10.subsect2.art2.sent6.clause1",
+                    "type" : "clause",
+                    "letter" : "a",
+                    "source" : "bc",
+                    "text" : "occupants live as a single housekeeping unit in a [REF:term:dwllng-n:dwelling unit] with sleeping accommodation for not more than 10 persons," },
+                   
+                   { "id" : "nbc.divBV2.part9.sect10.subsect2.art2.sent6.clause2",
+                    "type" : "clause",
+                    "letter" : "b",
+                    "source" : "bc",
+                    "text" : "[REF:term:mk-lrm:smoke alarms] are installed in conformance with [REF:internal:nbc.divBV2.part9.sect10.subsect19:long] ," },
+                   
+                   { "id" : "nbc.divBV2.part9.sect10.subsect2.art2.sent6.clause3",
+                    "type" : "clause",
+                    "letter" : "c",
+                    "source" : "bc",
+                    "text" : "emergency lighting is provided in conformance with [REF:internal:nbc.divBV2.part9.sect9.subsect12.art3:long] , and" },
+                   
+                   { "id" : "nbc.divBV2.part9.sect10.subsect2.art2.sent6.clause4",
+                    "type" : "clause",
+                    "letter" : "d",
+                    "source" : "bc",
+                    "text" : "the [REF:term:bldng:building] is [REF:term:prnklrd:sprinklered] throughout." } ],
+                  "change_summary" : "Amended Sentence 9.10.2.2.(6) by striking out \"care\" and substituting \"care\"",
+                  "note" : "Ministerial Order BA 2024 06" } ] } ] },
              
              { "id" : "nbc.divBV2.part9.sect10.subsect2.art3",
               "type" : "article",
@@ -279057,7 +279101,7 @@
                 "type" : "sentence",
                 "number" : 1,
                 "source" : "bc",
-                "text" : "This Part may apply to a Group A, Division 2 [REF:term:mbl-ccpn:assembly occupancy] that is permitted by [REF:internal:nbc.divB.part3.sect1.subsect2.art7:long] to be classified as a Group D, [REF:term:bn-nd-pr:business and personal services occupancy] , provided the [REF:term:bldng:building] in which the [REF:term:mbl-ccpn:assembly occupancy] is located complies with [REF:internal:nbc.divA.part1.sect3.subsect3.art3.sent1:long:Sentence 1.3.3.3.(1) of Division A]. (See Note A-3.1.2.7.)" } ] } ] },
+                "text" : "This Part may apply to a Group A, Division 2 [REF:term:mbl-ccpn:assembly occupancy] that is permitted by [REF:internal:nbc.divB.part3.sect1.subsect2.art7:long] to be classified as a Group D, [REF:term:bn-nd-pr:business and personal services occupancy] , provided the [REF:term:bldng:building] in which the [REF:term:mbl-ccpn:assembly occupancy] is located complies with [REF:internal:nbc.divA.part1.sect3.subsect3.art3.sent1:long:Sentence 1.3.3.3.(1) of Division A]. (See [REF:internal:nbc.divB.part3.appendix.appnote.a3.1.2.7:short:Note A-3.1.2.7.] )" } ] } ] },
            
            { "id" : "nbc.divBV2.part9.sect10.subsect3",
             "type" : "subsection",
@@ -279091,7 +279135,8 @@
                  { "id" : "nbc.divBV2.part9.sect10.subsect3.art1.sent1.clause3",
                   "type" : "clause",
                   "letter" : "c",
-                  "text" : "the construction specifications presented in  Tables [REF:internal:nbc.divBV2.part9.spectables1.table1:long:9.10.3.1.-A] and [REF:internal:nbc.divBV2.part9.spectables1.table2:long:9.10.3.1.-B] . (See Note A-9.10.3.1.(1)(c).)" } ] },
+                  "source" : "bc",
+                  "text" : "the construction specifications presented in  Tables [REF:internal:nbc.divBV2.part9.spectables1.table1:long:9.10.3.1.-A] and [REF:internal:nbc.divBV2.part9.spectables1.table2:long:9.10.3.1.-B] . (See [REF:internal:nbc.divBV2.part9.appendix.appnote57:short:Note A-9.10.3.1.(1)(c)] .)" } ] },
                
                { "id" : "nbc.divBV2.part9.sect10.subsect3.art1.sent2",
                 "type" : "sentence",
@@ -279143,7 +279188,7 @@
                     "number" : 1,
                     "revised" : true,
                     "source" : "bc",
-                    "text" : "non-loadbearing",
+                    "text" : "non-[REF:term:ldbrng:loadbearing] assemblies filled with preformed insulation of glass fibres conforming to CAN\/ULC-S702.1, “Standard for Mineral Fibre Thermal Insulation for Buildings, Part 1: Material Specification,” having a mass per unit area of not less than 0.6 kg\/m^{2} of wall surface, and",
                     "revisions" : 
                     [ 
                      { "type" : "original",
@@ -279156,7 +279201,7 @@
                       "sequence" : 1,
                       "effective_date" : "2025-06-16",
                       "status" : "current",
-                      "text" : "non-loadbearing",
+                      "text" : "non-[REF:term:ldbrng:loadbearing] assemblies filled with preformed insulation of glass fibres conforming to CAN\/ULC-S702.1, “Standard for Mineral Fibre Thermal Insulation for Buildings, Part 1: Material Specification,” having a mass per unit area of not less than 0.6 kg\/m^{2} of wall surface, and",
                       "change_summary" : "Amended Subclause 9.10.3.1.(3)(c)(i) by striking out \"non-loadbearing\" and substituting \"non-loadbearing\"",
                       "note" : "Ministerial Order BA 2024 06" } ] },
                    
@@ -279689,7 +279734,8 @@
                { "id" : "nbc.divBV2.part9.sect10.subsect8.art3.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "Light-frame walls, columns, arches and beams as well as [REF:term:ldbrng:loadbearing] steel elements that support floors between [REF:term:dwllng-n:dwelling units] in a house with a [REF:term:scnd-t:secondary suite] including their common spaces shall be protected by not less than 12.7 mm thick gypsum board. (See [REF:internal:nbc.divBV2.part9.appendix.appnote59:short] .)" } ] },
+                "source" : "bc",
+                "text" : "Light-frame walls, columns, arches and beams as well as [REF:term:ldbrng:loadbearing] steel elements that support floors between [REF:term:dwllng-n:dwelling units] in a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces shall be protected by not less than 12.7 mm thick gypsum board. (See [REF:internal:nbc.divBV2.part9.appendix.appnote59:short] .)" } ] },
              
              { "id" : "nbc.divBV2.part9.sect10.subsect8.art4",
               "type" : "article",
@@ -279953,7 +279999,8 @@
                { "id" : "nbc.divBV2.part9.sect10.subsect9.art4.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "Floor assemblies contained within [REF:term:dwllng-n:dwelling units] and within houses with a [REF:term:scnd-t:secondary suite] need not be constructed as [REF:term:fr-prtn:fire separations] ." },
+                "source" : "bc",
+                "text" : "Floor assemblies contained within [REF:term:dwllng-n:dwelling units] and within houses with a [REF:term:bc-scnd-t:secondary suite] need not be constructed as [REF:term:fr-prtn:fire separations] ." },
                
                { "id" : "nbc.divBV2.part9.sect10.subsect9.art4.sent3",
                 "type" : "sentence",
@@ -622530,6 +622577,22 @@
     "change_summary" : "Added Sentence 9.10.1.3.(12) to clarify Part 9 does not apply to buildings designed under Subsection 3.2.10",
     "note" : "Ministerial Order BA 2024 03" },
    
+   { "location_id" : "nbc.divBV2.part9.sect10.subsect2.art2.sent6",
+    "type" : "original",
+    "effective_date" : "2024-03-08",
+    "content" : "A care facility accepted for residential use pursuant to provincial legislation is permitted to be classified as a [REF:term:rdntl-cc:residential occupancy] , providedoccupants live as a single housekeeping unit in a [REF:term:dwllng-n:dwelling unit] with sleeping accommodation for not more than 10 persons,[REF:term:mk-lrm:smoke alarms] are installed in conformance with [REF:internal:nbc.divBV2.part9.sect10.subsect19:long] ,emergency lighting is provided in conformance with [REF:internal:nbc.divBV2.part9.sect9.subsect12.art3:long] , andthe [REF:term:bldng:building] is [REF:term:prnklrd:sprinklered] throughout." },
+   
+   { "location_id" : "nbc.divBV2.part9.sect10.subsect2.art2.sent6",
+    "type" : "revision",
+    "revision_type" : "amendment",
+    "revision_id" : "bc-mo-2024-06-079",
+    "sequence" : 1,
+    "effective_date" : "2025-06-16",
+    "status" : "current",
+    "content" : "A [REF:term:ca:care] facility accepted for residential use pursuant to provincial legislation is permitted to be classified as a [REF:term:rdntl-cc:residential occupancy] , providedoccupants live as a single housekeeping unit in a [REF:term:dwllng-n:dwelling unit] with sleeping accommodation for not more than 10 persons,[REF:term:mk-lrm:smoke alarms] are installed in conformance with [REF:internal:nbc.divBV2.part9.sect10.subsect19:long] ,emergency lighting is provided in conformance with [REF:internal:nbc.divBV2.part9.sect9.subsect12.art3:long] , andthe [REF:term:bldng:building] is [REF:term:prnklrd:sprinklered] throughout.",
+    "change_summary" : "Amended Sentence 9.10.2.2.(6) by striking out \"care\" and substituting \"care\"",
+    "note" : "Ministerial Order BA 2024 06" },
+   
    { "location_id" : "nbc.divBV2.part9.sect10.subsect3.art1.sent3.clause3.subclause1",
     "type" : "original",
     "effective_date" : "2024-03-08",
@@ -622542,7 +622605,7 @@
     "sequence" : 1,
     "effective_date" : "2025-06-16",
     "status" : "current",
-    "content" : "non-loadbearing",
+    "content" : "non-[REF:term:ldbrng:loadbearing] assemblies filled with preformed insulation of glass fibres conforming to CAN\/ULC-S702.1, “Standard for Mineral Fibre Thermal Insulation for Buildings, Part 1: Material Specification,” having a mass per unit area of not less than 0.6 kg\/m^{2} of wall surface, and",
     "change_summary" : "Amended Subclause 9.10.3.1.(3)(c)(i) by striking out \"non-loadbearing\" and substituting \"non-loadbearing\"",
     "note" : "Ministerial Order BA 2024 06" },
    
