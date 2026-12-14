@@ -3757,23 +3757,56 @@
       </replace>
     </amendment>
     
-    <!-- ================================================================== -->
-    <!-- Amendment 79: Sentence 9.10.2.2.(6) - PENDING CLARIFICATION       -->
-    <!-- Strike out "care" and substitute "care"                            -->
-    <!-- TODO: Article 9.10.2.2 only has 5 sentences, not 6                -->
-    <!-- Please confirm the correct sentence number or location             -->
-    <!-- ================================================================== -->
-    <!--
-         <amendment id="bc-mo-2024-06-079" sequence="4077"
-         description="Amend Sentence 9.10.2.2.(6) by striking out 'care' and substituting 'care'">
-         <target type="canonical-id" id="PENDING_CLARIFICATION"/>
-         <replace preserve-references="false">
-         <new-content source="bc">
-         PLACEHOLDER - AWAITING CLARIFICATION
-         </new-content>
-         </replace>
-         </amendment>
-    -->
+    <amendment
+      id="bc-mo-2024-06-079"
+      sequence="4077"
+      description="Amend Sentence 9.10.2.2.(6) by striking out 'care' and substituting 'care'"
+      >
+      <target
+        type="canonical-id"
+        id="nbc.divBV2.part9.sect10.subsect2.art2.sent6"
+        />
+      <replace preserve-references="true">
+        <new-content source="bc">
+          <sentence
+            xml:id="nbc.divBV2.part9.sect10.subsect2.art2.sent6"
+            number="6"
+            revised="yes"
+            >
+            <revision-history>
+              <original effective-date="2024-03-08">
+              </original>
+              <revision
+                seq="1"
+                type="amendment"
+                effective-date="2025-06-16"
+                id="bc-mo-2024-06-079"
+                status="current"
+                >
+                <content>
+                  <text>A <ref type="term" target="ca">care</ref> facility accepted for residential use pursuant to provincial legislation is permitted to be classified as a <ref type="term" target="rdntl-cc">residential occupancy</ref>, provided</text>
+                  <clause xml:id="nbc.divBV2.part9.sect10.subsect2.art2.sent6.clause1" letter="a">
+                    <text>occupants live as a single housekeeping unit in a <ref type="term" target="dwllng-n">dwelling unit</ref> with sleeping accommodation for not more than <measurement units="metric">10 persons</measurement>,</text>
+                  </clause>
+                  <clause xml:id="nbc.divBV2.part9.sect10.subsect2.art2.sent6.clause2" letter="b">
+                    <text><ref type="term" target="mk-lrm">smoke alarms</ref> are installed in conformance with <ref type="internal" target="nbc.divBV2.part9.sect10.subsect19" display-type="long"/>,</text>
+                  </clause>
+                  <clause xml:id="nbc.divBV2.part9.sect10.subsect2.art2.sent6.clause3" letter="c">
+                    <text>emergency lighting is provided in conformance with <ref type="internal" target="nbc.divBV2.part9.sect9.subsect12.art3" display-type="long"/>, and</text>
+                  </clause>
+                  <clause xml:id="nbc.divBV2.part9.sect10.subsect2.art2.sent6.clause4" letter="d">
+                    <text>the <ref type="term" target="bldng">building</ref> is <ref type="term" target="prnklrd">sprinklered</ref> throughout.</text>
+                  </clause>
+                </content>
+                <change-summary
+                  >Amended Sentence 9.10.2.2.(6) by striking out "care" and substituting "care"</change-summary>
+                <note>Ministerial Order BA 2024 06</note>
+              </revision>
+            </revision-history>
+          </sentence>
+        </new-content>
+      </replace>
+    </amendment>
     
     <!-- ================================================================== -->
     <!-- Amendment 80: Subclause 9.10.3.1.(3)(c)(i) - Strike out "are"     -->
@@ -3806,7 +3839,7 @@
                 status="current"
                 >
                 <content>
-                  <text>non-loadbearing</text>
+                  <text>non-<ref type="term" target="ldbrng">loadbearing</ref> assemblies filled with preformed insulation of glass fibres conforming to <ref type="standard" target="ulcs702" ref-style="notitle"/>, "Standard for Mineral Fibre Thermal Insulation for Buildings, Part 1: Material Specification," having a mass per unit area of not less than <measurement units="metric">0.6 kg/m<super>2</super></measurement> of wall surface, and</text>
                 </content>
                 <change-summary
                   >Amended Subclause 9.10.3.1.(3)(c)(i) by striking out "non-loadbearing" and substituting "non-loadbearing"</change-summary>
