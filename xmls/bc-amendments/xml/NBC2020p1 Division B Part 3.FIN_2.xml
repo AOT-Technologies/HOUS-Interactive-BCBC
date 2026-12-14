@@ -4394,5 +4394,32 @@ solvents or cleaners</item>
                 </new-content>
             </replace>
         </amendment>
+        <amendment id="bc-2604" sequence="2362"
+                   description="Table 3.10.1.1 Sentence 3.3.1.4.(4) OS row: Clause (c) on a new line as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect10.subsect1.art1.table1.row1435"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row1435" rowsep="1">
+                        <entry rowspan="2">
+                            <ref type="internal" target="nbc.divB.part3.sect3.subsect1.art4.sent4" display-type="shortNum"/>
+                        </entry>
+                        <entry>
+                            <ref type="internal" target="nbc.divB.part3.sect3.subsect1.art4.sent4.clause1" display-type="shortNum"/>,<ref type="internal" target="nbc.divB.part3.sect3.subsect1.art4.sent4.clause2" display-type="shortNum"/> [<ref type="functional-statement" target="fs03"/>,<ref type="functional-statement" target="fs05"/>,<ref type="functional-statement" target="fs10"/>-<ref type="sub-objective" target="nbc-obj-os1.5"/>] [<ref type="functional-statement" target="fs06"/>,<ref type="functional-statement" target="fs12"/>-<ref type="sub-objective" target="nbc-obj-os1.2"/>,<ref type="sub-objective" target="nbc-obj-os1.5"/>]<lb/><ref type="internal" target="nbc.divB.part3.sect3.subsect1.art4.sent4.clause3" display-type="shortNum"/> [<ref type="functional-statement" target="fs03"/>,<ref type="functional-statement" target="fs05"/>-<ref type="sub-objective" target="nbc-obj-os1.5"/>] [<ref type="functional-statement" target="fs03"/>,<ref type="functional-statement" target="fs06"/>-<ref type="sub-objective" target="nbc-obj-os1.5"/>,<ref type="sub-objective" target="nbc-obj-os1.2"/>]</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-2605" sequence="2363"
+                   description="Table 3.10.1.1 Sentence 3.3.1.4.(4) OP row: Clause (c) on a new line as in the PDF">
+            <target type="canonical-id" id="nbc.divB.part3.sect10.subsect1.art1.table1.row1436"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect10.subsect1.art1.table1.row1436" rowsep="1">
+                        <entry>
+                            <ref type="internal" target="nbc.divB.part3.sect3.subsect1.art4.sent4.clause1" display-type="shortNum"/>,<ref type="internal" target="nbc.divB.part3.sect3.subsect1.art4.sent4.clause2" display-type="shortNum"/> [<ref type="functional-statement" target="fs03"/>,<ref type="functional-statement" target="fs06"/>,<ref type="functional-statement" target="fs12"/>-<ref type="sub-objective" target="nbc-obj-op1.2"/>]<lb/><ref type="internal" target="nbc.divB.part3.sect3.subsect1.art4.sent4.clause3" display-type="shortNum"/> [<ref type="functional-statement" target="fs03"/>,<ref type="functional-statement" target="fs06"/>-<ref type="sub-objective" target="nbc-obj-op1.2"/>]</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
     </amendments>
 </bc-overlay>
