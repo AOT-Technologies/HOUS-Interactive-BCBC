@@ -2447,7 +2447,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         <clause xml:id="nbc.divBV2.part9.sect10.subsect9.art3.sent2.clause2" letter="b">
                             <text>have a self-closing device.</text>
                         </clause>
-                        <see-also xml:id="nbc.divBV2.part9.sect10.subsect9.art3.sent2.seealso">(See <ref type="internal" target="nbc.divBV2.part9.sect10.subsect13" display-type="long"/> and Note A-9.10.9.3.(2).)</see-also>
+                        <see-also xml:id="nbc.divBV2.part9.sect10.subsect9.art3.sent2.seealso">(See <ref type="internal" target="nbc.divBV2.part9.sect10.subsect13" display-type="long"/> and <ref type="internal" target="nbc.divBV2.part9.appendix.appnote61" display-type="short">Note A-9.10.9.3.(2).</ref>)</see-also>
                     </sentence>
                 </new-content>
             </replace>
@@ -18408,6 +18408,17 @@ channels on one side spaced 400 mm or 600 mm o.c.• 1 layer of gypsum board o
                 <element-replace element="text">
                     <new-content source="bc">
                         <text>Floor assemblies contained within <ref type="term" target="dwllng-n">dwelling units</ref> and  within houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref> need not be constructed as <ref type="term" target="fr-prtn">fire separations</ref>.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-2606" sequence="2350"
+                   description="Clause 9.10.9.7.(2)(a): noncombustible links to the definition of noncombustible">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect9.art7.sent2.clause1"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>the piping is <ref type="term" target="ncmbtbl">noncombustible</ref> and the penetration is protected in accordance with <ref type="internal" target="nbc.divBV2.part9.sect10.subsect9.art6.sent1" display-type="long"/>, or</text>
                     </new-content>
                 </element-replace>
             </modify>
