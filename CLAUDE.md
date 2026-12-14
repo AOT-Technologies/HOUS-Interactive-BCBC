@@ -41,10 +41,10 @@ Before implementing any changes:
 - Add no comments for a fix: no `<!-- -->` in XML/XSL, no `//`, `/* */` or `{/* */}` in code, no `AOT:` tag.
 - Put no ticket keys, issue refs or IDs (`BBC-`, `CF-`, `CL-`, `CLAUDE-AUTOFIX`, `bcbc-xml-fix`) in the files.
 - Leave existing comments alone unless asked.
-- New amendments: `id="bc-NNN"`, the next free number in that Part; all files of a Part share one series (Part 3 FIN_1 + FIN_2, Part 9 FIN_1 to FIN_4); Ministerial Order items `bc-mo-YYYY-NN-NNN`; within the same Order, the `<revision id>`s inside an amendment carry that amendment's own id, also after a split (`bc-mo-2024-03-013` holds `…-03-013` revisions).
+- New amendments: `id="bc-NNN"`, the next number after the series maximum in that Part (continue the series: Part 9 ends at `bc-1028`, so the next is `bc-1029`; never jump to a far-off range such as `bc-2xxx`); all files of a Part share one series (Part 3 FIN_1 + FIN_2, Part 9 FIN_1 to FIN_4); Ministerial Order items `bc-mo-YYYY-NN-NNN`; within the same Order, the `<revision id>`s inside an amendment carry that amendment's own id, also after a split (`bc-mo-2024-03-013` holds `…-03-013` revisions).
 - Take the number after merging the latest `develop` and after checking the client's latest repo: amendments added on other branches, and ids the client assigned in their repo, use numbers too. No suffixes (`bc-153-1`, `bc-018-t1`): a split gets new plain numbers.
 - Do not remove a `<ref type="term">` link from text the PDF prints in italics, even when the term is missing from the glossary.
 - Never renumber or rename an existing amendment id; the ids link to the Word source and earlier reports.
 - Prefer changing existing files over adding new ones; tell the reviewer when a new file is unavoidable.
-- Amendment descriptions: `Correct <category> at <location>` or `Add missing content at <location>`.
+- Amendment descriptions: `Correct <category> at <location>` or `Add missing content at <location>`; an amendment that only deletes starts with `Delete …` (`Delete introduction in Notes to Part 8`).
 - Commit message: one line, `<ticket no>: <short summary>`, e.g. `BBC-382: Left-align Table 3.6.3.1. as in the PDF`. No `AOT:` prefix and no body. Several tickets: `BBC-381, BBC-382: ...`.
