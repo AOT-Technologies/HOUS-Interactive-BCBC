@@ -2069,15 +2069,15 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-127" sequence="2376" description="Correct content at Sentence 5.9.3.5.(2)">
+        <amendment id="bc-127" sequence="2376" description="Delete Sentence 5.9.3.5.(2)">
             <target type="canonical-id" id="nbc.divB.part5.sect9.subsect3.art5.sent2"/>
             <delete/>
         </amendment>
-        <amendment id="bc-128" sequence="2377" description="Correct content at Sentence 5.9.3.5.(3)">
+        <amendment id="bc-128" sequence="2377" description="Delete Sentence 5.9.3.5.(3)">
             <target type="canonical-id" id="nbc.divB.part5.sect9.subsect3.art5.sent3"/>
             <delete/>
         </amendment>
-        <amendment id="bc-129" sequence="2378" description="Correct content at Sentence 5.9.3.5.(4)">
+        <amendment id="bc-129" sequence="2378" description="Delete Sentence 5.9.3.5.(4)">
             <target type="canonical-id" id="nbc.divB.part5.sect9.subsect3.art5.sent4"/>
             <delete/>
         </amendment>
@@ -2113,19 +2113,19 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-134" sequence="2383" description="Correct content at Notes to Part 8 introduction">
+        <amendment id="bc-134" sequence="2383" description="Delete introduction in Notes to Part 8">
             <target type="child-element" parent-id="nbc.divB.part8.appendix" element-name="introduction" position="1"/>
             <delete/>
         </amendment>
-        <amendment id="bc-135" sequence="2384" description="Delete Note A-5.9.3.5.(4): not in the BC Code (Article 5.9.3.5. has only Sentence (1))">
+        <amendment id="bc-135" sequence="2384" description="Delete Note A-5.9.3.5.(4)">
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote55"/>
             <delete/>
         </amendment>
-        <amendment id="bc-144" sequence="2393" description="Correct content at Notes to Part 5 introduction">
+        <amendment id="bc-144" sequence="2393" description="Delete introduction in Notes to Part 5">
             <target type="child-element" parent-id="nbc.divB.part5.appendix" element-name="introduction" position="1"/>
             <delete/>
         </amendment>
-        <amendment id="bc-145" sequence="2394" description="Note A-5.4.1.2.(2): title as in the PDF">
+        <amendment id="bc-145" sequence="2394" description="Correct content at Note A-5.4.1.2.(2)">
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote25"/>
             <modify>
                 <element-replace element="title">
@@ -2135,7 +2135,7 @@ system components.</item>
                 </element-replace>
             </modify>
         </amendment>
-        <amendment id="bc-146" sequence="2395" description="Note A-5.6.2.1.: dash items without bullets, as in the PDF">
+        <amendment id="bc-146" sequence="2395" description="Correct content at Note A-5.6.2.1.">
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote32.para5"/>
             <replace preserve-references="false">
                 <new-content source="bc">
@@ -2165,7 +2165,7 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-147" sequence="2396" description="Note A-5.9.2.2.: add Two Compliance Paths, as in the PDF">
+        <amendment id="bc-147" sequence="2396" description="Add missing content at Note A-5.9.2.2.">
             <target type="position" parent-id="nbc.divB.part5.appendix.appnote44" position="before" reference-id="nbc.divB.part5.appendix.appnote44.div1"/>
             <insert>
                 <new-content source="bc">
@@ -2176,7 +2176,7 @@ system components.</item>
                 </new-content>
             </insert>
         </amendment>
-        <amendment id="bc-148" sequence="2397" description="Add Note A-5.9.2.2.(4) Loads and Procedures, as in the PDF">
+        <amendment id="bc-148" sequence="2397" description="Add missing content at Note A-5.9.2.2.(4)">
             <target type="position" parent-id="nbc.divB.part5.appendix" position="after" reference-id="nbc.divB.part5.appendix.appnote44"/>
             <insert>
                 <new-content source="bc">
@@ -2188,11 +2188,11 @@ system components.</item>
                 </new-content>
             </insert>
         </amendment>
-        <amendment id="bc-149" sequence="2398" description="Delete Note A-5.9.3.5.(2): not in the BC Code (Article 5.9.3.5. has only Sentence (1))">
+        <amendment id="bc-149" sequence="2398" description="Delete Note A-5.9.3.5.(2)">
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote53"/>
             <delete/>
         </amendment>
-        <amendment id="bc-150" sequence="2399" description="Note A-5.9.3.5. Water Penetration, as in the PDF">
+        <amendment id="bc-150" sequence="2399" description="Correct content at Note A-5.9.3.5.">
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote54"/>
             <replace preserve-references="false">
                 <new-content source="bc">
@@ -2204,7 +2204,7 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-151" sequence="2400" description="Note A-5.1.4.2.: link to Part 4 of Division B in the Structural Commentaries title">
+        <amendment id="bc-151" sequence="2400" description="Correct reference at Note A-5.1.4.2.">
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote8.para3"/>
             <replace preserve-references="false">
                 <new-content source="bc">
@@ -2212,7 +2212,7 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-152" sequence="2401" description="Note A-5.2.2.2.(4): link to Part 4 of Division B in the Structural Commentaries title">
+        <amendment id="bc-152" sequence="2401" description="Correct reference at Note A-5.2.2.2.(4)">
             <target type="canonical-id" id="nbc.divB.part5.appendix.appnote13.para1"/>
             <replace preserve-references="false">
                 <new-content source="bc">
@@ -2252,7 +2252,7 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
-        <amendment id="bc-140" sequence="2389" description="Correct layout at Table 4.5.1.1 row27">
+        <amendment id="bc-140" sequence="2389" description="Correct formatting at Table 4.5.1.1 row27">
             <target type="canonical-id" id="nbc.divB.part4.sect5.subsect1.art1.table1.row27"/>
             <replace preserve-references="false">
                 <new-content source="bc">
@@ -2268,7 +2268,7 @@ system components.</item>
                 </new-content>
             </insert>
         </amendment>
-        <amendment id="bc-142" sequence="2391" description="Correct layout at Table 4.5.1.1 row29">
+        <amendment id="bc-142" sequence="2391" description="Correct formatting at Table 4.5.1.1 row29">
             <target type="canonical-id" id="nbc.divB.part4.sect5.subsect1.art1.table1.row29"/>
             <replace preserve-references="false">
                 <new-content source="bc">

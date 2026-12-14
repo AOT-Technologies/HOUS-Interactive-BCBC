@@ -36,15 +36,46 @@ Before implementing any changes:
 - Do not fix issues by directly editing generated JSON files in `apps/web/public/data/`.
 - Fix the underlying parser, transformation, generation, or rendering logic instead, then regenerate derived data when needed.
 
-### Fix Conventions (client decision, 2026-12-03)
+### Fix Conventions (client decisions and reviews, 2026-12-03 to 2026-12-14)
 
-- Add no comments for a fix: no `<!-- -->` in XML/XSL, no `//`, `/* */` or `{/* */}` in code, no `AOT:` tag.
-- Put no ticket keys, issue refs or IDs (`BBC-`, `CF-`, `CL-`, `CLAUDE-AUTOFIX`, `bcbc-xml-fix`) in the files.
+The client reviews every delivery with their `amendment-review` checker. `F:\Sonia\Projects\BC_Building\releases\validate-release.py` runs the same checks; a fix must pass it with 0 errors.
+
+**Comments and tags**
+- Add no comments for a fix: no `<!-- -->` in XML/XSL, no `//`, `/* */` or `{/* */}` in code, no `AOT:` tag (`AOT:` anywhere in `xmls/` is an error).
+- Put no ticket keys, issue refs or IDs (`BBC-`, `BCBCV-`, `CF-`, `CL-`, `Issue N`, `CLAUDE-AUTOFIX`, `bcbc-xml-fix`) and no AI tool names in the files.
 - Leave existing comments alone unless asked.
-- New amendments: `id="bc-NNN"`, the next free number in that Part; all files of a Part share one series (Part 3 FIN_1 + FIN_2, Part 9 FIN_1 to FIN_4); Ministerial Order items `bc-mo-YYYY-NN-NNN`; within the same Order, the `<revision id>`s inside an amendment carry that amendment's own id, also after a split (`bc-mo-2024-03-013` holds `…-03-013` revisions).
-- Take the number after merging the latest `develop` and after checking the client's latest repo: amendments added on other branches, and ids the client assigned in their repo, use numbers too. No suffixes (`bc-153-1`, `bc-018-t1`): a split gets new plain numbers.
-- Do not remove a `<ref type="term">` link from text the PDF prints in italics, even when the term is missing from the glossary.
-- Never renumber or rename an existing amendment id; the ids link to the Word source and earlier reports.
+
+**Amendment ids**
+- Series per Part, zero-padded to 3 digits: `bc-NNN`; Part 1 `bc-p1-NNN`; Part 2 `bc-part2-NNN`; Ministerial Orders `bc-mo-YYYY-NN-NNN` (YYYY and NN from the MO file name). All files of a Part share one series (Part 3 FIN_1 + FIN_2, Part 9 FIN_1 to FIN_4).
+- A new id is exactly the next number after the series maximum (max+1, max+2, ...). Part 9 ends at `bc-1035`, Part 3 at `bc-674`. Never jump to a far-off range such as `bc-2xxx` (client review 2026-12-14: `bc-2600` had to be `bc-1029`).
+- Take the number after merging the latest `develop` and after checking the client's latest repo: amendments added on other branches, and ids the client assigned in their repo (`bc-1023` to `bc-1028` in Part 9), use numbers too.
+- After a merge, check the ids teammates added: ids not yet delivered to the client that break the series are renumbered to continue it.
+- No suffixes or custom styles (`bc-153-1`, `bc-018-t1`, `bc-NNNa`, `bc-custom-`, `bc-qa-`, `bc-autofix-`): a split gets new plain numbers.
+- Never renumber or rename an id the client already has; the ids link to the Word source and earlier reports (client review 2026-12-11: the 320-id Part 9 rename was reverted).
+
+**Amendment XML**
+- Attribute order `id`, `sequence`, `description`. `sequence` is a number (decimals such as `78.1` are fine), unique in its file, 1000 or more in MO files; place the amendment next to related ones in sequence order.
+- `<new-content source="bc">`; `<delete/>` empty; indentation as in the rest of the file.
+- Element ids copy the canonical form (`nbc.divB.part5.sect9.subsect3.art5.sent2`, `...table1.row189`, `nbc.divBV2.part9...` for Part 9, `...appendix.appnoteN`); a replaced element keeps the target's id; child ids sit under their parent's id; no id repeats inside one new-content.
+- Every target `id`, `parent-id`, `reference-id` and `table-id` exists. Two replaces on one id: the first by sequence wins, and a later MO revision can override an overlay change, so check the MO files too.
+- Tables: count columns, `colspan` and `rowspan` against the table's `tgroup cols`.
+
+**Descriptions**
+- `Correct content|reference|punctuation|standard reference|alignment|formatting at <location>` or `Add missing content at <location>`, in the file's existing location format (`Sentence 5.9.3.5.(2)`, `Table 1.3.1.2 row316`, `Note A-5.9.2.2.`).
+- An amendment that only deletes starts with `Delete`: `Delete introduction in Notes to Part 8`, `Delete row B-4 in Table 9.10.2.1.` (client review 2026-12-14).
+- No free text such as "..., as in the PDF", no colon-style summaries and no issue numbers: the commit message says why.
+
+**Links and terms**
+- Internal and term `ref` targets exist and are not removed by a `<delete/>`. A new delete: check that no live link still points at what it deletes (a link inside content that is itself deleted is fine).
+- Term refs use the glossary definition id (`fr-rtnc-`). Do not remove a `<ref type="term">` link from text the PDF prints in italics, even when the term is missing from the glossary (client review 2026-12-11: MO 03 "enclosure", "travel distance").
+- A link to something the PDF does not have becomes plain text as printed (Part 10 Note A-10.2.3.3.(2) "Article 10.3.1.4.").
+
+**Ministerial Orders**
+- A `<revision id>` names the Order item that made the change; within the same Order the revisions inside an amendment carry that amendment's own id, also after a split (`bc-mo-2024-03-013` holds `...-03-013` revisions).
+- `effective-date` is YYYY-MM-DD; `<note>` names the Order (`Ministerial Order BA 2024 NN`); keep the legal wording.
+
+**Files and delivery**
+- The repo stores LF; this PC checks out CRLF. Never copy files to the client by hand: `make-release.sh` writes LF (client review 2026-12-11: 46,049 CRLF diff lines). Keep the UTF-8 BOM as it was; no tabs or trailing spaces on added lines.
+- Never commit anything under the pipeline's `output/`.
 - Prefer changing existing files over adding new ones; tell the reviewer when a new file is unavoidable.
-- Amendment descriptions: `Correct <category> at <location>` or `Add missing content at <location>`.
 - Commit message: one line, `<ticket no>: <short summary>`, e.g. `BBC-382: Left-align Table 3.6.3.1. as in the PDF`. No `AOT:` prefix and no body. Several tickets: `BBC-381, BBC-382: ...`.
