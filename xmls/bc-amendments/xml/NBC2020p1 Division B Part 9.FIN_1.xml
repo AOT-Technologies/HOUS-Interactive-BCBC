@@ -9205,7 +9205,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
         <!-- Amendment 182: Add sentences (5) and (6) to Article 9.23.13.7     -->
         <!-- Article 9.23.13.7.(5)(6) - Additional spacing and gypsum provisions -->
         <!-- ================================================================== -->
-        <amendment id="bc-182" sequence="180"
+        <amendment id="bc-182" sequence="180.01"
                    description="Add sentences (5) and (6) for spacing and gypsum board provisions to Article 9.23.13.7">
             <target type="position" 
                     parent-id="nbc.divBV2.part9.sect23.subsect13.art7"
@@ -10238,7 +10238,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 </element-replace>
             </modify>
         </amendment>
-        <amendment id="bc-487" sequence="203"
+        <amendment id="bc-487" sequence="203.01"
                    description="Clause wording of Article 9.23.16.5 as in the BC Building Code">
             <target type="canonical-id" id="nbc.divBV2.part9.sect23.subsect16.art5.sent2.clause2"/>
             <modify>
@@ -10249,7 +10249,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 </element-replace>
             </modify>
         </amendment>
-        <amendment id="bc-488" sequence="203"
+        <amendment id="bc-488" sequence="203.02"
                    description="Clause wording of Article 9.23.16.5 as in the BC Building Code">
             <target type="canonical-id" id="nbc.divBV2.part9.sect23.subsect16.art5.sent3.clause1"/>
             <modify>
@@ -10260,7 +10260,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 </element-replace>
             </modify>
         </amendment>
-        <amendment id="bc-489" sequence="203"
+        <amendment id="bc-489" sequence="203.03"
                    description="Clause wording of Article 9.23.16.5 as in the BC Building Code">
             <target type="canonical-id" id="nbc.divBV2.part9.sect23.subsect16.art5.sent3.clause2"/>
             <modify>
@@ -11616,7 +11616,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent6.clause1" letter="a">
                                 <text>services a <ref type="term" target="dwllng-n">dwelling unit</ref> that</text>
                                 <subclause xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent6.clause1.subclause1" number="1">
-                                    <text>is located where the January design temperature, on a 2.5% basis determined in conformance with <ref type="internal" target="nbc.divA.sect1.subsect1.art3.sent1" display-type="long">Article 1.1.3.1.</ref>, is greater than −20°C,</text>
+                                    <text>is located where the January design temperature, on a 2.5% basis determined in conformance with <ref type="internal" target="nbc.divB.part1.sect1.subsect3.art1" display-type="long">Article 1.1.3.1.</ref>, is greater than −20°C,</text>
                                 </subclause>
                                 <subclause xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent6.clause1.subclause2" number="2">
                                     <text>has only 1 <ref type="term" target="tr">storey</ref> and a <ref type="term" target="flr-r">floor area</ref> of less than <measurement units="metric">168 m<super>2</super></measurement> within the <ref type="term" target="bldng-r">building envelope</ref> (see Note A-9.32.3.4.(6)(a)(ii)),</text>
@@ -11625,7 +11625,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                     <text>does not have a ducted forced-air heating system, and</text>
                                 </subclause>
                                 <subclause xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent6.clause1.subclause4" number="4">
-                                    <text>except for a <ref type="term" target="bc-scnd-t">secondary suite</ref>, is not located in a <ref type="term" target="bldng">building</ref> conforming to <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long">Subsection 9.36.6.</ref> or <ref type="internal" target="nbc.divBV2.part2.sect2.subsect3" display-type="long">10.2.3.</ref>, and</text>
+                                    <text>except for a <ref type="term" target="bc-scnd-t">secondary suite</ref>, is not located in a <ref type="term" target="bldng">building</ref> conforming to <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long">Subsection 9.36.6.</ref> or <ref type="internal" target="nbc.divB.part10.sect2.subsect3" display-type="long">10.2.3.</ref>, and</text>
                                 </subclause>
                             </clause>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent6.clause2" letter="b">
