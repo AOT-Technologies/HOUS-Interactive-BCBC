@@ -2220,6 +2220,10 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
+        <amendment id="bc-153" sequence="2402" description="Delete introduction in Notes to Part 6">
+            <target type="child-element" parent-id="nbc.divB.part6.appendix" element-name="introduction" position="1"/>
+            <delete/>
+        </amendment>
         <amendment id="bc-136" sequence="2385" description="Correct reference at Table 4.5.1.1 row519">
             <target type="canonical-id" id="nbc.divB.part4.sect5.subsect1.art1.table1.row519"/>
             <replace preserve-references="false">
