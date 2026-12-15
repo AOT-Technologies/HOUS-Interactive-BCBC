@@ -2,7 +2,7 @@
  { "document_type" : "bc_building_code",
   "version" : "2020",
   "canonical_version" : "1.0",
-  "generated_timestamp" : "2026-12-15T16:12:39.9138708+05:30",
+  "generated_timestamp" : "2026-12-15T17:29:46.5827099+05:30",
   "metadata" : 
   { "title" : "National Building Code of Canada 2020",
    "subtitle" : "Volume 1",
@@ -274435,7 +274435,8 @@
                { "id" : "nbc.divBV2.part9.sect8.subsect1.art2.sent1",
                 "type" : "sentence",
                 "number" : 1,
-                "text" : "Where stairs, [REF:term:rmp:ramps] , landings, handrails or [REF:term:guard:guards] are installed in garages that serve a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:scnd-t:secondary suite] including their common spaces, the garage shall be considered to be part of the [REF:term:dwllng-n:dwelling unit] and the requirements for stairs, [REF:term:rmp:ramps] , landings, handrails and [REF:term:guard:guards] within [REF:term:dwllng-n:dwelling units] shall apply." } ] },
+                "source" : "bc",
+                "text" : "Where stairs, [REF:term:rmp:ramps] , landings, handrails or [REF:term:guard:guards] are installed in garages that serve a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces, the garage shall be considered to be part of the [REF:term:dwllng-n:dwelling unit] and the requirements for stairs, [REF:term:rmp:ramps] , landings, handrails and [REF:term:guard:guards] within [REF:term:dwllng-n:dwelling units] shall apply." } ] },
              
              { "id" : "nbc.divBV2.part9.sect8.subsect1.art3",
               "type" : "article",
@@ -274470,7 +274471,7 @@
                 "type" : "sentence",
                 "number" : 1,
                 "source" : "bc",
-                "text" : "Tactile attention indicators shall be installed in conformance with Article 3.3.1.19." } ] } ] },
+                "text" : "Tactile attention indicators shall be installed in conformance with [REF:internal:nbc.divB.part3.sect3.subsect1.art19:long]" } ] } ] },
            
            { "id" : "nbc.divBV2.part9.sect8.subsect2",
             "type" : "subsection",
@@ -274493,7 +274494,8 @@
                { "id" : "nbc.divBV2.part9.sect8.subsect2.art1.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "[REF:term:xt:Exit] stairs serving a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:scnd-t:secondary suite] including their common spaces shall have a width of not less than 860 mm." },
+                "source" : "bc",
+                "text" : "[REF:term:xt:Exit] stairs serving a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces shall have a width of not less than 860 mm." },
                
                { "id" : "nbc.divBV2.part9.sect8.subsect2.art1.sent3",
                 "type" : "sentence",
@@ -274528,7 +274530,7 @@
                 "type" : "sentence",
                 "number" : 1,
                 "source" : "bc",
-                "text" : "The clear height over stairs shall be measured vertically, over the clear width of the stair, from a straight line tangent to the tread and landing nosings to the lowest point above. (See [REF:internal:nbc.divB.part3.appendix.appnote155:long:Note A-3.4.3.4.] and Note A-9.5.3.1.)" },
+                "text" : "The clear height over stairs shall be measured vertically, over the clear width of the stair, from a straight line tangent to the tread and landing nosings to the lowest point above. (See [REF:internal:nbc.divB.part3.appendix.appnote155:long:Note A-3.4.3.4.] and [REF:internal:nbc.divBV2.part9.appendix.appnote16a:short:Note A-9.5.3.1.] )" },
                
                { "id" : "nbc.divBV2.part9.sect8.subsect2.art2.sent2",
                 "type" : "sentence",
@@ -274558,7 +274560,7 @@
               "type" : "article",
               "number" : 1,
               "title" : "Permitted Configurations",
-              "see_also" : "(See  Notes [REF:internal:nbc.divBV2.part9.appendix.appnote28:short] and [REF:internal:nbc.divBV2.part9.appendix.appnote29:long:A-9.8.4.] )",
+              "see_also" : "(See [REF:internal:nbc.divBV2.part9.appendix.appnote29:long:Note A-9.8.4.] )",
               "content" : 
               [ 
                { "id" : "nbc.divBV2.part9.sect8.subsect3.art1.sent1",
@@ -274583,7 +274585,8 @@
                { "id" : "nbc.divBV2.part9.sect8.subsect3.art1.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "Stairs within [REF:term:dwllng-n:dwelling units] and houses with a [REF:term:scnd-t:secondary suite] , including their common spaces, shall consist of",
+                "source" : "bc",
+                "text" : "Stairs within [REF:term:dwllng-n:dwelling units] and houses with a [REF:term:bc-scnd-t:secondary suite] , including their common spaces, shall consist of",
                 "clauses" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect8.subsect3.art1.sent2.clause1",
@@ -274682,15 +274685,14 @@
                 "table_notes" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect8.subsect4.art1.table1.note1",
-                  "vendor_id" : "et001049-2",
-                  "content" : "Private stairs are exterior and interior stairs that serve[LIST:bulleted]",
+                  "content" : "Private stairs are exterior and interior stairs that serve[LIST:alphabetic]",
                   "list" : 
-                  { "type" : "bulleted",
+                  { "type" : "alphabetic",
                    "items" : 
                    [ 
                     { "content" : "single [REF:term:dwllng-n:dwelling units] ," },
                     
-                    { "content" : "houses with a [REF:term:scnd-t:secondary suite] including their common spaces, or" },
+                    { "content" : "houses with a [REF:term:bc-scnd-t:secondary suite] including their common spaces, or" },
                     
                     { "content" : "garages that serve houses described in Clause a) or b)." } ] } },
                  
@@ -274827,15 +274829,14 @@
                 "table_notes" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect8.subsect4.art2.table1.note1",
-                  "vendor_id" : "et001231-1",
-                  "content" : "Private stairs are exterior and interior stairs that serve[LIST:bulleted]",
+                  "content" : "Private stairs are exterior and interior stairs that serve[LIST:alphabetic]",
                   "list" : 
-                  { "type" : "bulleted",
+                  { "type" : "alphabetic",
                    "items" : 
                    [ 
                     { "content" : "single [REF:term:dwllng-n:dwelling units] ," },
                     
-                    { "content" : "houses with a [REF:term:scnd-t:secondary suite] including their common spaces, or" },
+                    { "content" : "houses with a [REF:term:bc-scnd-t:secondary suite] including their common spaces, or" },
                     
                     { "content" : "garages that serve houses described in Clause a) or b)." } ] } },
                  
@@ -275136,7 +275137,8 @@
                  { "id" : "nbc.divBV2.part9.sect8.subsect4.art9.sent2.clause1",
                   "type" : "clause",
                   "letter" : "a",
-                  "text" : "interior and exterior stairs that serve a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:scnd-t:secondary suite] ," },
+                  "source" : "bc",
+                  "text" : "interior and exterior stairs that serve a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:bc-scnd-t:secondary suite] ," },
                  
                  { "id" : "nbc.divBV2.part9.sect8.subsect4.art9.sent2.clause2",
                   "type" : "clause",
@@ -275197,7 +275199,8 @@
                { "id" : "nbc.divBV2.part9.sect8.subsect5.art2.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "[REF:term:rmp:Ramps] serving a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:scnd-t:secondary suite] including their common spaces shall be not less than 860 mm wide." } ] },
+                "source" : "bc",
+                "text" : "[REF:term:rmp:Ramps] serving a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces shall be not less than 860 mm wide." } ] },
              
              { "id" : "nbc.divBV2.part9.sect8.subsect5.art3",
               "type" : "article",
@@ -275213,7 +275216,8 @@
                { "id" : "nbc.divBV2.part9.sect8.subsect5.art3.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "The clear height over [REF:term:rmp:ramps] serving a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:scnd-t:secondary suite] including their common spaces shall be not less than 1 950 mm." } ] },
+                "source" : "bc",
+                "text" : "The clear height over [REF:term:rmp:ramps] serving a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces shall be not less than 1 950 mm." } ] },
              
              { "id" : "nbc.divBV2.part9.sect8.subsect5.art4",
               "type" : "article",
@@ -275245,18 +275249,7 @@
                  { "id" : "nbc.divBV2.part9.sect8.subsect5.art4.sent1.clause4",
                   "type" : "clause",
                   "letter" : "d",
-                  "text" : "1 in 8 for all other [REF:term:ccpnc:occupancies] ." } ] } ] },
-             
-             { "id" : "nbc.divBV2.part9.sect8.subsect5.art5",
-              "type" : "article",
-              "number" : 5,
-              "title" : "Maximum Rise",
-              "content" : 
-              [ 
-               { "id" : "nbc.divBV2.part9.sect8.subsect5.art5.sent1",
-                "type" : "sentence",
-                "number" : 1,
-                "text" : "Where the slope of the [REF:term:rmp:ramp] is greater than 1 in 12, the maximum rise between floors or landings shall be 1 500 mm." } ] } ] },
+                  "text" : "1 in 8 for all other [REF:term:ccpnc:occupancies] ." } ] } ] } ] },
            
            { "id" : "nbc.divBV2.part9.sect8.subsect6",
             "type" : "subsection",
@@ -275447,7 +275440,8 @@
                { "id" : "nbc.divBV2.part9.sect8.subsect6.art4.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "The clear height over landings serving a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:scnd-t:secondary suite] including their common spaces shall be not less than 1 950 mm." } ] } ] },
+                "source" : "bc",
+                "text" : "The clear height over landings serving a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces shall be not less than 1 950 mm." } ] } ] },
            
            { "id" : "nbc.divBV2.part9.sect8.subsect7",
             "type" : "subsection",
@@ -275553,14 +275547,14 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "[REF:term:rmp:Ramps]< 1 100 mm Wide" } ],
+                       "value" : "[REF:term:rmp:Ramps] < 1 100 mm Wide" } ],
                      "colsep" : "1",
                      "rowsep" : "1" },
                     
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "[REF:term:rmp:Ramps]≥ 1 100 mm Wide" } ],
+                       "value" : "[REF:term:rmp:Ramps] ≥ 1 100 mm Wide" } ],
                      "colsep" : "1",
                      "rowsep" : "1" } ] },
                   
@@ -275626,7 +275620,7 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "Within a [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:scnd-t:secondary suite]" } ],
+                       "value" : "Within a [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:bc-scnd-t:secondary suite]" } ],
                      "colsep" : "1",
                      "rowsep" : "1" },
                     
@@ -275716,7 +275710,7 @@
                 "type" : "sentence",
                 "number" : 2,
                 "source" : "bc",
-                "text" : "Except where a stair or [REF:term:rmp:ramp] serves not more than two [REF:term:dwllng-n:dwelling units] , at least one handrail shall be located not more than 750 mm from the natural path of travel on the stair or [REF:term:rmp:ramp] . (See Note A-9.8.7.1.(2).)" },
+                "text" : "Except where a stair or [REF:term:rmp:ramp] serves not more than two [REF:term:dwllng-n:dwelling units] , at least one handrail shall be located not more than 750 mm from the natural path of travel on the stair or [REF:term:rmp:ramp] . (See [REF:internal:nbc.divBV2.part9.appendix.appnote34:short:Note A-9.8.7.1.(2).] )" },
                
                { "id" : "nbc.divBV2.part9.sect8.subsect7.art1.sent3",
                 "type" : "sentence",
@@ -275781,12 +275775,14 @@
                { "id" : "nbc.divBV2.part9.sect8.subsect7.art2.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "Except for stairs or [REF:term:rmp:ramps] serving a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:scnd-t:secondary suite] including their common spaces, at least one required handrail shall be continuous throughout the length of the stair or [REF:term:rmp:ramp] , including at the landing except where interrupted by doorways. (See [REF:internal:nbc.divB.part3.appendix.appnote162:long:Note A-3.4.6.5.(11)] .)" },
+                "source" : "bc",
+                "text" : "Except for stairs or [REF:term:rmp:ramps] serving a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces, at least one required handrail shall be continuous throughout the length of the stair or [REF:term:rmp:ramp] , including at the landing except where interrupted by doorways. (See [REF:internal:nbc.divB.part3.appendix.appnote162:long:Note A-3.4.6.5.(11)] .)" },
                
                { "id" : "nbc.divBV2.part9.sect8.subsect7.art2.sent3",
                 "type" : "sentence",
                 "number" : 3,
-                "text" : "For stairs or [REF:term:rmp:ramps] serving a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:scnd-t:secondary suite] including their common spaces, a handrail is permitted to start from a newel post or volute installed on the bottom tread." } ] },
+                "source" : "bc",
+                "text" : "For stairs or [REF:term:rmp:ramps] serving a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces, a handrail is permitted to start from a newel post or volute installed on the bottom tread." } ] },
              
              { "id" : "nbc.divBV2.part9.sect8.subsect7.art3",
               "type" : "article",
@@ -275802,7 +275798,8 @@
                { "id" : "nbc.divBV2.part9.sect8.subsect7.art3.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "Except for stairs and [REF:term:rmp:ramps] serving only one [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:scnd-t:secondary suite] including their common spaces, at least one handrail at the sides of a stair or [REF:term:rmp:ramp] shall extend horizontally not less than 300 mm beyond the top and bottom of each [REF:term:flght:flight] or [REF:term:rmp:ramp] . (See [REF:internal:nbc.divBV2.part9.appendix.appnote37:short] .)" } ] },
+                "source" : "bc",
+                "text" : "Except for stairs and [REF:term:rmp:ramps] serving only one [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces, at least one handrail at the sides of a stair or [REF:term:rmp:ramp] shall extend horizontally not less than 300 mm beyond the top and bottom of each [REF:term:flght:flight] or [REF:term:rmp:ramp] . (See [REF:internal:nbc.divBV2.part9.appendix.appnote37:short] .)" } ] },
              
              { "id" : "nbc.divBV2.part9.sect8.subsect7.art4",
               "type" : "article",
@@ -275901,7 +275898,8 @@
                { "id" : "nbc.divBV2.part9.sect8.subsect7.art7.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "Where exterior or interior handrails serving a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:scnd-t:secondary suite] including their common spaces are attached to wood studs or blocking, the attachment shall be deemed to comply with [REF:internal:nbc.divBV2.part9.sect8.subsect7.art7.sent1:short] , where",
+                "source" : "bc",
+                "text" : "Where exterior or interior handrails serving a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces are attached to wood studs or blocking, the attachment shall be deemed to comply with [REF:internal:nbc.divBV2.part9.sect8.subsect7.art7.sent1:short] , where",
                 "clauses" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect8.subsect7.art7.sent2.clause1",
@@ -276019,7 +276017,8 @@
                { "id" : "nbc.divBV2.part9.sect8.subsect8.art1.sent6",
                 "type" : "sentence",
                 "number" : 6,
-                "text" : "Except as provided in [REF:internal:nbc.divBV2.part9.sect8.subsect8.art1.sent7:short] , glazing installed over [REF:term:tr:stairs] , [REF:term:rmp:ramps] and landings that extends to less than 1 070 mm above the surface of the treads, [REF:term:rmp:ramp] or landing shall be",
+                "source" : "bc",
+                "text" : "Except as provided in [REF:internal:nbc.divBV2.part9.sect8.subsect8.art1.sent7:short] , glazing installed over stairs, [REF:term:rmp:ramps] and landings that extends to less than 1 070 mm above the surface of the treads, [REF:term:rmp:ramp] or landing shall be",
                 "clauses" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect8.subsect8.art1.sent6.clause1",
@@ -276036,7 +276035,7 @@
                 "type" : "sentence",
                 "number" : 7,
                 "source" : "bc",
-                "text" : "In [REF:term:dwllng-n:dwelling units] and houses with a [REF:term:bc-scnd-t:secondary suite] including their common spaces, glazing installed over [REF:term:tr:stairs] , [REF:term:rmp:ramps] and landings that extends to less than 900 mm above the surface of the treads, [REF:term:rmp:ramp] or landing shall be",
+                "text" : "In [REF:term:dwllng-n:dwelling units] and houses with a [REF:term:bc-scnd-t:secondary suite] including their common spaces, glazing installed over stairs, [REF:term:rmp:ramps] and landings that extends to less than 900 mm above the surface of the treads, [REF:term:rmp:ramp] or landing shall be",
                 "clauses" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect8.subsect8.art1.sent7.clause1",
@@ -276241,7 +276240,8 @@
                { "id" : "nbc.divBV2.part9.sect8.subsect8.art2.sent3",
                 "type" : "sentence",
                 "number" : 3,
-                "text" : "For [REF:term:guard:guards] within [REF:term:dwllng-n:dwelling units] and within houses with a [REF:term:scnd-t:secondary suite] including their common spaces and for exterior [REF:term:guard:guards] serving not more than two [REF:term:dwllng-n:dwelling units], where the width and spacing of balusters are such that three balusters can be engaged by a load imposed over a 300 mm width, the load shall be imposed so as to engage three balusters." },
+                "source" : "bc",
+                "text" : "For [REF:term:guard:guards] within [REF:term:dwllng-n:dwelling units] and within houses with a [REF:term:bc-scnd-t:secondary suite] including their common spaces and for exterior [REF:term:guard:guards] serving not more than two [REF:term:dwllng-n:dwelling units], where the width and spacing of balusters are such that three balusters can be engaged by a load imposed over a 300 mm width, the load shall be imposed so as to engage three balusters." },
                
                { "id" : "nbc.divBV2.part9.sect8.subsect8.art2.sent4",
                 "type" : "sentence",
@@ -276251,7 +276251,8 @@
                { "id" : "nbc.divBV2.part9.sect8.subsect8.art2.sent5",
                 "type" : "sentence",
                 "number" : 5,
-                "text" : "For [REF:term:guard:guards] within [REF:term:dwllng-n:dwelling units] and within houses with a [REF:term:scnd-t:secondary suite] including their common spaces and for exterior [REF:term:guard:guards] serving not more than two [REF:term:dwllng-n:dwelling units], [REF:internal:nbc.divBV2.part9.sect8.subsect8.art2.table1:long] need not apply where the [REF:term:guard:guard] construction used has been demonstrated to provide effective performance." } ] },
+                "source" : "bc",
+                "text" : "For [REF:term:guard:guards] within [REF:term:dwllng-n:dwelling units] and within houses with a [REF:term:bc-scnd-t:secondary suite] including their common spaces and for exterior [REF:term:guard:guards] serving not more than two [REF:term:dwllng-n:dwelling units], [REF:internal:nbc.divBV2.part9.sect8.subsect8.art2.table1:long] need not apply where the [REF:term:guard:guard] construction used has been demonstrated to provide effective performance." } ] },
              
              { "id" : "nbc.divBV2.part9.sect8.subsect8.art3",
               "type" : "article",
@@ -276268,12 +276269,14 @@
                { "id" : "nbc.divBV2.part9.sect8.subsect8.art3.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "All [REF:term:guard:guards] within [REF:term:dwllng-n:dwelling units] or within houses with a [REF:term:scnd-t:secondary suite] including their common spaces shall be not less than 900 mm high." },
+                "source" : "bc",
+                "text" : "All [REF:term:guard:guards] within [REF:term:dwllng-n:dwelling units] or within houses with a [REF:term:bc-scnd-t:secondary suite] including their common spaces shall be not less than 900 mm high." },
                
                { "id" : "nbc.divBV2.part9.sect8.subsect8.art3.sent3",
                 "type" : "sentence",
                 "number" : 3,
-                "text" : "Exterior [REF:term:guard:guards] serving not more than one [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:scnd-t:secondary suite] including their common spaces shall be not less than 900 mm high where the walking surface served by the [REF:term:guard:guard] is not more than 1 800 mm above the finished ground level." },
+                "source" : "bc",
+                "text" : "Exterior [REF:term:guard:guards] serving not more than one [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces shall be not less than 900 mm high where the walking surface served by the [REF:term:guard:guard] is not more than 1 800 mm above the finished ground level." },
                
                { "id" : "nbc.divBV2.part9.sect8.subsect8.art3.sent4",
                 "type" : "sentence",
@@ -276417,7 +276420,8 @@
                  { "id" : "nbc.divBV2.part9.sect8.subsect9.art1.sent1.clause1",
                   "type" : "clause",
                   "letter" : "a",
-                  "text" : "1.9 kPa for stairs and [REF:term:rmp:ramps] serving not more than one [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:scnd-t:secondary suite] including their common spaces, and" },
+                  "source" : "bc",
+                  "text" : "1.9 kPa for stairs and [REF:term:rmp:ramps] serving not more than one [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces, and" },
                  
                  { "id" : "nbc.divBV2.part9.sect8.subsect9.art1.sent1.clause2",
                   "type" : "clause",
@@ -276497,12 +276501,14 @@
                  { "id" : "nbc.divBV2.part9.sect8.subsect9.art4.sent1.clause4",
                   "type" : "clause",
                   "letter" : "d",
-                  "text" : "except as permitted in [REF:internal:nbc.divBV2.part9.sect8.subsect9.art4.sent2:short] , be spaced not more than 900 mm o.c. in stairs serving not more than one [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:scnd-t:secondary suite] including their common spaces, and 600 mm o.c. in other stairs." } ] },
+                  "source" : "bc",
+                  "text" : "except as permitted in [REF:internal:nbc.divBV2.part9.sect8.subsect9.art4.sent2:short] , be spaced not more than 900 mm o.c. in stairs serving not more than one [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces, and 600 mm o.c. in other stairs." } ] },
                
                { "id" : "nbc.divBV2.part9.sect8.subsect9.art4.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "For stairs serving not more than one [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:scnd-t:secondary suite] including their common spaces, where risers support the front portion of the tread, the space between stringers shall be not more than 1 200 mm." } ] },
+                "source" : "bc",
+                "text" : "For stairs serving not more than one [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces, where risers support the front portion of the tread, the space between stringers shall be not more than 1 200 mm." } ] },
              
              { "id" : "nbc.divBV2.part9.sect8.subsect9.art5",
               "type" : "article",
@@ -276534,7 +276540,8 @@
                { "id" : "nbc.divBV2.part9.sect8.subsect9.art6.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "Treads and landings of interior and exterior stairs and [REF:term:rmp:ramps] , other than those within [REF:term:dwllng-n:dwelling units] or within houses with a [REF:term:scnd-t:secondary suite] including their common spaces, shall have a slip-resistant finish or be provided with slip-resistant strips that extend not more than 1 mm above the surface." } ] } ] },
+                "source" : "bc",
+                "text" : "Treads and landings of interior and exterior stairs and [REF:term:rmp:ramps] , other than those within [REF:term:dwllng-n:dwelling units] or within houses with a [REF:term:bc-scnd-t:secondary suite] including their common spaces, shall have a slip-resistant finish or be provided with slip-resistant strips that extend not more than 1 mm above the surface." } ] } ] },
            
            { "id" : "nbc.divBV2.part9.sect8.subsect10",
             "type" : "subsection",
@@ -276729,7 +276736,8 @@
                { "id" : "nbc.divBV2.part9.sect9.subsect2.art4.sent1",
                 "type" : "sentence",
                 "number" : 1,
-                "text" : "Except for doors serving a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:scnd-t:secondary suite] including their common spaces, at least one door at every principal entrance to a [REF:term:bldng:building] providing access from the exterior at ground level shall be designed in accordance with the requirements for [REF:term:xt:exits] ." } ] } ] },
+                "source" : "bc",
+                "text" : "Except for doors serving a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces, at least one door at every principal entrance to a [REF:term:bldng:building] providing access from the exterior at ground level shall be designed in accordance with the requirements for [REF:term:xt:exits] ." } ] } ] },
            
            { "id" : "nbc.divBV2.part9.sect9.subsect3",
             "type" : "subsection",
@@ -276747,18 +276755,20 @@
                 "type" : "sentence",
                 "number" : 1,
                 "source" : "bc",
-                "text" : "Except as required by Sentences 9.9.3.3.(2) and 9.9.3.4.(3), this Subsection applies to every [REF:term:mn-f-gr:means of egress] except",
+                "text" : "Except as required by Sentences [REF:internal:nbc.divBV2.part9.sect9.subsect3.art3.sent2:number:9.9.3.3.(2)] and [REF:internal:nbc.divBV2.part9.sect9.subsect3.art4.sent3:number:9.9.3.4.(3)] , this Subsection applies to every [REF:term:mn-f-gr:means of egress] except",
                 "clauses" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect9.subsect3.art1.sent1.clause1",
                   "type" : "clause",
                   "letter" : "a",
-                  "text" : "[REF:term:xt:exits] that serve not more than one [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:scnd-t:secondary suite] including their common spaces, and" },
+                  "source" : "bc",
+                  "text" : "[REF:term:xt:exits] that serve not more than one [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces, and" },
                  
                  { "id" : "nbc.divBV2.part9.sect9.subsect3.art1.sent1.clause2",
                   "type" : "clause",
                   "letter" : "b",
-                  "text" : "[REF:term:cc-t-xt:access to exits] within [REF:term:dwllng-n:dwelling units] and within houses with a [REF:term:scnd-t:secondary suite] including their common spaces." } ] } ] },
+                  "source" : "bc",
+                  "text" : "[REF:term:cc-t-xt:access to exits] within [REF:term:dwllng-n:dwelling units] and within houses with a [REF:term:bc-scnd-t:secondary suite] including their common spaces." } ] } ] },
              
              { "id" : "nbc.divBV2.part9.sect9.subsect3.art2",
               "type" : "article",
@@ -276871,13 +276881,13 @@
                   "type" : "clause",
                   "letter" : "a",
                   "source" : "bc",
-                  "text" : "having a [REF:term:fr-rtnc-:fire-resistance rating] not less than 15 min where all [REF:term:mk-lrm:smoke alarms] within the house are of photo-electric type and interconnected as described in Clause 9.10.19.5.(2)(a)," },
+                  "text" : "having a [REF:term:fr-rtnc-:fire-resistance rating] not less than 15 min where all [REF:term:mk-lrm:smoke alarms] within the house are of photo-electric type and interconnected as described in [REF:internal:nbc.divBV2.part9.sect10.subsect19.art5.sent2.clause1:long] ," },
                  
                  { "id" : "nbc.divBV2.part9.sect9.subsect4.art2.sent2.clause2",
                   "type" : "clause",
                   "letter" : "b",
                   "source" : "bc",
-                  "text" : "having a [REF:term:fr-rtnc-:fire-resistance rating] not less than 30 min where additional [REF:term:mk-lrm:smoke alarms] of photo-electric type are installed and interconnected as described in Clause 9.10.19.5.(2)(b)," },
+                  "text" : "having a [REF:term:fr-rtnc-:fire-resistance rating] not less than 30 min where additional [REF:term:mk-lrm:smoke alarms] of photo-electric type are installed and interconnected as described in [REF:internal:nbc.divBV2.part9.sect10.subsect19.art5.sent2.clause2:long] ," },
                  
                  { "id" : "nbc.divBV2.part9.sect9.subsect4.art2.sent2.clause3",
                   "type" : "clause",
@@ -277282,7 +277292,7 @@
                 "type" : "sentence",
                 "number" : 3,
                 "source" : "bc",
-                "text" : "Doorways serving only a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:scnd-t:secondary suite] need not comply with  Sentences [REF:internal:nbc.divBV2.part9.sect9.subsect6.art2.sent1:short] and [REF:internal:nbc.divBV2.part9.sect9.subsect6.art2.sent2:short:(2)] . (See also [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1:long] )" },
+                "text" : "Doorways serving only a single [REF:term:dwllng-n:dwelling unit] or a house with a [REF:term:bc-scnd-t:secondary suite] need not comply with  Sentences [REF:internal:nbc.divBV2.part9.sect9.subsect6.art2.sent1:short] and [REF:internal:nbc.divBV2.part9.sect9.subsect6.art2.sent2:short:(2)] . (See also [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1:long] )" },
                
                { "id" : "nbc.divBV2.part9.sect9.subsect6.art2.sent4",
                 "type" : "sentence",
@@ -278216,6 +278226,7 @@
                { "id" : "nbc.divBV2.part9.sect9.subsect9.art3.sent3",
                 "type" : "sentence",
                 "number" : 3,
+                "revised" : true,
                 "source" : "bc",
                 "text" : "For [REF:term:dwllng-n:dwelling units] in a house with a [REF:term:bc-scnd-t:secondary suite] where an egress door from either [REF:term:dwllng-n:dwelling unit] opens onto a shared egress facility served by a single [REF:term:xt:exit] stairway or [REF:term:rmp:ramp] , other than as described in [REF:internal:nbc.divBV2.part9.sect9.subsect9.art3.sent2:short] , a second and separate [REF:term:mn-f-gr:means of egress] need not be provided if the [REF:term:bldng:building] is [REF:term:prnklrd:sprinklered] or if the [REF:term:dwllng-n:dwelling units] have separate and direct access from each [REF:term:tr:storey] to",
                 "clauses" : 
@@ -278230,7 +278241,48 @@
                   "type" : "clause",
                   "letter" : "b",
                   "source" : "bc",
-                  "text" : "an openable window conforming to  Clauses [REF:internal:nbc.divBV2.part9.sect9.subsect9.art1.sent2.clause1:long] and [REF:internal:nbc.divBV2.part9.sect9.subsect9.art1.sent2.clause2:medium:(b)] ." } ] } ] } ] },
+                  "text" : "an openable window conforming to  Clauses [REF:internal:nbc.divBV2.part9.sect9.subsect9.art1.sent2.clause1:long] and [REF:internal:nbc.divBV2.part9.sect9.subsect9.art1.sent2.clause2:medium:(b)] ." } ],
+                "revisions" : 
+                [ 
+                 { "type" : "original",
+                  "effective_date" : "2024-03-08",
+                  "text" : "For [REF:term:dwllng-n:dwelling units] in a house with a secondary suite where an egress door from either [REF:term:dwllng-n:dwelling unit] opens onto a shared egress facility served by a single [REF:term:xt:exit] stairway or ramp, other than as described in [REF:internal:nbc.divBV2.part9.sect9.subsect9.art3.sent2:short] , a second and separate [REF:term:mn-f-gr:means of egress] need not be provided if the [REF:term:bldng:building] is [REF:term:prnklrd:sprinklered] or if the [REF:term:dwllng-n:dwelling units] have separate and direct access from each [REF:term:tr:storey] to",
+                  "clauses" : 
+                  [ 
+                   { "id" : "nbc.divBV2.part9.sect9.subsect9.art3.sent3.clause1",
+                    "type" : "clause",
+                    "letter" : "a",
+                    "source" : "bc",
+                    "text" : "a balcony, or" },
+                   
+                   { "id" : "nbc.divBV2.part9.sect9.subsect9.art3.sent3.clause2",
+                    "type" : "clause",
+                    "letter" : "b",
+                    "source" : "bc",
+                    "text" : "an openable window conforming to  Clauses [REF:internal:nbc.divBV2.part9.sect9.subsect9.art1.sent2.clause1:long] and [REF:internal:nbc.divBV2.part9.sect9.subsect9.art1.sent2.clause2:medium:(b)] ." } ] },
+                 
+                 { "type" : "revision",
+                  "revision_type" : "amendment",
+                  "revision_id" : "bc-mo-2024-06-187",
+                  "sequence" : 1,
+                  "effective_date" : "2025-06-16",
+                  "status" : "current",
+                  "text" : "For [REF:term:dwllng-n:dwelling units] in a house with a [REF:term:bc-scnd-t:secondary suite] where an egress door from either [REF:term:dwllng-n:dwelling unit] opens onto a shared egress facility served by a single [REF:term:xt:exit] stairway or [REF:term:rmp:ramp] , other than as described in [REF:internal:nbc.divBV2.part9.sect9.subsect9.art3.sent2:short] , a second and separate [REF:term:mn-f-gr:means of egress] need not be provided if the [REF:term:bldng:building] is [REF:term:prnklrd:sprinklered] or if the [REF:term:dwllng-n:dwelling units] have separate and direct access from each [REF:term:tr:storey] to",
+                  "clauses" : 
+                  [ 
+                   { "id" : "nbc.divBV2.part9.sect9.subsect9.art3.sent3.clause1",
+                    "type" : "clause",
+                    "letter" : "a",
+                    "source" : "bc",
+                    "text" : "a balcony, or" },
+                   
+                   { "id" : "nbc.divBV2.part9.sect9.subsect9.art3.sent3.clause2",
+                    "type" : "clause",
+                    "letter" : "b",
+                    "source" : "bc",
+                    "text" : "an openable window conforming to  Clauses [REF:internal:nbc.divBV2.part9.sect9.subsect9.art1.sent2.clause1:long] and [REF:internal:nbc.divBV2.part9.sect9.subsect9.art1.sent2.clause2:medium:(b)] ." } ],
+                  "change_summary" : "Amended Sentence 9.9.9.3.(3) by striking out \"secondary suite\" and \"ramp\" and substituting \"secondary suite\" and \"ramp\"",
+                  "note" : "Ministerial Order BA 2024 06" } ] } ] } ] },
            
            { "id" : "nbc.divBV2.part9.sect9.subsect10",
             "type" : "subsection",
@@ -368479,68 +368531,6 @@
                      [ 
                       { "type" : "text",
                        "value" : "[ [REF:functional-statement:fs30] - [REF:sub-objective:nbc-obj-os3.1] ] [ [REF:functional-statement:fs10] - [REF:sub-objective:nbc-obj-os3.7] ]" } ] } ] },
-                  
-                  { "id" : "nbc.divBV2.part9.sect38.subsect1.art1.table1.row393",
-                   "type" : "body_row",
-                   "revised" : true,
-                   "cells" : 
-                   [  ],
-                   "revisions" : 
-                   [ 
-                    { "type" : "original",
-                     "effective_date" : "2024-03-08",
-                     "cells" : 
-                     [ 
-                      { "content" : 
-                       [ 
-                        { "type" : "text",
-                         "value" : "[REF:internal:nbc.divBV2.part9.sect8.subsect5.art5:title]" } ],
-                       "colspan" : 2 } ] },
-                    
-                    { "type" : "revision",
-                     "revision_type" : "amendment",
-                     "revision_id" : "bc-mo-2024-06-134",
-                     "sequence" : 1,
-                     "effective_date" : "2025-06-16",
-                     "status" : "current",
-                     "deleted" : true,
-                     "cells" : 
-                     [  ],
-                     "change_summary" : "Row deleted - Article 9.8.5.5. entry removed from table",
-                     "note" : "Ministerial Order BA 2024 06" } ] },
-                  
-                  { "id" : "nbc.divBV2.part9.sect38.subsect1.art1.table1.row394",
-                   "type" : "body_row",
-                   "revised" : true,
-                   "cells" : 
-                   [  ],
-                   "revisions" : 
-                   [ 
-                    { "type" : "original",
-                     "effective_date" : "2024-03-08",
-                     "cells" : 
-                     [ 
-                      { "content" : 
-                       [ 
-                        { "type" : "text",
-                         "value" : "[REF:internal:nbc.divBV2.part9.sect8.subsect5.art5.sent1:shortNum]" } ] },
-                      
-                      { "content" : 
-                       [ 
-                        { "type" : "text",
-                         "value" : "[ [REF:functional-statement:fs30] - [REF:sub-objective:nbc-obj-os3.1] ]" } ] } ] },
-                    
-                    { "type" : "revision",
-                     "revision_type" : "amendment",
-                     "revision_id" : "bc-mo-2024-06-135",
-                     "sequence" : 1,
-                     "effective_date" : "2025-06-16",
-                     "status" : "current",
-                     "deleted" : true,
-                     "cells" : 
-                     [  ],
-                     "change_summary" : "Row deleted - Article 9.8.5.5. sentence entry removed from table",
-                     "note" : "Ministerial Order BA 2024 06" } ] },
                   
                   { "id" : "nbc.divBV2.part9.sect38.subsect1.art1.table1.row395",
                    "type" : "body_row",
@@ -622622,6 +622612,22 @@
     "change_summary" : "Amended Sentence 9.7.5.2.(2) by repealing and substituting with new content about door security requirements",
     "note" : "Ministerial Order BA 2024 06" },
    
+   { "location_id" : "nbc.divBV2.part9.sect9.subsect9.art3.sent3",
+    "type" : "original",
+    "effective_date" : "2024-03-08",
+    "content" : "For [REF:term:dwllng-n:dwelling units] in a house with a secondary suite where an egress door from either [REF:term:dwllng-n:dwelling unit] opens onto a shared egress facility served by a single [REF:term:xt:exit] stairway or ramp, other than as described in [REF:internal:nbc.divBV2.part9.sect9.subsect9.art3.sent2:short] , a second and separate [REF:term:mn-f-gr:means of egress] need not be provided if the [REF:term:bldng:building] is [REF:term:prnklrd:sprinklered] or if the [REF:term:dwllng-n:dwelling units] have separate and direct access from each [REF:term:tr:storey] toa balcony, oran openable window conforming to  Clauses [REF:internal:nbc.divBV2.part9.sect9.subsect9.art1.sent2.clause1:long] and [REF:internal:nbc.divBV2.part9.sect9.subsect9.art1.sent2.clause2:medium:(b)] ." },
+   
+   { "location_id" : "nbc.divBV2.part9.sect9.subsect9.art3.sent3",
+    "type" : "revision",
+    "revision_type" : "amendment",
+    "revision_id" : "bc-mo-2024-06-187",
+    "sequence" : 1,
+    "effective_date" : "2025-06-16",
+    "status" : "current",
+    "content" : "For [REF:term:dwllng-n:dwelling units] in a house with a [REF:term:bc-scnd-t:secondary suite] where an egress door from either [REF:term:dwllng-n:dwelling unit] opens onto a shared egress facility served by a single [REF:term:xt:exit] stairway or [REF:term:rmp:ramp] , other than as described in [REF:internal:nbc.divBV2.part9.sect9.subsect9.art3.sent2:short] , a second and separate [REF:term:mn-f-gr:means of egress] need not be provided if the [REF:term:bldng:building] is [REF:term:prnklrd:sprinklered] or if the [REF:term:dwllng-n:dwelling units] have separate and direct access from each [REF:term:tr:storey] toa balcony, oran openable window conforming to  Clauses [REF:internal:nbc.divBV2.part9.sect9.subsect9.art1.sent2.clause1:long] and [REF:internal:nbc.divBV2.part9.sect9.subsect9.art1.sent2.clause2:medium:(b)] .",
+    "change_summary" : "Amended Sentence 9.9.9.3.(3) by striking out \"secondary suite\" and \"ramp\" and substituting \"secondary suite\" and \"ramp\"",
+    "note" : "Ministerial Order BA 2024 06" },
+   
    { "location_id" : "nbc.divBV2.part9.sect10.subsect1.art3.sent12",
     "type" : "original",
     "effective_date" : "2024-03-08",
@@ -623420,38 +623426,6 @@
     "status" : "current",
     "content" : "0.0786 kgCO_{2}e\/kWh for wood fuel.",
     "change_summary" : "Struck out \"kg CO2e\/kWh\" and substituted \"kgCO₂e\/kWh\"",
-    "note" : "Ministerial Order BA 2024 06" },
-   
-   { "location_id" : "nbc.divBV2.part9.sect38.subsect1.art1.table1.row393",
-    "type" : "original",
-    "effective_date" : "2024-03-08",
-    "content" : "[REF:internal:nbc.divBV2.part9.sect8.subsect5.art5:title]" },
-   
-   { "location_id" : "nbc.divBV2.part9.sect38.subsect1.art1.table1.row393",
-    "type" : "revision",
-    "revision_type" : "amendment",
-    "revision_id" : "bc-mo-2024-06-134",
-    "sequence" : 1,
-    "effective_date" : "2025-06-16",
-    "status" : "current",
-    "content" : "",
-    "change_summary" : "Row deleted - Article 9.8.5.5. entry removed from table",
-    "note" : "Ministerial Order BA 2024 06" },
-   
-   { "location_id" : "nbc.divBV2.part9.sect38.subsect1.art1.table1.row394",
-    "type" : "original",
-    "effective_date" : "2024-03-08",
-    "content" : "[REF:internal:nbc.divBV2.part9.sect8.subsect5.art5.sent1:shortNum][ [REF:functional-statement:fs30] - [REF:sub-objective:nbc-obj-os3.1] ]" },
-   
-   { "location_id" : "nbc.divBV2.part9.sect38.subsect1.art1.table1.row394",
-    "type" : "revision",
-    "revision_type" : "amendment",
-    "revision_id" : "bc-mo-2024-06-135",
-    "sequence" : 1,
-    "effective_date" : "2025-06-16",
-    "status" : "current",
-    "content" : "",
-    "change_summary" : "Row deleted - Article 9.8.5.5. sentence entry removed from table",
     "note" : "Ministerial Order BA 2024 06" },
    
    { "location_id" : "nbc.divBV2.part9.sect38.subsect1.art1.table1.row644",
@@ -629431,8 +629405,8 @@
    "total_divisions" : 4,
    "total_parts" : 15,
    "total_sections" : 100,
-   "total_articles" : 2021,
-   "total_sentences" : 5167,
+   "total_articles" : 2020,
+   "total_sentences" : 5166,
    "total_tables" : 350,
    "total_figures" : 325,
    "total_spectables" : 2,

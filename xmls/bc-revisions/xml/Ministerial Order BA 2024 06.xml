@@ -7918,5 +7918,34 @@ Spaces within Buildings
       </replace>
     </amendment>
 
+    <amendment id="bc-mo-2024-06-187" sequence="4155"
+               description="Correct formatting at Sentence 9.9.9.3.(3)">
+      <target type="canonical-id" id="nbc.divBV2.part9.sect9.subsect9.art3.sent3"/>
+      <replace preserve-references="false">
+        <new-content source="bc">
+          <sentence xml:id="nbc.divBV2.part9.sect9.subsect9.art3.sent3" number="3" revised="yes">
+            <revision-history>
+              <original effective-date="2024-03-08">
+              </original>
+              <revision seq="1" type="amendment" effective-date="2025-06-16"
+                        id="bc-mo-2024-06-187" status="current">
+                <content>
+                  <text>For <ref type="term" target="dwllng-n">dwelling units</ref> in a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> where an egress door from either <ref type="term" target="dwllng-n">dwelling unit</ref> opens onto a shared egress facility served by a single <ref type="term" target="xt">exit</ref> stairway or <ref type="term" target="rmp">ramp</ref>, other than as described in <ref type="internal" target="nbc.divBV2.part9.sect9.subsect9.art3.sent2" display-type="short"/>, a second and separate <ref type="term" target="mn-f-gr">means of egress</ref> need not be provided if the <ref type="term" target="bldng">building</ref> is <ref type="term" target="prnklrd">sprinklered</ref> or if the <ref type="term" target="dwllng-n">dwelling units</ref> have separate and direct access from each <ref type="term" target="tr">storey</ref> to</text>
+                  <clause xml:id="nbc.divBV2.part9.sect9.subsect9.art3.sent3.clause1" letter="a">
+                    <text>a balcony, or</text>
+                  </clause>
+                  <clause xml:id="nbc.divBV2.part9.sect9.subsect9.art3.sent3.clause2" letter="b">
+                    <text>an openable window conforming to <ref type="internal" target="nbc.divBV2.part9.sect9.subsect9.art1.sent2.clause1" display-type="long" pretext="Clauses"/> and <ref type="internal" target="nbc.divBV2.part9.sect9.subsect9.art1.sent2.clause2" display-type="medium"/>.</text>
+                  </clause>
+                </content>
+                <change-summary>Amended Sentence 9.9.9.3.(3) by striking out "secondary suite" and "ramp" and substituting "secondary suite" and "ramp"</change-summary>
+                <note>Ministerial Order BA 2024 06</note>
+              </revision>
+            </revision-history>
+          </sentence>
+        </new-content>
+      </replace>
+    </amendment>
+
   </amendments>
 </bc-overlay>
