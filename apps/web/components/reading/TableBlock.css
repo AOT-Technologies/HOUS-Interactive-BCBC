@@ -436,11 +436,15 @@
 .table-block[id="nbc.divBV2.part9.spectables2.table5"] thead > tr:nth-child(3) > :nth-child(3) .cross-reference-link {
   font-weight: var(--typography-font-weights-regular, 400);
 }
-.table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] thead > tr:nth-child(1) > :nth-child(2) .cross-reference-link,
-.table-block[id="nbc.divBV2.part9.sect10.subsect2.art1.table1"] thead > tr:nth-child(1) > :nth-child(3) .cross-reference-link {
+.table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] thead > tr:nth-child(1) > :nth-child(2) .cross-reference-link {
   font-size: 0.75em;
   line-height: 0;
   vertical-align: super;
+}
+.table-block[id="nbc.divBV2.part9.sect10.subsect2.art1.table1"] thead > tr:nth-child(1) > :nth-child(3) .cross-reference-link {
+  font-size: 0.45em;
+  line-height: 0;
+  vertical-align: 0.35em;
 }
 .table-block[id="nbc.divB.part5.sect10.subsect1.art1.table1"] thead > tr:nth-child(1) > :nth-child(2) .cross-reference-link,
 .table-block[id="nbc.divB.part4.sect5.subsect1.art1.table1"] thead > tr:nth-child(1) > :nth-child(2) .cross-reference-link,
