@@ -613,7 +613,7 @@ incorporate a thermal break.</find>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <text>are required to have a <ref type="term" target="fr-prtn">fire-protection rating</ref>.</text>
+                        <text>are required to have a <ref type="term" target="fr-prtct">fire-protection rating</ref>.</text>
                     </new-content>
                 </element-replace>
             </modify>
@@ -2184,7 +2184,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                     <article xml:id="nbc.divBV2.part9.sect10.subsect2.art5" number="5">
                         <title>Group A, Division 2, Low Occupant Load</title>
                         <sentence xml:id="nbc.divBV2.part9.sect10.subsect2.art5.sent1" number="1">
-                            <text>This Part may apply to a Group A, Division 2 <ref type="term" target="mbl-ccpn">assembly occupancy</ref> that is permitted by <ref type="internal" target="nbc.divB.part3.sect1.subsect2.art7" display-type="long"/> to be classified as a Group D, <ref type="term" target="bn-nd-pr">business and personal services occupancy</ref>, provided the <ref type="term" target="bldng">building</ref> in which the <ref type="term" target="mbl-ccpn">assembly occupancy</ref> is located complies with <ref type="internal" target="nbc.divA.part1.sect3.subsect3.art3.sent1" display-type="long"/> of Division A. (See Note A-3.1.2.7.)</text>
+                            <text>This Part may apply to a Group A, Division 2 <ref type="term" target="mbl-ccpn">assembly occupancy</ref> that is permitted by <ref type="internal" target="nbc.divB.part3.sect1.subsect2.art7" display-type="long"/> to be classified as a Group D, <ref type="term" target="bn-nd-pr">business and personal services occupancy</ref>, provided the <ref type="term" target="bldng">building</ref> in which the <ref type="term" target="mbl-ccpn">assembly occupancy</ref> is located complies with <ref type="internal" target="nbc.divA.part1.sect3.subsect3.art3.sent1" display-type="long"/> of Division A. (See <ref type="internal" target="nbc.divB.part3.appendix.appnote.a3.1.2.7" display-type="short">Note A-3.1.2.7.</ref>)</text>
                         </sentence>
                     </article>
                 </new-content>
@@ -2218,12 +2218,11 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                    description="Add note reference to Article 9.10.3.1.(1)(c)">
             <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect3.art1.sent1.clause3"/>
             <modify>
-                <text-change xpath-within-target="text()">
-                    <find-replace>
-                        <find>.</find>
-                        <replace>. (See Note A-9.10.3.1.(1)(c).)</replace>
-                    </find-replace>
-                </text-change>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>the construction specifications presented in <ref type="internal" target="nbc.divBV2.part9.spectables1.table1" display-type="long" pretext="Tables"/> <ref type="internal" target="nbc.divBV2.part9.spectables1.table2" display-type="long" pretext="and"/>. (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote57" display-type="short">Note A-9.10.3.1.(1)(c)</ref>.)</text>
+                    </new-content>
+                </element-replace>
             </modify>
         </amendment>
         
@@ -2260,7 +2259,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         <clause xml:id="nbc.divBV2.part9.sect10.subsect3.art1.sent3.clause3" letter="c">
                             <text>stud spaces of</text>
                             <subclause xml:id="nbc.divBV2.part9.sect10.subsect3.art1.sent3.clause3.subclause1" number="1">
-                                <text><ref type="term" target="ldbrng">non-loadbearing</ref> assemblies filled with preformed insulation of glass fibres conforming to <ref type="standard" target="ulcs702" ref-style="notitle"/>, "Standard for Mineral Fibre Thermal Insulation for Buildings, Part 1: Material Specification," having a mass per unit area of not less than <measurement units="metric">0.6 kg/m<super>2</super></measurement> of wall surface, and</text>
+                                <text><emphasis style="italic">non-loadbearing</emphasis> assemblies filled with preformed insulation of glass fibres conforming to <ref type="standard" target="ulcs702" ref-style="notitle"/>, "Standard for Mineral Fibre Thermal Insulation for Buildings, Part 1: Material Specification," having a mass per unit area of not less than <measurement units="metric">0.6 kg/m<super>2</super></measurement> of wall surface, and</text>
                             </subclause>
                             <subclause xml:id="nbc.divBV2.part9.sect10.subsect3.art1.sent3.clause3.subclause2" number="2">
                                 <text><ref type="term" target="ldbrng">loadbearing</ref> assemblies filled with preformed insulation of rock or slag fibres conforming to <ref type="standard" target="ulcs702" ref-style="notitle"/>, "Standard for Mineral Fibre Thermal Insulation for Buildings, Part 1: Material Specification," having a mass per unit area of not less than <measurement units="metric">1.22 kg/m<super>2</super></measurement> of wall surface, or filled with insulation of cellulose fibres conforming to <ref type="standard" target="ulcs703" ref-style="notitle"/>, "Standard for Cellulose Fibre Insulation (CFI) for Buildings," having a density of not less than <measurement units="metric">50 kg/m<super>3</super></measurement>,</text>
@@ -2448,7 +2447,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         <clause xml:id="nbc.divBV2.part9.sect10.subsect9.art3.sent2.clause2" letter="b">
                             <text>have a self-closing device.</text>
                         </clause>
-                        <see-also xml:id="nbc.divBV2.part9.sect10.subsect9.art3.sent2.seealso">(See <ref type="internal" target="nbc.divBV2.part9.sect10.subsect13" display-type="long"/> and Note A-9.10.9.3.(2).)</see-also>
+                        <see-also xml:id="nbc.divBV2.part9.sect10.subsect9.art3.sent2.seealso">(See <ref type="internal" target="nbc.divBV2.part9.sect10.subsect13" display-type="long"/> and <ref type="internal" target="nbc.divBV2.part9.appendix.appnote61" display-type="short">Note A-9.10.9.3.(2).</ref>)</see-also>
                     </sentence>
                 </new-content>
             </replace>
@@ -9206,7 +9205,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
         <!-- Amendment 182: Add sentences (5) and (6) to Article 9.23.13.7     -->
         <!-- Article 9.23.13.7.(5)(6) - Additional spacing and gypsum provisions -->
         <!-- ================================================================== -->
-        <amendment id="bc-182" sequence="180"
+        <amendment id="bc-182" sequence="180.01"
                    description="Add sentences (5) and (6) for spacing and gypsum board provisions to Article 9.23.13.7">
             <target type="position" 
                     parent-id="nbc.divBV2.part9.sect23.subsect13.art7"
@@ -10239,7 +10238,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 </element-replace>
             </modify>
         </amendment>
-        <amendment id="bc-487" sequence="203"
+        <amendment id="bc-487" sequence="203.01"
                    description="Clause wording of Article 9.23.16.5 as in the BC Building Code">
             <target type="canonical-id" id="nbc.divBV2.part9.sect23.subsect16.art5.sent2.clause2"/>
             <modify>
@@ -10250,7 +10249,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 </element-replace>
             </modify>
         </amendment>
-        <amendment id="bc-488" sequence="203"
+        <amendment id="bc-488" sequence="203.02"
                    description="Clause wording of Article 9.23.16.5 as in the BC Building Code">
             <target type="canonical-id" id="nbc.divBV2.part9.sect23.subsect16.art5.sent3.clause1"/>
             <modify>
@@ -10261,7 +10260,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 </element-replace>
             </modify>
         </amendment>
-        <amendment id="bc-489" sequence="203"
+        <amendment id="bc-489" sequence="203.03"
                    description="Clause wording of Article 9.23.16.5 as in the BC Building Code">
             <target type="canonical-id" id="nbc.divBV2.part9.sect23.subsect16.art5.sent3.clause2"/>
             <modify>
@@ -11617,7 +11616,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent6.clause1" letter="a">
                                 <text>services a <ref type="term" target="dwllng-n">dwelling unit</ref> that</text>
                                 <subclause xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent6.clause1.subclause1" number="1">
-                                    <text>is located where the January design temperature, on a 2.5% basis determined in conformance with <ref type="internal" target="nbc.divA.sect1.subsect1.art3.sent1" display-type="long">Article 1.1.3.1.</ref>, is greater than −20°C,</text>
+                                    <text>is located where the January design temperature, on a 2.5% basis determined in conformance with <ref type="internal" target="nbc.divB.part1.sect1.subsect3.art1" display-type="long">Article 1.1.3.1.</ref>, is greater than −20°C,</text>
                                 </subclause>
                                 <subclause xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent6.clause1.subclause2" number="2">
                                     <text>has only 1 <ref type="term" target="tr">storey</ref> and a <ref type="term" target="flr-r">floor area</ref> of less than <measurement units="metric">168 m<super>2</super></measurement> within the <ref type="term" target="bldng-r">building envelope</ref> (see Note A-9.32.3.4.(6)(a)(ii)),</text>
@@ -11626,7 +11625,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                     <text>does not have a ducted forced-air heating system, and</text>
                                 </subclause>
                                 <subclause xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent6.clause1.subclause4" number="4">
-                                    <text>except for a <ref type="term" target="bc-scnd-t">secondary suite</ref>, is not located in a <ref type="term" target="bldng">building</ref> conforming to <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long">Subsection 9.36.6.</ref> or <ref type="internal" target="nbc.divBV2.part2.sect2.subsect3" display-type="long">10.2.3.</ref>, and</text>
+                                    <text>except for a <ref type="term" target="bc-scnd-t">secondary suite</ref>, is not located in a <ref type="term" target="bldng">building</ref> conforming to <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long">Subsection 9.36.6.</ref> or <ref type="internal" target="nbc.divB.part10.sect2.subsect3" display-type="long">10.2.3.</ref>, and</text>
                                 </subclause>
                             </clause>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent6.clause2" letter="b">
@@ -18382,6 +18381,44 @@ channels on one side spaced 400 mm or 600 mm o.c.• 1 layer of gypsum board o
                 <element-replace element="text">
                     <new-content source="bc">
                         <text>Doors serving a single <ref type="term" target="dwllng-n">dwelling unit</ref> need not comply with <ref type="internal" target="nbc.divBV2.part9.sect9.subsect6.art1.sent2" display-type="short" pretext="Sentences"/> <ref type="internal" target="nbc.divBV2.part9.sect9.subsect6.art1.sent3" display-type="short" pretext="and"/>.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1033" sequence="2347"
+                   description="Delete row B-4 in Table 9.10.2.1.">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect2.art1.table1.row2"/>
+            <delete/>
+        </amendment>
+        <amendment id="bc-1034" sequence="2348"
+                   description="Sentence 9.10.8.3.(2): secondary suite links to the BC definition">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect8.art3.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Light-frame walls, columns, arches and beams as well as <ref type="term" target="ldbrng">loadbearing</ref> steel elements that support floors between <ref type="term" target="dwllng-n">dwelling units</ref> in a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces shall be protected by not less than <measurement units="metric">12.7 mm</measurement> thick gypsum board. (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote59" display-type="short"/>.)</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1035" sequence="2349"
+                   description="Sentence 9.10.9.4.(2): secondary suite links to the BC definition">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect9.art4.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Floor assemblies contained within <ref type="term" target="dwllng-n">dwelling units</ref> and  within houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref> need not be constructed as <ref type="term" target="fr-prtn">fire separations</ref>.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1036" sequence="2350"
+                   description="Correct reference at Clause 9.10.9.7.(2)(a)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect9.art7.sent2.clause1"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>the piping is <ref type="term" target="ncmbtbl">noncombustible</ref> and the penetration is protected in accordance with <ref type="internal" target="nbc.divBV2.part9.sect10.subsect9.art6.sent1" display-type="long"/>, or</text>
                     </new-content>
                 </element-replace>
             </modify>
