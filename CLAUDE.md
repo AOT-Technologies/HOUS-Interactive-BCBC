@@ -47,11 +47,12 @@ The client reviews every delivery with their `amendment-review` checker. `F:\Son
 
 **Amendment ids**
 - Series per Part, zero-padded to 3 digits: `bc-NNN`; Part 1 `bc-p1-NNN`; Part 2 `bc-part2-NNN`; Ministerial Orders `bc-mo-YYYY-NN-NNN` (YYYY and NN from the MO file name). All files of a Part share one series (Part 3 FIN_1 + FIN_2, Part 9 FIN_1 to FIN_4).
-- A new id is exactly the next number after the series maximum (max+1, max+2, ...). Part 9 ends at `bc-1035`, Part 3 at `bc-674`. Never jump to a far-off range such as `bc-2xxx` (client review 2026-12-14: `bc-2600` had to be `bc-1029`).
+- A new id is exactly the next number after the series maximum (max+1, max+2, ...). Part 9 ends at `bc-1049`, Part 3 at `bc-674` (2026-12-15). Never jump to a far-off range such as `bc-2xxx` (client review 2026-12-14: `bc-2600` had to be `bc-1029`).
 - Take the number after merging the latest `develop` and after checking the client's latest repo: amendments added on other branches, and ids the client assigned in their repo (`bc-1023` to `bc-1028` in Part 9), use numbers too.
 - After a merge, check the ids teammates added: ids not yet delivered to the client that break the series are renumbered to continue it.
 - No suffixes or custom styles (`bc-153-1`, `bc-018-t1`, `bc-NNNa`, `bc-custom-`, `bc-qa-`, `bc-autofix-`): a split gets new plain numbers.
 - Never renumber or rename an id the client already has; the ids link to the Word source and earlier reports (client review 2026-12-11: the 320-id Part 9 rename was reverted).
+- One exception: an id used twice in a Part is an error even when the client's original data already repeated it. Renumber the copy in the later file to the next free number and keep its `sequence` (client review 2026-12-15: Part 9 `bc-341`/`bc-342` in FIN_2 and FIN_3; 13 repeats renumbered to `bc-1037` to `bc-1049`). List each old and new id in the deployment report.
 
 **Amendment XML**
 - Attribute order `id`, `sequence`, `description`. `sequence` is a number (decimals such as `78.1` are fine), unique in its file, 1000 or more in MO files; place the amendment next to related ones in sequence order.
@@ -77,5 +78,6 @@ The client reviews every delivery with their `amendment-review` checker. `F:\Son
 **Files and delivery**
 - The repo stores LF; this PC checks out CRLF. Never copy files to the client by hand: `make-release.sh` writes LF (client review 2026-12-11: 46,049 CRLF diff lines). Keep the UTF-8 BOM as it was; no tabs or trailing spaces on added lines.
 - Never commit anything under the pipeline's `output/`.
+- A deployment report goes to `F:\Sonia\Projects\BC_Building\releases\DEPLOYMENT-REPORTS\<batch>.md`, not into the release folder. It covers changes by ticket, amendments (new, changed and renamed ids), files, and notes for the reviewer.
 - Prefer changing existing files over adding new ones; tell the reviewer when a new file is unavoidable.
 - Commit message: one line, `<ticket no>: <short summary>`, e.g. `BBC-382: Left-align Table 3.6.3.1. as in the PDF`. No `AOT:` prefix and no body. Several tickets: `BBC-381, BBC-382: ...`.
