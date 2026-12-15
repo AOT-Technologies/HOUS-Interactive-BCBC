@@ -1455,7 +1455,7 @@ shall turn through an angle of</find>
                                 </thead>
                                 <tbody>
                                     <row xml:id="nbc.divBV2.part9.sect8.subsect7.art1.table1.row5" valign="middle">
-                                        <entry colsep="1" rowsep="1">Within a <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="scnd-t">secondary suite</ref></entry>
+                                        <entry colsep="1" rowsep="1">Within a <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref></entry>
                                         <entry colsep="1" rowsep="1">1</entry>
                                         <entry colsep="1" rowsep="1">1</entry>
                                         <entry colsep="1" rowsep="1">1</entry>
@@ -16396,7 +16396,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                     <sentence xml:id="nbc.divBV2.part9.sect9.subsect6.art2.sent3"
                                                    number="3"
                                                    vendor-id="es008205">
-                        <text>Doorways serving only a single <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="scnd-t">secondary suite</ref> need
+                        <text>Doorways serving only a single <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> need
                     not comply with <ref type="internal"
                                                     target="nbc.divBV2.part9.sect9.subsect6.art2.sent1"
                                                     display-type="short"
@@ -18471,7 +18471,249 @@ channels on one side spaced 400 mm or 600 mm o.c.• 1 layer of gypsum board o
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect8.subsect8.art1.sent7" display-type="short"/>, glazing installed over stairs, <ref type="term" target="rmp">ramps</ref> and landings that extends to less than <measurement units="metric">1 070 mm</measurement> above the surface of the treads, <ref type="term" target="rmp">ramp</ref> or landing shall be</text>
+                        <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect8.subsect8.art1.sent7" display-type="short"/>, glazing installed over stairs, <ref type="term" target="rmp">ramps</ref> and landings that extends to less than <measurement units="metric">1 070 mm</measurement> above the surface of the treads, <ref type="term" target="rmp">ramp</ref> or landing shall be</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1044" sequence="2356"
+                   description="Correct reference at Sentence 9.8.1.2.(1)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect1.art2.sent1"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Where stairs, <ref type="term" target="rmp">ramps</ref>, landings, handrails or <ref type="term" target="guard">guards</ref> are installed in garages that serve a single <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, the garage shall be considered to be part of the <ref type="term" target="dwllng-n">dwelling unit</ref> and the requirements for stairs, <ref type="term" target="rmp">ramps</ref>, landings, handrails and <ref type="term" target="guard">guards</ref> within <ref type="term" target="dwllng-n">dwelling units</ref> shall apply.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1045" sequence="2357"
+                   description="Correct reference at Sentence 9.8.2.1.(2)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect2.art1.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text><ref type="term" target="xt">Exit</ref> stairs serving a single <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces shall have a width of not less than <measurement units="metric">860 mm</measurement>.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1046" sequence="2358"
+                   description="Correct reference at Sentence 9.8.3.1.(2)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect3.art1.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Stairs within <ref type="term" target="dwllng-n">dwelling units</ref> and houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref>, including their common spaces, shall consist of</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1047" sequence="2359"
+                   description="Correct reference at Clause 9.8.4.9.(2)(a)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect4.art9.sent2.clause1"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>interior and exterior stairs that serve a single <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref>,</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1048" sequence="2360"
+                   description="Correct reference at Sentence 9.8.5.2.(2)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect5.art2.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text><ref type="term" target="rmp">Ramps</ref> serving a single <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces shall be not less than <measurement units="metric">860 mm</measurement> wide.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1049" sequence="2361"
+                   description="Correct reference at Sentence 9.8.5.3.(2)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect5.art3.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>The clear height over <ref type="term" target="rmp">ramps</ref> serving a single <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces shall be not less than <measurement units="metric">1 950 mm</measurement>.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1050" sequence="2362"
+                   description="Correct reference at Sentence 9.8.6.4.(2)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect6.art4.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>The clear height over landings serving a single <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces shall be not less than <measurement units="metric">1 950 mm</measurement>.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1051" sequence="2363"
+                   description="Correct reference at Sentence 9.8.7.2.(2)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect7.art2.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Except for stairs or <ref type="term" target="rmp">ramps</ref> serving a single <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, at least one required handrail shall be continuous throughout the length of the stair or <ref type="term" target="rmp">ramp</ref>, including at the landing except where interrupted by doorways. (See <ref type="internal" target="nbc.divB.part3.appendix.appnote162" display-type="long"/>.)</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1052" sequence="2364"
+                   description="Correct reference at Sentence 9.8.7.2.(3)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect7.art2.sent3"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>For stairs or <ref type="term" target="rmp">ramps</ref> serving a single <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, a handrail is permitted to start from a newel post or volute installed on the bottom tread.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1053" sequence="2365"
+                   description="Correct reference at Sentence 9.8.7.3.(2)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect7.art3.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Except for stairs and <ref type="term" target="rmp">ramps</ref> serving only one <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, at least one handrail at the sides of a stair or <ref type="term" target="rmp">ramp</ref> shall extend horizontally not less than <measurement units="metric">300 mm</measurement> beyond the top and bottom of each <ref type="term" target="flght">flight</ref> or <ref type="term" target="rmp">ramp</ref>. (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote37" display-type="short"/>.)</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1054" sequence="2366"
+                   description="Correct reference at Sentence 9.8.7.7.(2)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect7.art7.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Where exterior or interior handrails serving a single <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces are attached to wood studs or blocking, the attachment shall be deemed to comply with <ref type="internal" target="nbc.divBV2.part9.sect8.subsect7.art7.sent1" display-type="short"/>, where</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1055" sequence="2367"
+                   description="Correct reference at Sentence 9.8.8.2.(3)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect8.art2.sent3"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>For <ref type="term" target="guard">guards</ref> within <ref type="term" target="dwllng-n">dwelling units</ref> and within houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces and for exterior <ref type="term" target="guard">guards</ref> serving not more than <measurement units="metric">two <ref type="term" target="dwllng-n">dwelling units</ref> </measurement>, where the width and spacing of balusters are such that <measurement units="metric">three balusters</measurement> can be engaged by a load imposed over a <measurement units="metric">300 mm</measurement> width, the load shall be imposed so as to engage <measurement units="metric">three balusters</measurement>.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1056" sequence="2368"
+                   description="Correct reference at Sentence 9.8.8.2.(5)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect8.art2.sent5"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>For <ref type="term" target="guard">guards</ref> within <ref type="term" target="dwllng-n">dwelling units</ref> and within houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces and for exterior <ref type="term" target="guard">guards</ref> serving not more than <measurement units="metric">two <ref type="term" target="dwllng-n">dwelling units</ref> </measurement>, <ref type="internal" target="nbc.divBV2.part9.sect8.subsect8.art2.table1" display-type="long"/> need not apply where the <ref type="term" target="guard">guard</ref> construction used has been demonstrated to provide effective performance.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1057" sequence="2369"
+                   description="Correct reference at Sentence 9.8.8.3.(2)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect8.art3.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>All <ref type="term" target="guard">guards</ref> within <ref type="term" target="dwllng-n">dwelling units</ref> or within houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces shall be not less than <measurement units="metric">900 mm</measurement> high.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1058" sequence="2370"
+                   description="Correct reference at Sentence 9.8.8.3.(3)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect8.art3.sent3"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Exterior <ref type="term" target="guard">guards</ref> serving not more than one <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces shall be not less than <measurement units="metric">900 mm</measurement> high where the walking surface served by the <ref type="term" target="guard">guard</ref> is not more than <measurement units="metric">1 800 mm</measurement> above the finished ground level.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1059" sequence="2371"
+                   description="Correct reference at Clause 9.8.9.1.(1)(a)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect9.art1.sent1.clause1"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text><measurement units="metric">1.9 kPa</measurement> for stairs and <ref type="term" target="rmp">ramps</ref> serving not more than one <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, and</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1060" sequence="2372"
+                   description="Correct reference at Clause 9.8.9.4.(1)(d)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect9.art4.sent1.clause4"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>except as permitted in <ref type="internal" target="nbc.divBV2.part9.sect8.subsect9.art4.sent2" display-type="short"/>, be spaced not more than <measurement units="metric">900 mm</measurement> o.c. in stairs serving not more than one <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, and <measurement units="metric">600 mm o.c.</measurement> in other stairs.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1061" sequence="2373"
+                   description="Correct reference at Sentence 9.8.9.4.(2)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect9.art4.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>For stairs serving not more than one <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, where risers support the front portion of the tread, the space between stringers shall be not more than <measurement units="metric">1 200 mm</measurement>.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1062" sequence="2374"
+                   description="Correct reference at Sentence 9.8.9.6.(2)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect8.subsect9.art6.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Treads and landings of interior and exterior stairs and <ref type="term" target="rmp">ramps</ref>, other than those within <ref type="term" target="dwllng-n">dwelling units</ref> or within houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, shall have a slip-resistant finish or be provided with slip-resistant strips that extend not more than <measurement units="metric">1 mm</measurement> above the surface.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1063" sequence="2375"
+                   description="Correct reference at Sentence 9.9.2.4.(1)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect9.subsect2.art4.sent1"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Except for doors serving a single <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, at least one door at every principal entrance to a <ref type="term" target="bldng">building</ref> providing access from the exterior at ground level shall be designed in accordance with the requirements for <ref type="term" target="xt">exits</ref>.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1064" sequence="2376"
+                   description="Correct reference at Clause 9.9.3.1.(1)(a)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect9.subsect3.art1.sent1.clause1"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text><ref type="term" target="xt">exits</ref> that serve not more than one <ref type="term" target="dwllng-n">dwelling unit</ref> or a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, and</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1065" sequence="2377"
+                   description="Correct reference at Clause 9.9.3.1.(1)(b)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect9.subsect3.art1.sent1.clause2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text><ref type="term" target="cc-t-xt">access to exits</ref> within <ref type="term" target="dwllng-n">dwelling units</ref> and within houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces.</text>
                     </new-content>
                 </element-replace>
             </modify>
