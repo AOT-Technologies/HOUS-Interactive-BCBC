@@ -2259,7 +2259,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         <clause xml:id="nbc.divBV2.part9.sect10.subsect3.art1.sent3.clause3" letter="c">
                             <text>stud spaces of</text>
                             <subclause xml:id="nbc.divBV2.part9.sect10.subsect3.art1.sent3.clause3.subclause1" number="1">
-                                <text><ref type="term" target="ldbrng">non-loadbearing</ref> assemblies filled with preformed insulation of glass fibres conforming to <ref type="standard" target="ulcs702" ref-style="notitle"/>, "Standard for Mineral Fibre Thermal Insulation for Buildings, Part 1: Material Specification," having a mass per unit area of not less than <measurement units="metric">0.6 kg/m<super>2</super></measurement> of wall surface, and</text>
+                                <text><emphasis style="italic">non-loadbearing</emphasis> assemblies filled with preformed insulation of glass fibres conforming to <ref type="standard" target="ulcs702" ref-style="notitle"/>, "Standard for Mineral Fibre Thermal Insulation for Buildings, Part 1: Material Specification," having a mass per unit area of not less than <measurement units="metric">0.6 kg/m<super>2</super></measurement> of wall surface, and</text>
                             </subclause>
                             <subclause xml:id="nbc.divBV2.part9.sect10.subsect3.art1.sent3.clause3.subclause2" number="2">
                                 <text><ref type="term" target="ldbrng">loadbearing</ref> assemblies filled with preformed insulation of rock or slag fibres conforming to <ref type="standard" target="ulcs702" ref-style="notitle"/>, "Standard for Mineral Fibre Thermal Insulation for Buildings, Part 1: Material Specification," having a mass per unit area of not less than <measurement units="metric">1.22 kg/m<super>2</super></measurement> of wall surface, or filled with insulation of cellulose fibres conforming to <ref type="standard" target="ulcs703" ref-style="notitle"/>, "Standard for Cellulose Fibre Insulation (CFI) for Buildings," having a density of not less than <measurement units="metric">50 kg/m<super>3</super></measurement>,</text>
@@ -2447,7 +2447,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         <clause xml:id="nbc.divBV2.part9.sect10.subsect9.art3.sent2.clause2" letter="b">
                             <text>have a self-closing device.</text>
                         </clause>
-                        <see-also xml:id="nbc.divBV2.part9.sect10.subsect9.art3.sent2.seealso">(See <ref type="internal" target="nbc.divBV2.part9.sect10.subsect13" display-type="long"/> and Note A-9.10.9.3.(2).)</see-also>
+                        <see-also xml:id="nbc.divBV2.part9.sect10.subsect9.art3.sent2.seealso">(See <ref type="internal" target="nbc.divBV2.part9.sect10.subsect13" display-type="long"/> and <ref type="internal" target="nbc.divBV2.part9.appendix.appnote61" display-type="short">Note A-9.10.9.3.(2).</ref>)</see-also>
                     </sentence>
                 </new-content>
             </replace>
@@ -18408,6 +18408,17 @@ channels on one side spaced 400 mm or 600 mm o.c.• 1 layer of gypsum board o
                 <element-replace element="text">
                     <new-content source="bc">
                         <text>Floor assemblies contained within <ref type="term" target="dwllng-n">dwelling units</ref> and  within houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref> need not be constructed as <ref type="term" target="fr-prtn">fire separations</ref>.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1036" sequence="2350"
+                   description="Correct reference at Clause 9.10.9.7.(2)(a)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect9.art7.sent2.clause1"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>the piping is <ref type="term" target="ncmbtbl">noncombustible</ref> and the penetration is protected in accordance with <ref type="internal" target="nbc.divBV2.part9.sect10.subsect9.art6.sent1" display-type="long"/>, or</text>
                     </new-content>
                 </element-replace>
             </modify>
