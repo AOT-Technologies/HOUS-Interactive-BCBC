@@ -424,7 +424,7 @@
             </replace>
         </amendment>
         
-        <amendment id="bc-2585" sequence="358"
+        <amendment id="bc-2585" sequence="358.01"
                    description="Replace graphic of Figure A-9.8.8.6.(1)-D with EG00167B as in the BC PDF">
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote47.figure4"/>
             <replace preserve-references="false">
@@ -776,7 +776,7 @@
                                         <entry align="center">200 mm o.c. for nail 300 mm o.c. for screw</entry>
                                         <entry align="center">2.85</entry>
                                         <entry align="center">4.28</entry>
-                                        <entry align="center">1.15<ref type="internal" target="nbc.divBV2.part9.appendix.appnote118a.table1.note8"/></entry>
+                                        <entry align="center">1.15<note xml:id="nbc.divBV2.part9.appendix.appnote118a.table1.note8">GWB framing types are derived from allowable stress shear resistances (average peak shear divided by safety factor of 3) and soft converting to specified shear resistances consistent with practice used in CSA O86. The resulting factored resistance value is determined same as WSP framing types, except a resistance factor of 0.7 is applied for GWB instead of 0.8 applicable to WSP. The K<sub>Sframe</sub> factor also accounts for difference in seismic force modifiers for WSP (R<sub>d</sub> = 3) and GWB (R<sub>d</sub> = 2).</note></entry>
                                     </row>
                                     <row>
                                         <entry align="center">GWB-B</entry>
@@ -2098,7 +2098,7 @@
             </modify>
         </amendment>
         
-        <amendment id="bc-412b" sequence="412"
+        <amendment id="bc-412b" sequence="412.01"
                    description="Modify Application Note A-9.33.1.1.(2) paragraph 3 - expand CBD 222 reference">
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote203.para3"/>
             <modify>
@@ -2466,7 +2466,7 @@
                     <application-note xml:id="nbc.divBV2.part9.appendix.appnote295c">
                         <number>9.36.6.2.(2)</number>
                         <title>Term "House"</title>
-                        <paragraph xml:id="nbc.divBV2.part9.appendix.appnote295c.para1">The term "house" is used for consistency and is intended to be applied to both houses and buildings within the scope of <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long"/> and <ref type="internal" target="nbc.divBV2.part9.sect38" display-type="long"/>. Except for houses with a <ref type="term" target="scndrst">secondary suite</ref>, when a building contains more than one house or suite, the requirements of <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long"/> and <ref type="internal" target="nbc.divBV2.part9.sect38" display-type="long"/> apply to the entire building.</paragraph>
+                        <paragraph xml:id="nbc.divBV2.part9.appendix.appnote295c.para1">The term "house" is used for consistency and is intended to be applied to both houses and buildings within the scope of <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long"/> and <ref type="internal" target="nbc.divBV2.part9.sect38" display-type="long"/>. Except for houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref>, when a building contains more than one house or suite, the requirements of <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long"/> and <ref type="internal" target="nbc.divBV2.part9.sect38" display-type="long"/> apply to the entire building.</paragraph>
                     </application-note>
                 </new-content>
             </insert>

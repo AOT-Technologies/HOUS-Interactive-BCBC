@@ -1529,7 +1529,7 @@
                    description="Correct sentence number 4) to 3) and fix table labels to D-2.3.4.-A/B/C in D-2.3.3 paragraph 3">
             <target type="canonical-id" id="nbc.divB.appendixD.appsect2.subsect3.article3.para3"/>
             <replace preserve-references="true">
-                <new-content>
+                <new-content source="bc">
                     <paragraph xml:id="nbc.divB.appendixD.appsect2.subsect3.article3.para3"
                                vendor-id="en000477.3">3) The fire-resistance
 rating calculated by the component additive method cannot be increased
@@ -1557,7 +1557,7 @@ in <ref type="internal"
                    description="Add missing sentence number 1) to D-2.11.4 paragraph 1">
             <target type="canonical-id" id="nbc.divB.appendixD.appsect2.subsect11.article4.para1"/>
             <replace preserve-references="true">
-                <new-content>
+                <new-content source="bc">
                     <paragraph xml:id="nbc.divB.appendixD.appsect2.subsect11.article4.para1"
                                vendor-id="en001102.1">1) The fire-resistance rating of structural
 mass timber members, such as beams and columns constructed of glued-laminated
@@ -1573,7 +1573,7 @@ Fire resistance of large cross-section wood elements, of <ref type="standard" ta
                    description="Add missing sentence number 2) to D-2.11.4 paragraph 2">
             <target type="canonical-id" id="nbc.divB.appendixD.appsect2.subsect11.article4.para2"/>
             <replace preserve-references="true">
-                <new-content>
+                <new-content source="bc">
                     <paragraph xml:id="nbc.divB.appendixD.appsect2.subsect11.article4.para2"
                                vendor-id="en001102.2">2) Except as provided in <ref type="internal"
                              target="nbc.divB.appendixD.appsect2.subsect11.article4.para3"
@@ -1596,7 +1596,7 @@ of large cross-section wood elements, of <ref type="standard" target="d-csao86" 
                    description="Add missing sentence number 3) to D-2.11.4 paragraph 3">
             <target type="canonical-id" id="nbc.divB.appendixD.appsect2.subsect11.article4.para3"/>
             <replace preserve-references="true">
-                <new-content>
+                <new-content source="bc">
                     <paragraph xml:id="nbc.divB.appendixD.appsect2.subsect11.article4.para3"
                                vendor-id="en001102.3">3) Except as provided in <ref type="internal"
                              target="nbc.divB.appendixD.appsect2.subsect11.article4.para4"
@@ -1649,7 +1649,7 @@ mm thick</measurement> applied to the exterior (unexposed) side of the assembly.
                    description="Add missing sentence number 4) to D-2.11.4 paragraph 4">
             <target type="canonical-id" id="nbc.divB.appendixD.appsect2.subsect11.article4.para4"/>
             <replace preserve-references="true">
-                <new-content>
+                <new-content source="bc">
                     <paragraph xml:id="nbc.divB.appendixD.appsect2.subsect11.article4.para4"
                                vendor-id="en001102.4">4) For wall, floor and roof assemblies constructed
 of cross-laminated timber, the joints between cross-laminated timber
@@ -1669,7 +1669,7 @@ calculated fire-resistance rating. (See <ref type="internal"
                    description="Add missing sentence number 5) to D-2.11.4 paragraph 5">
             <target type="canonical-id" id="nbc.divB.appendixD.appsect2.subsect11.article4.para5"/>
             <replace preserve-references="true">
-                <new-content>
+                <new-content source="bc">
                     <paragraph xml:id="nbc.divB.appendixD.appsect2.subsect11.article4.para5"
                                vendor-id="en001102.5">5) For interior wall assemblies, the additional
 times assigned in <ref type="external" target="csao86">Clause B.8.1 of </ref>
@@ -1687,7 +1687,7 @@ level of protection shall be applied.</paragraph>
                    description="Add missing sentence number 6) to D-2.11.4 paragraph 6">
             <target type="canonical-id" id="nbc.divB.appendixD.appsect2.subsect11.article4.para6"/>
             <replace preserve-references="true">
-                <new-content>
+                <new-content source="bc">
                     <paragraph xml:id="nbc.divB.appendixD.appsect2.subsect11.article4.para6"
                                vendor-id="en001102.6">6) For exterior wall assemblies, the additional
 times assigned in <ref type="external" target="csao86">Clause B.8.1 of </ref>
@@ -1714,7 +1714,7 @@ the assembly is protected in accordance with <ref type="internal"
                    description="Add missing sentence number 2) to D-2.3.15 paragraph 2">
             <target type="canonical-id" id="nbc.divB.appendixD.appsect2.subsect3.article15.para2"/>
             <replace preserve-references="true">
-                <new-content>
+                <new-content source="bc">
                     <paragraph xml:id="nbc.divB.appendixD.appsect2.subsect3.article15.para2"
                                vendor-id="en000488.2">2) It is intended that the structural mullions
 referred to in Subclause (1)(d)(ii) will not distort or be displaced
@@ -1735,7 +1735,7 @@ satisfy the intent of the Subclause.</paragraph>
                    description="Nest the Example 2 bulleted list inside D-1.7.4 paragraph 1">
             <target type="canonical-id" id="nbc.divB.appendixD.appsect1.subsect7.article4.example2.para1"/>
             <replace preserve-references="true">
-                <new-content>
+                <new-content source="bc">
                     <paragraph xml:id="nbc.divB.appendixD.appsect1.subsect7.article4.example2.para1">A <measurement units="metric">2 h</measurement> fire-resistance rating is required for a
 hollow masonry wall of Type N concrete with a <measurement units="metric">12.7 mm</measurement> Type X gypsum board finish on each face.
                         <list type="bulleted">
