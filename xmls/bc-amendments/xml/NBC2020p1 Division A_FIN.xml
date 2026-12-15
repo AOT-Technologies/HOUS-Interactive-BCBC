@@ -2968,7 +2968,7 @@
             sequence="23"
             description="Replace Secondary suite term definition with BC-specific fire separation requirements"
             >
-            <target type="canonical-id" id="bc-scnd-t" />
+            <target type="canonical-id" id="scnd-t" />
             <replace preserve-references="true">
                 <new-content source="bc">
                     <item xml:id="bc-scnd-t">
