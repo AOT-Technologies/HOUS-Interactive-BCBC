@@ -31,6 +31,15 @@ const LETTERED_TABLE_ARTICLE_IDS = new Set([
   'nbc.divBV2.part9.sect20.subsect3.art2',
 ]);
 
+const REGULAR_HEADING_BEFORE_DATE: Record<string, string> = {
+  'nbc.divBV2.part9.sect10.subsect16.art3': '2025-06-16',
+};
+
+function isRegularHeading(articleId: string, effectiveDate?: string): boolean {
+  const boldFrom = REGULAR_HEADING_BEFORE_DATE[articleId];
+  return Boolean(boldFrom && effectiveDate && effectiveDate < boldFrom);
+}
+
 function computeTableNumbers(articleContent: unknown[], articleId?: string): Map<string, string> {
   const map = new Map<string, string>();
   const tables = articleContent.filter(
@@ -102,7 +111,7 @@ export const ArticleBlock: React.FC<ArticleBlockProps> = ({
 
   return (
     <div className="articleBlock" data-article-id={article.id}>
-      <h4 className="articleHeading">
+      <h4 className={isRegularHeading(article.id, effectiveDate) ? 'articleHeading articleHeading--regular' : 'articleHeading'}>
         {formatNumberedTitle(fullArticleNumber, article.title)}
       </h4>
       {seeAlsoText ? (
