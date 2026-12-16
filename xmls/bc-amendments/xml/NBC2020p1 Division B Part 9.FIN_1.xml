@@ -18718,6 +18718,28 @@ channels on one side spaced 400 mm or 600 mm o.c.• 1 layer of gypsum board o
                 </element-replace>
             </modify>
         </amendment>
+        <amendment id="bc-1070" sequence="2382"
+                   description="Add missing content at Table 9.24.2.1.">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect24.subsect2.art1.table1"/>
+            <modify>
+                <element-replace element="title">
+                    <new-content source="bc">
+                        <title>Steel Studs for Non-Loadbearing Interior Walls<ref type="table-note" target="nbc.divBV2.part9.sect24.subsect2.art1.table1.note1"/></title>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1071" sequence="2383"
+                   description="Correct reference at Sentence 9.25.2.3.(4)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect25.subsect2.art3.sent4"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Insulation shall be installed over the full height of <ref type="term" target="fndtn">foundation</ref> walls enclosing a <ref type="term" target="bmnt">basement</ref> or heated crawl space. (See also <ref type="internal" target="nbc.divBV2.part9.appendix.appnote229" display-type="long"/>.)</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
     </amendments>
     
 </bc-overlay>
