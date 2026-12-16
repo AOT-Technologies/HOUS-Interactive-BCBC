@@ -1922,6 +1922,22 @@
                 </new-content>
             </insert>
         </amendment>
+
+        <amendment id="bc-675" sequence="68.19"
+                   description="Correct content at Table 3.4.3.2.-B row1">
+            <target type="canonical-id" id="nbc.divB.part3.sect4.subsect3.art2.table2.row1"/>
+            <replace>
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect4.subsect3.art2.table2.row1" valign="middle">
+                        <entry align="center" colsep="1" rowsep="1" rowspan="2"><ref type="term" target="ccpnc">Occupancy</ref> Classification</entry>
+                        <entry align="center" colsep="1" rowsep="1" rowspan="2"><ref type="term" target="xt">Exit</ref> Corridors and Passageways, mm</entry>
+                        <entry align="center" colsep="1" rowsep="1" colspan="2"><ref type="term" target="rmp">Ramps</ref>, mm</entry>
+                        <entry align="center" colsep="1" rowsep="1" colspan="2">Stairs, mm</entry>
+                        <entry align="center" colsep="1" rowsep="1" colspan="2">Doorways, mm</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
         
         <!-- ================================================================== -->
         <!-- Measurements followed by punctuation are written as plain text so  -->
