@@ -7947,5 +7947,28 @@ Spaces within Buildings
       </replace>
     </amendment>
 
+    <amendment id="bc-mo-2024-06-188" sequence="4156"
+               description="Correct standard reference at Sentence 9.10.19.3.(2)">
+      <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect19.art3.sent2"/>
+      <replace preserve-references="false">
+        <new-content source="bc">
+          <sentence xml:id="nbc.divBV2.part9.sect10.subsect19.art3.sent2" number="2" revised="yes">
+            <revision-history>
+              <original effective-date="2024-03-08">
+              </original>
+              <revision seq="1" type="amendment" effective-date="2025-06-16"
+                        id="bc-mo-2024-06-188" status="current">
+                <content>
+                  <text>A <ref type="term" target="mk-lrm">smoke alarm</ref> required by <ref type="internal" target="nbc.divBV2.part9.sect10.subsect19.art3.sent1" display-type="short"/> shall be installed in conformance with CAN/ULC- S553, “Standard for the Installation of Smoke Alarms.”</text>
+                </content>
+                <change-summary>Amended Sentence 9.10.19.3.(2) by striking out "CAN/ULC-S553" and substituting "CAN/ULC- S553"</change-summary>
+                <note>Ministerial Order BA 2024 06</note>
+              </revision>
+            </revision-history>
+          </sentence>
+        </new-content>
+      </replace>
+    </amendment>
+
   </amendments>
 </bc-overlay>

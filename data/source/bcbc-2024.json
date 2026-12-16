@@ -2,7 +2,7 @@
  { "document_type" : "bc_building_code",
   "version" : "2020",
   "canonical_version" : "1.0",
-  "generated_timestamp" : "2026-12-16T10:54:22.0472608+05:30",
+  "generated_timestamp" : "2026-12-16T11:32:14.1999419+05:30",
   "metadata" : 
   { "title" : "National Building Code of Canada 2020",
    "subtitle" : "Volume 1",
@@ -286040,7 +286040,24 @@
                { "id" : "nbc.divBV2.part9.sect10.subsect19.art3.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "A [REF:term:mk-lrm:smoke alarm] required by [REF:internal:nbc.divBV2.part9.sect10.subsect19.art3.sent1:short] shall be installed in conformance with CAN\/ULC-S553, “Standard for the Installation of Smoke Alarms.”" },
+                "revised" : true,
+                "source" : "bc",
+                "text" : "A [REF:term:mk-lrm:smoke alarm] required by [REF:internal:nbc.divBV2.part9.sect10.subsect19.art3.sent1:short] shall be installed in conformance with CAN\/ULC- S553, “Standard for the Installation of Smoke Alarms.”",
+                "revisions" : 
+                [ 
+                 { "type" : "original",
+                  "effective_date" : "2024-03-08",
+                  "text" : "A [REF:term:mk-lrm:smoke alarm] required by [REF:internal:nbc.divBV2.part9.sect10.subsect19.art3.sent1:short] shall be installed in conformance with CAN\/ULC-S553, “Standard for the Installation of Smoke Alarms.”" },
+                 
+                 { "type" : "revision",
+                  "revision_type" : "amendment",
+                  "revision_id" : "bc-mo-2024-06-188",
+                  "sequence" : 1,
+                  "effective_date" : "2025-06-16",
+                  "status" : "current",
+                  "text" : "A [REF:term:mk-lrm:smoke alarm] required by [REF:internal:nbc.divBV2.part9.sect10.subsect19.art3.sent1:short] shall be installed in conformance with CAN\/ULC- S553, “Standard for the Installation of Smoke Alarms.”",
+                  "change_summary" : "Amended Sentence 9.10.19.3.(2) by striking out \"CAN\/ULC-S553\" and substituting \"CAN\/ULC- S553\"",
+                  "note" : "Ministerial Order BA 2024 06" } ] },
                
                { "id" : "nbc.divBV2.part9.sect10.subsect19.art3.sent3",
                 "type" : "sentence",
@@ -622694,6 +622711,22 @@
     "status" : "current",
     "content" : "Fire Separations between Rooms and Spaces within Buildings",
     "change_summary" : "Amended Subsection 9.10.9. title by striking out \"and Smoke-tight Barriers\"",
+    "note" : "Ministerial Order BA 2024 06" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect10.subsect19.art3.sent2",
+    "type" : "original",
+    "effective_date" : "2024-03-08",
+    "content" : "A [REF:term:mk-lrm:smoke alarm] required by [REF:internal:nbc.divBV2.part9.sect10.subsect19.art3.sent1:short] shall be installed in conformance with CAN\/ULC-S553, “Standard for the Installation of Smoke Alarms.”" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect10.subsect19.art3.sent2",
+    "type" : "revision",
+    "revision_type" : "amendment",
+    "revision_id" : "bc-mo-2024-06-188",
+    "sequence" : 1,
+    "effective_date" : "2025-06-16",
+    "status" : "current",
+    "content" : "A [REF:term:mk-lrm:smoke alarm] required by [REF:internal:nbc.divBV2.part9.sect10.subsect19.art3.sent1:short] shall be installed in conformance with CAN\/ULC- S553, “Standard for the Installation of Smoke Alarms.”",
+    "change_summary" : "Amended Sentence 9.10.19.3.(2) by striking out \"CAN\/ULC-S553\" and substituting \"CAN\/ULC- S553\"",
     "note" : "Ministerial Order BA 2024 06" },
    
    { "location_id" : "nbc.divBV2.part9.sect11.subsect1.art1.sent2.clause1.subclause1",
