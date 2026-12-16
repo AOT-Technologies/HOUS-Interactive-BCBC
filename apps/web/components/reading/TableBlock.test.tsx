@@ -1294,6 +1294,32 @@ describe('TableBlock', () => {
     expect(screen.getByText('Table 3.3.1.5.-A')).toBeInTheDocument();
   });
 
+  it('names the two tables of Article 9.26.2.1. -A and -B, also in the notes heading, as in the PDF', () => {
+    const prefix = 'nbc.divBV2.part9.sect26.subsect2.art1';
+    const makeTable = (index: number) => ({
+      id: `${prefix}.table${index}`,
+      type: 'table',
+      title: `Table ${index}`,
+      forming_part: [{ type: 'internal', target: `${prefix}.sent${index}`, display_type: 'long' }],
+      headers: [['Col']],
+      rows: [{ cells: [{ content: `Data ${index}` }] }],
+      ...(index === 2 ? { table_notes: [{ id: `${prefix}.table2.note1`, content: 'Note text' }] } : {}),
+    });
+    const article = {
+      id: prefix,
+      type: 'article',
+      number: '9.26.2.1',
+      title: 'Materials',
+      content: [makeTable(1), makeTable(2)],
+    };
+
+    render(<ArticleBlock article={article as unknown as Article} interactive={false} />);
+
+    expect(screen.getByText('Table 9.26.2.1.-A')).toBeInTheDocument();
+    expect(screen.getByText('Table 9.26.2.1.-B')).toBeInTheDocument();
+    expect(screen.getByText(/Notes to Table 9\.26\.2\.1\.-B:/)).toBeInTheDocument();
+  });
+
   it('names the three tables of Article 9.20.3.2. -A, -B and -C, as in the PDF', () => {
     const prefix = 'nbc.divBV2.part9.sect20.subsect3.art2';
     const makeTable = (index: number, sentence: number) => ({
