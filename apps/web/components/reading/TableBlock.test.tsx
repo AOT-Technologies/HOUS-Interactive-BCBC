@@ -689,6 +689,35 @@ describe('TableBlock', () => {
     expect(screen.getByText(expected)).toBeInTheDocument();
   });
 
+  it('writes the forming part caption of Table 4.1.8.18. with the PDF range of Sentences', () => {
+    const prefix = 'nbc.divB.part4.sect1.subsect8';
+    const table = {
+      id: `${prefix}.art18.table1`,
+      type: 'table',
+      number: '4.1.8.18.',
+      title: 'Title',
+      headers: [['Header']],
+      rows: [{ cells: [{ content: 'Data' }] }],
+      formingPart: [
+        'art18.sent1',
+        'art18.sent3',
+        'art18.sent6',
+        'art18.sent7',
+        'art18.sent16',
+        'art23.sent2.clause3',
+        'art23.sent3.clause3',
+      ].map((target) => ({ type: 'internal', target: `${prefix}.${target}`, display_type: 'long' })),
+    } as unknown as Table;
+
+    render(<TableBlock table={table} />);
+
+    expect(
+      screen.getByText(
+        'Forming Part of Sentences 4.1.8.18.(1) to (3), (6), (7) and (16), and Clauses 4.1.8.23.(2)(c) and (3)(c)'
+      )
+    ).toBeInTheDocument();
+  });
+
   it.each([
     ['nbc.divB.part10.sect2.subsect3.art3.table4', 'Forming part of Sentences 10.2.3.3.(1) and (2)'],
     ['nbc.divB.part3.sect1.subsect2.art1.table1', 'Forming Part of Sentences 10.2.3.3.(1) and (2)'],

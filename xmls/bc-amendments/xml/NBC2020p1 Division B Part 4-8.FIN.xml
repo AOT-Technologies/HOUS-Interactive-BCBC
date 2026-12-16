@@ -94,6 +94,144 @@
                 </element-replace>
             </modify>
         </amendment>
+
+        <amendment id="bc-156" sequence="3.1"
+                   description="Correct formatting at Sentence 4.1.8.12.(6)">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art12.sent6"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>For <ref type="term" target="bldng">buildings</ref> located on a site designated as other than X<sub>F</sub> that have an SFRS with R<sub>d</sub> equal to or greater than 1.5, the elastic base shear, V<sub>e</sub>, obtained from a Linear Dynamic Analysis may be multiplied by the larger of the following factors to obtain V<sub>ed</sub>:<equation type="display"
+                                     xml:id="es016106q1"
+                                     html-src="graphics/eg/025/eg02518b">
+                              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                                 <mtable columnalign="left">
+                                    <mtr>
+                                       <mtd>
+                                          <mo>(</mo>
+                                          <mn>2</mn>
+                                          <mo>/</mo>
+                                          <mn>3</mn>
+                                          <mo>)</mo>
+                                          <mi>S</mi>
+                                          <mo>(</mo>
+                                          <mn>0.2</mn>
+                                          <mo>)</mo>
+                                          <mo>/</mo>
+                                          <mi>S</mi>
+                                          <mo>(</mo>
+                                          <msub>
+                                             <mrow>
+                                                <mi>T</mi>
+                                             </mrow>
+                                             <mrow>
+                                                <mi>a</mi>
+                                             </mrow>
+                                          </msub>
+                                          <mo>)</mo>
+                                          <mo>≤</mo>
+                                          <mn>1.0</mn>
+                                          <mspace width="0.5em"/>
+                                          <mi>and</mi>
+                                       </mtd>
+                                    </mtr>
+                                    <mtr>
+                                       <mtd>
+                                          <mspace width="2em"/>
+                                          <mi>S</mi>
+                                          <mo>(</mo>
+                                          <mn>0.5</mn>
+                                          <mo>)</mo>
+                                          <mo>/</mo>
+                                          <mi>S</mi>
+                                          <mo>(</mo>
+                                          <msub>
+                                             <mrow>
+                                                <mi>T</mi>
+                                             </mrow>
+                                             <mrow>
+                                                <mi>a</mi>
+                                             </mrow>
+                                          </msub>
+                                          <mo>)</mo>
+                                          <mo>≤</mo>
+                                          <mn>1.0</mn>
+                                       </mtd>
+                                    </mtr>
+                                 </mtable>
+                              </math>
+                           </equation></text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+
+        <amendment id="bc-157" sequence="3.2"
+                   description="Correct formatting at Sentence 4.1.8.18.(1)">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art18.sent1"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Except as provided in <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art18.sent2" display-type="short" pretext="Sentences"/> <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art18.sent7" display-type="short" pretext=","/> <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art18.sent16" display-type="short" pretext="and"/>, elements and components of <ref type="term" target="bldng">buildings</ref> described in <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art18.table1" display-type="long"/> and their connections to the structure shall be designed to accommodate the <ref type="term" target="bldng">building</ref> deflections calculated in accordance with <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art13" display-type="long"/> and the element or component deflections calculated in accordance with <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art18.sent9" display-type="short"/>, and shall be designed for a specified lateral earthquake force, V<sub>p</sub>, distributed according to the distribution of mass:<equation type="display"
+                                     xml:id="es007951q1"
+                                     html-src="graphics/eg/025/eg02519b">
+                              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                                 <msub>
+                                    <mrow>
+                                       <mi>V</mi>
+                                    </mrow>
+                                    <mrow>
+                                       <mi>p</mi>
+                                    </mrow>
+                                 </msub>
+                                 <mo>=</mo>
+                                 <mn>0.3</mn>
+                                 <mi>S</mi>
+                                 <mo>(</mo>
+                                 <mn>0.2</mn>
+                                 <mo>)</mo>
+                                 <mspace width="0.5em"/>
+                                 <msub>
+                                    <mrow>
+                                       <mi>I</mi>
+                                    </mrow>
+                                    <mrow>
+                                       <mi>E</mi>
+                                    </mrow>
+                                 </msub>
+                                 <msub>
+                                    <mrow>
+                                       <mi>S</mi>
+                                    </mrow>
+                                    <mrow>
+                                       <mi>p</mi>
+                                    </mrow>
+                                 </msub>
+                                 <msub>
+                                    <mrow>
+                                       <mi>W</mi>
+                                    </mrow>
+                                    <mrow>
+                                       <mi>p</mi>
+                                    </mrow>
+                                 </msub>
+                              </math>
+                           </equation>where<list type="variable"><item><variable>S(0.2)</variable><description>= design spectral acceleration value at a period of <measurement units="metric">0.2 s</measurement>, as defined in <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art4.sent6" display-type="long"/>,</description></item><item><variable>I<sub>E</sub></variable><description>= earthquake importance factor for the <ref type="term" target="bldng">building</ref>, as defined in <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art5" display-type="long"/>,</description></item><item><variable>S<sub>p</sub></variable><description>= C<sub>p</sub>A<sub>r</sub>A<sub>x</sub>/R<sub>p</sub> (the maximum value of S<sub>p</sub> shall be taken as 4.0 and the minimum value of S<sub>p</sub> shall be taken as 0.7), where<lb/>C<sub>p</sub> = element or component factor from <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art18.table1" display-type="long"/>,<lb/>A<sub>r</sub> = element or component force amplification factor from <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art18.table1" display-type="long"/>,<lb/>A<sub>x</sub> = height factor (1 + 2h<sub>x</sub>/h<sub>n</sub>),<lb/>R<sub>p</sub> = element or component response modification factor from <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art18.table1" display-type="long"/>, and</description></item><item><variable>W<sub>p</sub></variable><description>= weight of the component or element.</description></item></list></text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+
+        <amendment id="bc-158" sequence="3.3"
+                   description="Add missing content at Table 4.1.8.18. title">
+            <target type="child-element" parent-id="nbc.divB.part4.sect1.subsect8.art18.table1"
+                    element-name="title" position="1"/>
+            <replace>
+                <new-content source="bc">
+                    <title>Elements of Structures and Non-structural Components and Equipment<ref type="table-note" target="nbc.divB.part4.sect1.subsect8.art18.table1.note1"/></title>
+                </new-content>
+            </replace>
+        </amendment>
         
         <!-- ================================================================== -->
         <!-- Amendment 004: Replace NPC/NBC reference with BC Building Code    -->
