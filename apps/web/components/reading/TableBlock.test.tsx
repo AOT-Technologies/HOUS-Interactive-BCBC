@@ -1344,4 +1344,32 @@ describe('TableBlock', () => {
     expect(screen.getByText('Table 9.20.3.2.-B')).toBeInTheDocument();
     expect(screen.getByText('Table 9.20.3.2.-C')).toBeInTheDocument();
   });
+
+  it('shows the Article 9.10.16.3. heading in regular weight before Revision 6 and bold from Revision 6, as in the PDF', () => {
+    const article = {
+      id: 'nbc.divBV2.part9.sect10.subsect16.art3',
+      type: 'article',
+      number: '3',
+      title: 'Fire Block Materials',
+      content: [],
+    };
+    const headingAt = (effectiveDate?: string) => {
+      const { container, unmount } = render(
+        <ArticleBlock
+          article={article as unknown as Article}
+          subsectionNumberPrefix="9.10.16"
+          effectiveDate={effectiveDate}
+          interactive={false}
+        />
+      );
+      const regular = container.querySelector('.articleHeading')?.classList.contains('articleHeading--regular');
+      unmount();
+      return regular;
+    };
+
+    expect(headingAt('2024-03-08')).toBe(true);
+    expect(headingAt('2025-03-10')).toBe(true);
+    expect(headingAt('2025-06-16')).toBe(false);
+    expect(headingAt(undefined)).toBe(false);
+  });
 });

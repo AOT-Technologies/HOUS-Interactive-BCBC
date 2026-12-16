@@ -2818,7 +2818,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <text>Additional <ref type="term" target="mk-lrm">smoke alarms</ref> and interconnection of <ref type="term" target="mk-lrm">smoke alarms</ref> between <ref type="term" target="dwllng-n">dwelling units</ref> and common spaces in a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> is not required if</text>
                             <clause xml:id="nbc.divBV2.part9.sect10.subsect19.art5.sent3.clause1" letter="a">
                                 <text>the <ref type="term" target="fr-prtn">fire separations</ref> described in <ref type="internal" target="nbc.divBV2.part9.sect10.subsect9.art16" display-type="long" pretext="Articles"/>
-                                    <ref type="internal" target="nbc.divBV2.part9.sect10.subsect9.art17" display-type="long" pretext="and"/> have a <ref type="term" target="fr-rtnc-">fire-resistance rating</ref> not less than <measurement units="metric">45 min</measurement>, or</text>
+                                    <ref type="internal" target="nbc.divBV2.part9.sect10.subsect9.art17" display-type="long" pretext="and"/> have <emphasis style="italic">a&#160;</emphasis><ref type="term" target="fr-rtnc-">fire-resistance rating</ref> not less than <measurement units="metric">45 min</measurement>, or</text>
                             </clause>
                             <clause xml:id="nbc.divBV2.part9.sect10.subsect19.art5.sent3.clause2" letter="b">
                                 <text>the <ref type="term" target="bldng">building</ref> is <ref type="term" target="prnklrd">sprinklered</ref>.</text>
@@ -18714,6 +18714,50 @@ channels on one side spaced 400 mm or 600 mm o.c.• 1 layer of gypsum board o
                 <element-replace element="text">
                     <new-content source="bc">
                         <text><ref type="term" target="cc-t-xt">access to exits</ref> within <ref type="term" target="dwllng-n">dwelling units</ref> and within houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1066" sequence="2378"
+                   description="Correct reference at Sentence 9.10.15.5.(1)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect15.art5.sent1"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect10.subsect15.art5.sent4" display-type="short" pretext="Sentences"/> <ref type="internal" target="nbc.divBV2.part9.sect10.subsect15.art5.sent13" display-type="short" pretext="and"/>, each <ref type="term" target="xpng-bld">exposing building face</ref> and any exterior wall located above an <ref type="term" target="xpng-bld">exposing building face</ref> that encloses an <ref type="term" target="ttc-r-rf">attic or roof space</ref> shall be constructed in conformance with <ref type="internal" target="nbc.divBV2.part9.sect10.subsect15.art5.sent2" display-type="short" pretext="Sentences"/> <ref type="internal" target="nbc.divBV2.part9.sect10.subsect15.art5.sent3" display-type="short" pretext="and"/></text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1067" sequence="2379"
+                   description="Correct reference at Clause 9.10.15.1.(1)(b)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect15.art1.sent1.clause2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1068" sequence="2380"
+                   description="Correct reference at Clause 9.10.19.1.(1)(c)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect19.art1.sent1.clause3"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>ancillary spaces and common spaces not in <ref type="term" target="dwllng-n">dwelling units</ref> in a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref>.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1069" sequence="2381"
+                   description="Correct reference at Sentence 9.10.20.2.(1)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect20.art2.sent1"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Except for <ref type="term" target="bmnt">basements</ref> in houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref> or <ref type="term" target="bmnt">basements</ref> serving not more than one <ref type="term" target="dwllng-n">dwelling unit</ref>, each <ref type="term" target="bmnt">basement</ref> that is not <ref type="term" target="prnklrd">sprinklered</ref> that exceeds <measurement units="metric">25 m</measurement> in length or width shall be provided with direct access to the outdoors to at least one <ref type="term" target="trt">street</ref>.</text>
                     </new-content>
                 </element-replace>
             </modify>
