@@ -243,7 +243,7 @@ system components.</item>
             <insert>
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part5.sect9.subsect2.art2.sent4" number="4">
-                        <text>For the purposes of conformance with <ref type="internal" target="nbc.divB.part5.sect9.subsect2.art2.sent1.clause2" display-type="medium"/>, loads and procedures from <ref type="internal" target="nbc.divB.part5.sect2" display-type="long">Section 5.2</ref> may be used instead of the loads and procedures set out in the standard. (See Note 5.9.2.2.(4).)</text>
+                        <text>For the purposes of conformance with <ref type="internal" target="nbc.divB.part5.sect9.subsect2.art2.sent1.clause2" display-type="medium"/>, loads and procedures from <ref type="internal" target="nbc.divB.part5.sect2" display-type="long">Section 5.2</ref> may be used instead of the loads and procedures set out in the standard. (See <ref type="internal" target="nbc.divB.part5.appendix.appnote44a" display-type="long">Note 5.9.2.2.(4)</ref>.)</text>
                     </sentence>
                 </new-content>
             </insert>
@@ -2287,6 +2287,22 @@ system components.</item>
                     <row xml:id="nbc.divB.part4.sect5.subsect1.art1.table1.bc-row-2" rowsep="1"><entry>[<ref type="functional-statement" target="fs22"/>-<ref type="sub-objective" target="nbc-obj-os2.4"/>,<ref type="sub-objective" target="nbc-obj-os2.5"/>] Applies to the stabilizing resistance of the <ref type="term" target="dd-ld">dead load</ref>.</entry></row>
                 </new-content>
             </insert>
+        </amendment>
+        <amendment id="bc-154" sequence="2403" description="Correct formatting at Table 5.10.1.1 row18">
+            <target type="canonical-id" id="nbc.divB.part5.sect10.subsect1.art1.table1.row18"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect10.subsect1.art1.table1.row18" rowsep="1"><entry><ref type="internal" target="nbc.divB.part5.sect1.subsect4.art1.sent6.clause1" display-type="shortNum"/> [<ref type="functional-statement" target="fs20"/>-<ref type="sub-objective" target="nbc-obj-os2.1"/>,<ref type="sub-objective" target="nbc-obj-os2.3"/>]<lb/><ref type="internal" target="nbc.divB.part5.sect1.subsect4.art1.sent6.clause2" display-type="shortNum"/>,<ref type="internal" target="nbc.divB.part5.sect1.subsect4.art1.sent6.clause3" display-type="shortNum"/> [<ref type="functional-statement" target="fs21"/>,<ref type="functional-statement" target="fs22"/>-<ref type="sub-objective" target="nbc-obj-os2.3"/>]</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-155" sequence="2404" description="Correct formatting at Table 5.10.1.1 row76">
+            <target type="canonical-id" id="nbc.divB.part5.sect10.subsect1.art1.table1.row76"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect10.subsect1.art1.table1.row76" rowsep="1"><entry rowspan="4"><ref type="internal" target="nbc.divB.part5.sect4.subsect1.art1.sent1" display-type="shortNum"/></entry><entry><ref type="internal" target="nbc.divB.part5.sect4.subsect1.art1.sent1.clause1" display-type="shortNum"/>,<ref type="internal" target="nbc.divB.part5.sect4.subsect1.art1.sent1.clause2" display-type="shortNum"/>,<ref type="internal" target="nbc.divB.part5.sect4.subsect1.art1.sent1.clause6" display-type="shortNum"/> [<ref type="functional-statement" target="fs51"/>,<ref type="functional-statement" target="fs52"/>,<ref type="functional-statement" target="fs54"/>,<ref type="functional-statement" target="fs55"/>-<ref type="sub-objective" target="nbc-obj-oh1.2"/>]<lb/><ref type="internal" target="nbc.divB.part5.sect4.subsect1.art1.sent1.clause1" display-type="shortNum"/>,<ref type="internal" target="nbc.divB.part5.sect4.subsect1.art1.sent1.clause2" display-type="shortNum"/>,<ref type="internal" target="nbc.divB.part5.sect4.subsect1.art1.sent1.clause3" display-type="shortNum"/>,<ref type="internal" target="nbc.divB.part5.sect4.subsect1.art1.sent1.clause5" display-type="shortNum"/> [<ref type="functional-statement" target="fs40"/>,<ref type="functional-statement" target="fs55"/>-<ref type="sub-objective" target="nbc-obj-oh1.1"/>]<lb/><ref type="internal" target="nbc.divB.part5.sect4.subsect1.art1.sent1.clause3" display-type="shortNum"/> [<ref type="functional-statement" target="fs55"/>,<ref type="functional-statement" target="fs61"/>,<ref type="functional-statement" target="fs63"/>-<ref type="sub-objective" target="nbc-obj-oh1.3"/>]</entry></row>
+                </new-content>
+            </replace>
         </amendment>
     </amendments>
     
