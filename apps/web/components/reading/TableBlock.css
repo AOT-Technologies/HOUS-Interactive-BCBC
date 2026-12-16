@@ -499,6 +499,16 @@
 .table-block[id="nbc.divB.part3.sect10.subsect1.art1.table1"] .compound-ref__space {
   display: none;
 }
+.table-block[id="nbc.divB.part3.sect10.subsect1.art1.table1"] tr[data-row-id="nbc.divB.part3.sect10.subsect1.art1.table1.bcrow006"] .compound-ref__space,
+.table-block[id="nbc.divB.part3.sect10.subsect1.art1.table1"] tr[data-row-id="nbc.divB.part3.sect10.subsect1.art1.table1.bcrow007"] .compound-ref__space {
+  display: inline;
+}
+.table-block[id="nbc.divB.part3.sect10.subsect1.art1.table1"] tr[data-row-id="nbc.divB.part3.sect10.subsect1.art1.table1.bcrow006"] .compound-ref__space:has(+ .compound-ref__space),
+.table-block[id="nbc.divB.part3.sect10.subsect1.art1.table1"] tr[data-row-id="nbc.divB.part3.sect10.subsect1.art1.table1.bcrow006"] .compound-ref__space + .compound-ref__space,
+.table-block[id="nbc.divB.part3.sect10.subsect1.art1.table1"] tr[data-row-id="nbc.divB.part3.sect10.subsect1.art1.table1.bcrow007"] .compound-ref__space:has(+ .compound-ref__space),
+.table-block[id="nbc.divB.part3.sect10.subsect1.art1.table1"] tr[data-row-id="nbc.divB.part3.sect10.subsect1.art1.table1.bcrow007"] .compound-ref__space + .compound-ref__space {
+  display: none;
+}
 .table-block[id="nbc.divB.part5.sect10.subsect1.art1.table1"] .cross-reference-list__space,
 .table-block[id="nbc.divB.part4.sect5.subsect1.art1.table1"] .cross-reference-list__space,
 .table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] .cross-reference-list__space,
