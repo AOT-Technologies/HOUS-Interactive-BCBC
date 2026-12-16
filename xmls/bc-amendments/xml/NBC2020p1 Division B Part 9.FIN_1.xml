@@ -18781,6 +18781,17 @@ channels on one side spaced 400 mm or 600 mm o.c.• 1 layer of gypsum board o
                 </element-replace>
             </modify>
         </amendment>
+        <amendment id="bc-1072" sequence="2384"
+                   description="Correct content at Table 9.26.9.6.">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect26.subsect9.art6.table1.row4"/>
+            <modify>
+                <element-replace element="entry" position="1">
+                    <new-content source="bc">
+                        <entry align="center" valign="top">&lt;1 in 3</entry>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
     </amendments>
     
 </bc-overlay>
