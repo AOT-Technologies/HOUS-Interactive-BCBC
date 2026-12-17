@@ -30,6 +30,7 @@ function extractArticleRef(id: string): string | null {
 const LETTERED_TABLE_ARTICLE_IDS = new Set([
   'nbc.divBV2.part9.sect20.subsect3.art2',
   'nbc.divBV2.part9.sect26.subsect2.art1',
+  'nbc.divBV2.part9.sect27.subsect5.art4',
 ]);
 
 const REGULAR_HEADING_BEFORE_DATE: Record<string, string> = {
