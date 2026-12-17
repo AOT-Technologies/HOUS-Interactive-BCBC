@@ -2,7 +2,7 @@
  { "document_type" : "bc_building_code",
   "version" : "2020",
   "canonical_version" : "1.0",
-  "generated_timestamp" : "2026-12-17T12:33:02.826161+05:30",
+  "generated_timestamp" : "2026-12-17T15:11:07.4416364+05:30",
   "metadata" : 
   { "title" : "National Building Code of Canada 2020",
    "subtitle" : "Volume 1",
@@ -283776,7 +283776,24 @@
                  { "id" : "nbc.divBV2.part9.sect10.subsect14.art5.sent4.clause1",
                   "type" : "clause",
                   "letter" : "a",
-                  "text" : "need not conform to the minimum required [REF:term:fr-rtnc-:fire-resistance rating] stated in [REF:internal:nbc.divBV2.part9.sect10.subsect14.art5.table1:long:Table 9.10.14.5.-A] , where the [REF:term:lmtng-dt:limiting distance] is 0.6 m or more," },
+                  "revised" : true,
+                  "source" : "bc",
+                  "text" : "need not conform to the minimum required [REF:term:fr-rtnc-:fire-resistance rating] stated in [REF:internal:nbc.divBV2.part9.sect10.subsect14.art5.table1:long:Table 9.10.14.5.- A] , where the [REF:term:lmtng-dt:limiting distance] is 0.6 m or more,",
+                  "revisions" : 
+                  [ 
+                   { "type" : "original",
+                    "effective_date" : "2024-03-08",
+                    "text" : "need not conform to the minimum required [REF:term:fr-rtnc-:fire-resistance rating] stated in [REF:internal:nbc.divBV2.part9.sect10.subsect14.art5.table1:long:Table 9.10.14.5.-A] , where the [REF:term:lmtng-dt:limiting distance] is 0.6 m or more," },
+                   
+                   { "type" : "revision",
+                    "revision_type" : "amendment",
+                    "revision_id" : "bc-mo-2024-06-196",
+                    "sequence" : 1,
+                    "effective_date" : "2025-06-16",
+                    "status" : "current",
+                    "text" : "need not conform to the minimum required [REF:term:fr-rtnc-:fire-resistance rating] stated in [REF:internal:nbc.divBV2.part9.sect10.subsect14.art5.table1:long:Table 9.10.14.5.- A] , where the [REF:term:lmtng-dt:limiting distance] is 0.6 m or more,",
+                    "change_summary" : "Corrected spacing in \"9.10.14.5.- A\"",
+                    "note" : "Ministerial Order BA 2024 06" } ] },
                  
                  { "id" : "nbc.divBV2.part9.sect10.subsect14.art5.sent4.clause2",
                   "type" : "clause",
@@ -622845,6 +622862,22 @@
     "status" : "current",
     "content" : "Fire Separations between Rooms and Spaces within Buildings",
     "change_summary" : "Amended Subsection 9.10.9. title by striking out \"and Smoke-tight Barriers\"",
+    "note" : "Ministerial Order BA 2024 06" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect10.subsect14.art5.sent4.clause1",
+    "type" : "original",
+    "effective_date" : "2024-03-08",
+    "content" : "need not conform to the minimum required [REF:term:fr-rtnc-:fire-resistance rating] stated in [REF:internal:nbc.divBV2.part9.sect10.subsect14.art5.table1:long:Table 9.10.14.5.-A] , where the [REF:term:lmtng-dt:limiting distance] is 0.6 m or more," },
+   
+   { "location_id" : "nbc.divBV2.part9.sect10.subsect14.art5.sent4.clause1",
+    "type" : "revision",
+    "revision_type" : "amendment",
+    "revision_id" : "bc-mo-2024-06-196",
+    "sequence" : 1,
+    "effective_date" : "2025-06-16",
+    "status" : "current",
+    "content" : "need not conform to the minimum required [REF:term:fr-rtnc-:fire-resistance rating] stated in [REF:internal:nbc.divBV2.part9.sect10.subsect14.art5.table1:long:Table 9.10.14.5.- A] , where the [REF:term:lmtng-dt:limiting distance] is 0.6 m or more,",
+    "change_summary" : "Corrected spacing in \"9.10.14.5.- A\"",
     "note" : "Ministerial Order BA 2024 06" },
    
    { "location_id" : "nbc.divBV2.part9.sect10.subsect19.art3.sent2",

@@ -8115,6 +8115,29 @@ Spaces within Buildings
       </replace>
     </amendment>
 
+    <amendment id="bc-mo-2024-06-196" sequence="4156.1"
+               description="Correct punctuation at Clause 9.10.14.5.(4)(a)">
+      <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect14.art5.sent4.clause1"/>
+      <replace preserve-references="false">
+        <new-content source="bc">
+          <clause xml:id="nbc.divBV2.part9.sect10.subsect14.art5.sent4.clause1" letter="a" revised="yes">
+            <revision-history>
+              <original effective-date="2024-03-08">
+              </original>
+              <revision seq="1" type="amendment" effective-date="2025-06-16"
+                        id="bc-mo-2024-06-196" status="current">
+                <content>
+                  <text>need not conform to the minimum required <ref type="term" target="fr-rtnc-">fire-resistance rating</ref> stated in <ref type="internal" target="nbc.divBV2.part9.sect10.subsect14.art5.table1" display-type="long">Table 9.10.14.5.- A</ref>, where the <ref type="term" target="lmtng-dt">limiting distance</ref> is <measurement units="metric">0.6 m</measurement> or more,</text>
+                </content>
+                <change-summary>Corrected spacing in "9.10.14.5.- A"</change-summary>
+                <note>Ministerial Order BA 2024 06</note>
+              </revision>
+            </revision-history>
+          </clause>
+        </new-content>
+      </replace>
+    </amendment>
+
     <amendment id="bc-mo-2024-06-189" sequence="4157"
                description="Correct content at Sentence 9.4.2.5.(2)">
       <target type="canonical-id" id="nbc.divBV2.part9.sect4.subsect2.art5.sent2"/>
