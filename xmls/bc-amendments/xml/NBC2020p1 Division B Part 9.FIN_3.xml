@@ -23,7 +23,7 @@
         <!-- Application Note A-9.1.1.1.(1) - Add BC-specific energy section   -->
         <!-- Note: References BC addition at 9.37.1.3.(5)(b)                   -->
         <!-- ================================================================== -->
-        <amendment id="bc-335" sequence="335"
+        <amendment id="bc-1044" sequence="335"
                    description="Insert new Energy Efficiency note-division in Application Note A-9.1.1.1.(1)">
             <target type="position"
                     parent-id="nbc.divBV2.part9.appendix.appnote1"
@@ -43,7 +43,7 @@
         <!-- Amendment 336: Replace Thermal Insulation note-division content    -->
         <!-- Application Note A-9.1.1.1.(1) div1 - BC-specific energy refs     -->
         <!-- ================================================================== -->
-        <amendment id="bc-336" sequence="336"
+        <amendment id="bc-1045" sequence="336"
                    description="Replace Thermal Insulation note-division paragraph in Application Note A-9.1.1.1.(1)">
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote1.div1.para1"/>
             <replace preserve-references="false">
@@ -57,7 +57,7 @@
         <!-- Amendment 337: Replace Air Barrier note-division content           -->
         <!-- Application Note A-9.1.1.1.(1) div2 - Add BC-specific text        -->
         <!-- ================================================================== -->
-        <amendment id="bc-337" sequence="337"
+        <amendment id="bc-1046" sequence="337"
                    description="Replace Air Barrier Systems and Vapour Barriers note-division paragraph in Application Note A-9.1.1.1.(1)">
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote1.div2.para1"/>
             <replace preserve-references="false">
@@ -72,7 +72,7 @@
         <!-- Application Note A-9.4.1.2. para3 - Replace CWC standard ref       -->
         <!-- with plain text                                                    -->
         <!-- ================================================================== -->
-        <amendment id="bc-338" sequence="338"
+        <amendment id="bc-1047" sequence="338"
                    description="Replace CWC standard reference with plain text in Application Note A-9.4.1.2. paragraph 3">
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote9.para3"/>
             <replace preserve-references="false">
@@ -86,7 +86,7 @@
         <!-- Amendment 339: Insert new Application Notes A-9.4.2.5. and A-9.4.2.5.(2) -->
         <!-- Seismic Design Parameter - BC-specific notes                       -->
         <!-- ================================================================== -->
-        <amendment id="bc-339" sequence="339"
+        <amendment id="bc-1048" sequence="339"
                    description="Insert new Application Notes A-9.4.2.5. Seismic Design Parameter and A-9.4.2.5.(2) Determination of Site Class">
             <target type="position"
                     parent-id="nbc.divBV2.part9.appendix"
@@ -112,7 +112,7 @@
         <!-- Amendment 341: Insert new Application Note A-9.5.3.1.              -->
         <!-- Ceiling Heights and Clear Heights - BC-specific note with figure  -->
         <!-- ================================================================== -->
-        <amendment id="bc-341" sequence="341"
+        <amendment id="bc-1037" sequence="341"
                    description="Insert new Application Note A-9.5.3.1. Ceiling Heights and Clear Heights">
             <target type="position"
                     parent-id="nbc.divBV2.part9.appendix"
@@ -137,7 +137,7 @@
         <!-- Amendment 342: Modify A-9.5.5.3. to remove "barrier-free"          -->
         <!-- Application Note 9.5.5.3. para1 - Remove "barrier-free" text       -->
         <!-- ================================================================== -->
-        <amendment id="bc-342" sequence="342"
+        <amendment id="bc-1038" sequence="342"
                    description="Remove 'barrier-free' from Application Note A-9.5.5.3. paragraph 1">
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote17.para1"/>
             <replace preserve-references="false">
