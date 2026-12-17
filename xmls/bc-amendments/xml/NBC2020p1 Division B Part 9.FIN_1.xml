@@ -16871,6 +16871,36 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 </new-content>
             </replace>
         </amendment>
+        <amendment id="bc-1073" sequence="827.1" description="Correct content at B.9.27.2.2.(1)(c)(ii)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect27.subsect2.art2.sent1.clause3.subclause2"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <subclause xml:id="nbc.divBV2.part9.sect27.subsect2.art2.sent1.clause3.subclause2" number="2">
+                        <text>Reserved.</text>
+                    </subclause>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-1074" sequence="827.2" description="Correct content at B.9.27.2.2.(1)(c)(iii)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect27.subsect2.art2.sent1.clause3.subclause3"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <subclause xml:id="nbc.divBV2.part9.sect27.subsect2.art2.sent1.clause3.subclause3" number="3">
+                        <text>Reserved.</text>
+                    </subclause>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-1075" sequence="827.3" description="Correct reference at B.9.27.2.2.(2)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect27.subsect2.art2.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>The drained and vented air space, and drainage material described in <ref type="internal" target="nbc.divBV2.part9.sect27.subsect2.art2.sent1" display-type="short"/> may be interrupted by</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
         <amendment id="bc-715" sequence="828" description="Correct content at B.9.27.2.2.(2)(c)">
             <target type="canonical-id" id="nbc.divBV2.part9.sect27.subsect2.art2.sent2.clause3"/>
             <replace preserve-references="true">
