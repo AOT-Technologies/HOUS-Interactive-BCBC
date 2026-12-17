@@ -26,7 +26,7 @@
         <!-- BC adds new article 9.36.6.3 "Compliance Requirements" which doesn't exist in NBC -->
         <!-- This inserts rows for new subsection 6 content into Table 9.38.1.1 -->
         <!-- Note: Table is in sect38 (was sect37 before text-replacement) -->
-        <amendment id="bc-444" sequence="444" description="Insert 9.36.6.3 Compliance Requirements rows into Table 9.38.1.1">
+        <amendment id="bc-1049" sequence="444" description="Insert 9.36.6.3 Compliance Requirements rows into Table 9.38.1.1">
             <target type="position" 
                     parent-id="nbc.divBV2.part9.sect38.subsect1.art1.table1.row5925"
                     position="after"/>
@@ -1566,11 +1566,11 @@ the effective thermal resistance of the wall assembly, RSI<sub>eff</sub>.</item>
                 </new-content>
             </insert>
         </amendment>
-        <amendment id="bc-1039" sequence="2331" description="Delete row393 in Table 9.38.1.1">
+        <amendment id="bc-1052" sequence="2331" description="Delete row393 in Table 9.38.1.1">
             <target type="canonical-id" id="nbc.divBV2.part9.sect38.subsect1.art1.table1.row393"/>
             <delete/>
         </amendment>
-        <amendment id="bc-1040" sequence="2332" description="Delete row394 in Table 9.38.1.1">
+        <amendment id="bc-1053" sequence="2332" description="Delete row394 in Table 9.38.1.1">
             <target type="canonical-id" id="nbc.divBV2.part9.sect38.subsect1.art1.table1.row394"/>
             <delete/>
         </amendment>
