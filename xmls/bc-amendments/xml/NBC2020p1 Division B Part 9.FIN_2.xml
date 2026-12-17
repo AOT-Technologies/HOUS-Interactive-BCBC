@@ -93,7 +93,7 @@
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divBV2.part9.sect36.subsect1.art3.sent3" number="3">
-                        <text>Except as permitted in <ref type="internal" target="nbc.divBV2.part9.sect36.subsect1.art3.sent7" display-type="short"/>, <ref type="term" target="bldng">buildings</ref> described in <ref type="internal" target="nbc.divBV2.part9.sect36.subsect1.art3.sent2.clause1" display-type="short" pretext="Clauses"/> and <ref type="internal" target="nbc.divBV2.part9.sect36.subsect1.art3.sent2.clause2" display-type="short"/> shall comply with <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long"/>:</text>
+                        <text>Except as permitted in <ref type="internal" target="nbc.divBV2.part9.sect36.subsect1.art3.sent7" display-type="short"/>, buildings described in <ref type="internal" target="nbc.divBV2.part9.sect36.subsect1.art3.sent2.clause1" display-type="short" pretext="Clauses"/> and <ref type="internal" target="nbc.divBV2.part9.sect36.subsect1.art3.sent2.clause2" display-type="short"/> shall comply with <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long"/>:</text>
                         <clause xml:id="nbc.divBV2.part9.sect36.subsect1.art3.sent3.clause1" letter="a">
                             <text>houses with or without a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, and</text>
                         </clause>
@@ -101,6 +101,29 @@
                             <text>except for common spaces in a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref>, <ref type="term" target="bldng">buildings</ref> containing only <ref type="term" target="dwllng-n">dwelling units</ref> and common spaces whose total <ref type="term" target="flr-r">floor area</ref> does not exceed 20% of the total <ref type="term" target="flr-r">floor area</ref> of the <ref type="term" target="bldng">building</ref>.</text>
                         </clause>
                         <see-also xml:id="nbc.divBV2.part9.sect36.subsect1.art3.sent3.seealso">(See Note A-9.36.1.3.(3).)</see-also>
+                    </sentence>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-1094" sequence="275.1" description="Correct content at B.9.36.1.3.(4)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect36.subsect1.art3.sent4"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <sentence xml:id="nbc.divBV2.part9.sect36.subsect1.art3.sent4" number="4">
+                        <text><ref type="term" target="bldng">Buildings</ref> containing non-<ref type="term" target="rdntl-cc">residential occupancies</ref> whose combined total <ref type="term" target="flr-r">floor area</ref> exceeds 300m<super>2</super> or <ref type="term" target="mdm-hzrd">medium-hazard industrial occupancies</ref> shall comply with NECB.</text>
+                    </sentence>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-1095" sequence="275.2" description="Correct content at B.9.36.1.3.(5)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect36.subsect1.art3.sent5"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <sentence xml:id="nbc.divBV2.part9.sect36.subsect1.art3.sent5" number="5">
+                        <text><ref type="term" target="bldng">Buildings</ref> or portions of <ref type="term" target="bldng">buildings</ref> that are not <ref type="term" target="cnd-sp">conditioned spaces</ref>, and <ref type="term" target="rdntl-cc">residential</ref> <ref type="term" target="bldng">buildings</ref> that are not intended for use in the winter months on a continuing basis, are exempted from the requirements of this Section.</text>
+                        <see-also xml:id="nbc.divBV2.part9.sect36.subsect1.art3.sent5.seealso">(See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote217" display-type="short" pretext="Note">A-9.36.1.3.(5)</ref>.)</see-also>
                     </sentence>
                 </new-content>
             </replace>
@@ -116,7 +139,7 @@
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divBV2.part9.sect36.subsect1.art3.sent6" number="6">
-                        <text>Notwithstanding <ref type="internal" target="nbc.divBV2.part9.sect36.subsect1.art3.sent2" display-type="medium" pretext="Sentences"/> and <ref type="internal" target="nbc.divBV2.part9.sect36.subsect1.art3.sent3" display-type="medium"/>, and except for the purpose of modeling the reference <ref type="term" target="bldng">building</ref> for compliance with <ref type="internal" target="nbc.divBV2.part9.sect36.subsect5" display-type="long" pretext="Subsections"/> and <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long"/>, Tables 9.36.2.6.-C, 9.36.2.7.-D, and 9.36.2.8.-C apply only to</text>
+                        <text>Notwithstanding <ref type="internal" target="nbc.divBV2.part9.sect36.subsect1.art3.sent2" display-type="short" pretext="Sentences"/> and <ref type="internal" target="nbc.divBV2.part9.sect36.subsect1.art3.sent3" display-type="short"/>, and except for the purpose of modeling the reference <ref type="term" target="bldng">building</ref> for compliance with <ref type="internal" target="nbc.divBV2.part9.sect36.subsect5" display-type="long" pretext="Subsections"/> and <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long"/>, Tables 9.36.2.6.-C, 9.36.2.7.-D, and 9.36.2.8.-C apply only to</text>
                         <clause xml:id="nbc.divBV2.part9.sect36.subsect1.art3.sent6.clause1" letter="a">
                             <text>houses with or without a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, and</text>
                         </clause>
@@ -128,7 +151,7 @@
                     <sentence xml:id="nbc.divBV2.part9.sect36.subsect1.art3.sent7" number="7">
                         <text>Log homes shall conform to the requirements of</text>
                         <clause xml:id="nbc.divBV2.part9.sect36.subsect1.art3.sent7.clause1" letter="a">
-                            <text><ref type="internal" target="nbc.divBV2.part9.sect36.subsect2" display-type="long" pretext="Subsections"/> to <ref type="internal" target="nbc.divBV2.part9.sect36.subsect4" display-type="long"/>,</text>
+                            <text><ref type="internal" target="nbc.divBV2.part9.sect36.subsect2" display-type="long" pretext="Subsections"/> to <ref type="internal" target="nbc.divBV2.part9.sect36.subsect4" display-type="long"/></text>
                         </clause>
                         <clause xml:id="nbc.divBV2.part9.sect36.subsect1.art3.sent7.clause2" letter="b">
                             <text><ref type="internal" target="nbc.divBV2.part9.sect36.subsect5" display-type="long"/>, or</text>
@@ -599,7 +622,7 @@
                         </sentence>
                         
                         <sentence xml:id="nbc.divBV2.part9.sect36.subsect2.art7.sent10" number="10">
-                            <text>A <ref type="term" target="bldng">building</ref> described in <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2.art7.sent9.clause1" display-type="medium"/> or <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2.art7.sent9.clause2" display-type="short"/> is permitted to have an additional nonconforming door with an overall thermal transmittance not greater than 2.10 W/m<super>2</super>·K if the effective thermal resistance of the ceilings of the <ref type="term" target="bldng">building</ref> is at least 0.88 m<super>2</super>·K/W greater than the relevant value shown in <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2.art6.table1" display-type="long"/> or <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2.art6.table2" display-type="long"/>, as applicable.</text>
+                            <text>A <ref type="term" target="bldng">building</ref> described in <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2.art7.sent9.clause1" display-type="medium"/> or <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2.art7.sent9.clause2" display-type="short"/> is permitted to have an additional nonconforming door with an overall thermal transmittance not greater than 2.10 W/m<super>2</super>·K if the effective thermal resistance of the ceilings of the <ref type="term" target="bldng">building</ref> is at least 0.88 m<super>2</super>·K/W greater than the relevant value shown in <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2.art6.table1" display-type="long">Table 9.36.2.6.A.</ref> or Table <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2.art6.table2" display-type="long">9.36.2.6.B.</ref>, as applicable.</text>
                         </sentence>
                         
                         <sentence xml:id="nbc.divBV2.part9.sect36.subsect2.art7.sent11" number="11">
@@ -775,7 +798,7 @@
                                     <entry align="center">3.97</entry>
                                 </row>
                                 <row xml:id="nbc.divBV2.part9.sect36.subsect2.art8.table3.row5">
-                                    <entry>Unheated floors<super>(3)</super>
+                                    <entry>Unheated floors<super>(3)</super><super>(4)</super>
                                     </entry>
                                     <entry align="center"/>
                                     <entry align="center"/>
@@ -785,7 +808,7 @@
                                     <entry align="center"/>
                                 </row>
                                 <row xml:id="nbc.divBV2.part9.sect36.subsect2.art8.table3.row6">
-                                    <entry>below frost line<super>(4)</super>
+                                    <entry>below frost line<super>(5)</super><super>(6)</super>
                                     </entry>
                                     <entry align="center">2.98</entry>
                                     <entry align="center">2.98</entry>
@@ -795,7 +818,7 @@
                                     <entry align="center">2.98</entry>
                                 </row>
                                 <row xml:id="nbc.divBV2.part9.sect36.subsect2.art8.table3.row7">
-                                    <entry>above frost line<super>(5)</super><super>(6)</super>
+                                    <entry>above frost line<super>(6)</super>
                                     </entry>
                                     <entry align="center">3.46</entry>
                                     <entry align="center">3.46</entry>
