@@ -2903,6 +2903,25 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 </new-content>
             </replace>
         </amendment>
+        <amendment id="bc-1076" sequence="131.1" description="Add missing content at B.9.11.1.4.Tbl1#Row5.Col2">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect11.subsect1.art4.table1.row5"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect11.subsect1.art4.table1.row5">
+                        <entry valign="middle">W13, W14, W15 (double stud walls)</entry>
+                        <entry>
+                            <list type="bulleted">
+                                <item>where a continuous subfloor or other rigid materials at the floor/wall junction provide structural connection between the two rows of studs in the separating wall:</item>
+                                <item>hardwood strip flooring not less than 16 mm thick aligned parallel to separating wall, or</item>
+                                <item>one layer OSB or plywood not less than 15.5. mm thick plus finished flooring, or</item>
+                                <item>one additional material layer plus finished flooring having a combined mass per area not less than <measurement units="metric">8 kg/m<super>2</super></measurement><ref type="table-note" target="nbc.divBV2.part9.sect11.subsect1.art4.table1.note1"/></item>
+                                <item>any finished flooring where the subfloor and other rigid materials are not connected at the floor/wall junction and where there are no structural connections between the two rows of studs in the separating wall</item>
+                            </list>
+                        </entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
         
         <!-- ================================================================== -->
         <!-- Amendment 132: Update sentence references in Article 9.12.2.2.(1) -->
