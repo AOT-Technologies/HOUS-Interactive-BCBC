@@ -2,7 +2,7 @@
  { "document_type" : "bc_building_code",
   "version" : "2020",
   "canonical_version" : "1.0",
-  "generated_timestamp" : "2026-12-17T16:41:50.7373243+05:30",
+  "generated_timestamp" : "2026-12-17T18:09:55.2770391+05:30",
   "metadata" : 
   { "title" : "National Building Code of Canada 2020",
    "subtitle" : "Volume 1",
@@ -344915,7 +344915,7 @@
                   "type" : "clause",
                   "letter" : "b",
                   "source" : "bc",
-                  "text" : "reserved," },
+                  "text" : "reserved" },
                  
                  { "id" : "nbc.divBV2.part9.sect33.subsect5.art2.sent1.clause3",
                   "type" : "clause",
@@ -344945,31 +344945,39 @@
                   "type" : "clause",
                   "letter" : "g",
                   "source" : "bc",
-                  "text" : "a combination thereof. (See also  Sentence [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:long] .)" } ],
+                  "text" : "a combination thereof." } ],
+                "see_also" : 
+                [ 
+                 { "id" : "nbc.divBV2.part9.sect33.subsect5.art2.sent1.seealso",
+                  "content" : "(See also  Sentence [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:long] .)" } ],
                 "revisions" : 
                 [ 
                  { "type" : "original",
                   "effective_date" : "2024-03-08",
-                  "text" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art4:long:9.33.5.4.] , the installation of heating and air-conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform to(See also [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:medium] .)",
+                  "text" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art4:long:9.33.5.4.] , the installation of heating and air-conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform to",
                   "clauses" : 
                   [ 
-                   { "id" : "nbc.divBV2.part9.sect33.subsect5.art2.sent1.clause1",
+                   { "id" : "",
                     "type" : "clause",
                     "letter" : "a",
                     "source" : "bc",
                     "text" : "the Safety Standards Act and pursuant regulations," },
                    
-                   { "id" : "nbc.divBV2.part9.sect33.subsect5.art2.sent1.clause2",
+                   { "id" : "",
                     "type" : "clause",
                     "letter" : "b",
                     "source" : "bc",
                     "text" : "CSA B139 Series, “Installation code for oil-burning equipment,” and" },
                    
-                   { "id" : "nbc.divBV2.part9.sect33.subsect5.art2.sent1.clause3",
+                   { "id" : "",
                     "type" : "clause",
                     "letter" : "c",
                     "source" : "bc",
-                    "text" : "CAN\/CSA-C448 Series, “Design and installation of earth energy systems.”" } ] },
+                    "text" : "CAN\/CSA-C448 Series, “Design and installation of earth energy systems.”" } ],
+                  "see_also" : 
+                  [ 
+                   { "id" : "",
+                    "content" : "(See also [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:medium] .)" } ] },
                  
                  { "type" : "revision",
                   "revision_type" : "amendment",
@@ -344990,7 +344998,7 @@
                     "type" : "clause",
                     "letter" : "b",
                     "source" : "bc",
-                    "text" : "reserved," },
+                    "text" : "reserved" },
                    
                    { "id" : "nbc.divBV2.part9.sect33.subsect5.art2.sent1.clause3",
                     "type" : "clause",
@@ -345020,7 +345028,11 @@
                     "type" : "clause",
                     "letter" : "g",
                     "source" : "bc",
-                    "text" : "a combination thereof. (See also  Sentence [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:long] .)" } ],
+                    "text" : "a combination thereof." } ],
+                  "see_also" : 
+                  [ 
+                   { "id" : "nbc.divBV2.part9.sect33.subsect5.art2.sent1.seealso",
+                    "content" : "(See also  Sentence [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:long] .)" } ],
                   "change_summary" : "Repealed and substituted Sentence 9.33.5.2.(1) with new clauses (a) through (g) for installation standards",
                   "note" : "Ministerial Order BA 2024 02" } ] } ] },
              
@@ -347289,7 +347301,7 @@
                 [ 
                  { "type" : "original",
                   "effective_date" : "2024-03-08",
-                  "text" : "For the purpose of this Section, the term “annual energy consumption” shall mean the annual sum of service water heating and space-conditioning energy consumption of the proposed house design, calculated in accordance with [REF:internal:nbc.divBV2.part9.sect36.subsect5.art4:long]  or [REF:internal:nbc.divBV2.part9.sect36.subsect8.art3:short] , as applicable. (See [REF:internal:nbc.divBV2.part9.appendix.appnote214:short] .)" },
+                  "text" : "For the purpose of this Section, the term “annual energy consumption” shall mean the annual sum of service water heating and space-conditioning energy consumption of the proposed house design, calculated in accordance with [REF:internal:nbc.divBV2.part9.sect36.subsect5.art4:long]  or [REF:internal:nbc.divBV2.part9.sect36.subsect7.art3:medium:9.36.7.3.] , as applicable. (See [REF:internal:nbc.divBV2.part9.appendix.appnote214:short] .)" },
                  
                  { "type" : "revision",
                   "revision_type" : "amendment",
@@ -347311,7 +347323,7 @@
                 [ 
                  { "type" : "original",
                   "effective_date" : "2024-03-08",
-                  "text" : "For the purpose of this Section, the term “house energy target” shall mean the annual energy consumption of the reference house, calculated in accordance with [REF:internal:nbc.divBV2.part9.sect36.subsect5.art4:long]  or [REF:internal:nbc.divBV2.part9.sect36.subsect8.art3:short] , as applicable. (See [REF:internal:nbc.divBV2.part9.appendix.appnote214:short] .)" },
+                  "text" : "For the purpose of this Section, the term “house energy target” shall mean the annual energy consumption of the reference house, calculated in accordance with [REF:internal:nbc.divBV2.part9.sect36.subsect5.art4:long]  or [REF:internal:nbc.divBV2.part9.sect36.subsect7.art3:medium:9.36.7.3.] , as applicable. (See [REF:internal:nbc.divBV2.part9.appendix.appnote214:short] .)" },
                  
                  { "type" : "revision",
                   "revision_type" : "amendment",
@@ -347402,7 +347414,7 @@
                 "type" : "sentence",
                 "number" : 3,
                 "source" : "bc",
-                "text" : "Except as permitted in [REF:internal:nbc.divBV2.part9.sect36.subsect1.art3.sent7:short] , [REF:term:bldng:buildings] described in  Clauses [REF:internal:nbc.divBV2.part9.sect36.subsect1.art3.sent2.clause1:short] and [REF:internal:nbc.divBV2.part9.sect36.subsect1.art3.sent2.clause2:short:(b)] shall comply with [REF:internal:nbc.divBV2.part9.sect36.subsect6:long] :",
+                "text" : "Except as permitted in [REF:internal:nbc.divBV2.part9.sect36.subsect1.art3.sent7:short] , buildings described in  Clauses [REF:internal:nbc.divBV2.part9.sect36.subsect1.art3.sent2.clause1:short] and [REF:internal:nbc.divBV2.part9.sect36.subsect1.art3.sent2.clause2:short:(b)] shall comply with [REF:internal:nbc.divBV2.part9.sect36.subsect6:long] :",
                 "clauses" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect36.subsect1.art3.sent3.clause1",
@@ -347424,18 +347436,24 @@
                { "id" : "nbc.divBV2.part9.sect36.subsect1.art3.sent4",
                 "type" : "sentence",
                 "number" : 4,
-                "text" : "[REF:internal:nbc.divBV2.part9.sect36.subsect9:long] applies only to [REF:term:bldng:buildings] of [REF:term:rdntl-cc:residential occupancy] to which Part 9 applies." },
+                "source" : "bc",
+                "text" : "[REF:term:bldng:Buildings] containing non-[REF:term:rdntl-cc:residential occupancies] whose combined total [REF:term:flr-r:floor area] exceeds 300m^{2} or [REF:term:mdm-hzrd:medium-hazard industrial occupancies] shall comply with NECB." },
                
                { "id" : "nbc.divBV2.part9.sect36.subsect1.art3.sent5",
                 "type" : "sentence",
                 "number" : 5,
-                "text" : "[REF:term:bldng:Buildings] containing non-[REF:term:rdntl-cc:residential occupancies] whose combined total [REF:term:flr-r:floor area] exceeds 300 m^{2} or [REF:term:mdm-hzrd:medium-hazard industrial occupancies] shall comply with the NECB." },
+                "source" : "bc",
+                "text" : "[REF:term:bldng:Buildings] or portions of [REF:term:bldng:buildings] that are not [REF:term:cnd-sp:conditioned spaces] , and [REF:term:rdntl-cc:residential]  [REF:term:bldng:buildings] that are not intended for use in the winter months on a continuing basis, are exempted from the requirements of this Section.",
+                "see_also" : 
+                [ 
+                 { "id" : "nbc.divBV2.part9.sect36.subsect1.art3.sent5.seealso",
+                  "content" : "(See  Note [REF:internal:nbc.divBV2.part9.appendix.appnote217:short:A-9.36.1.3.(5)] .)" } ] },
                
                { "id" : "nbc.divBV2.part9.sect36.subsect1.art3.sent6",
                 "type" : "sentence",
                 "number" : 6,
                 "source" : "bc",
-                "text" : "Notwithstanding  Sentences [REF:internal:nbc.divBV2.part9.sect36.subsect1.art3.sent2:medium] and [REF:internal:nbc.divBV2.part9.sect36.subsect1.art3.sent3:medium:(3)] , and except for the purpose of modeling the reference [REF:term:bldng:building] for compliance with  Subsections [REF:internal:nbc.divBV2.part9.sect36.subsect5:long] and [REF:internal:nbc.divBV2.part9.sect36.subsect6:long:9.36.6.] , Tables 9.36.2.6.-C, 9.36.2.7.-D, and 9.36.2.8.-C apply only to",
+                "text" : "Notwithstanding  Sentences [REF:internal:nbc.divBV2.part9.sect36.subsect1.art3.sent2:short] and [REF:internal:nbc.divBV2.part9.sect36.subsect1.art3.sent3:short:(3)] , and except for the purpose of modeling the reference [REF:term:bldng:building] for compliance with  Subsections [REF:internal:nbc.divBV2.part9.sect36.subsect5:long] and [REF:internal:nbc.divBV2.part9.sect36.subsect6:long:9.36.6.] , Tables 9.36.2.6.-C, 9.36.2.7.-D, and 9.36.2.8.-C apply only to",
                 "clauses" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect36.subsect1.art3.sent6.clause1",
@@ -347465,7 +347483,7 @@
                   "type" : "clause",
                   "letter" : "a",
                   "source" : "bc",
-                  "text" : "Subsections [REF:internal:nbc.divBV2.part9.sect36.subsect2:long] to [REF:internal:nbc.divBV2.part9.sect36.subsect4:long:9.36.4.] ," },
+                  "text" : "Subsections [REF:internal:nbc.divBV2.part9.sect36.subsect2:long] to [REF:internal:nbc.divBV2.part9.sect36.subsect4:long:9.36.4.]" },
                  
                  { "id" : "nbc.divBV2.part9.sect36.subsect1.art3.sent7.clause2",
                   "type" : "clause",
@@ -350022,7 +350040,7 @@
                 "type" : "sentence",
                 "number" : 10,
                 "source" : "bc",
-                "text" : "A [REF:term:bldng:building] described in [REF:internal:nbc.divBV2.part9.sect36.subsect2.art7.sent9.clause1:medium:Clause (9)(a)] or [REF:internal:nbc.divBV2.part9.sect36.subsect2.art7.sent9.clause2:short:(b)] is permitted to have an additional nonconforming door with an overall thermal transmittance not greater than 2.10 W\/m^{2}·K if the effective thermal resistance of the ceilings of the [REF:term:bldng:building] is at least 0.88 m^{2}·K\/W greater than the relevant value shown in [REF:internal:nbc.divBV2.part9.sect36.subsect2.art6.table1:long:Table 9.36.2.6.-A] or [REF:internal:nbc.divBV2.part9.sect36.subsect2.art6.table2:long:9.36.2.6.-B] , as applicable." },
+                "text" : "A [REF:term:bldng:building] described in [REF:internal:nbc.divBV2.part9.sect36.subsect2.art7.sent9.clause1:medium:Clause (9)(a)] or [REF:internal:nbc.divBV2.part9.sect36.subsect2.art7.sent9.clause2:short:(b)] is permitted to have an additional nonconforming door with an overall thermal transmittance not greater than 2.10 W\/m^{2}·K if the effective thermal resistance of the ceilings of the [REF:term:bldng:building] is at least 0.88 m^{2}·K\/W greater than the relevant value shown in [REF:internal:nbc.divBV2.part9.sect36.subsect2.art6.table1:long:Table 9.36.2.6.A.] or Table [REF:internal:nbc.divBV2.part9.sect36.subsect2.art6.table2:long:9.36.2.6.B.] , as applicable." },
                
                { "id" : "nbc.divBV2.part9.sect36.subsect2.art7.sent11",
                 "type" : "sentence",
@@ -351363,7 +351381,7 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "Unheated floors^{(3)}" } ] },
+                       "value" : "Unheated floors^{(3)}^{(4)}" } ] },
                     
                     { "content" : 
                      [ 
@@ -351408,7 +351426,7 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "below frost line^{(4)}" } ] },
+                       "value" : "below frost line^{(5)}^{(6)}" } ] },
                     
                     { "content" : 
                      [ 
@@ -351453,7 +351471,7 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "above frost line^{(5)}^{(6)}" } ] },
+                       "value" : "above frost line^{(6)}" } ] },
                     
                     { "content" : 
                      [ 
@@ -623337,7 +623355,7 @@
    { "location_id" : "nbc.divBV2.part9.sect33.subsect5.art2.sent1",
     "type" : "original",
     "effective_date" : "2024-03-08",
-    "content" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art4:long:9.33.5.4.] , the installation of heating and air-conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform to(See also [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:medium] .)the Safety Standards Act and pursuant regulations,CSA B139 Series, “Installation code for oil-burning equipment,” andCAN\/CSA-C448 Series, “Design and installation of earth energy systems.”" },
+    "content" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art4:long:9.33.5.4.] , the installation of heating and air-conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform tothe Safety Standards Act and pursuant regulations,CSA B139 Series, “Installation code for oil-burning equipment,” andCAN\/CSA-C448 Series, “Design and installation of earth energy systems.”(See also [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:medium] .)" },
    
    { "location_id" : "nbc.divBV2.part9.sect33.subsect5.art2.sent1",
     "type" : "revision",
@@ -623346,7 +623364,7 @@
     "sequence" : 1,
     "effective_date" : "2024-05-24",
     "status" : "current",
-    "content" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art4:number:9.33.5.4.] , the installation of heating and air-conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform tothe Safety Standards Act and pursuant regulations,reserved,CSA B139 Series, “Installation code for oil-burning equipment,”reserved,reserved,CAN\/CSA-C448 Series, “Design and installation of earth energy systems,” ora combination thereof. (See also  Sentence [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:long] .)",
+    "content" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art4:number:9.33.5.4.] , the installation of heating and air-conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform tothe Safety Standards Act and pursuant regulations,reservedCSA B139 Series, “Installation code for oil-burning equipment,”reserved,reserved,CAN\/CSA-C448 Series, “Design and installation of earth energy systems,” ora combination thereof.(See also  Sentence [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:long] .)",
     "change_summary" : "Repealed and substituted Sentence 9.33.5.2.(1) with new clauses (a) through (g) for installation standards",
     "note" : "Ministerial Order BA 2024 02" },
    
@@ -623369,7 +623387,7 @@
    { "location_id" : "nbc.divBV2.part9.sect36.subsect1.art2.sent5",
     "type" : "original",
     "effective_date" : "2024-03-08",
-    "content" : "For the purpose of this Section, the term “annual energy consumption” shall mean the annual sum of service water heating and space-conditioning energy consumption of the proposed house design, calculated in accordance with [REF:internal:nbc.divBV2.part9.sect36.subsect5.art4:long]  or [REF:internal:nbc.divBV2.part9.sect36.subsect8.art3:short] , as applicable. (See [REF:internal:nbc.divBV2.part9.appendix.appnote214:short] .)" },
+    "content" : "For the purpose of this Section, the term “annual energy consumption” shall mean the annual sum of service water heating and space-conditioning energy consumption of the proposed house design, calculated in accordance with [REF:internal:nbc.divBV2.part9.sect36.subsect5.art4:long]  or [REF:internal:nbc.divBV2.part9.sect36.subsect7.art3:medium:9.36.7.3.] , as applicable. (See [REF:internal:nbc.divBV2.part9.appendix.appnote214:short] .)" },
    
    { "location_id" : "nbc.divBV2.part9.sect36.subsect1.art2.sent5",
     "type" : "revision",
@@ -623385,7 +623403,7 @@
    { "location_id" : "nbc.divBV2.part9.sect36.subsect1.art2.sent6",
     "type" : "original",
     "effective_date" : "2024-03-08",
-    "content" : "For the purpose of this Section, the term “house energy target” shall mean the annual energy consumption of the reference house, calculated in accordance with [REF:internal:nbc.divBV2.part9.sect36.subsect5.art4:long]  or [REF:internal:nbc.divBV2.part9.sect36.subsect8.art3:short] , as applicable. (See [REF:internal:nbc.divBV2.part9.appendix.appnote214:short] .)" },
+    "content" : "For the purpose of this Section, the term “house energy target” shall mean the annual energy consumption of the reference house, calculated in accordance with [REF:internal:nbc.divBV2.part9.sect36.subsect5.art4:long]  or [REF:internal:nbc.divBV2.part9.sect36.subsect7.art3:medium:9.36.7.3.] , as applicable. (See [REF:internal:nbc.divBV2.part9.appendix.appnote214:short] .)" },
    
    { "location_id" : "nbc.divBV2.part9.sect36.subsect1.art2.sent6",
     "type" : "revision",
