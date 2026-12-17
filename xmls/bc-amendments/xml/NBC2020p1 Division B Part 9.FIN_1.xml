@@ -2898,8 +2898,27 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         <clause xml:id="nbc.divBV2.part9.sect11.subsect1.art1.sent2.clause3" letter="c">
                             <text>a separating assembly and adjoining constructions, which together provide an <ref type="term" target="astc">ASTC</ref> rating of not less than 40.</text>
                         </clause>
-                        <see-also xml:id="nbc.divBV2.part9.sect11.subsect1.art1.sent2.see-also1">(See also <ref type="internal" target="nbc.divBV2.part9.sect10.subsect3.art1.sent2" display-type="medium"/> and Note A-9.11.1.1.(2).)</see-also>
+                        <see-also xml:id="nbc.divBV2.part9.sect11.subsect1.art1.sent2.see-also1">(See also <ref type="internal" target="nbc.divBV2.part9.sect10.subsect3.art1.sent2" display-type="medium"/> and <ref type="internal" target="nbc.divBV2.part9.appendix.appnote80" display-type="short"/>.)</see-also>
                     </sentence>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-1073" sequence="131.1" description="Add missing content at B.9.11.1.4.Tbl1#Row5.Col2">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect11.subsect1.art4.table1.row5"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect11.subsect1.art4.table1.row5">
+                        <entry valign="middle">W13, W14, W15 (double stud walls)</entry>
+                        <entry>
+                            <list type="bulleted">
+                                <item>where a continuous subfloor or other rigid materials at the floor/wall junction provide structural connection between the two rows of studs in the separating wall:</item>
+                                <item>hardwood strip flooring not less than 16 mm thick aligned parallel to separating wall, or</item>
+                                <item>one layer OSB or plywood not less than 15.5. mm thick plus finished flooring, or</item>
+                                <item>one additional material layer plus finished flooring having a combined mass per area not less than <measurement units="metric">8 kg/m<super>2</super></measurement><ref type="table-note" target="nbc.divBV2.part9.sect11.subsect1.art4.table1.note1"/></item>
+                                <item>any finished flooring where the subfloor and other rigid materials are not connected at the floor/wall junction and where there are no structural connections between the two rows of studs in the separating wall</item>
+                            </list>
+                        </entry>
+                    </row>
                 </new-content>
             </replace>
         </amendment>
@@ -3012,6 +3031,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 <new-content source="bc">
                     <article xml:id="nbc.divBV2.part9.sect13.subsect4.art3" number="3">
                         <title>Rough-in for a Subfloor Depressurization System</title>
+                        <see-also xml:id="nbc.divBV2.part9.sect13.subsect4.art3.seealso">(See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote90" display-type="short"/>)</see-also>
                         <sentence xml:id="nbc.divBV2.part9.sect13.subsect4.art3.sent1" number="1">
                             <text>Floors-on-ground shall accommodate the future installation of a subfloor depressurization system by installing a radon vent pipe, and a contiguous gas-permeable layer between the <ref type="term" target="r-brrr">air barrier system</ref> and the ground consisting of</text>
                             <clause xml:id="nbc.divBV2.part9.sect13.subsect4.art3.sent1.clause1" letter="a">
@@ -3027,7 +3047,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <text>be sealed to maintain the integrity of the <ref type="term" target="r-brrr">air barrier system</ref>, with no perforations along the pipe above the <ref type="term" target="r-brrr">air barrier system</ref>,</text>
                             </clause>
                             <clause xml:id="nbc.divBV2.part9.sect13.subsect4.art3.sent2.clause2" letter="b">
-                                <text>have one or more inlets that allow for the effective depressurization of the gas-permeable layer (see Note A-9.13.4.3.(2)(b) and (3)(b)), and</text>
+                                <text>have one or more inlets that allow for the effective depressurization of the gas-permeable layer (see <ref type="internal" target="nbc.divBV2.part9.appendix.appnote91" display-type="short"/>), and</text>
                             </clause>
                             <clause xml:id="nbc.divBV2.part9.sect13.subsect4.art3.sent2.clause3" letter="c">
                                 <text>permit connection to depressurization equipment,</text>

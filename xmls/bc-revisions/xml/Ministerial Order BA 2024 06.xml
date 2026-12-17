@@ -4080,7 +4080,7 @@ Spaces within Buildings
                 >
                 <content>
                   <text
-                    >whose joist spaces filled with sound-absorbing material of not less than <measurement
+                    >joist spaces filled with sound-absorbing material of not less than <measurement
                       units="metric"
                       >150 mm</measurement> nominal thickness,</text>
                 </content>
@@ -4126,7 +4126,7 @@ Spaces within Buildings
                 >
                 <content>
                   <text
-                    >whose stud spaces filled with sound-absorbing material,</text>
+                    >stud spaces filled with sound-absorbing material,</text>
                 </content>
                 <change-summary
                   >Amended Subclause 9.11.1.1.(2)(a)(ii) by striking out "are"</change-summary>
@@ -4134,6 +4134,86 @@ Spaces within Buildings
               </revision>
             </revision-history>
           </subclause>
+        </new-content>
+      </replace>
+    </amendment>
+
+    <amendment
+      id="bc-mo-2024-06-196"
+      sequence="4081.1"
+      description="Correct punctuation at B.9.13.2.2.(2)(a)(ii)"
+      >
+      <target
+        type="canonical-id"
+        id="nbc.divBV2.part9.sect13.subsect2.art2.sent2.clause1.subclause2"
+        />
+      <replace preserve-references="false">
+        <new-content source="bc">
+          <subclause
+            xml:id="nbc.divBV2.part9.sect13.subsect2.art2.sent2.clause1.subclause2"
+            number="2"
+            revised="yes"
+            >
+            <revision-history>
+              <original effective-date="2024-03-08">
+              </original>
+              <revision
+                seq="1"
+                type="amendment"
+                effective-date="2025-06-16"
+                id="bc-mo-2024-06-196"
+                status="current"
+                >
+                <content>
+                  <text
+                    ><ref type="standard" target="astmd4479m" ref-style="notitle">ASTM D4479/D4479M</ref>, “Standard Specification for Asphalt Roof Coatings – Asbestos- Free,” Type III,</text>
+                </content>
+                <change-summary
+                  >Amended Subclause 9.13.2.2.(2)(a)(ii) as printed in Ministerial Order BA 2024 06</change-summary>
+                <note>Ministerial Order BA 2024 06</note>
+              </revision>
+            </revision-history>
+          </subclause>
+        </new-content>
+      </replace>
+    </amendment>
+
+    <amendment
+      id="bc-mo-2024-06-197"
+      sequence="4081.2"
+      description="Correct punctuation at B.9.13.3.2.(2)(c)"
+      >
+      <target
+        type="canonical-id"
+        id="nbc.divBV2.part9.sect13.subsect3.art2.sent2.clause3"
+        />
+      <replace preserve-references="false">
+        <new-content source="bc">
+          <clause
+            xml:id="nbc.divBV2.part9.sect13.subsect3.art2.sent2.clause3"
+            letter="c"
+            revised="yes"
+            >
+            <revision-history>
+              <original effective-date="2024-03-08">
+              </original>
+              <revision
+                seq="1"
+                type="amendment"
+                effective-date="2025-06-16"
+                id="bc-mo-2024-06-197"
+                status="current"
+                >
+                <content>
+                  <text
+                    ><ref type="standard" target="astmd4479m" ref-style="notitle">ASTM D4479/D4479M</ref>, “Standard Specification for Asphalt Roof Coatings – Asbestos- Free,” in which case, they shall be installed in accordance with <ref type="internal" target="nbc.divBV2.part9.sect13.subsect3.art3.sent3" display-type="long"/> and with reinforcing material,</text>
+                </content>
+                <change-summary
+                  >Amended Clause 9.13.3.2.(2)(c) as printed in Ministerial Order BA 2024 06</change-summary>
+                <note>Ministerial Order BA 2024 06</note>
+              </revision>
+            </revision-history>
+          </clause>
         </new-content>
       </replace>
     </amendment>
@@ -4170,7 +4250,7 @@ Spaces within Buildings
                 >
                 <content>
                   <text
-                    >have one or more inlets that allow for the effective depressurization of the gas-permeable layer (see Note A-9.13.4.3.(2)(b) and (3)(b)),</text>
+                    >have one or more inlets that allow for the effective depressurization of the gas-permeable layer (see <ref type="internal" target="nbc.divBV2.part9.appendix.appnote91" display-type="short"/>),</text>
                 </content>
                 <change-summary
                   >Struck out "and" following the comma</change-summary>
@@ -4223,15 +4303,15 @@ Spaces within Buildings
                       target="bldng"
                       >building</ref>, not less than <measurement
                       units="metric"
-                      >1.8 m</measurement> from a property line, and located in accordance with either 7.2.4.6 or 7.3.4 of CAN/CGSB-149.11, "Radon control options for new construction in low-rise residential buildings," with the opening of the pipe fitted with a corrosion-resistant screen or grille with a mesh opening size of <measurement
+                      >1.8 m</measurement> from a property line, and located in accordance with either 7.2.4.6 or 7.3.4 of CAN/CGSB-149.11, “Radon control options for new construction in low-rise residential buildings,” with the opening of the pipe fitted with a corrosion-resistant screen or grille with a mesh opening size of <measurement
                       units="metric"
                       >10 mm</measurement> to <measurement
                       units="metric"
-                      >12.5 mm</measurement> or a product of equivalent air flow performance (see <ref
+                      >12.5 mm</measurement> or a product of equivalent air flow performance. (see <ref
                       type="internal"
-                      target="nbc.divBV2.part9.appendix.appnote90"
+                      target="nbc.divBV2.part9.appendix.appnote91"
                       display-type="short"
-                      />).
+                      />)
                   </text>
                 </content>
                 <change-summary
@@ -6938,24 +7018,24 @@ Spaces within Buildings
     <!-- ================================================================== -->
     <amendment id="bc-mo-2024-06-138" sequence="4107"
                description="Amend Table 9.38.1.1., entry for Sentence 9.13.4.3., title by striking out 'Providing for the'">
-      <target type="canonical-id" id="nbc.divBV2.part9.sect13.subsect4.art3"/>
+      <target type="canonical-id" id="nbc.divBV2.part9.sect38.subsect1.art1.table1.row1209"/>
       <replace preserve-references="false">
         <new-content source="bc">
-          <article xml:id="nbc.divBV2.part9.sect13.subsect4.art3" number="3" revised="yes">
+          <row xml:id="nbc.divBV2.part9.sect38.subsect1.art1.table1.row1209" rowsep="1" revised="yes">
             <revision-history>
               <original effective-date="2024-03-08">
                 <!-- Merge engine will auto-populate from bc-building-code.xml -->
               </original>
               <revision seq="1" type="amendment" effective-date="2025-06-16" id="bc-mo-2024-06-138" status="current">
                 <content>
-                  <title>Rough-in for a Subfloor Depressurization System</title>
+                  <entry colspan="2"><ref type="internal" target="nbc.divBV2.part9.sect13.subsect4.art3" display-type="title"/></entry>
                   <!-- Content with title modified if needed -->
                 </content>
                 <change-summary>Struck out "Providing for the" from title</change-summary>
                 <note>Ministerial Order BA 2024 06</note>
               </revision>
             </revision-history>
-          </article>
+          </row>
         </new-content>
       </replace>
     </amendment>
