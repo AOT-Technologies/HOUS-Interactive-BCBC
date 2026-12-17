@@ -18792,6 +18792,50 @@ channels on one side spaced 400 mm or 600 mm o.c.• 1 layer of gypsum board o
                 </element-replace>
             </modify>
         </amendment>
+        <amendment id="bc-1073" sequence="2385"
+                   description="Correct reference at Subclause 9.10.10.4.(2)(b)(i)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect10.art4.sent2.clause2.subclause1"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>serve a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, and</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1074" sequence="2386"
+                   description="Add missing content at Table 9.10.14.4.-A">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect14.art4.table1"/>
+            <modify>
+                <element-replace element="title">
+                    <new-content source="bc">
+                        <title>Maximum Aggregate Area of Unprotected Openings in Exterior Walls<ref type="table-note" target="nbc.divBV2.part9.sect10.subsect14.art4.table1.note1"/></title>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1075" sequence="2387"
+                   description="Correct content at Table 9.10.14.5.-A row4">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect14.art5.table1.row4"/>
+            <modify>
+                <element-replace element="entry" position="1">
+                    <new-content source="bc">
+                        <entry align="center" valign="middle" rowsep="0">&gt;25 to 50</entry>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1076" sequence="2388"
+                   description="Correct content at Table 9.10.14.5.-A row7">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect14.art5.table1.row7"/>
+            <modify>
+                <element-replace element="entry" position="1">
+                    <new-content source="bc">
+                        <entry align="center" valign="middle" colname="tbody2">&gt;10 to 25</entry>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
     </amendments>
     
 </bc-overlay>

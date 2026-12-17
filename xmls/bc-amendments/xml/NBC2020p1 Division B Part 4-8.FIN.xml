@@ -2442,6 +2442,14 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
+        <amendment id="bc-159" sequence="2405" description="Correct reference at Table 4.5.1.1 row57">
+            <target type="canonical-id" id="nbc.divB.part4.sect5.subsect1.art1.table1.row57"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part4.sect5.subsect1.art1.table1.row57" rowsep="1"><entry rowspan="3"><ref type="internal" target="nbc.divB.part4.sect1.subsect3.art4.sent5" display-type="shortNum"/></entry><entry>(b), (c), (d) [<ref type="functional-statement" target="fs22"/>-<ref type="sub-objective" target="nbc-obj-op2.4"/>]</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
     </amendments>
     
 </bc-overlay>
