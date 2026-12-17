@@ -2,7 +2,7 @@
  { "document_type" : "bc_building_code",
   "version" : "2020",
   "canonical_version" : "1.0",
-  "generated_timestamp" : "2026-12-17T00:09:57.2766164+05:30",
+  "generated_timestamp" : "2026-12-17T12:33:02.826161+05:30",
   "metadata" : 
   { "title" : "National Building Code of Canada 2020",
    "subtitle" : "Volume 1",
@@ -151995,7 +151995,7 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "[REF:internal:nbc.divB.part4.sect1.subsect3.art5.sent1.clause2:shortNum] , [REF:internal:nbc.divB.part4.sect1.subsect3.art5.sent1.clause3:shortNum] , [REF:internal:nbc.divB.part4.sect1.subsect3.art5.sent1.clause4:shortNum] [ [REF:functional-statement:fs22] - [REF:sub-objective:nbc-obj-op2.4] ]" } ] } ] },
+                       "value" : "(b), (c), (d) [ [REF:functional-statement:fs22] - [REF:sub-objective:nbc-obj-op2.4] ]" } ] } ] },
                   
                   { "id" : "nbc.divB.part4.sect5.subsect1.art1.table1.row58",
                    "type" : "body_row",
@@ -280848,7 +280848,8 @@
                    { "id" : "nbc.divBV2.part9.sect10.subsect10.art4.sent2.clause2.subclause1",
                     "type" : "subclause",
                     "number" : 1,
-                    "text" : "serve a house with a [REF:term:scnd-t:secondary suite] including their common spaces, and" },
+                    "source" : "bc",
+                    "text" : "serve a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces, and" },
                    
                    { "id" : "nbc.divBV2.part9.sect10.subsect10.art4.sent2.clause2.subclause2",
                     "type" : "subclause",
@@ -281754,7 +281755,8 @@
                
                { "id" : "nbc.divBV2.part9.sect10.subsect14.art4.table1",
                 "type" : "table",
-                "title" : "Maximum Aggregate Area of Unprotected Openings in Exterior Walls",
+                "source" : "bc",
+                "title" : "Maximum Aggregate Area of Unprotected Openings in Exterior Walls [REF:table-note:nbc.divBV2.part9.sect10.subsect14.art4.table1.note1]",
                 "forming_part" : 
                 [ 
                  { "type" : "internal",
@@ -283335,12 +283337,13 @@
                   
                   { "id" : "nbc.divBV2.part9.sect10.subsect14.art5.table1.row4",
                    "type" : "body_row",
+                   "source" : "bc",
                    "cells" : 
                    [ 
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "> 25 to 50" } ],
+                       "value" : ">25 to 50" } ],
                      "align" : "center",
                      "valign" : "middle",
                      "rowsep" : "0" },
@@ -283445,12 +283448,13 @@
                   
                   { "id" : "nbc.divBV2.part9.sect10.subsect14.art5.table1.row7",
                    "type" : "body_row",
+                   "source" : "bc",
                    "cells" : 
                    [ 
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "> 10 to 25" } ],
+                       "value" : ">10 to 25" } ],
                      "align" : "center",
                      "valign" : "middle",
                      "colname" : "tbody2" },
