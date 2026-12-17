@@ -758,6 +758,7 @@ const LOWERCASE_FORMING_PART_TABLE_IDS = new Set<string>([
 
 const FORMING_PART_RANGE_END_TARGETS = new Set<string>([
   'nbc.divB.part4.sect1.subsect8.art18.sent3',
+  'nbc.divBV2.part9.sect36.subsect2.art8.sent9',
 ]);
 
 const NO_FORMING_PART_TABLE_IDS = new Set<string>([
