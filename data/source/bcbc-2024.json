@@ -2,7 +2,7 @@
  { "document_type" : "bc_building_code",
   "version" : "2020",
   "canonical_version" : "1.0",
-  "generated_timestamp" : "2026-12-18T17:50:36.264284+05:30",
+  "generated_timestamp" : "2026-12-18T18:01:20.2130763+05:30",
   "metadata" : 
   { "title" : "National Building Code of Canada 2020",
    "subtitle" : "Volume 1",
@@ -199919,7 +199919,7 @@
           [ 
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div20.para1",
-            "content" : "[REF:internal:nbc.divB.appendixC.table3:long] lists the seismic hazard values to be used in the application of the prescriptive requirements in Part 9 relating to lateral loads due to earthquake. For locations not listed in Table C-3, the seismic hazard values to be used can be determined using the 2020 National Building Code of Canada Seismic Hazard Tool (https:\/\/doi.org\/10.23687\/b1bd3cf0-0672-47f4-8bfa-290ae75fde9b)." },
+            "content" : "[REF:internal:nbc.divB.appendixC.table3:long:Table C-3] lists the seismic hazard values to be used in the application of the prescriptive requirements in [REF:internal:nbc.divBV2.part9:long:Part 9] relating to lateral loads due to earthquake. For locations not listed in Table C-3, the seismic hazard values to be used can be determined using the 2020 National Building Code of Canada Seismic Hazard Tool (https:\/\/doi.org\/10.23687\/b1bd3cf0-0672-47f4-8bfa-290ae75fde9b)." },
            
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div20.para2",
@@ -199930,10 +199930,10 @@
             "items" : 
             [ 
              { "id" : "nbc.divB.appendixC.div20.list1.item1",
-              "content" : "Latitude and longitude of the site's location: Seismic hazard values can be appreciably different for localities across a large locale. Therefore, applying the same seismic hazard value to a large geographic area could result in buildings being over-designed or under-designed." },
+              "content" : "Latitude and longitude of the site’s location: Seismic hazard values can be appreciably different for localities across a large locale. Therefore, applying the same seismic hazard value to a large geographic area could result in buildings being over-designed or under-designed." },
              
              { "id" : "nbc.divB.appendixC.div20.list1.item2",
-              "content" : "Site designation in terms of Site Class, X_{S}, where S is the Site Class (see Sentence 4.1.8.4.(3))." } ] },
+              "content" : "Site designation in terms of Site Class, X_{S}, where S is the Site Class (see [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent3:long] )." } ] },
            
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div20.para3",
@@ -199953,26 +199953,26 @@
               "content" : "Select the appropriate Site Class (A, B, C, D or E)." },
              
              { "id" : "nbc.divB.appendixC.div20.list2.item4",
-              "content" : "Enter the latitude and longitude of the site's location manually, or determine the latitude and longitude from an address or current location." },
+              "content" : "Enter the latitude and longitude of the site’s location manually, or determine the latitude and longitude from an address or current location." },
              
              { "id" : "nbc.divB.appendixC.div20.list2.item5",
-              "content" : "Click “Obtain Seismic Hazard Values.” The following values are needed to determine S_{max}: S_{a}(0.2,X_{S}) and S_{a}(0.5,X_{S})." },
+              "content" : "Click “Obtain Seismic Hazard Values.” The following values are needed to determine S_{max}: S_{a}(0.2,XS) and S_{a}(0.5,XS)." },
              
              { "id" : "nbc.divB.appendixC.div20.list2.item6",
-              "content" : "Determine S(0.2,X_{S}) in accordance with Sentence 4.1.8.4.(6): S(0.2,X_{S}) = S_{a}(0.2,X_{S}) or S_{a}(0.5,X_{S}), whichever is greater" },
+              "content" : "Determine S(0.2,X_{S}) in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent6:long] : S(0.2,X_{S}) = S_{a}(0.2,XS) or S_{a}(0.5,XS), whichever is greater" },
              
              { "id" : "nbc.divB.appendixC.div20.list2.item7",
-              "content" : "Determine S(0.5,X_{S}) in accordance with Sentence 4.1.8.4.(6): S(0.5,X_{S}) = Sa(0.5,X_{S})" },
+              "content" : "Determine S(0.5,X_{S}) in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent6:long] : S(0.5,X_{S}) = Sa(0.5,X_{S})" },
              
              { "id" : "nbc.divB.appendixC.div20.list2.item8",
-              "content" : "Determine S_{max}: S_{max} = (2\/3)S(0.2,X_{S}) or S(0.5,X_{S}), whichever is greater" },
+              "content" : "Determine Smax: S_{max} = (2\/3)S(0.2,X_{S}) or S(0.5,X_{S}), whichever is greater" },
              
              { "id" : "nbc.divB.appendixC.div20.list2.item9",
               "content" : "Round S_{max} to three significant digits." } ] },
            
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div20.para4",
-            "content" : "In cases where the Site Class is determined in accordance with Sentence 4.1.8.4.(3), S_{max} is calculated for the determined Site Class. In cases where the Site Class is unknown, S_{max} must be calculated for each of Site Classes A, B, C, D and E, by repeating Steps 1 to 9, and the highest value of S_{max} among all the Site Classes used for design." } ] },
+            "content" : "In cases where the Site Class is determined in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent3:long] , S_{max} is calculated for the determined Site Class. In cases where the Site Class is unknown, S_{max} must be calculated for each of Site Classes A, B, C, D and E, by repeating Steps 1 to 9, and the highest value of S_{max} among all the Site Classes used for design." } ] },
          
          { "type" : "paragraph",
           "id" : "nbc.divB.appendixC.div22.para0",
@@ -199984,7 +199984,7 @@
          
          { "type" : "paragraph",
           "id" : "nbc.divB.appendixC.div22.para2",
-          "content" : "Using the 2020 National Building Code of Canada Seismic Hazard Tool (Step 1), select “Site Class (X_{S})” as the site designation (Step 2). Select “C” as the Site Class (Step 3). Under “Location,” enter the latitude, 51.04040, and longitude, −113.40205, and then click “Set coordinates” (Step 4). Click “Obtain Seismic Hazard Values” to obtain the values for S_{a}(0.2,X_{C}) and S_{a}(0.5,X_{C}), which are 0.191 and 0.125, respectively (Step 5)." },
+          "content" : "Using the 2020 National Building Code of Canada Seismic Hazard Tool (Step 1), select “Site Class (X_{S})” as the site designation (Step 2). Select “C” as the Site Class (Step 3). Under “Location,” enter the latitude, 51.04040, and longitude, −113.40205, and then click “Set coordinates” (Step 4). Click “Obtain Seismic Hazard Values” to obtain the values for S_{a}(0.2,XC) and S_{a}(0.5,XC), which are 0.191 and 0.125, respectively (Step 5)." },
          
          { "type" : "paragraph",
           "id" : "nbc.divB.appendixC.div22.para3",
@@ -199992,7 +199992,7 @@
          
          { "type" : "paragraph",
           "id" : "nbc.divB.appendixC.div22.para4",
-          "content" : "S(0.2,X_{C}) = S_{a}(0.2,X_{C}) or S_{a}(0.5,X_{C}), whichever is greater" },
+          "content" : "S(0.2,X_{C}) = S_{a}(0.2,XC) or S_{a}(0.5,XC), whichever is greater" },
          
          { "type" : "paragraph",
           "id" : "nbc.divB.appendixC.div22.para5",
@@ -200072,14 +200072,14 @@
                [ 
                 { "type" : "text",
                  "value" : "Province and Location" } ],
-               "align" : "center",
+               "align" : "left",
                "rowspan" : 2 },
               
               { "content" : 
                [ 
                 { "type" : "text",
                  "value" : "S_{max} for Unknown Site Class" } ],
-               "align" : "center",
+               "align" : "left",
                "rowspan" : 2 },
               
               { "content" : 
