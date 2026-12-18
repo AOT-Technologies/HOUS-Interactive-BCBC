@@ -94,6 +94,144 @@
                 </element-replace>
             </modify>
         </amendment>
+
+        <amendment id="bc-156" sequence="3.1"
+                   description="Correct formatting at Sentence 4.1.8.12.(6)">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art12.sent6"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>For <ref type="term" target="bldng">buildings</ref> located on a site designated as other than X<sub>F</sub> that have an SFRS with R<sub>d</sub> equal to or greater than 1.5, the elastic base shear, V<sub>e</sub>, obtained from a Linear Dynamic Analysis may be multiplied by the larger of the following factors to obtain V<sub>ed</sub>:<equation type="display"
+                                     xml:id="es016106q1"
+                                     html-src="graphics/eg/025/eg02518b">
+                              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                                 <mtable columnalign="left">
+                                    <mtr>
+                                       <mtd>
+                                          <mo>(</mo>
+                                          <mn>2</mn>
+                                          <mo>/</mo>
+                                          <mn>3</mn>
+                                          <mo>)</mo>
+                                          <mi>S</mi>
+                                          <mo>(</mo>
+                                          <mn>0.2</mn>
+                                          <mo>)</mo>
+                                          <mo>/</mo>
+                                          <mi>S</mi>
+                                          <mo>(</mo>
+                                          <msub>
+                                             <mrow>
+                                                <mi>T</mi>
+                                             </mrow>
+                                             <mrow>
+                                                <mi>a</mi>
+                                             </mrow>
+                                          </msub>
+                                          <mo>)</mo>
+                                          <mo>≤</mo>
+                                          <mn>1.0</mn>
+                                          <mspace width="0.5em"/>
+                                          <mi>and</mi>
+                                       </mtd>
+                                    </mtr>
+                                    <mtr>
+                                       <mtd>
+                                          <mspace width="2em"/>
+                                          <mi>S</mi>
+                                          <mo>(</mo>
+                                          <mn>0.5</mn>
+                                          <mo>)</mo>
+                                          <mo>/</mo>
+                                          <mi>S</mi>
+                                          <mo>(</mo>
+                                          <msub>
+                                             <mrow>
+                                                <mi>T</mi>
+                                             </mrow>
+                                             <mrow>
+                                                <mi>a</mi>
+                                             </mrow>
+                                          </msub>
+                                          <mo>)</mo>
+                                          <mo>≤</mo>
+                                          <mn>1.0</mn>
+                                       </mtd>
+                                    </mtr>
+                                 </mtable>
+                              </math>
+                           </equation></text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+
+        <amendment id="bc-157" sequence="3.2"
+                   description="Correct formatting at Sentence 4.1.8.18.(1)">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art18.sent1"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Except as provided in <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art18.sent2" display-type="short" pretext="Sentences"/> <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art18.sent7" display-type="short" pretext=","/> <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art18.sent16" display-type="short" pretext="and"/>, elements and components of <ref type="term" target="bldng">buildings</ref> described in <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art18.table1" display-type="long"/> and their connections to the structure shall be designed to accommodate the <ref type="term" target="bldng">building</ref> deflections calculated in accordance with <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art13" display-type="long"/> and the element or component deflections calculated in accordance with <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art18.sent9" display-type="short"/>, and shall be designed for a specified lateral earthquake force, V<sub>p</sub>, distributed according to the distribution of mass:<equation type="display"
+                                     xml:id="es007951q1"
+                                     html-src="graphics/eg/025/eg02519b">
+                              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                                 <msub>
+                                    <mrow>
+                                       <mi>V</mi>
+                                    </mrow>
+                                    <mrow>
+                                       <mi>p</mi>
+                                    </mrow>
+                                 </msub>
+                                 <mo>=</mo>
+                                 <mn>0.3</mn>
+                                 <mi>S</mi>
+                                 <mo>(</mo>
+                                 <mn>0.2</mn>
+                                 <mo>)</mo>
+                                 <mspace width="0.5em"/>
+                                 <msub>
+                                    <mrow>
+                                       <mi>I</mi>
+                                    </mrow>
+                                    <mrow>
+                                       <mi>E</mi>
+                                    </mrow>
+                                 </msub>
+                                 <msub>
+                                    <mrow>
+                                       <mi>S</mi>
+                                    </mrow>
+                                    <mrow>
+                                       <mi>p</mi>
+                                    </mrow>
+                                 </msub>
+                                 <msub>
+                                    <mrow>
+                                       <mi>W</mi>
+                                    </mrow>
+                                    <mrow>
+                                       <mi>p</mi>
+                                    </mrow>
+                                 </msub>
+                              </math>
+                           </equation>where<list type="variable"><item><variable>S(0.2)</variable><description>= design spectral acceleration value at a period of <measurement units="metric">0.2 s</measurement>, as defined in <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art4.sent6" display-type="long"/>,</description></item><item><variable>I<sub>E</sub></variable><description>= earthquake importance factor for the <ref type="term" target="bldng">building</ref>, as defined in <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art5" display-type="long"/>,</description></item><item><variable>S<sub>p</sub></variable><description>= C<sub>p</sub>A<sub>r</sub>A<sub>x</sub>/R<sub>p</sub> (the maximum value of S<sub>p</sub> shall be taken as 4.0 and the minimum value of S<sub>p</sub> shall be taken as 0.7), where<lb/>C<sub>p</sub> = element or component factor from <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art18.table1" display-type="long"/>,<lb/>A<sub>r</sub> = element or component force amplification factor from <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art18.table1" display-type="long"/>,<lb/>A<sub>x</sub> = height factor (1 + 2h<sub>x</sub>/h<sub>n</sub>),<lb/>R<sub>p</sub> = element or component response modification factor from <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art18.table1" display-type="long"/>, and</description></item><item><variable>W<sub>p</sub></variable><description>= weight of the component or element.</description></item></list></text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+
+        <amendment id="bc-158" sequence="3.3"
+                   description="Add missing content at Table 4.1.8.18. title">
+            <target type="child-element" parent-id="nbc.divB.part4.sect1.subsect8.art18.table1"
+                    element-name="title" position="1"/>
+            <replace>
+                <new-content source="bc">
+                    <title>Elements of Structures and Non-structural Components and Equipment<ref type="table-note" target="nbc.divB.part4.sect1.subsect8.art18.table1.note1"/></title>
+                </new-content>
+            </replace>
+        </amendment>
         
         <!-- ================================================================== -->
         <!-- Amendment 004: Replace NPC/NBC reference with BC Building Code    -->
@@ -243,7 +381,7 @@ system components.</item>
             <insert>
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part5.sect9.subsect2.art2.sent4" number="4">
-                        <text>For the purposes of conformance with <ref type="internal" target="nbc.divB.part5.sect9.subsect2.art2.sent1.clause2" display-type="medium"/>, loads and procedures from <ref type="internal" target="nbc.divB.part5.sect2" display-type="long">Section 5.2</ref> may be used instead of the loads and procedures set out in the standard. (See Note 5.9.2.2.(4).)</text>
+                        <text>For the purposes of conformance with <ref type="internal" target="nbc.divB.part5.sect9.subsect2.art2.sent1.clause2" display-type="medium"/>, loads and procedures from <ref type="internal" target="nbc.divB.part5.sect2" display-type="long">Section 5.2</ref> may be used instead of the loads and procedures set out in the standard. (See <ref type="internal" target="nbc.divB.part5.appendix.appnote44a" display-type="long">Note 5.9.2.2.(4)</ref>.)</text>
                     </sentence>
                 </new-content>
             </insert>
@@ -2220,6 +2358,10 @@ system components.</item>
                 </new-content>
             </replace>
         </amendment>
+        <amendment id="bc-153" sequence="2402" description="Delete introduction in Notes to Part 6">
+            <target type="child-element" parent-id="nbc.divB.part6.appendix" element-name="introduction" position="1"/>
+            <delete/>
+        </amendment>
         <amendment id="bc-136" sequence="2385" description="Correct reference at Table 4.5.1.1 row519">
             <target type="canonical-id" id="nbc.divB.part4.sect5.subsect1.art1.table1.row519"/>
             <replace preserve-references="false">
@@ -2283,6 +2425,30 @@ system components.</item>
                     <row xml:id="nbc.divB.part4.sect5.subsect1.art1.table1.bc-row-2" rowsep="1"><entry>[<ref type="functional-statement" target="fs22"/>-<ref type="sub-objective" target="nbc-obj-os2.4"/>,<ref type="sub-objective" target="nbc-obj-os2.5"/>] Applies to the stabilizing resistance of the <ref type="term" target="dd-ld">dead load</ref>.</entry></row>
                 </new-content>
             </insert>
+        </amendment>
+        <amendment id="bc-154" sequence="2403" description="Correct formatting at Table 5.10.1.1 row18">
+            <target type="canonical-id" id="nbc.divB.part5.sect10.subsect1.art1.table1.row18"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect10.subsect1.art1.table1.row18" rowsep="1"><entry><ref type="internal" target="nbc.divB.part5.sect1.subsect4.art1.sent6.clause1" display-type="shortNum"/> [<ref type="functional-statement" target="fs20"/>-<ref type="sub-objective" target="nbc-obj-os2.1"/>,<ref type="sub-objective" target="nbc-obj-os2.3"/>]<lb/><ref type="internal" target="nbc.divB.part5.sect1.subsect4.art1.sent6.clause2" display-type="shortNum"/>,<ref type="internal" target="nbc.divB.part5.sect1.subsect4.art1.sent6.clause3" display-type="shortNum"/> [<ref type="functional-statement" target="fs21"/>,<ref type="functional-statement" target="fs22"/>-<ref type="sub-objective" target="nbc-obj-os2.3"/>]</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-155" sequence="2404" description="Correct formatting at Table 5.10.1.1 row76">
+            <target type="canonical-id" id="nbc.divB.part5.sect10.subsect1.art1.table1.row76"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part5.sect10.subsect1.art1.table1.row76" rowsep="1"><entry rowspan="4"><ref type="internal" target="nbc.divB.part5.sect4.subsect1.art1.sent1" display-type="shortNum"/></entry><entry><ref type="internal" target="nbc.divB.part5.sect4.subsect1.art1.sent1.clause1" display-type="shortNum"/>,<ref type="internal" target="nbc.divB.part5.sect4.subsect1.art1.sent1.clause2" display-type="shortNum"/>,<ref type="internal" target="nbc.divB.part5.sect4.subsect1.art1.sent1.clause6" display-type="shortNum"/> [<ref type="functional-statement" target="fs51"/>,<ref type="functional-statement" target="fs52"/>,<ref type="functional-statement" target="fs54"/>,<ref type="functional-statement" target="fs55"/>-<ref type="sub-objective" target="nbc-obj-oh1.2"/>]<lb/><ref type="internal" target="nbc.divB.part5.sect4.subsect1.art1.sent1.clause1" display-type="shortNum"/>,<ref type="internal" target="nbc.divB.part5.sect4.subsect1.art1.sent1.clause2" display-type="shortNum"/>,<ref type="internal" target="nbc.divB.part5.sect4.subsect1.art1.sent1.clause3" display-type="shortNum"/>,<ref type="internal" target="nbc.divB.part5.sect4.subsect1.art1.sent1.clause5" display-type="shortNum"/> [<ref type="functional-statement" target="fs40"/>,<ref type="functional-statement" target="fs55"/>-<ref type="sub-objective" target="nbc-obj-oh1.1"/>]<lb/><ref type="internal" target="nbc.divB.part5.sect4.subsect1.art1.sent1.clause3" display-type="shortNum"/> [<ref type="functional-statement" target="fs55"/>,<ref type="functional-statement" target="fs61"/>,<ref type="functional-statement" target="fs63"/>-<ref type="sub-objective" target="nbc-obj-oh1.3"/>]</entry></row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-159" sequence="2405" description="Correct reference at Table 4.5.1.1 row57">
+            <target type="canonical-id" id="nbc.divB.part4.sect5.subsect1.art1.table1.row57"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part4.sect5.subsect1.art1.table1.row57" rowsep="1"><entry rowspan="3"><ref type="internal" target="nbc.divB.part4.sect1.subsect3.art4.sent5" display-type="shortNum"/></entry><entry>(b), (c), (d) [<ref type="functional-statement" target="fs22"/>-<ref type="sub-objective" target="nbc-obj-op2.4"/>]</entry></row>
+                </new-content>
+            </replace>
         </amendment>
     </amendments>
     

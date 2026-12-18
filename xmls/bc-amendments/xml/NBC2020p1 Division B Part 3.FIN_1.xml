@@ -1039,7 +1039,7 @@
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <text>Every <ref type="term" target="flr-r"> floor area</ref> that is not <ref type="term" target="prnklrd">sprinklered</ref> throughout and that has an <ref type="term" target="brrr-fr">accessible</ref> path of travel shall</text>
+                        <text>Every <ref type="term" target="flr-r"> floor area</ref> that is not <ref type="term" target="prnklrd">sprinklered</ref> throughout and that has an <ref type="term" target="bc-cc-t-ccbl">accessible</ref> path of travel shall</text>
                     </new-content>
                 </element-replace>
             </modify>
@@ -1921,6 +1921,22 @@
                     </row>
                 </new-content>
             </insert>
+        </amendment>
+
+        <amendment id="bc-675" sequence="68.19"
+                   description="Correct content at Table 3.4.3.2.-B row1">
+            <target type="canonical-id" id="nbc.divB.part3.sect4.subsect3.art2.table2.row1"/>
+            <replace>
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part3.sect4.subsect3.art2.table2.row1" valign="middle">
+                        <entry align="center" colsep="1" rowsep="1" rowspan="2"><ref type="term" target="ccpnc">Occupancy</ref> Classification</entry>
+                        <entry align="center" colsep="1" rowsep="1" rowspan="2"><ref type="term" target="xt">Exit</ref> Corridors and Passageways, mm</entry>
+                        <entry align="center" colsep="1" rowsep="1" colspan="2"><ref type="term" target="rmp">Ramps</ref>, mm</entry>
+                        <entry align="center" colsep="1" rowsep="1" colspan="2">Stairs, mm</entry>
+                        <entry align="center" colsep="1" rowsep="1" colspan="2">Doorways, mm</entry>
+                    </row>
+                </new-content>
+            </replace>
         </amendment>
         
         <!-- ================================================================== -->
@@ -3558,7 +3574,7 @@ on one side at the end of each row of seats that conforms to Sentences <ref type
                                  <entry align="left" valign="middle">a centre-line handrail
 that conforms to <ref type="internal"
                                          target="nbc.divB.part3.sect3.subsect2.art10.sent2"
-                                         display-type="short"/> or a continuous handrail located on the side of the aisle opposite
+                                         display-type="short"/><lb/>or a continuous handrail located on the side of the aisle opposite
 the seats that conforms to Sentences <ref type="internal" target="nbc.divB.part3.sect4.subsect6.art5.sent5" display-type="number">3.4.6.5.(5)</ref> to <ref type="internal" target="nbc.divB.part3.sect4.subsect6.art5.sent8" display-type="number">(8)</ref>, <ref type="internal" target="nbc.divB.part3.sect4.subsect6.art5.sent11" display-type="number">(11)</ref>, <ref type="internal" target="nbc.divB.part3.sect4.subsect6.art5.sent13" display-type="number">(13)</ref> and <ref type="internal" target="nbc.divB.part3.sect4.subsect6.art5.sent14" display-type="number">(14)</ref>, plus a handrail located at the end of each row of
 seats that conforms to Sentences <ref type="internal" target="nbc.divB.part3.sect4.subsect6.art5.sent5" display-type="number">3.4.6.5.(5)</ref> to <ref type="internal" target="nbc.divB.part3.sect4.subsect6.art5.sent8" display-type="number">(8)</ref>, <ref type="internal" target="nbc.divB.part3.sect4.subsect6.art5.sent11" display-type="number">(11)</ref>, <ref type="internal" target="nbc.divB.part3.sect4.subsect6.art5.sent13" display-type="number">(13)</ref> and <ref type="internal" target="nbc.divB.part3.sect4.subsect6.art5.sent14" display-type="number">(14)</ref>
                                  </entry>
@@ -6150,6 +6166,18 @@ each 25 females.</find>
                 </text-change>
             </modify>
         </amendment>
+
+        <amendment id="bc-682" sequence="86.1"
+                   description="Correct reference at Clause 3.8.2.1.(1)(a)">
+            <target type="canonical-id" id="nbc.divB.part3.sect8.subsect2.art1.sent1.clause1"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>detached houses, semi-detached houses, houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref>, duplexes, triplexes, townhouses, row houses and boarding houses (see <ref type="internal" target="nbc.divA.part1.appendix.appnote7.div16" display-type="long"/>, Secondary Suite),</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
         
         <!-- ================================================================== -->
         <!-- Amendment 96: Add new sentence for building compliance             -->
@@ -6367,7 +6395,7 @@ each 25 females.</find>
                         <text>At least 5% of the adaptable seats required by <ref type="internal"
                                                                                       target="nbc.divB.part3.sect8.subsect2.art3.sent5"
                                                                                       display-type="short"/> but no more than 20 adaptable seats
-                            shall adjoin an <ref type="term" target="brrr-fr">accessible</ref> path of travel.
+                            shall adjoin an <ref type="term" target="bc-cc-t-ccbl">accessible</ref> path of travel.
                             (See <ref type="internal"
                                       target="nbc.divB.part3.appendix.appnote187"
                                       display-type="short"/>.)</text>
@@ -6389,10 +6417,10 @@ each 25 females.</find>
                     <article xml:id="nbc.divB.part3.sect8.subsect2.art4" number="4">
                         <title>Access to Storeys Served by Escalators and Moving Walks</title>
                         <sentence xml:id="nbc.divB.part3.sect8.subsect2.art4.sent1" number="1">
-                            <text>In a <ref type="term" target="bldng">building</ref> in which escalator or inclined moving walk provides access to any floor level, an interior <ref type="term" target="brrr-fr">accessible</ref> path of travel shall also be provided to that floor level. (See <ref type="internal" target="nbc.divB.part3.appendix.appnote188" display-type="short"/>.)</text>
+                            <text>In a <ref type="term" target="bldng">building</ref> in which escalator or inclined moving walk provides access to any floor level, an interior <ref type="term" target="bc-cc-t-ccbl">accessible</ref> path of travel shall also be provided to that floor level. (See <ref type="internal" target="nbc.divB.part3.appendix.appnote188" display-type="short"/>.)</text>
                         </sentence>
                         <sentence xml:id="nbc.divB.part3.sect8.subsect2.art4.sent2" number="2">
-                            <text>The route from escalator or inclined moving walk to the <ref type="term" target="brrr-fr">accessible</ref> path of travel that leads from floor to floor as required by <ref type="internal" target="nbc.divB.part3.sect8.subsect2.art4.sent1" display-type="short"/> shall be clearly indicated by appropriate signs.</text>
+                            <text>The route from escalator or inclined moving walk to the <ref type="term" target="bc-cc-t-ccbl">accessible</ref> path of travel that leads from floor to floor as required by <ref type="internal" target="nbc.divB.part3.sect8.subsect2.art4.sent1" display-type="short"/> shall be clearly indicated by appropriate signs.</text>
                         </sentence>
                     </article>
                 </new-content>
@@ -6413,9 +6441,9 @@ each 25 females.</find>
                         <title>Paths of Travel to Building Entrances and Exterior Passenger-Loading Zones</title>
                         <see-also xml:id="nbc.divB.part3.sect8.subsect2.art5.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote189" display-type="short">Note A-3.8.2.5.</ref>)</see-also>
                         <sentence xml:id="nbc.divB.part3.sect8.subsect2.art5.sent1" number="1">
-                            <text>A direct exterior <ref type="term" target="brrr-fr">accessible</ref> path of travel that complies with <ref type="internal" target="nbc.divB.part3.sect8.subsect3" display-type="long"/> shall be provided between an <ref type="term" target="brrr-fr">accessible</ref> entrance referred to in <ref type="internal" target="nbc.divB.part3.sect8.subsect2.art2" display-type="long"/> and </text>
+                            <text>A direct exterior <ref type="term" target="bc-cc-t-ccbl">accessible</ref> path of travel that complies with <ref type="internal" target="nbc.divB.part3.sect8.subsect3" display-type="long"/> shall be provided between an <ref type="term" target="bc-cc-t-ccbl">accessible</ref> entrance referred to in <ref type="internal" target="nbc.divB.part3.sect8.subsect2.art2" display-type="long"/> and </text>
                             <clause xml:id="nbc.divB.part3.sect8.subsect2.art5.sent1.clause1" letter="a">
-                                <text>a designated <ref type="term" target="brrr-fr">accessible</ref> parking area, where provided,</text>
+                                <text>a designated <ref type="term" target="bc-cc-t-ccbl">accessible</ref> parking area, where provided,</text>
                             </clause>
                             <clause xml:id="nbc.divB.part3.sect8.subsect2.art5.sent1.clause2" letter="b">
                                 <text>an exterior passenger-loading zone, where provided,</text>
@@ -6429,7 +6457,7 @@ each 25 females.</find>
                             <see-also xml:id="nbc.divB.part3.sect8.subsect2.art5.sent1.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote190" display-type="short">Note A-3.8.2.5.(1) and (2)</ref>.)</see-also>
                         </sentence>
                         <sentence xml:id="nbc.divB.part3.sect8.subsect2.art5.sent2" number="2">
-                            <text>In <ref type="term" target="trg-grg">storage garages</ref>, an <ref type="term" target="brrr-fr">accessible</ref> path of travel that complies with <ref type="internal" target="nbc.divB.part3.sect8.subsect3" display-type="long"/> shall be provided between each parking level with parking spaces designated for <ref type="term" target="brrr-fr">persons with disabilities</ref> and all other parts of the <ref type="term" target="bldng">building</ref> required to be provided with <ref type="term" target="brrr-fr">access</ref> in accordance with <ref type="internal" target="nbc.divB.part3.sect8.subsect2" display-type="long"/> that are served by that <ref type="term" target="trg-grg">storage garage</ref>. (See <ref type="internal" target="nbc.divB.part3.appendix.appnote190" display-type="short"/>.)</text>
+                            <text>In <ref type="term" target="trg-grg">storage garages</ref>, an <ref type="term" target="bc-cc-t-ccbl">accessible</ref> path of travel that complies with <ref type="internal" target="nbc.divB.part3.sect8.subsect3" display-type="long"/> shall be provided between each parking level with parking spaces designated for <ref type="term" target="bc-prsn-wth-dsblts">persons with disabilities</ref> and all other parts of the <ref type="term" target="bldng">building</ref> required to be provided with <ref type="term" target="brrr-fr">access</ref> in accordance with <ref type="internal" target="nbc.divB.part3.sect8.subsect2" display-type="long"/> that are served by that <ref type="term" target="trg-grg">storage garage</ref>. (See <ref type="internal" target="nbc.divB.part3.appendix.appnote190" display-type="short"/>.)</text>
                         </sentence>
                         <sentence xml:id="nbc.divB.part3.sect8.subsect2.art5.sent3" number="3">
                             <text>Exterior passenger-loading zones shall comply with <ref type="internal" target="nbc.divB.part3.sect8.subsect3" display-type="long"/></text>
@@ -6466,7 +6494,7 @@ each 25 females.</find>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <row xml:id="nbc.divB.part3.sect3.subsect1.art5.table2.row7">
-                                                     <entry valign="middle">Group B, Division 3 sleeping rooms
+                                                     <entry valign="middle">Group B, Division 3<lb/>sleeping rooms
                     not in <ref type="term" target="t">suites</ref>
                                                      </entry>
                                                      <entry align="center" valign="bottom">100</entry>
