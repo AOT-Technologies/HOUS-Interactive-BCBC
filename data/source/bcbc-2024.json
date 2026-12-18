@@ -2,7 +2,7 @@
  { "document_type" : "bc_building_code",
   "version" : "2020",
   "canonical_version" : "1.0",
-  "generated_timestamp" : "2026-12-17T18:09:55.2770391+05:30",
+  "generated_timestamp" : "2026-12-18T18:01:20.2130763+05:30",
   "metadata" : 
   { "title" : "National Building Code of Canada 2020",
    "subtitle" : "Volume 1",
@@ -199919,7 +199919,7 @@
           [ 
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div20.para1",
-            "content" : "[REF:internal:nbc.divB.appendixC.table3:long] lists the seismic hazard values to be used in the application of the prescriptive requirements in Part 9 relating to lateral loads due to earthquake. For locations not listed in Table C-3, the seismic hazard values to be used can be determined using the 2020 National Building Code of Canada Seismic Hazard Tool (https:\/\/doi.org\/10.23687\/b1bd3cf0-0672-47f4-8bfa-290ae75fde9b)." },
+            "content" : "[REF:internal:nbc.divB.appendixC.table3:long:Table C-3] lists the seismic hazard values to be used in the application of the prescriptive requirements in [REF:internal:nbc.divBV2.part9:long:Part 9] relating to lateral loads due to earthquake. For locations not listed in Table C-3, the seismic hazard values to be used can be determined using the 2020 National Building Code of Canada Seismic Hazard Tool (https:\/\/doi.org\/10.23687\/b1bd3cf0-0672-47f4-8bfa-290ae75fde9b)." },
            
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div20.para2",
@@ -199930,10 +199930,10 @@
             "items" : 
             [ 
              { "id" : "nbc.divB.appendixC.div20.list1.item1",
-              "content" : "Latitude and longitude of the site's location: Seismic hazard values can be appreciably different for localities across a large locale. Therefore, applying the same seismic hazard value to a large geographic area could result in buildings being over-designed or under-designed." },
+              "content" : "Latitude and longitude of the site’s location: Seismic hazard values can be appreciably different for localities across a large locale. Therefore, applying the same seismic hazard value to a large geographic area could result in buildings being over-designed or under-designed." },
              
              { "id" : "nbc.divB.appendixC.div20.list1.item2",
-              "content" : "Site designation in terms of Site Class, X_{S}, where S is the Site Class (see Sentence 4.1.8.4.(3))." } ] },
+              "content" : "Site designation in terms of Site Class, X_{S}, where S is the Site Class (see [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent3:long] )." } ] },
            
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div20.para3",
@@ -199953,26 +199953,26 @@
               "content" : "Select the appropriate Site Class (A, B, C, D or E)." },
              
              { "id" : "nbc.divB.appendixC.div20.list2.item4",
-              "content" : "Enter the latitude and longitude of the site's location manually, or determine the latitude and longitude from an address or current location." },
+              "content" : "Enter the latitude and longitude of the site’s location manually, or determine the latitude and longitude from an address or current location." },
              
              { "id" : "nbc.divB.appendixC.div20.list2.item5",
-              "content" : "Click “Obtain Seismic Hazard Values.” The following values are needed to determine S_{max}: S_{a}(0.2,X_{S}) and S_{a}(0.5,X_{S})." },
+              "content" : "Click “Obtain Seismic Hazard Values.” The following values are needed to determine S_{max}: S_{a}(0.2,XS) and S_{a}(0.5,XS)." },
              
              { "id" : "nbc.divB.appendixC.div20.list2.item6",
-              "content" : "Determine S(0.2,X_{S}) in accordance with Sentence 4.1.8.4.(6): S(0.2,X_{S}) = S_{a}(0.2,X_{S}) or S_{a}(0.5,X_{S}), whichever is greater" },
+              "content" : "Determine S(0.2,X_{S}) in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent6:long] : S(0.2,X_{S}) = S_{a}(0.2,XS) or S_{a}(0.5,XS), whichever is greater" },
              
              { "id" : "nbc.divB.appendixC.div20.list2.item7",
-              "content" : "Determine S(0.5,X_{S}) in accordance with Sentence 4.1.8.4.(6): S(0.5,X_{S}) = Sa(0.5,X_{S})" },
+              "content" : "Determine S(0.5,X_{S}) in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent6:long] : S(0.5,X_{S}) = Sa(0.5,X_{S})" },
              
              { "id" : "nbc.divB.appendixC.div20.list2.item8",
-              "content" : "Determine S_{max}: S_{max} = (2\/3)S(0.2,X_{S}) or S(0.5,X_{S}), whichever is greater" },
+              "content" : "Determine Smax: S_{max} = (2\/3)S(0.2,X_{S}) or S(0.5,X_{S}), whichever is greater" },
              
              { "id" : "nbc.divB.appendixC.div20.list2.item9",
               "content" : "Round S_{max} to three significant digits." } ] },
            
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div20.para4",
-            "content" : "In cases where the Site Class is determined in accordance with Sentence 4.1.8.4.(3), S_{max} is calculated for the determined Site Class. In cases where the Site Class is unknown, S_{max} must be calculated for each of Site Classes A, B, C, D and E, by repeating Steps 1 to 9, and the highest value of S_{max} among all the Site Classes used for design." } ] },
+            "content" : "In cases where the Site Class is determined in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent3:long] , S_{max} is calculated for the determined Site Class. In cases where the Site Class is unknown, S_{max} must be calculated for each of Site Classes A, B, C, D and E, by repeating Steps 1 to 9, and the highest value of S_{max} among all the Site Classes used for design." } ] },
          
          { "type" : "paragraph",
           "id" : "nbc.divB.appendixC.div22.para0",
@@ -199984,7 +199984,7 @@
          
          { "type" : "paragraph",
           "id" : "nbc.divB.appendixC.div22.para2",
-          "content" : "Using the 2020 National Building Code of Canada Seismic Hazard Tool (Step 1), select “Site Class (X_{S})” as the site designation (Step 2). Select “C” as the Site Class (Step 3). Under “Location,” enter the latitude, 51.04040, and longitude, −113.40205, and then click “Set coordinates” (Step 4). Click “Obtain Seismic Hazard Values” to obtain the values for S_{a}(0.2,X_{C}) and S_{a}(0.5,X_{C}), which are 0.191 and 0.125, respectively (Step 5)." },
+          "content" : "Using the 2020 National Building Code of Canada Seismic Hazard Tool (Step 1), select “Site Class (X_{S})” as the site designation (Step 2). Select “C” as the Site Class (Step 3). Under “Location,” enter the latitude, 51.04040, and longitude, −113.40205, and then click “Set coordinates” (Step 4). Click “Obtain Seismic Hazard Values” to obtain the values for S_{a}(0.2,XC) and S_{a}(0.5,XC), which are 0.191 and 0.125, respectively (Step 5)." },
          
          { "type" : "paragraph",
           "id" : "nbc.divB.appendixC.div22.para3",
@@ -199992,7 +199992,7 @@
          
          { "type" : "paragraph",
           "id" : "nbc.divB.appendixC.div22.para4",
-          "content" : "S(0.2,X_{C}) = S_{a}(0.2,X_{C}) or S_{a}(0.5,X_{C}), whichever is greater" },
+          "content" : "S(0.2,X_{C}) = S_{a}(0.2,XC) or S_{a}(0.5,XC), whichever is greater" },
          
          { "type" : "paragraph",
           "id" : "nbc.divB.appendixC.div22.para5",
@@ -200072,14 +200072,14 @@
                [ 
                 { "type" : "text",
                  "value" : "Province and Location" } ],
-               "align" : "center",
+               "align" : "left",
                "rowspan" : 2 },
               
               { "content" : 
                [ 
                 { "type" : "text",
                  "value" : "S_{max} for Unknown Site Class" } ],
-               "align" : "center",
+               "align" : "left",
                "rowspan" : 2 },
               
               { "content" : 
@@ -289553,13 +289553,14 @@
                  [ 
                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row4",
                    "type" : "body_row",
+                   "source" : "bc",
                    "valign" : "middle",
                    "cells" : 
                    [ 
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "Solid concrete and concrete core in flat wall insulating concrete forms, [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note3]15 MPa min. strength" } ],
+                       "value" : "Solid concrete and concrete core in flat wall insulating concrete forms, [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note3] 15 MPa min. strength" } ],
                      "rowspan" : 4 },
                     
                     { "content" : 
@@ -289697,13 +289698,14 @@
                   
                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row8",
                    "type" : "body_row",
+                   "source" : "bc",
                    "valign" : "middle",
                    "cells" : 
                    [ 
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "Solid concrete and concrete core in flat wall insulating concrete forms, [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note3]20 MPa min. strength" } ],
+                       "value" : "Solid concrete and concrete core in flat wall insulating concrete forms, [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note3] 20 MPa min. strength" } ],
                      "rowspan" : 4 },
                     
                     { "content" : 
@@ -290051,7 +290053,8 @@
                
                { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table2",
                 "type" : "table",
-                "title" : "Reinforced Concrete Block Foundation Walls Laterally Supported at the Top",
+                "source" : "bc",
+                "title" : "Reinforced Concrete Block Foundation Walls Laterally Supported at the Top [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table2.note1]",
                 "forming_part" : 
                 [ 
                  { "type" : "internal",
@@ -290518,6 +290521,7 @@
                   
                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table2.row11",
                    "type" : "body_row",
+                   "revised" : true,
                    "valign" : "middle",
                    "cells" : 
                    [ 
@@ -290531,47 +290535,161 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "1-15M at 1 200" } ],
+                       "value" : "1-15M at 1 200" } ],
                      "colsep" : "1",
                      "rowsep" : "1" },
                     
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "1-15M at 1 000 or 1-20M at 1 200" } ],
+                       "value" : "1-15M at 1000 or 1-20M at1 200" } ],
                      "colsep" : "1",
                      "rowsep" : "1" },
                     
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "2-15M at 1 200" } ],
+                       "value" : "2-15M at 1 200" } ],
                      "colsep" : "1",
                      "rowsep" : "1" },
                     
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "1-20M at 1 600" } ],
+                       "value" : "1-20M at 1 600" } ],
                      "colsep" : "1",
                      "rowsep" : "1" },
                     
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "1-20M at 1 600" } ],
+                       "value" : "1-20M at 1 600" } ],
                      "colsep" : "1",
                      "rowsep" : "1" },
                     
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "1-20M at 1 600" } ],
+                       "value" : "1-20M at 1 600" } ],
                      "colsep" : "1",
-                     "rowsep" : "1" } ] },
+                     "rowsep" : "1" } ],
+                   "revisions" : 
+                   [ 
+                    { "type" : "original",
+                     "effective_date" : "2024-03-08",
+                     "cells" : 
+                     [ 
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-15M at 1 200" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-15M at 1 000 or 1-20M at 1 200" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2-15M at 1 200" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 1 600" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 1 600" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 1 600" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" } ] },
+                    
+                    { "type" : "revision",
+                     "revision_type" : "amendment",
+                     "revision_id" : "bc-mo-2024-06-199",
+                     "sequence" : 1,
+                     "effective_date" : "2025-06-16",
+                     "status" : "current",
+                     "cells" : 
+                     [ 
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-15M at 1 200" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-15M at 1000 or 1-20M at1 200" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2-15M at 1 200" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 1 600" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 1 600" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 1 600" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" } ],
+                     "change_summary" : "Corrected spacing in \"1000\" and \"at1 200\"",
+                     "note" : "Ministerial Order BA 2024 06" } ] },
                   
                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table2.row12",
                    "type" : "body_row",
+                   "revised" : true,
                    "valign" : "middle",
                    "cells" : 
                    [ 
@@ -290585,44 +290703,157 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "2-15M at 1 200" } ],
+                       "value" : "2-15M at 1200" } ],
                      "colsep" : "1",
                      "rowsep" : "1" },
                     
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "2-15M at 1 000" } ],
+                       "value" : "2-15M at 1 000" } ],
                      "colsep" : "1",
                      "rowsep" : "1" },
                     
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "2-15M at 1 000" } ],
+                       "value" : "2-15M at 1 000" } ],
                      "colsep" : "1",
                      "rowsep" : "1" },
                     
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "1-20M at 1 400" } ],
+                       "value" : "1-20M at 1 400" } ],
                      "colsep" : "1",
                      "rowsep" : "1" },
                     
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "1-20M at 1 400" } ],
+                       "value" : "1-20M at 1 400" } ],
                      "colsep" : "1",
                      "rowsep" : "1" },
                     
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "1-20M at 1 400" } ],
+                       "value" : "1-20M at 1 400" } ],
                      "colsep" : "1",
-                     "rowsep" : "1" } ] },
+                     "rowsep" : "1" } ],
+                   "revisions" : 
+                   [ 
+                    { "type" : "original",
+                     "effective_date" : "2024-03-08",
+                     "cells" : 
+                     [ 
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.2" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2-15M at 1 200" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2-15M at 1 000" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2-15M at 1 000" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 1 400" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 1 400" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 1 400" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" } ] },
+                    
+                    { "type" : "revision",
+                     "revision_type" : "amendment",
+                     "revision_id" : "bc-mo-2024-06-200",
+                     "sequence" : 1,
+                     "effective_date" : "2025-06-16",
+                     "status" : "current",
+                     "cells" : 
+                     [ 
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.2" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2-15M at 1200" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2-15M at 1 000" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2-15M at 1 000" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 1 400" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 1 400" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 1 400" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" } ],
+                     "change_summary" : "Corrected spacing in \"1200\"",
+                     "note" : "Ministerial Order BA 2024 06" } ] },
                   
                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table2.row13",
                    "type" : "body_row",
@@ -290680,6 +290911,7 @@
                   
                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table2.row14",
                    "type" : "body_row",
+                   "revised" : true,
                    "valign" : "middle",
                    "cells" : 
                    [ 
@@ -290700,14 +290932,14 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "2-15M at 800 or 1-25M at 1 000" } ],
+                       "value" : "2-15M at 800 or 1-25M at 1000" } ],
                      "colsep" : "1",
                      "rowsep" : "1" },
                     
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "2-15M at 800 or 1-25M at 1 000" } ],
+                       "value" : "2-15M at 800 or 1-25M at 1000" } ],
                      "colsep" : "1",
                      "rowsep" : "1" },
                     
@@ -290721,19 +290953,133 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "1-20M at 1 000" } ],
+                       "value" : "1-20M at 1000" } ],
                      "colsep" : "1",
                      "rowsep" : "1" },
                     
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "1-20M at 1 000" } ],
+                       "value" : "1-20M at 1000" } ],
                      "colsep" : "1",
-                     "rowsep" : "1" } ] },
+                     "rowsep" : "1" } ],
+                   "revisions" : 
+                   [ 
+                    { "type" : "original",
+                     "effective_date" : "2024-03-08",
+                     "cells" : 
+                     [ 
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.6" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "n\/a" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2-15M at 800 or 1-25M at 1 000" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2-15M at 800 or 1-25M at 1 000" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "n\/a" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 1 000" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 1 000" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" } ] },
+                    
+                    { "type" : "revision",
+                     "revision_type" : "amendment",
+                     "revision_id" : "bc-mo-2024-06-201",
+                     "sequence" : 1,
+                     "effective_date" : "2025-06-16",
+                     "status" : "current",
+                     "cells" : 
+                     [ 
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.6" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "n\/a" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2-15M at 800 or 1-25M at 1000" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2-15M at 800 or 1-25M at 1000" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "n\/a" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 1000" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 1000" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" } ],
+                     "change_summary" : "Corrected spacing in \"1000\"",
+                     "note" : "Ministerial Order BA 2024 06" } ] },
                   
                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table2.row15",
                    "type" : "body_row",
+                   "revised" : true,
                    "valign" : "middle",
                    "cells" : 
                    [ 
@@ -290782,9 +291128,122 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "1-20M at 800 or 2-15M at 1 000" } ],
+                       "value" : "1-20M at 800 or 2-15M at 1000" } ],
                      "colsep" : "1",
-                     "rowsep" : "1" } ] },
+                     "rowsep" : "1" } ],
+                   "revisions" : 
+                   [ 
+                    { "type" : "original",
+                     "effective_date" : "2024-03-08",
+                     "cells" : 
+                     [ 
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.8" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "n\/a" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "n\/a" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 600" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "n\/a" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "n\/a" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 800 or 2-15M at 1 000" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" } ] },
+                    
+                    { "type" : "revision",
+                     "revision_type" : "amendment",
+                     "revision_id" : "bc-mo-2024-06-202",
+                     "sequence" : 1,
+                     "effective_date" : "2025-06-16",
+                     "status" : "current",
+                     "cells" : 
+                     [ 
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.8" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "n\/a" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "n\/a" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 600" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "n\/a" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "n\/a" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1-20M at 800 or 2-15M at 1000" } ],
+                       "colsep" : "1",
+                       "rowsep" : "1" } ],
+                     "change_summary" : "Corrected spacing in \"1000\"",
+                     "note" : "Ministerial Order BA 2024 06" } ] },
                   
                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table2.row16",
                    "type" : "body_row",
@@ -291978,7 +292437,7 @@
                 "type" : "sentence",
                 "number" : 1,
                 "source" : "bc",
-                "text" : "Except as provided in [REF:internal:nbc.divBV2.part9.sect16.subsect2.art1.sent2:short] , not less than 100 mm of coarse clean granular material containing not more than 10% of material that will pass a 4 mm sieve shall be placed beneath floors-on-ground. (See Note A-9.16.2.1.(1) and see also [REF:internal:nbc.divBV2.part9.sect13.subsect4:long] and [REF:internal:nbc.divBV2.part9.appendix.appnote88:long:Note A-9.13.4.] )" },
+                "text" : "Except as provided in [REF:internal:nbc.divBV2.part9.sect16.subsect2.art1.sent2:short] , not less than 100 mm of coarse clean granular material containing not more than 10% of material that will pass a 4 mm sieve shall be placed beneath floors-on-ground. (See [REF:internal:nbc.divBV2.part9.appendix.appnote97a:long:Note A-9.16.2.1.(1)] and see also [REF:internal:nbc.divBV2.part9.sect13.subsect4:long] and [REF:internal:nbc.divBV2.part9.appendix.appnote88:long:Note A-9.13.4.] )" },
                
                { "id" : "nbc.divBV2.part9.sect16.subsect2.art1.sent2",
                 "type" : "sentence",
@@ -292348,7 +292807,8 @@
                { "id" : "nbc.divBV2.part9.sect17.subsect3.art4.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "Steel columns other than those described in [REF:internal:nbc.divBV2.part9.sect17.subsect3.art4.sent1:short] shall be designed in accordance with Part 4." } ] } ] },
+                "source" : "bc",
+                "text" : "Steel columns other than those described in [REF:internal:nbc.divBV2.part9.sect17.subsect3.art4.sent1:short] shall be designed in accordance with [REF:internal:nbc.divB.part4:long:Part 4] ." } ] } ] },
            
            { "id" : "nbc.divBV2.part9.sect17.subsect4",
             "type" : "subsection",
@@ -622998,6 +623458,70 @@
     "status" : "current",
     "content" : "[REF:internal:nbc.divBV2.part9.sect13.subsect4.art3.sent2.clause6:medium:Clause (2)(f)] where it terminates outside the [REF:term:bldng:building] , not less than 1.8 m from a property line, and located in accordance with either 7.2.4.6 or 7.3.4 of CAN\/CGSB-149.11, “Radon control options for new construction in low-rise residential buildings,” with the opening of the pipe fitted with a corrosion-resistant screen or grille with a mesh opening size of 10 mm to 12.5 mm or a product of equivalent air flow performance. (see [REF:internal:nbc.divBV2.part9.appendix.appnote91:short] )",
     "change_summary" : "Added '(see A-9.13.4.3)' after 'air flow performance'",
+    "note" : "Ministerial Order BA 2024 06" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect15.subsect4.art2.table2.row11",
+    "type" : "original",
+    "effective_date" : "2024-03-08",
+    "content" : "21-15M at 1 2001-15M at 1 000 or 1-20M at 1 2002-15M at 1 2001-20M at 1 6001-20M at 1 6001-20M at 1 600" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect15.subsect4.art2.table2.row11",
+    "type" : "revision",
+    "revision_type" : "amendment",
+    "revision_id" : "bc-mo-2024-06-199",
+    "sequence" : 1,
+    "effective_date" : "2025-06-16",
+    "status" : "current",
+    "content" : "21-15M at 1 2001-15M at 1000 or 1-20M at1 2002-15M at 1 2001-20M at 1 6001-20M at 1 6001-20M at 1 600",
+    "change_summary" : "Corrected spacing in \"1000\" and \"at1 200\"",
+    "note" : "Ministerial Order BA 2024 06" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect15.subsect4.art2.table2.row12",
+    "type" : "original",
+    "effective_date" : "2024-03-08",
+    "content" : "2.22-15M at 1 2002-15M at 1 0002-15M at 1 0001-20M at 1 4001-20M at 1 4001-20M at 1 400" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect15.subsect4.art2.table2.row12",
+    "type" : "revision",
+    "revision_type" : "amendment",
+    "revision_id" : "bc-mo-2024-06-200",
+    "sequence" : 1,
+    "effective_date" : "2025-06-16",
+    "status" : "current",
+    "content" : "2.22-15M at 12002-15M at 1 0002-15M at 1 0001-20M at 1 4001-20M at 1 4001-20M at 1 400",
+    "change_summary" : "Corrected spacing in \"1200\"",
+    "note" : "Ministerial Order BA 2024 06" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect15.subsect4.art2.table2.row14",
+    "type" : "original",
+    "effective_date" : "2024-03-08",
+    "content" : "2.6n\/a2-15M at 800 or 1-25M at 1 0002-15M at 800 or 1-25M at 1 000n\/a1-20M at 1 0001-20M at 1 000" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect15.subsect4.art2.table2.row14",
+    "type" : "revision",
+    "revision_type" : "amendment",
+    "revision_id" : "bc-mo-2024-06-201",
+    "sequence" : 1,
+    "effective_date" : "2025-06-16",
+    "status" : "current",
+    "content" : "2.6n\/a2-15M at 800 or 1-25M at 10002-15M at 800 or 1-25M at 1000n\/a1-20M at 10001-20M at 1000",
+    "change_summary" : "Corrected spacing in \"1000\"",
+    "note" : "Ministerial Order BA 2024 06" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect15.subsect4.art2.table2.row15",
+    "type" : "original",
+    "effective_date" : "2024-03-08",
+    "content" : "2.8n\/an\/a1-20M at 600n\/an\/a1-20M at 800 or 2-15M at 1 000" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect15.subsect4.art2.table2.row15",
+    "type" : "revision",
+    "revision_type" : "amendment",
+    "revision_id" : "bc-mo-2024-06-202",
+    "sequence" : 1,
+    "effective_date" : "2025-06-16",
+    "status" : "current",
+    "content" : "2.8n\/an\/a1-20M at 600n\/an\/a1-20M at 800 or 2-15M at 1000",
+    "change_summary" : "Corrected spacing in \"1000\"",
     "note" : "Ministerial Order BA 2024 06" },
    
    { "location_id" : "nbc.divBV2.part9.sect21.subsect1.art1.sent2",

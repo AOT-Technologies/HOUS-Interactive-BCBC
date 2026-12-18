@@ -3096,7 +3096,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                                              target="nbc.divBV2.part9.sect16.subsect2.art1.sent2"
                                                              display-type="short"/>, not less than <measurement units="metric">100 mm</measurement> of coarse clean granular material
                             containing not more than 10% of material that will pass a <measurement units="metric">4
-                                mm </measurement> sieve shall be placed beneath floors-on-ground. (See Note A-9.16.2.1.(1) and see also <ref type="internal"
+                                mm </measurement> sieve shall be placed beneath floors-on-ground. (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote97a" display-type="long"/> and see also <ref type="internal"
                                                                                                                                          target="nbc.divBV2.part9.sect13.subsect4"
                                                                                                                                          display-type="long"/> and <ref type="internal"
                                                            target="nbc.divBV2.part9.appendix.appnote88"
@@ -18882,6 +18882,50 @@ channels on one side spaced 400 mm or 600 mm o.c.• 1 layer of gypsum board o
                 <element-replace element="entry" position="1">
                     <new-content source="bc">
                         <entry align="center" valign="middle" colname="tbody2">&gt;10 to 25</entry>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1096" sequence="2389"
+                   description="Correct content at Table 9.15.4.2.-A row4">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect15.subsect4.art2.table1.row4"/>
+            <modify>
+                <element-replace element="entry" position="1">
+                    <new-content source="bc">
+                        <entry rowspan="4">Solid concrete and concrete core in flat wall insulating concrete forms,<ref type="table-note" target="nbc.divBV2.part9.sect15.subsect4.art2.table1.note3"/> 15 MPa min. strength</entry>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1097" sequence="2390"
+                   description="Correct content at Table 9.15.4.2.-A row8">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect15.subsect4.art2.table1.row8"/>
+            <modify>
+                <element-replace element="entry" position="1">
+                    <new-content source="bc">
+                        <entry rowspan="4">Solid concrete and concrete core in flat wall insulating concrete forms,<ref type="table-note" target="nbc.divBV2.part9.sect15.subsect4.art2.table1.note3"/> 20 MPa min. strength</entry>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1098" sequence="2391"
+                   description="Add missing content at Table 9.15.4.2.-B">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect15.subsect4.art2.table2"/>
+            <modify>
+                <element-replace element="title">
+                    <new-content source="bc">
+                        <title>Reinforced Concrete Block Foundation Walls Laterally Supported at the Top<ref type="table-note" target="nbc.divBV2.part9.sect15.subsect4.art2.table2.note1"/></title>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-1099" sequence="2392"
+                   description="Correct reference at Sentence 9.17.3.4.(2)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect17.subsect3.art4.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Steel columns other than those described in <ref type="internal" target="nbc.divBV2.part9.sect17.subsect3.art4.sent1" display-type="short"/> shall be designed in accordance with <ref type="internal" target="nbc.divB.part4" display-type="long">Part 4</ref>.</text>
                     </new-content>
                 </element-replace>
             </modify>
