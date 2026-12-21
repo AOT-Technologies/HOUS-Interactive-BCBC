@@ -84,10 +84,10 @@
                         <title>Seismic Design Parameter</title>
                         <see-also xml:id="nbc.divBV2.part9.sect4.subsect2.art5.seealso">(See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote12a" display-type="short"/>)</see-also>
                         <sentence xml:id="nbc.divBV2.part9.sect4.subsect2.art5.sent1" number="1">
-                            <text>Except as provided in Sentence (2) and unless otherwise indicated, the value of the seismic design parameter, Smax, at a location listed in Table C-3 of Appendix C shall be taken as Smax for unknown Site Class. (See Note A-9.4.2.5.(1).)</text>
+                            <text>Except as provided in Sentence (2) and unless otherwise indicated, the value of the seismic design parameter, S<sub>max</sub>, at a location listed in Table C-3 of Appendix C shall be taken as S<sub>max</sub> for unknown Site Class. (See Note A-9.4.2.5.(1).)</text>
                         </sentence>
                         <sentence xml:id="nbc.divBV2.part9.sect4.subsect2.art5.sent2" number="2">
-                            <text>Where the Site Class is determined in accordance with <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art4.sent3" display-type="long"/>, the value of the seismic design parameter, Smax, at a location listed in Table C-3 of Appendix C, is permitted to be taken as Smax for the value for the determined Site Class. (See Note A-9.4.2.5.(2).)</text>
+                            <text>Where the Site Class is determined in accordance with <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art4.sent3" display-type="long"/>, the value of the seismic design parameter, S<sub>max</sub>, at a location listed in Table C-3 of Appendix C, is permitted to be taken as S<sub>max</sub> for the value for the determined Site Class. (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote12b" display-type="short" pretext="Note">A-9.4.2.5.(2)</ref>.)</text>
                         </sentence>
                     </article>
                 </new-content>
@@ -282,6 +282,16 @@
                 <new-content source="bc">
                     <sentence xml:id="nbc.divBV2.part9.sect5.subsect5.art1.sent2" number="2">
                         <text>Reserved.</text>
+                    </sentence>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-1106" sequence="14.1" description="Correct reference at Sentence 9.5.5.1.(1)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect5.subsect5.art1.sent1"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <sentence xml:id="nbc.divBV2.part9.sect5.subsect5.art1.sent1" number="1">
+                        <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect5.subsect5.art3" display-type="long" pretext="Articles"/> <ref type="internal" target="nbc.divBV2.part9.sect9.subsect6.art2" display-type="long" pretext=","/> <ref type="internal" target="nbc.divBV2.part9.sect9.subsect6.art3" display-type="long" pretext=" and"/>, doorway openings within <ref type="term" target="dwllng-n">dwelling units</ref> and within houses with a <ref type="term" target="scnd-t">secondary suite</ref> including their common spaces shall be designed to accommodate at least the door sizes given in <ref type="internal" target="nbc.divBV2.part9.sect5.subsect5.art1.table1" display-type="long"/> for swing-type and folding doors.</text>
                     </sentence>
                 </new-content>
             </replace>
@@ -726,7 +736,7 @@ incorporate a thermal break.</find>
                         <article xml:id="nbc.divBV2.part9.sect7.subsect4.art3" number="3">
                             <title>Performance Requirements</title>
                             <sentence xml:id="nbc.divBV2.part9.sect7.subsect4.art3.sent1" number="1">
-                                <text>For the purposes of compliance with the standard referenced in Clause 9.7.4.2.(1)(b), windows, doors and their components in a <ref type="term" target="bldng">building</ref> of no more than <measurement units="metric">10 m</measurement> in height, measured from <ref type="term" target="grade">grade</ref>, may conform to the design pressure, performance grade and water resistance values in Table C-5 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA/WDMA/CSA 101/I.S.2/A440, North American Fenestration Standard/Specification for Windows, Doors, and Skylights.”</text>
+                                <text>For the purposes of compliance with the standard referenced in Clause 9.7.4.2.(1)(b), windows, doors and their components in a building of no more than <measurement units="metric">10 m</measurement> in height, measured from <ref type="term" target="grade">grade</ref>, may conform to the design pressure, performance grade and water resistance values in Table C-5 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA/WDMA/CSA 101/I.S.2/A440, North American Fenestration Standard/Specification for Windows, Doors, and Skylights.”</text>
                             </sentence>
                             <sentence xml:id="nbc.divBV2.part9.sect7.subsect4.art3.sent2" number="2">
                                 <text>For <ref type="term" target="bldng">buildings</ref> described in Sentence 1.3.3.3.(1) of Division A, where design pressure, performance grade and water resistance values are calculated in accordance with the standard referenced in Clause 9.7.4.2.(1)(b), the driving rain wind pressure (DRWP) values in Table A.1 of CSA A440S1, “Canadian Supplement to AAMA/WDMA/CSA 101/I.S.2/A440, NAFS – North American Fenestration Standard/Specification for Windows, Doors, and Skylights,” shall be used. (See Note A-9.7.4.3.(2).)</text>
@@ -16388,7 +16398,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                     <sentence xml:id="nbc.divBV2.part9.sect5.subsect2.art2.sent1"
                                                    number="1"
                                                    vendor-id="es001936">
-                        <text>Where an <ref type="term" target="brrr-fr">accessible</ref> path of travel
+                        <text>Where an <ref type="term" target="bc-cc-t-ccbl">accessible</ref> path of travel
                     required in <ref type="internal"
                                                     target="nbc.divBV2.part9.sect5.subsect2.art1"
                                                     display-type="long"/> is provided to any <ref type="term" target="tr">storey</ref> above the <ref type="term" target="frt-tr">first storey</ref>, the requirements in <ref type="internal"
