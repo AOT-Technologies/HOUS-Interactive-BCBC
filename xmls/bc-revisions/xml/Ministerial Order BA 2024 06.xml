@@ -2904,6 +2904,29 @@
       </replace>
     </amendment>
 
+    <amendment id="bc-mo-2024-06-203" sequence="4059.15"
+               description="Correct formatting at Subclause 3.8.2.3.(2)(g)(i)">
+      <target type="canonical-id" id="nbc.divB.part3.sect8.subsect2.art3.sent2.clause7.subclause1"/>
+      <replace preserve-references="false">
+        <new-content source="bc">
+          <subclause xml:id="nbc.divB.part3.sect8.subsect2.art3.sent2.clause7.subclause1" number="1" revised="yes">
+            <revision-history>
+              <original effective-date="2024-03-08">
+              </original>
+              <revision seq="1" type="amendment" effective-date="2025-06-16"
+                        id="bc-mo-2024-06-203" status="current">
+                <content>
+                  <text>is not served by a <ref type="term" target="rmp">ramp</ref>, a passenger elevator, a platform-equipped passenger-elevating device, an escalator or an inclined moving walk,</text>
+                </content>
+                <change-summary>Amended Subclause 3.8.2.3.(2)(g)(i) by italicizing "ramp"</change-summary>
+                <note>Ministerial Order BA 2024 06</note>
+              </revision>
+            </revision-history>
+          </subclause>
+        </new-content>
+      </replace>
+    </amendment>
+
     <amendment id="bc-mo-2024-06-191" sequence="4059.2"
                description="Correct formatting at Clause 3.8.3.2.(3)(g)">
       <target type="canonical-id" id="nbc.divB.part3.sect8.subsect3.art2.sent3.clause7"/>
@@ -2970,12 +2993,12 @@
                     <text>have a uniform slope along its length not more than <measurement units="metric">1 in 12</measurement> (see <ref type="internal" target="nbc.divB.part3.appendix.appnote204" display-type="short"/>),</text>
                   </clause>
                   <clause xml:id="nbc.divB.part3.sect8.subsect3.art5.sent1.clause3" letter="c">
-                    <text>have a level area not less than <measurement units="metric">1 700 mm by 1 700 mm</measurement> at the top and bottom and at intermediate levels of a <ref type="term" target="rmp">ramp</ref> leading to a door, so that on the latch side the level area extends not less than (see <ref type="internal" target="nbc.divB.part3.appendix.appnote205" display-type="short"/>),</text>
+                    <text>have a level area not less than <measurement units="metric">1 700 mm by 1 700 mm</measurement> at the top and bottom and at intermediate levels of a <ref type="term" target="rmp">ramp</ref> leading to a door, so that on the latch side the level area extends not less than</text>
                     <subclause xml:id="nbc.divB.part3.sect8.subsect3.art5.sent1.clause3.subclause1" number="1">
                       <text><measurement units="metric">600 mm</measurement> beyond the edge of the door opening where the door opens towards the <ref type="term" target="rmp">ramp</ref>, or</text>
                     </subclause>
                     <subclause xml:id="nbc.divB.part3.sect8.subsect3.art5.sent1.clause3.subclause2" number="2">
-                      <text><measurement units="metric">300 mm</measurement> beyond the edge of the door opening where the door opens away from the <ref type="term" target="rmp">ramp</ref>,</text>
+                      <text><measurement units="metric">300 mm</measurement> beyond the edge of the door opening where the door opens away from the <ref type="term" target="rmp">ramp</ref>, (see <ref type="internal" target="nbc.divB.part3.appendix.appnote205" display-type="short"/>),</text>
                     </subclause>
                   </clause>
                   <clause xml:id="nbc.divB.part3.sect8.subsect3.art5.sent1.clause4" letter="d">
@@ -3218,7 +3241,7 @@
                         units="metric"
                         >1 700 mm</measurement> by <measurement
                         units="metric"
-                        >1 500 mm</measurement> on at least one side of the closet. (See Note A-3.8.5.6.(1).)</text>
+                        >1 500 mm</measurement> on at least one side of the closet. (See <ref type="internal" target="nbc.divB.part3.appendix.appnote235a" display-type="short" pretext="Note">A-3.8.5.6.(1)</ref>.)</text>
                   </subclause>
                 </content>
                 <change-summary
@@ -3310,12 +3333,11 @@
       sequence="4065"
       description="Amend Notes to Part 3 Fire Protection, Occupant Safety and Accessibility, A-3.8.5.6.(1) Adaptable Dwelling Unit Floor Area by striking out second through fifth sentences and substituting new text, and adding additional paragraph"
       >
-      <target type="canonical-id" id="nbc.divB.part3.sect8.subsect5.art6" />
+      <target type="canonical-id" id="nbc.divB.part3.appendix.appnote235a.para1" />
       <replace preserve-references="false">
         <new-content source="bc">
-          <article
-            xml:id="nbc.divB.part3.sect8.subsect5.art6"
-            number="6"
+          <paragraph
+            xml:id="nbc.divB.part3.appendix.appnote235a.para1"
             revised="yes"
             >
             <revision-history>
@@ -3330,89 +3352,14 @@
                 status="current"
                 >
                 <content>
-                  <title>Adaptable Dwelling Unit Bedrooms</title>
-                  <sentence
-                    xml:id="nbc.divB.part3.sect8.subsect5.art6.sent1"
-                    number="1"
-                    >
-                    <text>At least one bedroom or sleeping space in an <ref
-                        type="term"
-                        target="bc-dptbl-dwllng-nt"
-                        >adaptable dwelling unit</ref> shall have</text>
-                    <clause
-                      xml:id="nbc.divB.part3.sect8.subsect5.art6.sent1.clause1"
-                      letter="a"
-                      >
-                      <text
-                        >a floor area that permits a turning area of not less than <measurement
-                          units="metric"
-                          >1 700 mm</measurement> in diameter, or not less than <measurement
-                          units="metric"
-                          >1 700 mm</measurement> by <measurement
-                          units="metric"
-                          >1 500 mm</measurement>, that could be adjacent a bed,</text>
-                    </clause>
-                    <clause
-                      xml:id="nbc.divB.part3.sect8.subsect5.art6.sent1.clause2"
-                      letter="b"
-                      >
-                      <text>a pathway clearance of not less than <measurement
-                          units="metric"
-                          >850 mm</measurement> wide, that could be unobstructed by a bed, to allow functional use of the bedroom, and</text>
-                    </clause>
-                    <clause
-                      xml:id="nbc.divB.part3.sect8.subsect5.art6.sent1.clause3"
-                      letter="c"
-                      >
-                      <text>when provided, a closet with</text>
-                      <subclause
-                        xml:id="nbc.divB.part3.sect8.subsect5.art6.sent1.clause3.subclause1"
-                        number="1"
-                        >
-                        <text
-                          >a clear opening width of not less than <measurement
-                            units="metric"
-                            >900 mm</measurement>, and</text>
-                      </subclause>
-                      <subclause
-                        xml:id="nbc.divB.part3.sect8.subsect5.art6.sent1.clause3.subclause2"
-                        number="2"
-                        >
-                        <text
-                          >a clear floor space, that need not be separate from the turning areas required in <ref
-                            type="internal"
-                            target="nbc.divB.part3.sect8.subsect5.art6.sent1.clause1"
-                            display-type="short"
-                            />, of not less than <measurement
-                            units="metric"
-                            >1 700 mm</measurement> in diameter or <measurement
-                            units="metric"
-                            >1 700 mm</measurement> by <measurement
-                            units="metric"
-                            >1 500 mm</measurement> on at least one side of the closet. (See Note A-3.8.5.6.(1).)</text>
-                      </subclause>
-                    </clause>
-                  </sentence>
-                  <sentence
-                    xml:id="nbc.divB.part3.sect8.subsect5.art6.sent2"
-                    number="2"
-                    >
-                    <text
-                      >Though the Code doesn't regulate bed furniture or sizes or styles such as bunkbeds, designs should allow for a bed to be located to accommodate transfer from the turning area to either side of the bed, such as by flipping the orientation of the bed, as well as for functional maneuvering space in the room.</text>
-                  </sentence>
-                  <sentence
-                    xml:id="nbc.divB.part3.sect8.subsect5.art6.sent3"
-                    number="3"
-                    >
-                    <text>A built-in closet is not required by this Code.</text>
-                  </sentence>
+                  <text>An adaptable dwelling unit bedroom shall be designed so that furniture will not be a barrier to functional use of the space. Though the Code doesn't regulate bed furniture or sizes or styles such as bunkbeds, designs should allow for a bed to be located to accommodate transfer from the turning area to either side of the bed, such as by flipping the orientation of the bed, as well as for functional maneuvering space in the room. A built-in closet is not required by this Code.</text>
                 </content>
                 <change-summary
                   >Struck out second through fifth sentences and substituted new text about bed furniture and built-in closets, and added additional paragraph</change-summary>
                 <note>Ministerial Order BA 2024 06</note>
               </revision>
             </revision-history>
-          </article>
+          </paragraph>
         </new-content>
       </replace>
     </amendment>
@@ -5752,7 +5699,7 @@ Spaces within Buildings
                 status="current"
                 >
                 <content>
-                  <text>reserved,</text>
+                  <text>reserved.</text>
                 </content>
                 <change-summary
                   >Struck out 'Reserved.' and substituted 'reserved,'</change-summary>
