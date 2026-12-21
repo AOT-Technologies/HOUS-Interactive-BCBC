@@ -3637,6 +3637,29 @@
          </amendment>
     -->
     
+    <amendment id="bc-mo-2024-06-204" sequence="4072"
+               description="Correct reference at Sentence 9.5.2.3.(1)">
+      <target type="canonical-id" id="nbc.divBV2.part9.sect5.subsect2.art3.sent1"/>
+      <replace preserve-references="false">
+        <new-content source="bc">
+          <sentence xml:id="nbc.divBV2.part9.sect5.subsect2.art3.sent1" number="1" revised="yes">
+            <revision-history>
+              <original effective-date="2024-03-08">
+              </original>
+              <revision seq="1" type="amendment" effective-date="2025-06-16"
+                        id="bc-mo-2024-06-204" status="current">
+                <content>
+                  <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect5.subsect2.art3.sent2" display-type="short"/>, in a <ref type="term" target="bldng">building</ref> of <ref type="term" target="rdntl-cc">residential occupancy</ref> that contains multiple <ref type="term" target="dwllng-n">dwelling units</ref> and common interior space served by a common <ref type="term" target="bldng">building</ref> entrance, <ref type="term" target="bc-cc-t-ccbl">access</ref> described in <ref type="internal" target="nbc.divB.part3.sect8" display-type="long"/> shall be provided from the entrances, required by <ref type="internal" target="nbc.divB.part3.sect8.subsect2.art2.sent1" display-type="long"/> to be <ref type="term" target="bc-cc-t-ccbl">accessible</ref>, throughout all common spaces of entrance <ref type="term" target="tr">storeys</ref> and within all other common spaces including rooftop <ref type="term" target="ccpnc">occupancies</ref> serving <ref type="term" target="bc-dptbl-dwllng-nt">adaptable dwelling units</ref>.</text>
+                </content>
+                <change-summary>Amended Sentence 9.5.2.3.(1) by striking out "3.2.1.1.(1)" and substituting "3.8.2.2.(1)"</change-summary>
+                <note>Ministerial Order BA 2024 06</note>
+              </revision>
+            </revision-history>
+          </sentence>
+        </new-content>
+      </replace>
+    </amendment>
+
     <!-- ================================================================== -->
     <!-- Amendment 75: Sentence 9.5.3.1.(1) - Strike out and substitute    -->
     <!-- Strike out "Except as provided in Sentences (2) and (3), the"      -->
@@ -3670,12 +3693,14 @@
                 status="current"
                 >
                 <content>
-                  <text>The clear height of rooms or spaces in a <ref
+                  <text>The ceiling heights and clear heights in rooms or spaces in <ref
                       type="term"
-                      target="dwllng-n"
-                      >dwelling unit</ref> shall be not less than <measurement
-                      units="metric"
-                      >2.1 m</measurement>.</text>
+                      target="rdntl-cc"
+                      >residential occupancies</ref> shall conform to <ref
+                      type="internal"
+                      target="nbc.divBV2.part9.sect5.subsect3.art1.table1"
+                      display-type="long"
+                      />.</text>
                 </content>
                 <change-summary
                   >Amended Sentence 9.5.3.1.(1) by striking out "Except as provided in Sentences (2) and (3), the" and substituting "The"</change-summary>
@@ -3719,12 +3744,11 @@
                 status="current"
                 >
                 <content>
-                  <text>The clear height of rooms or spaces in a <ref
-                      type="term"
-                      target="bc-scnd-t"
-                      >secondary suite</ref> shall be not less than <measurement
-                      units="metric"
-                      >2.1 m</measurement>.</text>
+                  <text>Areas in rooms or spaces over which ceiling height and clear height are not less than the minimum specified in <ref
+                      type="internal"
+                      target="nbc.divBV2.part9.sect5.subsect3.art1.table1"
+                      display-type="long"
+                      /> shall be contiguous with the entry or entries to those rooms or spaces.</text>
                 </content>
                 <change-summary
                   >Amended Sentence 9.5.3.1.(4) by striking out "or Sentence (2) or (3)"</change-summary>
@@ -3770,7 +3794,7 @@
                 >
                 <content>
                   <text
-                    >The Performance Class of windows and skylights shall be that of the Performance Class R.</text>
+                    >For the purposes of compliance with the standard referenced in Clause 9.7.4.2.(1)(b), windows, doors and their components in a building of no more than <measurement units="metric">10 m</measurement> in height, measured from <ref type="term" target="grade">grade</ref>, may conform to the design pressure values in Table C-2 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA/WDMA/CSA 101/I.S.2/A440, North American Fenestration Standard/Specification for Windows, Doors, and Skylights.”</text>
                 </content>
                 <change-summary
                   >Amended Sentence 9.7.4.3.(1) by striking out ', performance grade and water resistance' and striking out 'Table C-5' and substituting 'Table C-2'</change-summary>
@@ -6969,7 +6993,7 @@ Spaces within Buildings
               </original>
               <revision seq="1" type="amendment" effective-date="2025-06-16" id="bc-mo-2024-06-132" status="current">
                 <content>
-                  <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect5.subsect5.art1.sent1" display-type="short"/> and <ref type="internal" target="nbc.divBV2.part9.sect5.subsect5.art3" display-type="long" pretext="Articles"/> <ref type="internal" target="nbc.divBV2.part9.sect5.subsect5.art1.sent1" display-type="long" pretext=","/> <ref type="internal" target="nbc.divBV2.part9.sect9.subsect6.art2" display-type="long" pretext=","/> <ref type="internal" target="nbc.divBV2.part9.sect9.subsect6.art3" display-type="long" pretext=" and"/>, doorway openings within <ref type="term" target="dwllng-n">dwelling units</ref> and within houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces shall be designed to accommodate at least the door sizes given in <ref type="internal" target="nbc.divBV2.part9.sect5.subsect5.art1.table1" display-type="long"/> for swing-type and folding doors.</text>
+                  <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect5.subsect5.art3" display-type="long" pretext="Articles"/> <ref type="internal" target="nbc.divBV2.part9.sect9.subsect6.art2" display-type="long" pretext=","/> <ref type="internal" target="nbc.divBV2.part9.sect9.subsect6.art3" display-type="long" pretext=" and"/>, doorway openings within <ref type="term" target="dwllng-n">dwelling units</ref> and within houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces shall be designed to accommodate at least the door sizes given in <ref type="internal" target="nbc.divBV2.part9.sect5.subsect5.art1.table1" display-type="long"/> for swing-type and folding doors.</text>
                 </content>
                 <change-summary>Struck out "(2)" and substituted "(1)" in reference to Sentence</change-summary>
                 <note>Ministerial Order BA 2024 06</note>
@@ -8339,7 +8363,7 @@ Spaces within Buildings
               <revision seq="1" type="amendment" effective-date="2025-06-16"
                         id="bc-mo-2024-06-189" status="current">
                 <content>
-                  <text>Where the Site Class is determined in accordance with <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art4.sent3" display-type="long"/>, the value of the seismic design parameter, Smax, at a location listed in Table C-3 of Appendix C, is permitted to be taken as Smax for the determined Site Class. (See Note A-9.4.2.5.(2).)</text>
+                  <text>Where the Site Class is determined in accordance with <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art4.sent3" display-type="long"/>, the value of the seismic design parameter, S<sub>max</sub>, at a location listed in Table C-3 of Appendix C, is permitted to be taken as S<sub>max</sub> for the determined Site Class. (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote12b" display-type="short" pretext="Note">A-9.4.2.5.(2)</ref>.)</text>
                 </content>
                 <change-summary>Amended Sentence 9.4.2.5.(2) by striking out "the value for" preceding "the determined Site Class"</change-summary>
                 <note>Ministerial Order BA 2024 06</note>
