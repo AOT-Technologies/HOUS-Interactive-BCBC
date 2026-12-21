@@ -1300,6 +1300,15 @@
   vertical-align: 0.42em;
 }
 
+.table-block[id="nbc.divB.part3.sect4.subsect3.art2.table1"] .table-block__note-label,
+.table-block[id="nbc.divB.part3.sect4.subsect3.art2.table2"] .table-block__note-label {
+  color: inherit;
+  font-size: 1em;
+  vertical-align: baseline;
+  line-height: inherit;
+  margin-right: 0.25em;
+}
+
 .table-block__note-content {}
 
 .table-block .table-block__note-marker,
@@ -1316,6 +1325,13 @@
   line-height: 0;
   vertical-align: 0.45em;
   top: 0;
+}
+.table-block[id="nbc.divB.part3.sect4.subsect3.art2.table2"] thead .cross-reference-link--table-note {
+  display: contents;
+}
+.table-block[id="nbc.divB.part3.sect4.subsect3.art2.table2"] thead .cross-reference-link--table-note .cross-reference-link__text {
+  position: relative;
+  top: -0.1em;
 }
 
 /* Print-only unified table: hidden on screen, shown in print for proper header repetition */
