@@ -2,7 +2,7 @@
  { "document_type" : "bc_building_code",
   "version" : "2020",
   "canonical_version" : "1.0",
-  "generated_timestamp" : "2026-12-21T14:31:20.8175986+05:30",
+  "generated_timestamp" : "2026-12-21T15:43:02.5280926+05:30",
   "metadata" : 
   { "title" : "National Building Code of Canada 2020",
    "subtitle" : "Volume 1",
@@ -269814,7 +269814,7 @@
                 "number" : 3,
                 "revised" : true,
                 "source" : "bc",
-                "text" : "Part 9 does not apply to [REF:term:bldng:buildings] designed and constructed in accordance with Subsection 3.2.10. (See  Sentence [REF:internal:nbc.divA.part1.sect3.subsect3.art3.sent2:long:1.3.3.3.(2) of Division A].)",
+                "text" : "Part 9 does not apply to [REF:term:bldng:buildings] designed and constructed in accordance with [REF:internal:nbc.divB.part3.sect2.subsect10:long] . (See  Sentence [REF:internal:nbc.divA.part1.sect3.subsect3.art3.sent2:long:1.3.3.3.(2) of Division A].)",
                 "revisions" : 
                 [ 
                  { "type" : "original",
@@ -269827,7 +269827,7 @@
                   "sequence" : 1,
                   "effective_date" : "2024-08-27",
                   "status" : "current",
-                  "text" : "Part 9 does not apply to [REF:term:bldng:buildings] designed and constructed in accordance with Subsection 3.2.10. (See  Sentence [REF:internal:nbc.divA.part1.sect3.subsect3.art3.sent2:long:1.3.3.3.(2) of Division A].)",
+                  "text" : "Part 9 does not apply to [REF:term:bldng:buildings] designed and constructed in accordance with [REF:internal:nbc.divB.part3.sect2.subsect10:long] . (See  Sentence [REF:internal:nbc.divA.part1.sect3.subsect3.art3.sent2:long:1.3.3.3.(2) of Division A].)",
                   "change_summary" : "Added Sentence 9.1.1.1.(3) to clarify Part 9 does not apply to buildings designed under Subsection 3.2.10",
                   "note" : "Ministerial Order BA 2024 03" } ] } ] } ] },
            
@@ -271614,19 +271614,19 @@
                 "type" : "sentence",
                 "number" : 1,
                 "source" : "bc",
-                "text" : "Except as provided in Sentence (2) and unless otherwise indicated, the value of the seismic design parameter, Smax, at a location listed in Table C-3 of Appendix C shall be taken as Smax for unknown Site Class. (See Note A-9.4.2.5.(1).)" },
+                "text" : "Except as provided in Sentence (2) and unless otherwise indicated, the value of the seismic design parameter, S_{max}, at a location listed in Table C-3 of Appendix C shall be taken as S_{max} for unknown Site Class. (See Note A-9.4.2.5.(1).)" },
                
                { "id" : "nbc.divBV2.part9.sect4.subsect2.art5.sent2",
                 "type" : "sentence",
                 "number" : 2,
                 "revised" : true,
                 "source" : "bc",
-                "text" : "Where the Site Class is determined in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent3:long] , the value of the seismic design parameter, Smax, at a location listed in Table C-3 of Appendix C, is permitted to be taken as Smax for the determined Site Class. (See Note A-9.4.2.5.(2).)",
+                "text" : "Where the Site Class is determined in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent3:long] , the value of the seismic design parameter, S_{max}, at a location listed in Table C-3 of Appendix C, is permitted to be taken as S_{max} for the determined Site Class. (See  Note [REF:internal:nbc.divBV2.part9.appendix.appnote12b:short:A-9.4.2.5.(2)] .)",
                 "revisions" : 
                 [ 
                  { "type" : "original",
                   "effective_date" : "2024-03-08",
-                  "text" : "Where the Site Class is determined in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent3:long] , the value of the seismic design parameter, Smax, at a location listed in Table C-3 of Appendix C, is permitted to be taken as Smax for the value for the determined Site Class. (See Note A-9.4.2.5.(2).)" },
+                  "text" : "Where the Site Class is determined in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent3:long] , the value of the seismic design parameter, S_{max}, at a location listed in Table C-3 of Appendix C, is permitted to be taken as S_{max} for the value for the determined Site Class. (See  Note [REF:internal:nbc.divBV2.part9.appendix.appnote12b:short:A-9.4.2.5.(2)] .)" },
                  
                  { "type" : "revision",
                   "revision_type" : "amendment",
@@ -271634,7 +271634,7 @@
                   "sequence" : 1,
                   "effective_date" : "2025-06-16",
                   "status" : "current",
-                  "text" : "Where the Site Class is determined in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent3:long] , the value of the seismic design parameter, Smax, at a location listed in Table C-3 of Appendix C, is permitted to be taken as Smax for the determined Site Class. (See Note A-9.4.2.5.(2).)",
+                  "text" : "Where the Site Class is determined in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent3:long] , the value of the seismic design parameter, S_{max}, at a location listed in Table C-3 of Appendix C, is permitted to be taken as S_{max} for the determined Site Class. (See  Note [REF:internal:nbc.divBV2.part9.appendix.appnote12b:short:A-9.4.2.5.(2)] .)",
                   "change_summary" : "Amended Sentence 9.4.2.5.(2) by striking out \"the value for\" preceding \"the determined Site Class\"",
                   "note" : "Ministerial Order BA 2024 06" } ] } ] } ] },
            
@@ -272300,7 +272300,7 @@
                 "type" : "sentence",
                 "number" : 1,
                 "source" : "bc",
-                "text" : "Where an [REF:term:brrr-fr:accessible] path of travel required in [REF:internal:nbc.divBV2.part9.sect5.subsect2.art1:long] is provided to any [REF:term:tr:storey] above the [REF:term:frt-tr:first storey] , the requirements in [REF:internal:nbc.divB.part3.sect3.subsect1.art7:long] shall apply." } ] },
+                "text" : "Where an [REF:term:bc-cc-t-ccbl:accessible] path of travel required in [REF:internal:nbc.divBV2.part9.sect5.subsect2.art1:long] is provided to any [REF:term:tr:storey] above the [REF:term:frt-tr:first storey] , the requirements in [REF:internal:nbc.divB.part3.sect3.subsect1.art7:long] shall apply." } ] },
              
              { "id" : "nbc.divBV2.part9.sect5.subsect2.art3",
               "type" : "article",
@@ -272312,8 +272312,24 @@
                { "id" : "nbc.divBV2.part9.sect5.subsect2.art3.sent1",
                 "type" : "sentence",
                 "number" : 1,
+                "revised" : true,
                 "source" : "bc",
-                "text" : "Except as provided in [REF:internal:nbc.divBV2.part9.sect5.subsect2.art3.sent2:short] , in a [REF:term:bldng:building] of [REF:term:rdntl-cc:residential occupancy] that contains multiple [REF:term:dwllng-n:dwelling units] and common interior space served by a common [REF:term:bldng:building] entrance, [REF:term:bc-cc-t-ccbl:access] described in [REF:internal:nbc.divB.part3.sect8:long] shall be provided from the entrances, required by [REF:internal:nbc.divB.part3.sect2.subsect1.art1.sent1:long] to be [REF:term:bc-cc-t-ccbl:accessible] , throughout all common spaces of entrance [REF:term:tr:storeys] and within all other common spaces including rooftop [REF:term:ccpnc:occupancies] serving [REF:term:bc-dptbl-dwllng-nt:adaptable dwelling units] ." },
+                "text" : "Except as provided in [REF:internal:nbc.divBV2.part9.sect5.subsect2.art3.sent2:short] , in a [REF:term:bldng:building] of [REF:term:rdntl-cc:residential occupancy] that contains multiple [REF:term:dwllng-n:dwelling units] and common interior space served by a common [REF:term:bldng:building] entrance, [REF:term:bc-cc-t-ccbl:access] described in [REF:internal:nbc.divB.part3.sect8:long] shall be provided from the entrances, required by [REF:internal:nbc.divB.part3.sect8.subsect2.art2.sent1:long] to be [REF:term:bc-cc-t-ccbl:accessible] , throughout all common spaces of entrance [REF:term:tr:storeys] and within all other common spaces including rooftop [REF:term:ccpnc:occupancies] serving [REF:term:bc-dptbl-dwllng-nt:adaptable dwelling units] .",
+                "revisions" : 
+                [ 
+                 { "type" : "original",
+                  "effective_date" : "2024-03-08",
+                  "text" : "Except as provided in [REF:internal:nbc.divBV2.part9.sect5.subsect2.art3.sent2:short] , in a [REF:term:bldng:building] of [REF:term:rdntl-cc:residential occupancy] that contains multiple [REF:term:dwllng-n:dwelling units] and common interior space served by a common [REF:term:bldng:building] entrance, [REF:term:bc-cc-t-ccbl:access] described in [REF:internal:nbc.divB.part3.sect8:long] shall be provided from the entrances, required by [REF:internal:nbc.divB.part3.sect2.subsect1.art1.sent1:long] to be [REF:term:bc-cc-t-ccbl:accessible] , throughout all common spaces of entrance [REF:term:tr:storeys] and within all other common spaces including rooftop [REF:term:ccpnc:occupancies] serving [REF:term:bc-dptbl-dwllng-nt:adaptable dwelling units] ." },
+                 
+                 { "type" : "revision",
+                  "revision_type" : "amendment",
+                  "revision_id" : "bc-mo-2024-06-204",
+                  "sequence" : 1,
+                  "effective_date" : "2025-06-16",
+                  "status" : "current",
+                  "text" : "Except as provided in [REF:internal:nbc.divBV2.part9.sect5.subsect2.art3.sent2:short] , in a [REF:term:bldng:building] of [REF:term:rdntl-cc:residential occupancy] that contains multiple [REF:term:dwllng-n:dwelling units] and common interior space served by a common [REF:term:bldng:building] entrance, [REF:term:bc-cc-t-ccbl:access] described in [REF:internal:nbc.divB.part3.sect8:long] shall be provided from the entrances, required by [REF:internal:nbc.divB.part3.sect8.subsect2.art2.sent1:long] to be [REF:term:bc-cc-t-ccbl:accessible] , throughout all common spaces of entrance [REF:term:tr:storeys] and within all other common spaces including rooftop [REF:term:ccpnc:occupancies] serving [REF:term:bc-dptbl-dwllng-nt:adaptable dwelling units] .",
+                  "change_summary" : "Amended Sentence 9.5.2.3.(1) by striking out \"3.2.1.1.(1)\" and substituting \"3.8.2.2.(1)\"",
+                  "note" : "Ministerial Order BA 2024 06" } ] },
                
                { "id" : "nbc.divBV2.part9.sect5.subsect2.art3.sent2",
                 "type" : "sentence",
@@ -272383,7 +272399,7 @@
                 "number" : 1,
                 "revised" : true,
                 "source" : "bc",
-                "text" : "The clear height of rooms or spaces in a [REF:term:dwllng-n:dwelling unit] shall be not less than 2.1 m.",
+                "text" : "The ceiling heights and clear heights in rooms or spaces in [REF:term:rdntl-cc:residential occupancies] shall conform to [REF:internal:nbc.divBV2.part9.sect5.subsect3.art1.table1:long] .",
                 "revisions" : 
                 [ 
                  { "type" : "original",
@@ -272396,7 +272412,7 @@
                   "sequence" : 1,
                   "effective_date" : "2025-06-16",
                   "status" : "current",
-                  "text" : "The clear height of rooms or spaces in a [REF:term:dwllng-n:dwelling unit] shall be not less than 2.1 m.",
+                  "text" : "The ceiling heights and clear heights in rooms or spaces in [REF:term:rdntl-cc:residential occupancies] shall conform to [REF:internal:nbc.divBV2.part9.sect5.subsect3.art1.table1:long] .",
                   "change_summary" : "Amended Sentence 9.5.3.1.(1) by striking out \"Except as provided in Sentences (2) and (3), the\" and substituting \"The\"",
                   "note" : "Ministerial Order BA 2024 06" } ] },
                
@@ -272417,7 +272433,7 @@
                 "number" : 4,
                 "revised" : true,
                 "source" : "bc",
-                "text" : "The clear height of rooms or spaces in a [REF:term:bc-scnd-t:secondary suite] shall be not less than 2.1 m.",
+                "text" : "Areas in rooms or spaces over which ceiling height and clear height are not less than the minimum specified in [REF:internal:nbc.divBV2.part9.sect5.subsect3.art1.table1:long] shall be contiguous with the entry or entries to those rooms or spaces.",
                 "revisions" : 
                 [ 
                  { "type" : "original",
@@ -272430,7 +272446,7 @@
                   "sequence" : 1,
                   "effective_date" : "2025-06-16",
                   "status" : "current",
-                  "text" : "The clear height of rooms or spaces in a [REF:term:bc-scnd-t:secondary suite] shall be not less than 2.1 m.",
+                  "text" : "Areas in rooms or spaces over which ceiling height and clear height are not less than the minimum specified in [REF:internal:nbc.divBV2.part9.sect5.subsect3.art1.table1:long] shall be contiguous with the entry or entries to those rooms or spaces.",
                   "change_summary" : "Amended Sentence 9.5.3.1.(4) by striking out \"or Sentence (2) or (3)\"",
                   "note" : "Ministerial Order BA 2024 06" } ] },
                
@@ -272802,12 +272818,12 @@
                 "number" : 1,
                 "revised" : true,
                 "source" : "bc",
-                "text" : "Except as provided in [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1.sent1:short] and  Articles [REF:internal:nbc.divBV2.part9.sect5.subsect5.art3:long] , [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1.sent1:long] , [REF:internal:nbc.divBV2.part9.sect9.subsect6.art2:long]  and [REF:internal:nbc.divBV2.part9.sect9.subsect6.art3:long:9.9.6.3.] , doorway openings within [REF:term:dwllng-n:dwelling units] and within houses with a [REF:term:bc-scnd-t:secondary suite] including their common spaces shall be designed to accommodate at least the door sizes given in [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1.table1:long] for swing-type and folding doors.",
+                "text" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect5.subsect5.art3:long] , [REF:internal:nbc.divBV2.part9.sect9.subsect6.art2:long:9.9.6.2.]  and [REF:internal:nbc.divBV2.part9.sect9.subsect6.art3:long:9.9.6.3.] , doorway openings within [REF:term:dwllng-n:dwelling units] and within houses with a [REF:term:bc-scnd-t:secondary suite] including their common spaces shall be designed to accommodate at least the door sizes given in [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1.table1:long] for swing-type and folding doors.",
                 "revisions" : 
                 [ 
                  { "type" : "original",
                   "effective_date" : "2024-03-08",
-                  "text" : "Except as provided in [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1.sent2:short] and  Articles [REF:internal:nbc.divBV2.part9.sect5.subsect5.art3:long] , [REF:internal:nbc.divBV2.part9.sect9.subsect6.art2:long:9.9.6.2.]  and [REF:internal:nbc.divBV2.part9.sect9.subsect6.art3:long:9.9.6.3.] , doorway openings within [REF:term:dwllng-n:dwelling units] and within houses with a [REF:term:scnd-t:secondary suite] including their common spaces shall be designed to accommodate at least the door sizes given in [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1.table1:long] for swing-type and folding doors." },
+                  "text" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect5.subsect5.art3:long] , [REF:internal:nbc.divBV2.part9.sect9.subsect6.art2:long:9.9.6.2.]  and [REF:internal:nbc.divBV2.part9.sect9.subsect6.art3:long:9.9.6.3.] , doorway openings within [REF:term:dwllng-n:dwelling units] and within houses with a [REF:term:scnd-t:secondary suite] including their common spaces shall be designed to accommodate at least the door sizes given in [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1.table1:long] for swing-type and folding doors." },
                  
                  { "type" : "revision",
                   "revision_type" : "amendment",
@@ -272815,7 +272831,7 @@
                   "sequence" : 1,
                   "effective_date" : "2025-06-16",
                   "status" : "current",
-                  "text" : "Except as provided in [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1.sent1:short] and  Articles [REF:internal:nbc.divBV2.part9.sect5.subsect5.art3:long] , [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1.sent1:long] , [REF:internal:nbc.divBV2.part9.sect9.subsect6.art2:long]  and [REF:internal:nbc.divBV2.part9.sect9.subsect6.art3:long:9.9.6.3.] , doorway openings within [REF:term:dwllng-n:dwelling units] and within houses with a [REF:term:bc-scnd-t:secondary suite] including their common spaces shall be designed to accommodate at least the door sizes given in [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1.table1:long] for swing-type and folding doors.",
+                  "text" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect5.subsect5.art3:long] , [REF:internal:nbc.divBV2.part9.sect9.subsect6.art2:long:9.9.6.2.]  and [REF:internal:nbc.divBV2.part9.sect9.subsect6.art3:long:9.9.6.3.] , doorway openings within [REF:term:dwllng-n:dwelling units] and within houses with a [REF:term:bc-scnd-t:secondary suite] including their common spaces shall be designed to accommodate at least the door sizes given in [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1.table1:long] for swing-type and folding doors.",
                   "change_summary" : "Struck out \"(2)\" and substituted \"(1)\" in reference to Sentence",
                   "note" : "Ministerial Order BA 2024 06" } ] },
                
@@ -274055,12 +274071,12 @@
                 "number" : 1,
                 "revised" : true,
                 "source" : "bc",
-                "text" : "The Performance Class of windows and skylights shall be that of the Performance Class R.",
+                "text" : "For the purposes of compliance with the standard referenced in Clause 9.7.4.2.(1)(b), windows, doors and their components in a building of no more than 10 m in height, measured from [REF:term:grade:grade] , may conform to the design pressure values in Table C-2 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for Windows, Doors, and Skylights.”",
                 "revisions" : 
                 [ 
                  { "type" : "original",
                   "effective_date" : "2024-03-08",
-                  "text" : "For the purposes of compliance with the standard referenced in Clause 9.7.4.2.(1)(b), windows, doors and their components in a [REF:term:bldng:building] of no more than 10 m in height, measured from [REF:term:grade:grade] , may conform to the design pressure, performance grade and water resistance values in Table C-5 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for Windows, Doors, and Skylights.”" },
+                  "text" : "For the purposes of compliance with the standard referenced in Clause 9.7.4.2.(1)(b), windows, doors and their components in a building of no more than 10 m in height, measured from [REF:term:grade:grade] , may conform to the design pressure, performance grade and water resistance values in Table C-5 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for Windows, Doors, and Skylights.”" },
                  
                  { "type" : "revision",
                   "revision_type" : "amendment",
@@ -274068,7 +274084,7 @@
                   "sequence" : 1,
                   "effective_date" : "2025-06-16",
                   "status" : "current",
-                  "text" : "The Performance Class of windows and skylights shall be that of the Performance Class R.",
+                  "text" : "For the purposes of compliance with the standard referenced in Clause 9.7.4.2.(1)(b), windows, doors and their components in a building of no more than 10 m in height, measured from [REF:term:grade:grade] , may conform to the design pressure values in Table C-2 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for Windows, Doors, and Skylights.”",
                   "change_summary" : "Amended Sentence 9.7.4.3.(1) by striking out ', performance grade and water resistance' and striking out 'Table C-5' and substituting 'Table C-2'",
                   "note" : "Ministerial Order BA 2024 06" } ] },
                
@@ -623114,7 +623130,7 @@
     "sequence" : 1,
     "effective_date" : "2024-08-27",
     "status" : "current",
-    "content" : "Part 9 does not apply to [REF:term:bldng:buildings] designed and constructed in accordance with Subsection 3.2.10. (See  Sentence [REF:internal:nbc.divA.part1.sect3.subsect3.art3.sent2:long:1.3.3.3.(2) of Division A].)",
+    "content" : "Part 9 does not apply to [REF:term:bldng:buildings] designed and constructed in accordance with [REF:internal:nbc.divB.part3.sect2.subsect10:long] . (See  Sentence [REF:internal:nbc.divA.part1.sect3.subsect3.art3.sent2:long:1.3.3.3.(2) of Division A].)",
     "change_summary" : "Added Sentence 9.1.1.1.(3) to clarify Part 9 does not apply to buildings designed under Subsection 3.2.10",
     "note" : "Ministerial Order BA 2024 03" },
    
@@ -623137,7 +623153,7 @@
    { "location_id" : "nbc.divBV2.part9.sect4.subsect2.art5.sent2",
     "type" : "original",
     "effective_date" : "2024-03-08",
-    "content" : "Where the Site Class is determined in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent3:long] , the value of the seismic design parameter, Smax, at a location listed in Table C-3 of Appendix C, is permitted to be taken as Smax for the value for the determined Site Class. (See Note A-9.4.2.5.(2).)" },
+    "content" : "Where the Site Class is determined in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent3:long] , the value of the seismic design parameter, S_{max}, at a location listed in Table C-3 of Appendix C, is permitted to be taken as S_{max} for the value for the determined Site Class. (See  Note [REF:internal:nbc.divBV2.part9.appendix.appnote12b:short:A-9.4.2.5.(2)] .)" },
    
    { "location_id" : "nbc.divBV2.part9.sect4.subsect2.art5.sent2",
     "type" : "revision",
@@ -623146,8 +623162,24 @@
     "sequence" : 1,
     "effective_date" : "2025-06-16",
     "status" : "current",
-    "content" : "Where the Site Class is determined in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent3:long] , the value of the seismic design parameter, Smax, at a location listed in Table C-3 of Appendix C, is permitted to be taken as Smax for the determined Site Class. (See Note A-9.4.2.5.(2).)",
+    "content" : "Where the Site Class is determined in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent3:long] , the value of the seismic design parameter, S_{max}, at a location listed in Table C-3 of Appendix C, is permitted to be taken as S_{max} for the determined Site Class. (See  Note [REF:internal:nbc.divBV2.part9.appendix.appnote12b:short:A-9.4.2.5.(2)] .)",
     "change_summary" : "Amended Sentence 9.4.2.5.(2) by striking out \"the value for\" preceding \"the determined Site Class\"",
+    "note" : "Ministerial Order BA 2024 06" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect5.subsect2.art3.sent1",
+    "type" : "original",
+    "effective_date" : "2024-03-08",
+    "content" : "Except as provided in [REF:internal:nbc.divBV2.part9.sect5.subsect2.art3.sent2:short] , in a [REF:term:bldng:building] of [REF:term:rdntl-cc:residential occupancy] that contains multiple [REF:term:dwllng-n:dwelling units] and common interior space served by a common [REF:term:bldng:building] entrance, [REF:term:bc-cc-t-ccbl:access] described in [REF:internal:nbc.divB.part3.sect8:long] shall be provided from the entrances, required by [REF:internal:nbc.divB.part3.sect2.subsect1.art1.sent1:long] to be [REF:term:bc-cc-t-ccbl:accessible] , throughout all common spaces of entrance [REF:term:tr:storeys] and within all other common spaces including rooftop [REF:term:ccpnc:occupancies] serving [REF:term:bc-dptbl-dwllng-nt:adaptable dwelling units] ." },
+   
+   { "location_id" : "nbc.divBV2.part9.sect5.subsect2.art3.sent1",
+    "type" : "revision",
+    "revision_type" : "amendment",
+    "revision_id" : "bc-mo-2024-06-204",
+    "sequence" : 1,
+    "effective_date" : "2025-06-16",
+    "status" : "current",
+    "content" : "Except as provided in [REF:internal:nbc.divBV2.part9.sect5.subsect2.art3.sent2:short] , in a [REF:term:bldng:building] of [REF:term:rdntl-cc:residential occupancy] that contains multiple [REF:term:dwllng-n:dwelling units] and common interior space served by a common [REF:term:bldng:building] entrance, [REF:term:bc-cc-t-ccbl:access] described in [REF:internal:nbc.divB.part3.sect8:long] shall be provided from the entrances, required by [REF:internal:nbc.divB.part3.sect8.subsect2.art2.sent1:long] to be [REF:term:bc-cc-t-ccbl:accessible] , throughout all common spaces of entrance [REF:term:tr:storeys] and within all other common spaces including rooftop [REF:term:ccpnc:occupancies] serving [REF:term:bc-dptbl-dwllng-nt:adaptable dwelling units] .",
+    "change_summary" : "Amended Sentence 9.5.2.3.(1) by striking out \"3.2.1.1.(1)\" and substituting \"3.8.2.2.(1)\"",
     "note" : "Ministerial Order BA 2024 06" },
    
    { "location_id" : "nbc.divBV2.part9.sect5.subsect3.art1.sent1",
@@ -623162,7 +623194,7 @@
     "sequence" : 1,
     "effective_date" : "2025-06-16",
     "status" : "current",
-    "content" : "The clear height of rooms or spaces in a [REF:term:dwllng-n:dwelling unit] shall be not less than 2.1 m.",
+    "content" : "The ceiling heights and clear heights in rooms or spaces in [REF:term:rdntl-cc:residential occupancies] shall conform to [REF:internal:nbc.divBV2.part9.sect5.subsect3.art1.table1:long] .",
     "change_summary" : "Amended Sentence 9.5.3.1.(1) by striking out \"Except as provided in Sentences (2) and (3), the\" and substituting \"The\"",
     "note" : "Ministerial Order BA 2024 06" },
    
@@ -623178,14 +623210,14 @@
     "sequence" : 1,
     "effective_date" : "2025-06-16",
     "status" : "current",
-    "content" : "The clear height of rooms or spaces in a [REF:term:bc-scnd-t:secondary suite] shall be not less than 2.1 m.",
+    "content" : "Areas in rooms or spaces over which ceiling height and clear height are not less than the minimum specified in [REF:internal:nbc.divBV2.part9.sect5.subsect3.art1.table1:long] shall be contiguous with the entry or entries to those rooms or spaces.",
     "change_summary" : "Amended Sentence 9.5.3.1.(4) by striking out \"or Sentence (2) or (3)\"",
     "note" : "Ministerial Order BA 2024 06" },
    
    { "location_id" : "nbc.divBV2.part9.sect5.subsect5.art1.sent1",
     "type" : "original",
     "effective_date" : "2024-03-08",
-    "content" : "Except as provided in [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1.sent2:short] and  Articles [REF:internal:nbc.divBV2.part9.sect5.subsect5.art3:long] , [REF:internal:nbc.divBV2.part9.sect9.subsect6.art2:long:9.9.6.2.]  and [REF:internal:nbc.divBV2.part9.sect9.subsect6.art3:long:9.9.6.3.] , doorway openings within [REF:term:dwllng-n:dwelling units] and within houses with a [REF:term:scnd-t:secondary suite] including their common spaces shall be designed to accommodate at least the door sizes given in [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1.table1:long] for swing-type and folding doors." },
+    "content" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect5.subsect5.art3:long] , [REF:internal:nbc.divBV2.part9.sect9.subsect6.art2:long:9.9.6.2.]  and [REF:internal:nbc.divBV2.part9.sect9.subsect6.art3:long:9.9.6.3.] , doorway openings within [REF:term:dwllng-n:dwelling units] and within houses with a [REF:term:scnd-t:secondary suite] including their common spaces shall be designed to accommodate at least the door sizes given in [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1.table1:long] for swing-type and folding doors." },
    
    { "location_id" : "nbc.divBV2.part9.sect5.subsect5.art1.sent1",
     "type" : "revision",
@@ -623194,7 +623226,7 @@
     "sequence" : 1,
     "effective_date" : "2025-06-16",
     "status" : "current",
-    "content" : "Except as provided in [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1.sent1:short] and  Articles [REF:internal:nbc.divBV2.part9.sect5.subsect5.art3:long] , [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1.sent1:long] , [REF:internal:nbc.divBV2.part9.sect9.subsect6.art2:long]  and [REF:internal:nbc.divBV2.part9.sect9.subsect6.art3:long:9.9.6.3.] , doorway openings within [REF:term:dwllng-n:dwelling units] and within houses with a [REF:term:bc-scnd-t:secondary suite] including their common spaces shall be designed to accommodate at least the door sizes given in [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1.table1:long] for swing-type and folding doors.",
+    "content" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect5.subsect5.art3:long] , [REF:internal:nbc.divBV2.part9.sect9.subsect6.art2:long:9.9.6.2.]  and [REF:internal:nbc.divBV2.part9.sect9.subsect6.art3:long:9.9.6.3.] , doorway openings within [REF:term:dwllng-n:dwelling units] and within houses with a [REF:term:bc-scnd-t:secondary suite] including their common spaces shall be designed to accommodate at least the door sizes given in [REF:internal:nbc.divBV2.part9.sect5.subsect5.art1.table1:long] for swing-type and folding doors.",
     "change_summary" : "Struck out \"(2)\" and substituted \"(1)\" in reference to Sentence",
     "note" : "Ministerial Order BA 2024 06" },
    
@@ -623217,7 +623249,7 @@
    { "location_id" : "nbc.divBV2.part9.sect7.subsect4.art3.sent1",
     "type" : "original",
     "effective_date" : "2024-03-08",
-    "content" : "For the purposes of compliance with the standard referenced in Clause 9.7.4.2.(1)(b), windows, doors and their components in a [REF:term:bldng:building] of no more than 10 m in height, measured from [REF:term:grade:grade] , may conform to the design pressure, performance grade and water resistance values in Table C-5 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for Windows, Doors, and Skylights.”" },
+    "content" : "For the purposes of compliance with the standard referenced in Clause 9.7.4.2.(1)(b), windows, doors and their components in a building of no more than 10 m in height, measured from [REF:term:grade:grade] , may conform to the design pressure, performance grade and water resistance values in Table C-5 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for Windows, Doors, and Skylights.”" },
    
    { "location_id" : "nbc.divBV2.part9.sect7.subsect4.art3.sent1",
     "type" : "revision",
@@ -623226,7 +623258,7 @@
     "sequence" : 1,
     "effective_date" : "2025-06-16",
     "status" : "current",
-    "content" : "The Performance Class of windows and skylights shall be that of the Performance Class R.",
+    "content" : "For the purposes of compliance with the standard referenced in Clause 9.7.4.2.(1)(b), windows, doors and their components in a building of no more than 10 m in height, measured from [REF:term:grade:grade] , may conform to the design pressure values in Table C-2 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for Windows, Doors, and Skylights.”",
     "change_summary" : "Amended Sentence 9.7.4.3.(1) by striking out ', performance grade and water resistance' and striking out 'Table C-5' and substituting 'Table C-2'",
     "note" : "Ministerial Order BA 2024 06" },
    
