@@ -1573,7 +1573,9 @@ export const TableBlock: React.FC<TableBlockProps> = ({
     ? formattedFormingPartText?.replace(/^Forming Part/, 'Forming part') ?? null
     : rawTable.id === 'nbc.divBV2.part9.sect36.subsect2.art8.table3'
       ? formattedFormingPartText?.replace('9.36.2.8.(1)', '9.36.2.8. (1)') ?? null
-      : formattedFormingPartText;
+      : rawTable.id === 'nbc.divBV2.part9.sect32.subsect3.art5.table1'
+        ? formattedFormingPartText?.replace('Sentence', 'Clause') ?? null
+        : formattedFormingPartText;
 
   const structure = activeRevision?.structure ?? rawTable.structure;
   const hasDirectRows = Array.isArray(table.rows) && table.rows.length > 0;
