@@ -185,7 +185,10 @@ const renderFormattedText = (
     } else if (/^\^\{/.test(token)) {
       const superText = token.replace(/^\^\{/, '').replace(/\}$/, '');
       nodes.push(
-        <sup key={`table-sup-${chunkIndex}`}>
+        <sup
+          key={`table-sup-${chunkIndex}`}
+          className={/^(\(\d+\)\s*)+$/.test(superText.trim()) ? 'table-block__note-marker' : undefined}
+        >
           {parseTextWithMarkers(superText, [], interactive, [], localLists, renderContext)}
         </sup>
       );
