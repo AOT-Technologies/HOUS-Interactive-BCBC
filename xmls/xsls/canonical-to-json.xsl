@@ -2251,7 +2251,7 @@
         <!-- Normalize whitespace but preserve word boundaries -->
         <xsl:variable name="q-open" select="replace($txt, '([\s(\[&#8212;&#8211;])&quot;', '$1&#8220;')"/>
         <xsl:variable name="q-first" select="if (starts-with($q-open, '&quot;') and not(preceding-sibling::node())) then concat('&#8220;', substring($q-open, 2)) else $q-open"/>
-        <xsl:variable name="keep-straight" as="xs:boolean" select="matches(string((ancestor::*[@xml:id])[last()]/@xml:id), '^(nbc\.divC\.part2\.appendix\.appnote12|nbc\.divBV2\.part9\.sect23\.subsect13\.art7\.table4\.note4|nbc\.divA\.part1\.sect1\.subsect1\.art1\.table1\.row4)(\.|$)')"/>
+        <xsl:variable name="keep-straight" as="xs:boolean" select="matches(string((ancestor::*[@xml:id])[last()]/@xml:id), '^(nbc\.divC\.part2\.appendix\.appnote12|nbc\.divBV2\.part9\.sect23\.subsect13\.art7\.table4\.note4|nbc\.divA\.part1\.sect1\.subsect1\.art1\.table1\.row4|nbc\.divB\.part3\.sect8\.subsect5\.art2\.sent4)(\.|$)')"/>
         <xsl:variable name="normalized" select="if ($keep-straight) then normalize-space($txt) else normalize-space(replace($q-first, '&quot;', '&#8221;'))"/>
         <xsl:if test="$normalized != ''">
             <!-- Add leading space if original text started with whitespace and we're not first -->
