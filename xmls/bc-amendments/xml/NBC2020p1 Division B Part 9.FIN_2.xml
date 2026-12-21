@@ -207,6 +207,38 @@
                 </new-content>
             </replace>
         </amendment>
+
+        <amendment id="bc-1104" sequence="277.2" description="Correct formatting at Table 9.36.2.6.-A row2">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect36.subsect2.art6.table1.row2"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect36.subsect2.art6.table1.row2" valign="middle">
+                        <entry rowsep="1">Zone 4<lb/>&lt; 3000</entry>
+                        <entry rowsep="1">Zone 5<lb/>3000 to 3999</entry>
+                        <entry rowsep="1">Zone 6<lb/>4000 to 4999</entry>
+                        <entry rowsep="1">Zone 7A<lb/>5000 to 5999</entry>
+                        <entry rowsep="1">Zone 7B<lb/>6000 to 6999</entry>
+                        <entry rowsep="1">Zone 8<lb/>≥ 7000</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-1105" sequence="277.3" description="Correct formatting at Table 9.36.2.6.-B row2">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect36.subsect2.art6.table2.row2"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect36.subsect2.art6.table2.row2" valign="middle">
+                        <entry rowsep="1">Zone 4<lb/>&lt; 3000</entry>
+                        <entry rowsep="1">Zone 5<lb/>3000 to 3999</entry>
+                        <entry rowsep="1">Zone 6<lb/>4000 to 4999</entry>
+                        <entry rowsep="1">Zone 7A<lb/>5000 to 5999</entry>
+                        <entry rowsep="1">Zone 7B<lb/>6000 to 6999</entry>
+                        <entry rowsep="1">Zone 8<lb/>≥ 7000</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
         
         <!-- ================================================================== -->
         <!-- Amendment 278: Insert new Table 9.36.2.6.-C for buildings containing only dwelling units -->
@@ -241,12 +273,12 @@
                                 </row>
                                 <row xml:id="nbc.divBV2.part9.sect36.subsect2.art6.table3.rowh2">
                                     <entry></entry>
-                                    <entry>Zone 4 &lt; 3000</entry>
-                                    <entry>Zone 5 3000 to 3999</entry>
-                                    <entry>Zone 6 4000 to 4999</entry>
-                                    <entry>Zone 7A 5000 to 5999</entry>
-                                    <entry>Zone 7B 6000 to 6999</entry>
-                                    <entry>Zone 8 ≥ 7000</entry>
+                                    <entry>Zone 4<lb/>&lt; 3000</entry>
+                                    <entry>Zone 5<lb/>3000 to 3999</entry>
+                                    <entry>Zone 6<lb/>4000 to 4999</entry>
+                                    <entry>Zone 7A<lb/>5000 to 5999</entry>
+                                    <entry>Zone 7B<lb/>6000 to 6999</entry>
+                                    <entry>Zone 8<lb/>≥ 7000</entry>
                                 </row>
                                 <row xml:id="nbc.divBV2.part9.sect36.subsect2.art6.table3.rowh3">
                                     <entry></entry>
@@ -660,12 +692,12 @@
                                         <entry>Heating Degree-Days of <ref type="term" target="bldng">Building</ref> Location,<note xml:id="nbc.divBV2.part9.sect36.subsect2.art7.table4.fn2">See <ref type="internal" target="nbc.divA.part1.sect1.subsect3.art1" display-type="long"/>.</note> in Celsius Degree-Days</entry>
                                     </row>
                                     <row xml:id="nbc.divBV2.part9.sect36.subsect2.art7.table4.rowh2">
-                                        <entry>Zone 4 &lt; 3000</entry>
-                                        <entry>Zone 5 3000 to 3999</entry>
-                                        <entry>Zone 6 4000 to 4999</entry>
-                                        <entry>Zone 7A 5000 to 5999</entry>
-                                        <entry>Zone 7B 6000 to 6999</entry>
-                                        <entry>Zone 8 ≥ 7000</entry>
+                                        <entry>Zone 4<lb/>&lt; 3000</entry>
+                                        <entry>Zone 5<lb/>3000 to 3999</entry>
+                                        <entry>Zone 6<lb/>4000 to 4999</entry>
+                                        <entry>Zone 7A<lb/>5000 to 5999</entry>
+                                        <entry>Zone 7B<lb/>6000 to 6999</entry>
+                                        <entry>Zone 8<lb/>≥ 7000</entry>
                                     </row>
                                 </thead>
                                 <tbody>
@@ -869,6 +901,38 @@
                     </table>
                 </new-content>
             </insert>
+        </amendment>
+
+        <amendment id="bc-1102" sequence="283.51" description="Correct formatting at Table 9.36.2.8.-A row2">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect36.subsect2.art8.table1.row2"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect36.subsect2.art8.table1.row2">
+                        <entry valign="middle">Zone 4<lb/>&lt; 3000</entry>
+                        <entry valign="middle">Zone 5<lb/>3000 to 3999</entry>
+                        <entry valign="middle">Zone 6<lb/>4000 to 4999</entry>
+                        <entry valign="middle">Zone 7A<lb/>5000 to 5999</entry>
+                        <entry valign="middle">Zone 7B<lb/>6000 to 6999</entry>
+                        <entry valign="middle">Zone 8<lb/>≥ 7000</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-1103" sequence="283.52" description="Correct formatting at Table 9.36.2.8.-B row2">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect36.subsect2.art8.table2.row2"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect36.subsect2.art8.table2.row2" valign="middle">
+                        <entry align="center">Zone 4<lb/>&lt; 3000</entry>
+                        <entry align="center">Zone 5<lb/>3000 to 3999</entry>
+                        <entry align="center">Zone 6<lb/>4000 to 4999</entry>
+                        <entry align="center">Zone 7A<lb/>5000 to 5999</entry>
+                        <entry align="center">Zone 7B<lb/>6000 to 6999</entry>
+                        <entry align="center">Zone 8<lb/>≥ 7000</entry>
+                    </row>
+                </new-content>
+            </replace>
         </amendment>
         
         <!-- ================================================================== -->
