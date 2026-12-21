@@ -2904,6 +2904,29 @@
       </replace>
     </amendment>
 
+    <amendment id="bc-mo-2024-06-203" sequence="4059.15"
+               description="Correct formatting at Subclause 3.8.2.3.(2)(g)(i)">
+      <target type="canonical-id" id="nbc.divB.part3.sect8.subsect2.art3.sent2.clause7.subclause1"/>
+      <replace preserve-references="false">
+        <new-content source="bc">
+          <subclause xml:id="nbc.divB.part3.sect8.subsect2.art3.sent2.clause7.subclause1" number="1" revised="yes">
+            <revision-history>
+              <original effective-date="2024-03-08">
+              </original>
+              <revision seq="1" type="amendment" effective-date="2025-06-16"
+                        id="bc-mo-2024-06-203" status="current">
+                <content>
+                  <text>is not served by a <ref type="term" target="rmp">ramp</ref>, a passenger elevator, a platform-equipped passenger-elevating device, an escalator or an inclined moving walk,</text>
+                </content>
+                <change-summary>Amended Subclause 3.8.2.3.(2)(g)(i) by italicizing "ramp"</change-summary>
+                <note>Ministerial Order BA 2024 06</note>
+              </revision>
+            </revision-history>
+          </subclause>
+        </new-content>
+      </replace>
+    </amendment>
+
     <amendment id="bc-mo-2024-06-191" sequence="4059.2"
                description="Correct formatting at Clause 3.8.3.2.(3)(g)">
       <target type="canonical-id" id="nbc.divB.part3.sect8.subsect3.art2.sent3.clause7"/>
@@ -2970,12 +2993,12 @@
                     <text>have a uniform slope along its length not more than <measurement units="metric">1 in 12</measurement> (see <ref type="internal" target="nbc.divB.part3.appendix.appnote204" display-type="short"/>),</text>
                   </clause>
                   <clause xml:id="nbc.divB.part3.sect8.subsect3.art5.sent1.clause3" letter="c">
-                    <text>have a level area not less than <measurement units="metric">1 700 mm by 1 700 mm</measurement> at the top and bottom and at intermediate levels of a <ref type="term" target="rmp">ramp</ref> leading to a door, so that on the latch side the level area extends not less than (see <ref type="internal" target="nbc.divB.part3.appendix.appnote205" display-type="short"/>),</text>
+                    <text>have a level area not less than <measurement units="metric">1 700 mm by 1 700 mm</measurement> at the top and bottom and at intermediate levels of a <ref type="term" target="rmp">ramp</ref> leading to a door, so that on the latch side the level area extends not less than</text>
                     <subclause xml:id="nbc.divB.part3.sect8.subsect3.art5.sent1.clause3.subclause1" number="1">
                       <text><measurement units="metric">600 mm</measurement> beyond the edge of the door opening where the door opens towards the <ref type="term" target="rmp">ramp</ref>, or</text>
                     </subclause>
                     <subclause xml:id="nbc.divB.part3.sect8.subsect3.art5.sent1.clause3.subclause2" number="2">
-                      <text><measurement units="metric">300 mm</measurement> beyond the edge of the door opening where the door opens away from the <ref type="term" target="rmp">ramp</ref>,</text>
+                      <text><measurement units="metric">300 mm</measurement> beyond the edge of the door opening where the door opens away from the <ref type="term" target="rmp">ramp</ref>, (see <ref type="internal" target="nbc.divB.part3.appendix.appnote205" display-type="short"/>),</text>
                     </subclause>
                   </clause>
                   <clause xml:id="nbc.divB.part3.sect8.subsect3.art5.sent1.clause4" letter="d">
@@ -3218,7 +3241,7 @@
                         units="metric"
                         >1 700 mm</measurement> by <measurement
                         units="metric"
-                        >1 500 mm</measurement> on at least one side of the closet. (See Note A-3.8.5.6.(1).)</text>
+                        >1 500 mm</measurement> on at least one side of the closet. (See <ref type="internal" target="nbc.divB.part3.appendix.appnote235a" display-type="short" pretext="Note">A-3.8.5.6.(1)</ref>.)</text>
                   </subclause>
                 </content>
                 <change-summary
@@ -3310,12 +3333,11 @@
       sequence="4065"
       description="Amend Notes to Part 3 Fire Protection, Occupant Safety and Accessibility, A-3.8.5.6.(1) Adaptable Dwelling Unit Floor Area by striking out second through fifth sentences and substituting new text, and adding additional paragraph"
       >
-      <target type="canonical-id" id="nbc.divB.part3.sect8.subsect5.art6" />
+      <target type="canonical-id" id="nbc.divB.part3.appendix.appnote235a.para1" />
       <replace preserve-references="false">
         <new-content source="bc">
-          <article
-            xml:id="nbc.divB.part3.sect8.subsect5.art6"
-            number="6"
+          <paragraph
+            xml:id="nbc.divB.part3.appendix.appnote235a.para1"
             revised="yes"
             >
             <revision-history>
@@ -3330,89 +3352,14 @@
                 status="current"
                 >
                 <content>
-                  <title>Adaptable Dwelling Unit Bedrooms</title>
-                  <sentence
-                    xml:id="nbc.divB.part3.sect8.subsect5.art6.sent1"
-                    number="1"
-                    >
-                    <text>At least one bedroom or sleeping space in an <ref
-                        type="term"
-                        target="bc-dptbl-dwllng-nt"
-                        >adaptable dwelling unit</ref> shall have</text>
-                    <clause
-                      xml:id="nbc.divB.part3.sect8.subsect5.art6.sent1.clause1"
-                      letter="a"
-                      >
-                      <text
-                        >a floor area that permits a turning area of not less than <measurement
-                          units="metric"
-                          >1 700 mm</measurement> in diameter, or not less than <measurement
-                          units="metric"
-                          >1 700 mm</measurement> by <measurement
-                          units="metric"
-                          >1 500 mm</measurement>, that could be adjacent a bed,</text>
-                    </clause>
-                    <clause
-                      xml:id="nbc.divB.part3.sect8.subsect5.art6.sent1.clause2"
-                      letter="b"
-                      >
-                      <text>a pathway clearance of not less than <measurement
-                          units="metric"
-                          >850 mm</measurement> wide, that could be unobstructed by a bed, to allow functional use of the bedroom, and</text>
-                    </clause>
-                    <clause
-                      xml:id="nbc.divB.part3.sect8.subsect5.art6.sent1.clause3"
-                      letter="c"
-                      >
-                      <text>when provided, a closet with</text>
-                      <subclause
-                        xml:id="nbc.divB.part3.sect8.subsect5.art6.sent1.clause3.subclause1"
-                        number="1"
-                        >
-                        <text
-                          >a clear opening width of not less than <measurement
-                            units="metric"
-                            >900 mm</measurement>, and</text>
-                      </subclause>
-                      <subclause
-                        xml:id="nbc.divB.part3.sect8.subsect5.art6.sent1.clause3.subclause2"
-                        number="2"
-                        >
-                        <text
-                          >a clear floor space, that need not be separate from the turning areas required in <ref
-                            type="internal"
-                            target="nbc.divB.part3.sect8.subsect5.art6.sent1.clause1"
-                            display-type="short"
-                            />, of not less than <measurement
-                            units="metric"
-                            >1 700 mm</measurement> in diameter or <measurement
-                            units="metric"
-                            >1 700 mm</measurement> by <measurement
-                            units="metric"
-                            >1 500 mm</measurement> on at least one side of the closet. (See Note A-3.8.5.6.(1).)</text>
-                      </subclause>
-                    </clause>
-                  </sentence>
-                  <sentence
-                    xml:id="nbc.divB.part3.sect8.subsect5.art6.sent2"
-                    number="2"
-                    >
-                    <text
-                      >Though the Code doesn't regulate bed furniture or sizes or styles such as bunkbeds, designs should allow for a bed to be located to accommodate transfer from the turning area to either side of the bed, such as by flipping the orientation of the bed, as well as for functional maneuvering space in the room.</text>
-                  </sentence>
-                  <sentence
-                    xml:id="nbc.divB.part3.sect8.subsect5.art6.sent3"
-                    number="3"
-                    >
-                    <text>A built-in closet is not required by this Code.</text>
-                  </sentence>
+                  <text>An adaptable dwelling unit bedroom shall be designed so that furniture will not be a barrier to functional use of the space. Though the Code doesn't regulate bed furniture or sizes or styles such as bunkbeds, designs should allow for a bed to be located to accommodate transfer from the turning area to either side of the bed, such as by flipping the orientation of the bed, as well as for functional maneuvering space in the room. A built-in closet is not required by this Code.</text>
                 </content>
                 <change-summary
                   >Struck out second through fifth sentences and substituted new text about bed furniture and built-in closets, and added additional paragraph</change-summary>
                 <note>Ministerial Order BA 2024 06</note>
               </revision>
             </revision-history>
-          </article>
+          </paragraph>
         </new-content>
       </replace>
     </amendment>
@@ -3690,6 +3637,29 @@
          </amendment>
     -->
     
+    <amendment id="bc-mo-2024-06-204" sequence="4072"
+               description="Correct reference at Sentence 9.5.2.3.(1)">
+      <target type="canonical-id" id="nbc.divBV2.part9.sect5.subsect2.art3.sent1"/>
+      <replace preserve-references="false">
+        <new-content source="bc">
+          <sentence xml:id="nbc.divBV2.part9.sect5.subsect2.art3.sent1" number="1" revised="yes">
+            <revision-history>
+              <original effective-date="2024-03-08">
+              </original>
+              <revision seq="1" type="amendment" effective-date="2025-06-16"
+                        id="bc-mo-2024-06-204" status="current">
+                <content>
+                  <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect5.subsect2.art3.sent2" display-type="short"/>, in a <ref type="term" target="bldng">building</ref> of <ref type="term" target="rdntl-cc">residential occupancy</ref> that contains multiple <ref type="term" target="dwllng-n">dwelling units</ref> and common interior space served by a common <ref type="term" target="bldng">building</ref> entrance, <ref type="term" target="bc-cc-t-ccbl">access</ref> described in <ref type="internal" target="nbc.divB.part3.sect8" display-type="long"/> shall be provided from the entrances, required by <ref type="internal" target="nbc.divB.part3.sect8.subsect2.art2.sent1" display-type="long"/> to be <ref type="term" target="bc-cc-t-ccbl">accessible</ref>, throughout all common spaces of entrance <ref type="term" target="tr">storeys</ref> and within all other common spaces including rooftop <ref type="term" target="ccpnc">occupancies</ref> serving <ref type="term" target="bc-dptbl-dwllng-nt">adaptable dwelling units</ref>.</text>
+                </content>
+                <change-summary>Amended Sentence 9.5.2.3.(1) by striking out "3.2.1.1.(1)" and substituting "3.8.2.2.(1)"</change-summary>
+                <note>Ministerial Order BA 2024 06</note>
+              </revision>
+            </revision-history>
+          </sentence>
+        </new-content>
+      </replace>
+    </amendment>
+
     <!-- ================================================================== -->
     <!-- Amendment 75: Sentence 9.5.3.1.(1) - Strike out and substitute    -->
     <!-- Strike out "Except as provided in Sentences (2) and (3), the"      -->
@@ -3723,12 +3693,14 @@
                 status="current"
                 >
                 <content>
-                  <text>The clear height of rooms or spaces in a <ref
+                  <text>The ceiling heights and clear heights in rooms or spaces in <ref
                       type="term"
-                      target="dwllng-n"
-                      >dwelling unit</ref> shall be not less than <measurement
-                      units="metric"
-                      >2.1 m</measurement>.</text>
+                      target="rdntl-cc"
+                      >residential occupancies</ref> shall conform to <ref
+                      type="internal"
+                      target="nbc.divBV2.part9.sect5.subsect3.art1.table1"
+                      display-type="long"
+                      />.</text>
                 </content>
                 <change-summary
                   >Amended Sentence 9.5.3.1.(1) by striking out "Except as provided in Sentences (2) and (3), the" and substituting "The"</change-summary>
@@ -3772,12 +3744,11 @@
                 status="current"
                 >
                 <content>
-                  <text>The clear height of rooms or spaces in a <ref
-                      type="term"
-                      target="bc-scnd-t"
-                      >secondary suite</ref> shall be not less than <measurement
-                      units="metric"
-                      >2.1 m</measurement>.</text>
+                  <text>Areas in rooms or spaces over which ceiling height and clear height are not less than the minimum specified in <ref
+                      type="internal"
+                      target="nbc.divBV2.part9.sect5.subsect3.art1.table1"
+                      display-type="long"
+                      /> shall be contiguous with the entry or entries to those rooms or spaces.</text>
                 </content>
                 <change-summary
                   >Amended Sentence 9.5.3.1.(4) by striking out "or Sentence (2) or (3)"</change-summary>
@@ -3823,7 +3794,7 @@
                 >
                 <content>
                   <text
-                    >The Performance Class of windows and skylights shall be that of the Performance Class R.</text>
+                    >For the purposes of compliance with the standard referenced in Clause 9.7.4.2.(1)(b), windows, doors and their components in a building of no more than <measurement units="metric">10 m</measurement> in height, measured from <ref type="term" target="grade">grade</ref>, may conform to the design pressure values in Table C-2 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA/WDMA/CSA 101/I.S.2/A440, North American Fenestration Standard/Specification for Windows, Doors, and Skylights.”</text>
                 </content>
                 <change-summary
                   >Amended Sentence 9.7.4.3.(1) by striking out ', performance grade and water resistance' and striking out 'Table C-5' and substituting 'Table C-2'</change-summary>
@@ -4324,6 +4295,166 @@ Spaces within Buildings
       </replace>
     </amendment>
     
+    <amendment
+      id="bc-mo-2024-06-199"
+      sequence="4083.1"
+      description="Correct punctuation at Table 9.15.4.2.-B row11"
+      >
+      <target
+        type="canonical-id"
+        id="nbc.divBV2.part9.sect15.subsect4.art2.table2.row11"
+        />
+      <replace preserve-references="true">
+        <new-content source="bc">
+          <row xml:id="nbc.divBV2.part9.sect15.subsect4.art2.table2.row11" valign="middle" revised="yes">
+            <revision-history>
+              <original effective-date="2024-03-08">
+              </original>
+              <revision
+                seq="1"
+                type="amendment"
+                effective-date="2025-06-16"
+                id="bc-mo-2024-06-199"
+                status="current"
+                >
+                <content>
+                  <entry colsep="1" rowsep="1">2</entry>
+                  <entry colsep="1" rowsep="1">1-15M at 1 200</entry>
+                  <entry colsep="1" rowsep="1">1-15M at 1000 or 1-20M at1 200</entry>
+                  <entry colsep="1" rowsep="1">2-15M at 1 200</entry>
+                  <entry colsep="1" rowsep="1">1-20M at 1 600</entry>
+                  <entry colsep="1" rowsep="1">1-20M at 1 600</entry>
+                  <entry colsep="1" rowsep="1">1-20M at 1 600</entry>
+                </content>
+                <change-summary>Corrected spacing in "1000" and "at1 200"</change-summary>
+                <note>Ministerial Order BA 2024 06</note>
+              </revision>
+            </revision-history>
+          </row>
+        </new-content>
+      </replace>
+    </amendment>
+
+    <amendment
+      id="bc-mo-2024-06-200"
+      sequence="4083.2"
+      description="Correct punctuation at Table 9.15.4.2.-B row12"
+      >
+      <target
+        type="canonical-id"
+        id="nbc.divBV2.part9.sect15.subsect4.art2.table2.row12"
+        />
+      <replace preserve-references="true">
+        <new-content source="bc">
+          <row xml:id="nbc.divBV2.part9.sect15.subsect4.art2.table2.row12" valign="middle" revised="yes">
+            <revision-history>
+              <original effective-date="2024-03-08">
+              </original>
+              <revision
+                seq="1"
+                type="amendment"
+                effective-date="2025-06-16"
+                id="bc-mo-2024-06-200"
+                status="current"
+                >
+                <content>
+                  <entry colsep="1" rowsep="1">2.2</entry>
+                  <entry colsep="1" rowsep="1">2-15M at 1200</entry>
+                  <entry colsep="1" rowsep="1">2-15M at 1 000</entry>
+                  <entry colsep="1" rowsep="1">2-15M at 1 000</entry>
+                  <entry colsep="1" rowsep="1">1-20M at 1 400</entry>
+                  <entry colsep="1" rowsep="1">1-20M at 1 400</entry>
+                  <entry colsep="1" rowsep="1">1-20M at 1 400</entry>
+                </content>
+                <change-summary>Corrected spacing in "1200"</change-summary>
+                <note>Ministerial Order BA 2024 06</note>
+              </revision>
+            </revision-history>
+          </row>
+        </new-content>
+      </replace>
+    </amendment>
+
+    <amendment
+      id="bc-mo-2024-06-201"
+      sequence="4083.3"
+      description="Correct punctuation at Table 9.15.4.2.-B row14"
+      >
+      <target
+        type="canonical-id"
+        id="nbc.divBV2.part9.sect15.subsect4.art2.table2.row14"
+        />
+      <replace preserve-references="true">
+        <new-content source="bc">
+          <row xml:id="nbc.divBV2.part9.sect15.subsect4.art2.table2.row14" valign="middle" revised="yes">
+            <revision-history>
+              <original effective-date="2024-03-08">
+              </original>
+              <revision
+                seq="1"
+                type="amendment"
+                effective-date="2025-06-16"
+                id="bc-mo-2024-06-201"
+                status="current"
+                >
+                <content>
+                  <entry colsep="1" rowsep="1">2.6</entry>
+                  <entry colsep="1" rowsep="1">n/a</entry>
+                  <entry colsep="1" rowsep="1">2-15M at 800 or 1-25M at 1000</entry>
+                  <entry colsep="1" rowsep="1">2-15M at 800 or 1-25M at 1000</entry>
+                  <entry colsep="1" rowsep="1">n/a</entry>
+                  <entry colsep="1" rowsep="1">1-20M at 1000</entry>
+                  <entry colsep="1" rowsep="1">1-20M at 1000</entry>
+                </content>
+                <change-summary>Corrected spacing in "1000"</change-summary>
+                <note>Ministerial Order BA 2024 06</note>
+              </revision>
+            </revision-history>
+          </row>
+        </new-content>
+      </replace>
+    </amendment>
+
+    <amendment
+      id="bc-mo-2024-06-202"
+      sequence="4083.4"
+      description="Correct punctuation at Table 9.15.4.2.-B row15"
+      >
+      <target
+        type="canonical-id"
+        id="nbc.divBV2.part9.sect15.subsect4.art2.table2.row15"
+        />
+      <replace preserve-references="true">
+        <new-content source="bc">
+          <row xml:id="nbc.divBV2.part9.sect15.subsect4.art2.table2.row15" valign="middle" revised="yes">
+            <revision-history>
+              <original effective-date="2024-03-08">
+              </original>
+              <revision
+                seq="1"
+                type="amendment"
+                effective-date="2025-06-16"
+                id="bc-mo-2024-06-202"
+                status="current"
+                >
+                <content>
+                  <entry colsep="1" rowsep="1">2.8</entry>
+                  <entry colsep="1" rowsep="1">n/a</entry>
+                  <entry colsep="1" rowsep="1">n/a</entry>
+                  <entry colsep="1" rowsep="1">1-20M at 600</entry>
+                  <entry colsep="1" rowsep="1">n/a</entry>
+                  <entry colsep="1" rowsep="1">n/a</entry>
+                  <entry colsep="1" rowsep="1">1-20M at 800 or 2-15M at 1000</entry>
+                </content>
+                <change-summary>Corrected spacing in "1000"</change-summary>
+                <note>Ministerial Order BA 2024 06</note>
+              </revision>
+            </revision-history>
+          </row>
+        </new-content>
+      </replace>
+    </amendment>
+
     <!-- ================================================================== -->
     <!-- Amendment 86: Sentence 9.23.6.1.(2) - Strike out "(6)" substitute "(5)" -->
     <!-- ================================================================== -->
@@ -5592,7 +5723,7 @@ Spaces within Buildings
                 status="current"
                 >
                 <content>
-                  <text>reserved,</text>
+                  <text>reserved.</text>
                 </content>
                 <change-summary
                   >Struck out 'Reserved.' and substituted 'reserved,'</change-summary>
@@ -6862,7 +6993,7 @@ Spaces within Buildings
               </original>
               <revision seq="1" type="amendment" effective-date="2025-06-16" id="bc-mo-2024-06-132" status="current">
                 <content>
-                  <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect5.subsect5.art1.sent1" display-type="short"/> and <ref type="internal" target="nbc.divBV2.part9.sect5.subsect5.art3" display-type="long" pretext="Articles"/> <ref type="internal" target="nbc.divBV2.part9.sect5.subsect5.art1.sent1" display-type="long" pretext=","/> <ref type="internal" target="nbc.divBV2.part9.sect9.subsect6.art2" display-type="long" pretext=","/> <ref type="internal" target="nbc.divBV2.part9.sect9.subsect6.art3" display-type="long" pretext=" and"/>, doorway openings within <ref type="term" target="dwllng-n">dwelling units</ref> and within houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces shall be designed to accommodate at least the door sizes given in <ref type="internal" target="nbc.divBV2.part9.sect5.subsect5.art1.table1" display-type="long"/> for swing-type and folding doors.</text>
+                  <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect5.subsect5.art3" display-type="long" pretext="Articles"/> <ref type="internal" target="nbc.divBV2.part9.sect9.subsect6.art2" display-type="long" pretext=","/> <ref type="internal" target="nbc.divBV2.part9.sect9.subsect6.art3" display-type="long" pretext=" and"/>, doorway openings within <ref type="term" target="dwllng-n">dwelling units</ref> and within houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces shall be designed to accommodate at least the door sizes given in <ref type="internal" target="nbc.divBV2.part9.sect5.subsect5.art1.table1" display-type="long"/> for swing-type and folding doors.</text>
                 </content>
                 <change-summary>Struck out "(2)" and substituted "(1)" in reference to Sentence</change-summary>
                 <note>Ministerial Order BA 2024 06</note>
@@ -8232,7 +8363,7 @@ Spaces within Buildings
               <revision seq="1" type="amendment" effective-date="2025-06-16"
                         id="bc-mo-2024-06-189" status="current">
                 <content>
-                  <text>Where the Site Class is determined in accordance with <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art4.sent3" display-type="long"/>, the value of the seismic design parameter, Smax, at a location listed in Table C-3 of Appendix C, is permitted to be taken as Smax for the determined Site Class. (See Note A-9.4.2.5.(2).)</text>
+                  <text>Where the Site Class is determined in accordance with <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art4.sent3" display-type="long"/>, the value of the seismic design parameter, S<sub>max</sub>, at a location listed in Table C-3 of Appendix C, is permitted to be taken as S<sub>max</sub> for the determined Site Class. (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote12b" display-type="short" pretext="Note">A-9.4.2.5.(2)</ref>.)</text>
                 </content>
                 <change-summary>Amended Sentence 9.4.2.5.(2) by striking out "the value for" preceding "the determined Site Class"</change-summary>
                 <note>Ministerial Order BA 2024 06</note>
