@@ -232,6 +232,42 @@
                 </new-content>
             </replace>
         </amendment>
+
+        <amendment id="bc-160" sequence="3.4"
+                   description="Correct content at Sentence 4.1.8.1.(11)">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art1.sent11"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>The deflections referred to in <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art1.sent10" display-type="short"/> shall be used to calculate the largest inter<ref type="term" target="tr">storey</ref> deflection, which shall not exceed</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+
+        <amendment id="bc-161" sequence="3.5"
+                   description="Correct content at Clause 4.1.8.1.(11)(c)">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art1.sent11.clause3"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>0.025h<sub>s</sub> for all other <ref type="term" target="bldng">buildings</ref>, where h<sub>s</sub> is the inter<ref type="term" target="tr">storey</ref> height as defined in <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art2" display-type="long"/></text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+
+        <amendment id="bc-162" sequence="3.6"
+                   description="Correct content at Clause 4.1.8.11.(11)(a)">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art11.sent11.clause1"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>for a <ref type="term" target="bldng">building</ref> with B ≤ 1.7 or in Seismic Category SC1 or SC2, by applying torsional moments about a vertical axis at each level throughout the <ref type="term" target="bldng">building</ref>, derived for each of the following load cases considered separately:</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
         
         <!-- ================================================================== -->
         <!-- Amendment 004: Replace NPC/NBC reference with BC Building Code    -->
@@ -1520,7 +1556,7 @@ system components.</item>
                                                   <ref type="internal"
                                                        target="nbc.divB.part4.sect1.subsect8.art11.sent4.clause2"
                                                        display-type="short"
-                                                       pretext="or"/>, as applicable,</text>
+                                                       pretext="or"/>, as applicable, where L is the shortest length of the diaphragm, in m, between adjacent vertical elements of the SFRS in the direction perpendicular to the direction under consideration.</text>
                                             </clause>
                                          </sentence>
                 </new-content>
