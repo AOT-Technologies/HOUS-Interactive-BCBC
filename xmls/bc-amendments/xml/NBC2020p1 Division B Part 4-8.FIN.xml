@@ -309,6 +309,22 @@ system components.</item>
             </replace>
         </amendment>
 
+        <amendment id="bc-164" sequence="4.51"
+                   description="Correct formatting at Note A-4.1.8.21.(2)">
+            <target type="canonical-id" id="nbc.divB.part4.appendix.appnote114.para1"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <paragraph xml:id="nbc.divB.part4.appendix.appnote114.para1">It is strongly recommended that a design review of the structure and the supplementary energy dissipation system be carried out by an independent team of professional engineers and geoscientists experienced in seismic analysis methods and the theory and application of supplementary energy dissipation. The design review should include, but not be limited to, the following:<list type="alphabetic">
+                        <item>ground motion time histories,</item>
+                        <item>modeling and analyses,</item>
+                        <item>testing program and results, and</item>
+                        <item>final design of all structural framing elements and supplemental energy dissipation system components.</item>
+                     </list>
+                  </paragraph>
+                </new-content>
+            </replace>
+        </amendment>
+
         <amendment id="bc-055" sequence="4.6"
                    description="Table 4.1.6.10.: Case I Cw cell reads 'As stated in 4.1.6.2.(3) and (4)' as in the PDF">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect6.art10.table1.row4"/>
@@ -2396,6 +2412,10 @@ system components.</item>
         </amendment>
         <amendment id="bc-153" sequence="2402" description="Delete introduction in Notes to Part 6">
             <target type="child-element" parent-id="nbc.divB.part6.appendix" element-name="introduction" position="1"/>
+            <delete/>
+        </amendment>
+        <amendment id="bc-163" sequence="2402.1" description="Delete introduction in Notes to Part 4">
+            <target type="child-element" parent-id="nbc.divB.part4.appendix" element-name="introduction" position="1"/>
             <delete/>
         </amendment>
         <amendment id="bc-136" sequence="2385" description="Correct reference at Table 4.5.1.1 row519">
