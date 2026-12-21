@@ -704,7 +704,10 @@ const formatFormingPartItems = (items: FormingPartItem[]): string => {
   }
 
   const texts = runs.map((run) => {
-    const pretext = run.items.length > 1 ? `${run.kind}s` : run.kind;
+    const pretext =
+      run.items.length > 1 || run.items.some((item) => item.tail.includes(' to '))
+        ? `${run.kind}s`
+        : run.kind;
     if (run.kind === 'Article') {
       return `${pretext} ${joinWithAnd(run.items.map((item) => `${item.article}.`))}`;
     }

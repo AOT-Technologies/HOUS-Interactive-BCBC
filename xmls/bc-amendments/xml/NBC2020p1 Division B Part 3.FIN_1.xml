@@ -1621,7 +1621,7 @@
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divB.part3.sect4.subsect2.art1.sent5" number="5">
-                        <text><ref type="term" target="xt">Exits</ref> are not required directly from rooftop enclosures that comply with <ref type="internal" target="nbc.divB.part3.sect3.subsect1.art3.sent8" display-type="medium" pretext="Sentences"/> and <ref type="internal" target="nbc.divB.part3.sect3.subsect1.art3.sent9" display-type="medium"/> or where they are served by <ref type="term" target="mn-f-gr">means of egress</ref> in conformance with Sentences 3.3.1.3.(4) to (5).</text>
+                        <text><ref type="term" target="xt">Exits</ref> are not required directly from rooftop enclosures that comply with <ref type="internal" target="nbc.divB.part3.sect3.subsect1.art3.sent8" display-type="medium" pretext="Sentences"/> and <ref type="internal" target="nbc.divB.part3.sect3.subsect1.art3.sent9" display-type="medium"/> or where they are served by <ref type="term" target="mn-f-gr">means of egress</ref> in conformance with <ref type="internal" target="nbc.divB.part3.sect3.subsect1.art3.sent4" display-type="long">Sentences 3.3.1.3.(4)</ref> to <ref type="internal" target="nbc.divB.part3.sect3.subsect1.art3.sent5" display-type="short">(5)</ref>.</text>
                     </sentence>
                 </new-content>
             </replace>
@@ -1906,6 +1906,51 @@
                         <entry align="center" colsep="1" rowsep="1" rowspan="2">850</entry>
                         <entry align="center" colsep="1" rowsep="1" rowspan="2">850</entry>
                     </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-684" sequence="68.1801" description="Correct formatting at Table 3.4.3.2.-A note (1)">
+            <target type="canonical-id" id="nbc.divB.part3.sect4.subsect3.art2.table1.note1"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <note xml:id="nbc.divB.part3.sect4.subsect3.art2.table1.note1" vendor-id="et001233-1">Serving not more than 2 storeys above the lowest exit level or not more than 1 storey below the lowest exit level.</note>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-685" sequence="68.1802" description="Correct formatting at Table 3.4.3.2.-A note (2)">
+            <target type="canonical-id" id="nbc.divB.part3.sect4.subsect3.art2.table1.note2"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <note xml:id="nbc.divB.part3.sect4.subsect3.art2.table1.note2" vendor-id="et001233-2">Serving more than 2 storeys above the lowest exit level or more than 1 storey below the lowest exit level.</note>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-686" sequence="68.1803" description="Correct formatting at Table 3.4.3.2.-B note (1)">
+            <target type="canonical-id" id="nbc.divB.part3.sect4.subsect3.art2.table2.note1"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <note xml:id="nbc.divB.part3.sect4.subsect3.art2.table2.note1" vendor-id="et001234-1">Minimum widths of ramps, stairs and doorways do not apply within individual suites of care occupancy.</note>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-687" sequence="68.1804" description="Correct formatting at Table 3.4.3.2.-B note (2)">
+            <target type="canonical-id" id="nbc.divB.part3.sect4.subsect3.art2.table2.note2"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <note xml:id="nbc.divB.part3.sect4.subsect3.art2.table2.note2" vendor-id="et001234-2">Serving not more than 2 storeys above the lowest exit level or not more than 1 storey below the lowest exit level.</note>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-688" sequence="68.1805" description="Correct formatting at Table 3.4.3.2.-B note (3)">
+            <target type="canonical-id" id="nbc.divB.part3.sect4.subsect3.art2.table2.note3"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <note xml:id="nbc.divB.part3.sect4.subsect3.art2.table2.note3" vendor-id="et001234-3">Serving more than 2 storeys above the lowest exit level or more than 1 storey below the lowest exit level.</note>
                 </new-content>
             </replace>
         </amendment>
@@ -6457,7 +6502,7 @@ each 25 females.</find>
                             <see-also xml:id="nbc.divB.part3.sect8.subsect2.art5.sent1.seealso">(See <ref type="internal" target="nbc.divB.part3.appendix.appnote190" display-type="short">Note A-3.8.2.5.(1) and (2)</ref>.)</see-also>
                         </sentence>
                         <sentence xml:id="nbc.divB.part3.sect8.subsect2.art5.sent2" number="2">
-                            <text>In <ref type="term" target="trg-grg">storage garages</ref>, an <ref type="term" target="bc-cc-t-ccbl">accessible</ref> path of travel that complies with <ref type="internal" target="nbc.divB.part3.sect8.subsect3" display-type="long"/> shall be provided between each parking level with parking spaces designated for <ref type="term" target="bc-prsn-wth-dsblts">persons with disabilities</ref> and all other parts of the <ref type="term" target="bldng">building</ref> required to be provided with <ref type="term" target="brrr-fr">access</ref> in accordance with <ref type="internal" target="nbc.divB.part3.sect8.subsect2" display-type="long"/> that are served by that <ref type="term" target="trg-grg">storage garage</ref>. (See <ref type="internal" target="nbc.divB.part3.appendix.appnote190" display-type="short"/>.)</text>
+                            <text>In <ref type="term" target="trg-grg">storage garages</ref>, an <ref type="term" target="bc-cc-t-ccbl">accessible</ref> path of travel that complies with <ref type="internal" target="nbc.divB.part3.sect8.subsect3" display-type="long"/> shall be provided between each parking level with parking spaces designated for <ref type="term" target="bc-prsn-wth-dsblts">persons with disabilities</ref> and all other parts of the <ref type="term" target="bldng">building</ref> required to be provided with <ref type="term" target="bc-cc-t-ccbl">access</ref> in accordance with <ref type="internal" target="nbc.divB.part3.sect8.subsect2" display-type="long"/> that are served by that <ref type="term" target="trg-grg">storage garage</ref>. (See <ref type="internal" target="nbc.divB.part3.appendix.appnote190" display-type="short"/>.)</text>
                         </sentence>
                         <sentence xml:id="nbc.divB.part3.sect8.subsect2.art5.sent3" number="3">
                             <text>Exterior passenger-loading zones shall comply with <ref type="internal" target="nbc.divB.part3.sect8.subsect3" display-type="long"/></text>
