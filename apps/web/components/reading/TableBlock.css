@@ -650,6 +650,38 @@
   vertical-align: super;
   margin-right: 0.35em;
 }
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art6.table1"] :is(thead, tbody) :is(sup, .cross-reference-link),
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art6.table2"] :is(thead, tbody) :is(sup, .cross-reference-link),
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art6.table3"] :is(thead, tbody) :is(sup, .cross-reference-link),
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art7.table1"] :is(thead, tbody) :is(sup, .cross-reference-link),
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art7.table2"] :is(thead, tbody) :is(sup, .cross-reference-link),
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art7.table4"] :is(thead, tbody) :is(sup, .cross-reference-link),
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art8.table1"] :is(thead, tbody) :is(sup, .cross-reference-link),
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art8.table2"] :is(thead, tbody) :is(sup, .cross-reference-link),
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art8.table3"] :is(thead, tbody) :is(sup, .cross-reference-link) {
+  font-size: 0.44em;
+  line-height: 0;
+  vertical-align: 0.39em;
+  top: 0;
+}
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art6.table2"] .table-block__note-label,
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art6.table3"] .table-block__note-label,
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art7.table1"] .table-block__note-label,
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art7.table2"] .table-block__note-label,
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art7.table4"] .table-block__note-label,
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art8.table1"] .table-block__note-label,
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art8.table2"] .table-block__note-label,
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art8.table3"] .table-block__note-label {
+  font-size: 0.44em;
+  line-height: 0;
+  vertical-align: 0.64em;
+}
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art6.table3"] tbody > tr:nth-child(-n+3) > :first-child sup,
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art7.table4"] thead > tr:nth-child(1) > :nth-child(2) .cross-reference-link,
+.table-block[id="nbc.divBV2.part9.sect36.subsect2.art7.table4"] tbody .cross-reference-link {
+  font-size: 0.667em;
+  vertical-align: 0.42em;
+}
 .table-block[id="nbc.divBV2.part9.sect8.subsect4.art1.table1"] .table-block__note,
 .table-block[id="nbc.divBV2.part9.sect8.subsect4.art2.table1"] .table-block__note,
 .table-block[id="nbc.divBV2.part9.sect8.subsect8.art2.table1"] .table-block__note,
