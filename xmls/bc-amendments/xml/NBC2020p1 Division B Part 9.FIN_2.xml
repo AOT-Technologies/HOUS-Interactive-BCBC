@@ -1099,6 +1099,74 @@
             <delete/>
         </amendment>
         
+        <amendment id="bc-1109" sequence="291.1" description="Correct punctuation at Table 9.36.3.10. row 60">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect36.subsect3.art10.table1.row60"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect36.subsect3.art10.table1.row60"
+                         valign="middle">
+                       <entry>Commercial gas-fired
+outdoor packaged <ref type="term" target="frnc">furnaces</ref> (rooftop units)<ref type="table-note"
+                               target="nbc.divBV2.part9.sect36.subsect3.art10.table1.note3"/>
+                       </entry>
+                       <entry align="center">&gt;66 and ≤ 117.23</entry>
+                       <entry align="center">
+                          <ref type="standard"
+                               target="csap.8"
+                               standardId="csap.8"
+                               ref-style="number"
+                               ref-punc="none"/>
+                       </entry>
+                       <entry align="center">E<sub>t</sub> ≥ 80%</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-1110" sequence="291.2" description="Correct punctuation at Table 9.36.3.10. row 72">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect36.subsect3.art10.table1.row72"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect36.subsect3.art10.table1.row72">
+                       <entry valign="middle">Solid-fuel-burning space-heating equipment<ref type="table-note"
+                               target="nbc.divBV2.part9.sect36.subsect3.art10.table1.note7"
+                               vendor-target="nbc.divBV2.part9.sect36.subsect3.art10.table1.note7"/>
+                       </entry>
+                       <entry align="center" valign="middle">&lt;500 kW output capacity</entry>
+                       <entry align="center" valign="middle">
+                          <ref type="standard"
+                               target="epa40cfr60"
+                               standardId="epa40cfr60"
+                               ref-style="notitle"
+                               ref-punc="default"/> and Subpart QQQQ, <ref type="standard"
+                               target="csab415.1"
+                               standardId="csab415.1"
+                               ref-style="notitle"
+                               ref-punc="none"/>, or <ref type="standard"
+                               target="dinen303-5"
+                               standardId="dinen303-5"
+                               ref-style="number"
+                               ref-punc="default"/>
+                       </entry>
+                       <entry align="center" valign="middle">
+                          <ref type="table-note"
+                               target="nbc.divBV2.part9.sect36.subsect3.art10.table1.note8"
+                               vendor-target="nbc.divBV2.part9.sect36.subsect3.art10.table1.note8"/>
+                       </entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-1108" sequence="292.9" description="Correct content at Table 9.36.4.2. note (5)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect36.subsect4.art2.table1.note5"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <note xml:id="nbc.divBV2.part9.sect36.subsect4.art2.table1.note5" vendor-id="et001376-6">Consistent with the U.S. Congress “National Appliance Energy Conservation Act of 1987.”</note>
+                </new-content>
+            </replace>
+        </amendment>
+
         <!-- ================================================================== -->
         <!-- Amendment 293: Change plumbing code reference to Book II -->
         <!-- Article 9.36.4.3.(2) - Replace NPC reference with Book II reference -->
@@ -1143,9 +1211,6 @@
                 <new-content source="bc">
                     <article xml:id="nbc.divBV2.part9.sect36.subsect5.art3" number="3">
                         <title>Compliance</title>
-                        <note xml:id="nbc.divBV2.part9.sect36.subsect5.art3.note1">
-                            <text>(See <ref type="internal" target="en001088" vendor-target="en001088" display-type="short"/>.)</text>
-                        </note>
                         <sentence xml:id="nbc.divBV2.part9.sect36.subsect5.art3.sent1" number="1">
                             <text>The performance compliance calculations shall determine the annual energy consumption of the proposed house and the house energy target of a reference house in accordance with</text>
                             <clause xml:id="nbc.divBV2.part9.sect36.subsect5.art3.sent1.clause1" letter="a">
