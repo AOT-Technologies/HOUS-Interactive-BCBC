@@ -18936,6 +18936,17 @@ channels on one side spaced 400 mm or 600 mm o.c.• 1 layer of gypsum board o
                 </element-replace>
             </modify>
         </amendment>
+        <amendment id="bc-1100" sequence="2393"
+                   description="Correct reference at Table 9.10.14.4.-A row9">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect10.subsect14.art4.table1.row9"/>
+            <modify>
+                <element-replace element="entry" position="1">
+                    <new-content source="bc">
+                        <entry align="left" valign="middle" colname="tbody1" rowspan="5"><ref type="term" target="mrcntl-c">Mercantile</ref> and <ref type="term" target="mdm-hzrd">medium-hazard industrial</ref></entry>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
     </amendments>
     
 </bc-overlay>
