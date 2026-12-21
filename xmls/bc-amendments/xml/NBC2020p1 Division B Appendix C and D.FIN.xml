@@ -399,7 +399,7 @@
             <replace preserve-references="true">
                 <new-content source="bc">
                     <paragraph xml:id="nbc.divB.appendixC.div20.para1">
-                        <ref type="internal" target="nbc.divB.appendixC.table3" display-type="long"/> lists the seismic hazard values to be used in the application of the prescriptive requirements in Part 9 relating to lateral loads due to earthquake. For locations not listed in Table C-3, the seismic hazard values to be used can be determined using the 2020 National Building Code of Canada Seismic Hazard Tool (https://doi.org/10.23687/b1bd3cf0-0672-47f4-8bfa-290ae75fde9b).
+                        <ref type="internal" target="nbc.divB.appendixC.table3" display-type="long">Table C-3</ref> lists the seismic hazard values to be used in the application of the prescriptive requirements in <ref type="internal" target="nbc.divBV2.part9" display-type="long">Part 9</ref> relating to lateral loads due to earthquake. For locations not listed in Table C-3, the seismic hazard values to be used can be determined using the 2020 National Building Code of Canada Seismic Hazard Tool (https://doi.org/10.23687/b1bd3cf0-0672-47f4-8bfa-290ae75fde9b).
                     </paragraph>
                 </new-content>
             </replace>
@@ -417,25 +417,25 @@
                 <new-content source="bc">
                     <paragraph xml:id="nbc.divB.appendixC.div20.para2">The Tool provides seismic hazard values for any site in Canada based on the following information:</paragraph>
                     <list type="bulleted">
-                        <item xml:id="nbc.divB.appendixC.div20.list1.item1">Latitude and longitude of the site's location: Seismic hazard values can be appreciably different for localities across a large locale. Therefore, applying the same seismic hazard value to a large geographic area could result in buildings being over-designed or under-designed.</item>
-                        <item xml:id="nbc.divB.appendixC.div20.list1.item2">Site designation in terms of Site Class, X<sub>S</sub>, where S is the Site Class (see Sentence 4.1.8.4.(3)).</item>
+                        <item xml:id="nbc.divB.appendixC.div20.list1.item1">Latitude and longitude of the site’s location: Seismic hazard values can be appreciably different for localities across a large locale. Therefore, applying the same seismic hazard value to a large geographic area could result in buildings being over-designed or under-designed.</item>
+                        <item xml:id="nbc.divB.appendixC.div20.list1.item2">Site designation in terms of Site Class, X<sub>S</sub>, where S is the Site Class (see <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art4.sent3" display-type="long"/>).</item>
                     </list>
                     <paragraph xml:id="nbc.divB.appendixC.div20.para3">The procedure to determine the seismic design parameter, S<sub>max</sub>, for a site is as follows:</paragraph>
                     <list type="numbered">
                         <item xml:id="nbc.divB.appendixC.div20.list2.item1">Go to the 2020 National Building Code of Canada Seismic Hazard Tool (https://doi.org/10.23687/b1bd3cf0-0672-47f4-8bfa-290ae75fde9b).</item>
                         <item xml:id="nbc.divB.appendixC.div20.list2.item2">Select "Site Class (X<sub>s</sub>)" as the site designation.</item>
                         <item xml:id="nbc.divB.appendixC.div20.list2.item3">Select the appropriate Site Class (A, B, C, D or E).</item>
-                        <item xml:id="nbc.divB.appendixC.div20.list2.item4">Enter the latitude and longitude of the site's location manually, or determine the latitude and longitude from an address or current location.</item>
-                        <item xml:id="nbc.divB.appendixC.div20.list2.item5">Click "Obtain Seismic Hazard Values." The following values are needed to determine S<sub>max</sub>: S<sub>a</sub>(0.2,X<sub>S</sub>) and S<sub>a</sub>(0.5,X<sub>S</sub>).</item>
-                        <item xml:id="nbc.divB.appendixC.div20.list2.item6">Determine S(0.2,X<sub>S</sub>) in accordance with Sentence 4.1.8.4.(6):
-                            S(0.2,X<sub>S</sub>) = S<sub>a</sub>(0.2,X<sub>S</sub>) or S<sub>a</sub>(0.5,X<sub>S</sub>), whichever is greater</item>
-                        <item xml:id="nbc.divB.appendixC.div20.list2.item7">Determine S(0.5,X<sub>S</sub>) in accordance with Sentence 4.1.8.4.(6):
+                        <item xml:id="nbc.divB.appendixC.div20.list2.item4">Enter the latitude and longitude of the site’s location manually, or determine the latitude and longitude from an address or current location.</item>
+                        <item xml:id="nbc.divB.appendixC.div20.list2.item5">Click "Obtain Seismic Hazard Values." The following values are needed to determine S<sub>max</sub>: S<sub>a</sub>(0.2,XS) and S<sub>a</sub>(0.5,XS).</item>
+                        <item xml:id="nbc.divB.appendixC.div20.list2.item6">Determine S(0.2,X<sub>S</sub>) in accordance with <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art4.sent6" display-type="long"/>:
+                            S(0.2,X<sub>S</sub>) = S<sub>a</sub>(0.2,XS) or S<sub>a</sub>(0.5,XS), whichever is greater</item>
+                        <item xml:id="nbc.divB.appendixC.div20.list2.item7">Determine S(0.5,X<sub>S</sub>) in accordance with <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art4.sent6" display-type="long"/>:
                             S(0.5,X<sub>S</sub>) = Sa(0.5,X<sub>S</sub>)</item>
-                        <item xml:id="nbc.divB.appendixC.div20.list2.item8">Determine S<sub>max</sub>:
+                        <item xml:id="nbc.divB.appendixC.div20.list2.item8">Determine Smax:
                             S<sub>max</sub> = (2/3)S(0.2,X<sub>S</sub>) or S(0.5,X<sub>S</sub>), whichever is greater</item>
                         <item xml:id="nbc.divB.appendixC.div20.list2.item9">Round S<sub>max</sub> to three significant digits.</item>
                     </list>
-                    <paragraph xml:id="nbc.divB.appendixC.div20.para4">In cases where the Site Class is determined in accordance with Sentence 4.1.8.4.(3), S<sub>max</sub> is calculated for the determined Site Class. In cases where the Site Class is unknown, S<sub>max</sub> must be calculated for each of Site Classes A, B, C, D and E, by repeating Steps 1 to 9, and the highest value of S<sub>max</sub> among all the Site Classes used for design.</paragraph>
+                    <paragraph xml:id="nbc.divB.appendixC.div20.para4">In cases where the Site Class is determined in accordance with <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art4.sent3" display-type="long"/>, S<sub>max</sub> is calculated for the determined Site Class. In cases where the Site Class is unknown, S<sub>max</sub> must be calculated for each of Site Classes A, B, C, D and E, by repeating Steps 1 to 9, and the highest value of S<sub>max</sub> among all the Site Classes used for design.</paragraph>
                 </new-content>
             </insert>
         </amendment>
@@ -452,9 +452,9 @@
                 <new-content source="bc">
                     <paragraph xml:id="nbc.divB.appendixC.div22.para0"><emphasis style="bold">Example</emphasis></paragraph>
                     <paragraph xml:id="nbc.divB.appendixC.div22.para1">Consider a site in Strathmore, Alberta, a location not listed in Table C-3. The latitude and longitude of Strathmore are 51.04040 and −113.40205, respectively. In this example, the Site Class is determined by a geotechnical investigation to be Site Class C.</paragraph>
-                    <paragraph xml:id="nbc.divB.appendixC.div22.para2">Using the 2020 National Building Code of Canada Seismic Hazard Tool (Step 1), select "Site Class (X<sub>S</sub>)" as the site designation (Step 2). Select "C" as the Site Class (Step 3). Under "Location," enter the latitude, 51.04040, and longitude, −113.40205, and then click "Set coordinates" (Step 4). Click "Obtain Seismic Hazard Values" to obtain the values for S<sub>a</sub>(0.2,X<sub>C</sub>) and S<sub>a</sub>(0.5,X<sub>C</sub>), which are 0.191 and 0.125, respectively (Step 5).</paragraph>
+                    <paragraph xml:id="nbc.divB.appendixC.div22.para2">Using the 2020 National Building Code of Canada Seismic Hazard Tool (Step 1), select "Site Class (X<sub>S</sub>)" as the site designation (Step 2). Select "C" as the Site Class (Step 3). Under "Location," enter the latitude, 51.04040, and longitude, −113.40205, and then click "Set coordinates" (Step 4). Click "Obtain Seismic Hazard Values" to obtain the values for S<sub>a</sub>(0.2,XC) and S<sub>a</sub>(0.5,XC), which are 0.191 and 0.125, respectively (Step 5).</paragraph>
                     <paragraph xml:id="nbc.divB.appendixC.div22.para3">Next, determine S(0.2,X<sub>C</sub>) as follows (Step 6):</paragraph>
-                    <paragraph xml:id="nbc.divB.appendixC.div22.para4">S(0.2,X<sub>C</sub>) = S<sub>a</sub>(0.2,X<sub>C</sub>) or S<sub>a</sub>(0.5,X<sub>C</sub>), whichever is greater</paragraph>
+                    <paragraph xml:id="nbc.divB.appendixC.div22.para4">S(0.2,X<sub>C</sub>) = S<sub>a</sub>(0.2,XC) or S<sub>a</sub>(0.5,XC), whichever is greater</paragraph>
                     <paragraph xml:id="nbc.divB.appendixC.div22.para5">S(0.2,X<sub>C</sub>) = 0.191 or 0.125, whichever is greater</paragraph>
                     <paragraph xml:id="nbc.divB.appendixC.div22.para6">S(0.2,X<sub>C</sub>) = 0.191</paragraph>
                     <paragraph xml:id="nbc.divB.appendixC.div22.para7">Now, determine S(0.5,X<sub>C</sub>) as follows (Step 7):</paragraph>
@@ -497,8 +497,8 @@
                             <colspec colname="col7" colwidth="13*"/>
                             <thead>
                                 <row xml:id="nbc.divB.appendixC.table3.row1">
-                                    <entry align="center" rowspan="2">Province and Location</entry>
-                                    <entry align="center" rowspan="2">S<sub>max</sub> for Unknown Site Class</entry>
+                                    <entry align="left" rowspan="2">Province and Location</entry>
+                                    <entry align="left" rowspan="2">S<sub>max</sub> for Unknown Site Class</entry>
                                     <entry align="center" colspan="5">S<sub>max</sub> According to Site Class</entry>
                                 </row>
                                 <row xml:id="nbc.divB.appendixC.table3.row2">
