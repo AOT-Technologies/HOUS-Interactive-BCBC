@@ -4671,7 +4671,7 @@ Spaces within Buildings
                             >Braced Wall Panels</ref>, m</entry>
                       </row>
                       <row>
-                        <entry align="center" colspan="2">Anchor Bolt Diameter</entry>
+                        <entry align="center" colspan="2">Anchor Bolt Diamter</entry>
                       </row>
                       <row>
                         <entry align="center">12.7 mm</entry>
@@ -4905,7 +4905,7 @@ Spaces within Buildings
                       xml:id="nbc.divBV2.part9.sect23.subsect6.art1.sent6.clause3.subclause3"
                       number="3"
                       >
-                      <text>clad at full height with stone veneer.</text>
+                      <text>clad at full height with some stone veneer.</text>
                     </subclause>
                   </clause>
                 </content>
@@ -4959,16 +4959,20 @@ Spaces within Buildings
                       target="br-wl-bnd"
                       >braced wall bands</ref> shall be fastened on each side of a splice with not less than <measurement
                       units="metric"
-                      >76 mm</measurement> long common steel wire nails or spiral nails in accordance with the minimum number of nails required by Table 9.23.11.4.-B or <ref
+                      >76 mm</measurement> long common steel wire nails or spiral nails in accordance with the minimum number of nails required by <ref
+                      type="internal"
+                      target="nbc.divBV2.part9.sect23.subsect11.art4.table1"
+                      display-type="long"
+                      /> or <ref
                       type="internal"
                       target="nbc.divBV2.part9.sect23.subsect11.art4.table2"
                       display-type="long"
-                      />, whichever is greater, where</text>
+                      >9.23.11.4.-B</ref>, whichever is greater, where</text>
                   <clause
                     xml:id="nbc.divBV2.part9.sect23.subsect11.art4.sent5.clause1"
                     letter="a"
                     >
-                    <text>S<sub>max</sub> is not greater than 2.6, or</text>
+                    <text>the seismic design parameter S<sub>max</sub> is not greater than 2.6, or</text>
                   </clause>
                   <clause
                     xml:id="nbc.divBV2.part9.sect23.subsect11.art4.sent5.clause2"
@@ -5020,72 +5024,83 @@ Spaces within Buildings
                 status="current"
                 >
                 <content>
-                  <title
-                    >Table 9.23.11.4.-A Fasteners in Doubled Top Plate Splice Connections in <ref
-                      type="term"
-                      target="br-wl-bnd"
-                      >Braced Wall Bands</ref> where S<sub
-                      >max</sub> ≤ 2.6<note
-                      xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table1.note1"
-                      >(1)</note>
-                  </title>
-                  <tgroup cols="3">
-                    <colspec colname="1" colwidth="100*" />
-                    <colspec colname="2" colwidth="100*" />
-                    <colspec colname="3" colwidth="100*" />
+                  <title>Fasteners in Doubled Top Plate Splice Connections in <ref type="term" target="br-wl-bnd">Braced Wall Bands</ref> where S<sub>max</sub> ≤ 2.6<super>(1)</super></title>
+                  <forming-part>
+                    <ref type="internal" target="nbc.divBV2.part9.sect23.subsect11.art4.sent5" display-type="short"/>
+                  </forming-part>
+                  <tgroup cols="5">
+                    <colspec colname="col1" colwidth="1*"/>
+                    <colspec colname="col2" colwidth="1*"/>
+                    <colspec colname="col3" colwidth="1*"/>
+                    <colspec colname="col4" colwidth="1*"/>
+                    <colspec colname="col5" colwidth="1*"/>
                     <thead>
                       <row>
-                        <entry align="center">Reference Framing Type</entry>
-                        <entry
-                          align="center"
-                          >Minimum Number of Nails on Each Side of Doubled Top Plate Splice for <ref
-                            type="term"
-                            target="br-wl-bnd"
-                            >Braced Wall Band</ref> Spacing of 10.6 m
-                          <super>(1)</super>
-                        </entry>
+                        <entry align="center" rowspan="3">S<sub>max</sub><super>(1)</super></entry>
+                        <entry align="center" colspan="4">Minimum Number of Nails on Each Side of Doubled Top Plate Splice for <ref type="term" target="br-wl-bnd">Braced Wall Band</ref> Spacing of <measurement units="metric">10.6 m</measurement><super>(2)</super></entry>
                       </row>
                       <row>
-                        <entry align="center">Anchor Bolt Diameter</entry>
+                        <entry align="center" colspan="4">Weight of Construction or Cladding Type<super>(3)</super></entry>
                       </row>
                       <row>
-                        <entry align="center">12.7 mm</entry>
-                        <entry align="center">15.9 mm</entry>
+                        <entry align="center">Normal-Weight Construction</entry>
+                        <entry align="center">Heavyweight construction<super>(4)</super></entry>
+                        <entry align="center">Masonry Veneer (on one or more <ref type="term" target="bldng">building</ref> faces)<super>(4)</super><super>(5)</super></entry>
+                        <entry align="center">Stone Veneer (on one or more <ref type="term" target="bldng">building</ref> faces)<super>(4)</super><super>(5)</super></entry>
                       </row>
                     </thead>
                     <tbody>
-                      <row>
-                        <entry align="center">GWB-A</entry>
-                        <entry align="center">2</entry>
-                        <entry align="center">2</entry>
-                      </row>
-                      <row>
-                        <entry align="center">GWB-B</entry>
-                        <entry align="center">2</entry>
-                        <entry align="center">2</entry>
-                      </row>
-                      <row>
-                        <entry align="center">GWB-C</entry>
-                        <entry align="center">3</entry>
-                        <entry align="center">2</entry>
-                      </row>
-                      <row>
-                        <entry align="center">GWB-D</entry>
+                      <row xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table1.row1">
+                        <entry align="center"><emphasis style="bold">S<sub>max</sub></emphasis> ≤ 0.60</entry>
                         <entry align="center">4</entry>
-                        <entry align="center">3</entry>
-                      </row>
-                      <row>
-                        <entry align="center">WSP-A</entry>
-                        <entry align="center">4</entry>
-                        <entry align="center">3</entry>
-                      </row>
-                      <row>
-                        <entry align="center">WSP-B</entry>
                         <entry align="center">7</entry>
-                        <entry align="center">5</entry>
+                        <entry align="center">8</entry>
+                        <entry align="center">10</entry>
+                      </row>
+                      <row xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table1.row2">
+                        <entry align="center">0.6 &lt; <emphasis style="bold">S<sub>max</sub></emphasis> ≤ 0.8</entry>
+                        <entry align="center">6</entry>
+                        <entry align="center">8</entry>
+                        <entry align="center">9</entry>
+                        <entry align="center">12</entry>
+                      </row>
+                      <row xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table1.row3">
+                        <entry align="center">0.8 &lt; <emphasis style="bold">S<sub>max</sub></emphasis> ≤ 1.2</entry>
+                        <entry align="center">9</entry>
+                        <entry align="center">12</entry>
+                        <entry align="center">14</entry>
+                        <entry align="center">19</entry>
+                      </row>
+                      <row xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table1.row4">
+                        <entry align="center">1.2 &lt; <emphasis style="bold">S<sub>max</sub></emphasis> ≤ 1.6</entry>
+                        <entry align="center">12</entry>
+                        <entry align="center">16</entry>
+                        <entry align="center">19</entry>
+                        <entry align="center">25</entry>
+                      </row>
+                      <row xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table1.row5">
+                        <entry align="center">1.6 &lt; <emphasis style="bold">S<sub>max</sub></emphasis> ≤ 2.0</entry>
+                        <entry align="center">14</entry>
+                        <entry align="center">20</entry>
+                        <entry align="center">23</entry>
+                        <entry align="center">31</entry>
+                      </row>
+                      <row xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table1.row6">
+                        <entry align="center">2.0 &lt; <emphasis style="bold">S<sub>max</sub></emphasis> ≤ 2.6</entry>
+                        <entry align="center">19</entry>
+                        <entry align="center">25</entry>
+                        <entry align="center">30</entry>
+                        <entry align="center">40</entry>
                       </row>
                     </tbody>
                   </tgroup>
+                  <table-notes>
+                    <note xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table1.fnote1">See <ref type="internal" target="nbc.divBV2.part9.sect4.subsect2.art5" display-type="long"/>.</note>
+                    <note xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table1.fnote2">For <ref type="term" target="br-wl-bnd">braced wall band</ref> spacing of <measurement units="metric">7.6 m</measurement> or less, the minimum number of fasteners is permitted to be divided by 2.</note>
+                    <note xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table1.fnote3">See <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art2.sent3" display-type="medium"/>.</note>
+                    <note xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table1.fnote4">Limited to 2 <ref type="term" target="tr">storeys</ref> in <ref type="term" target="bldng-hg">building height</ref>. See <ref type="internal" target="nbc.divBV2.part9.sect23.subsect11.art4.sent7" display-type="short"/>.</note>
+                    <note xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table1.fnote5">Where the height of the masonry or stone veneer does not exceed half <ref type="term" target="tr">storey</ref> above the <ref type="term" target="fndtn">foundation</ref>, the veneer may be disregarded.</note>
+                  </table-notes>
                 </content>
                 <change-summary
                   >Struck out 'Smax for Site Class C > 0.47 and' from the table title</change-summary>
@@ -5127,74 +5142,55 @@ Spaces within Buildings
                 status="current"
                 >
                 <content>
-                  <title
-                    >Table 9.23.11.4.-B Fasteners in Doubled Top Plate Splice Connections in Braced Wall Bands Where HWP ≤ 1.2 kPa
-                  </title>
+                  <title>Fasteners in Doubled Top Plate Splice Connections in Braced Wall Bands Where HWP ≤ <measurement units="metric">1.2 kPa</measurement></title>
+                  <forming-part>
+                    <ref type="internal" target="nbc.divBV2.part9.sect23.subsect11.art4.sent5" display-type="short"/>
+                  </forming-part>
                   <tgroup cols="2">
-                    <colspec colname="col1" colwidth="" />
-                    <colspec colname="col2" colwidth="" />
+                    <colspec colname="col1" colwidth=""/>
+                    <colspec colname="col2" colwidth=""/>
                     <thead>
-                      <row>
+                      <row xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table2.rowh1">
                         <entry>HWP</entry>
-                        <entry
-                          >Minimum Number of Nails on Each Side of Doubled Top Plate Splice for <ref
-                            type="term"
-                            target="br-wl-bnd"
-                            >Braced Wall Band</ref> Spacing of <measurement
-                            units="metric"
-                            >10.6 m</measurement>
-                          <super>(1)</super>
-                        </entry>
+                        <entry>Minimum Number of Nails on Each Side of Doubled Top Plate Splice for <ref type="term" target="br-wl-bnd">Braced Wall Band</ref> Spacing of <measurement units="metric">10.6 m</measurement><super>(1)</super></entry>
                       </row>
-                      <row>
-                        <entry />
-                        <entry>Rough Terrain<super
-                            >(2)</super>, and Roof Eave-to-Ridge Height of <measurement
-                            units="metric"
-                            >3 m</measurement>
-                          <super>(3)</super>
-                        </entry>
+                      <row xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table2.rowh2">
+                        <entry></entry>
+                        <entry>Rough Terrain<super>(2)</super>, and Roof Eave-to-Ridge Height of <measurement units="metric">3 m</measurement><super>(3)</super></entry>
                       </row>
                     </thead>
                     <tbody>
-                      <row>
+                      <row xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table2.row1">
                         <entry>HWP ≤ 0.3</entry>
                         <entry>7</entry>
                       </row>
-                      <row>
+                      <row xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table2.row2">
                         <entry>0.3 &lt; HWP ≤ 0.4</entry>
                         <entry>9</entry>
                       </row>
-                      <row>
+                      <row xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table2.row3">
                         <entry>0.4 &lt; HWP ≤ 0.5</entry>
-                        <entry>10</entry>
+                        <entry>11</entry>
                       </row>
-                      <row>
+                      <row xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table2.row4">
                         <entry>0.5 &lt; HWP ≤ 0.6</entry>
-                        <entry>12</entry>
-                      </row>
-                      <row>
-                        <entry>0.6 &lt; HWP ≤ 0.7</entry>
                         <entry>13</entry>
                       </row>
-                      <row>
-                        <entry>0.7 &lt; HWP ≤ 0.8</entry>
-                        <entry>15</entry>
+                      <row xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table2.row5">
+                        <entry>0.6 &lt; HWP ≤ 0.9</entry>
+                        <entry>20</entry>
                       </row>
-                      <row>
-                        <entry>0.8 &lt; HWP ≤ 0.9</entry>
-                        <entry>17</entry>
-                      </row>
-                      <row>
-                        <entry>0.9 &lt; HWP ≤ 1.0</entry>
-                        <entry>19</entry>
-                      </row>
-                      <row>
-                        <entry>1.0 &lt; HWP ≤ 1.2</entry>
-                        <entry>22</entry>
+                      <row xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table2.row6">
+                        <entry>0.9 &lt; HWP ≤ 1.2</entry>
+                        <entry>26</entry>
                       </row>
                     </tbody>
                   </tgroup>
+                  <table-notes>
+                    <note xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table2.fnote1">For a <ref type="term" target="br-wl-bnd">braced wall band</ref> spacing of <measurement units="metric">7.6 m</measurement> or less, the minimum number of nails may be divided by 2.</note>
+                    <note xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table2.fnote2">For open terrain, multiply the minimum number of nails by the wind exposure adjustment factor, K<sub>exp</sub>, as provided in Table 9.23.13.7.–B. see Note A-9.23.13.7.(3) and (4)</note>
+                    <note xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table2.fnote3">For roof-level top plates (i.e.top plates supporting roof framing), multiply the minimum number of nails by the roof eave-to-ridge height adjustment factor, K<sub>roof</sub>, as provided in Table 9.23.13.7.-B.</note>
+                  </table-notes>
                 </content>
                 <change-summary
                   >Renumbered table to 9.23.11.4.-B, amended title by striking out </change-summary>

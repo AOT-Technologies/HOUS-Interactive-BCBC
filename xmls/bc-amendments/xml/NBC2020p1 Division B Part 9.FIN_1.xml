@@ -3799,10 +3799,10 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <colspec colname="6" colwidth="120*"/>
                                 <thead>
                                     <row xml:id="nbc.divBV2.part9.sect23.subsect3.art5.table2.rowh1">
-                                        <entry align="center">HWP and S<sub>max</sub><super>(1)</super> Limits</entry>
-                                        <entry align="center">Element</entry>
-                                        <entry align="center">Minimum Length of Fasteners, mm</entry>
-                                        <entry align="center">Minimum Number or Maximum Spacing of Fasteners<super>(2)</super></entry>
+                                        <entry align="center" rowspan="2">HWP and S<sub>max</sub><super>(1)</super> Limits</entry>
+                                        <entry align="center" rowspan="2">Element</entry>
+                                        <entry align="center" colspan="3">Minimum Length of Fasteners, mm</entry>
+                                        <entry align="center" rowspan="2">Minimum Number or Maximum Spacing of Fasteners<super>(2)</super></entry>
                                     </row>
                                     <row xml:id="nbc.divBV2.part9.sect23.subsect3.art5.table2.rowh2">
                                         <entry align="center">Common, Spiral or Ring Thread Nails</entry>
@@ -3812,7 +3812,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 </thead>
                                 <tbody>
                                     <row xml:id="nbc.divBV2.part9.sect23.subsect3.art5.table2.row1">
-                                        <entry align="left">0.6 kPa &lt; HWP ≤ 0.8 kPa and S<sub>max</sub> ≤ 0.6 or S<sub>max</sub> for Site Class C &gt; 0.47, S<sub>max</sub> ≤ 0.6 and HWP ≤ 0.8 kPa</entry>
+                                        <entry align="left" rowspan="4">0.6 kPa &lt; HWP ≤ 0.8 kPa and S<sub>max</sub> ≤ 0.6 or S<sub>max</sub> for Site Class C &gt; 0.47, S<sub>max</sub> ≤ 0.6 and HWP ≤ 0.8 kPa</entry>
                                         <entry align="left">Board lumber 184 mm or less wide<super>(3)</super></entry>
                                         <entry align="center">63</entry>
                                         <entry align="center">51</entry>
@@ -3831,7 +3831,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                         <entry align="center">63</entry>
                                         <entry align="center">51</entry>
                                         <entry align="center">63</entry>
-                                        <entry align="center">150 mm o.c. along the edges of sheathing panels and 300 mm o.c. along intermediate supports</entry>
+                                        <entry align="center" rowspan="2">150 mm o.c. along the edges of sheathing panels and 300 mm o.c. along intermediate supports</entry>
                                     </row>
                                     <row xml:id="nbc.divBV2.part9.sect23.subsect3.art5.table2.row4">
                                         <entry align="left">Plywood, OSB or waferboard over 20 mm and up to 25 mm thick</entry>
@@ -3840,12 +3840,12 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                         <entry align="center">n/a</entry>
                                     </row>
                                     <row xml:id="nbc.divBV2.part9.sect23.subsect3.art5.table2.row5">
-                                        <entry align="left">0.8 kPa &lt; HWP ≤ 1.2 kPa and S<sub>max</sub> ≤ 2.6 or S<sub>max</sub> for Site Class C &gt; 0.47, 0.6 &lt; S<sub>max</sub> ≤ 2.6 and HWP ≤ 1.2 kPa</entry>
+                                        <entry align="left" rowspan="2">0.8 kPa &lt; HWP ≤ 1.2 kPa and S<sub>max</sub> ≤ 2.6 or S<sub>max</sub> for Site Class C &gt; 0.47, 0.6 &lt; S<sub>max</sub> ≤ 2.6 and HWP ≤ 1.2 kPa</entry>
                                         <entry align="left">Plywood, OSB or waferboard up to 20 mm thick</entry>
                                         <entry align="center">63</entry>
                                         <entry align="center">51</entry>
                                         <entry align="center">n/a</entry>
-                                        <entry align="center">75 mm o.c. along the edges of sheathing panels, 300 mm o.c. along intermediate supports, and where 0.8 kPa &lt; HWP ≤ 1.2 kPa, 50 mm o.c. within 1 m of the edges of the roof</entry>
+                                        <entry align="center" rowspan="2">75 mm o.c. along the edges of sheathing panels, 300 mm o.c. along intermediate supports, and where 0.8 kPa &lt; HWP ≤ 1.2 kPa, 50 mm o.c. within 1 m of the edges of the roof</entry>
                                     </row>
                                     <row xml:id="nbc.divBV2.part9.sect23.subsect3.art5.table2.row6">
                                         <entry align="left">Plywood, OSB or waferboard over 20 mm and up to 25 mm thick</entry>
@@ -3913,7 +3913,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                     </row>
                                     <row xml:id="nbc.divBV2.part9.sect23.subsect3.art5.table3.row4">
                                         <entry align="center">GWB-C</entry>
-                                        <entry align="left">12.5 mm gypsum board for 400 mm stud spacing or 12.5 mm gypsum board, blocked,<super>(7)</super> for 600 mm stud spacing</entry>
+                                        <entry align="left">12.5 mm gypsum board for 400 mm stud spacing or 12.5 mm gypsum board, blocked,<super>(7)</super> for 600 mm stud spacin</entry>
                                         <entry align="center">150 mm o.c. or 200 mm o.c. for blocked</entry>
                                     </row>
                                     <row xml:id="nbc.divBV2.part9.sect23.subsect3.art5.table3.row5">
@@ -4095,7 +4095,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                         <entry align="center">Maximum Spacing of Anchor Bolts within <ref type="term" target="br-wl-pnl">Braced Wall Panels</ref>, m</entry>
                                     </row>
                                     <row xml:id="nbc.divBV2.part9.sect23.subsect6.art1.table1.rowh2">
-                                        <entry align="center">Anchor Bolt Diameter</entry>
+                                        <entry align="center">Anchor Bolt Diamter</entry>
                                     </row>
                                     <row xml:id="nbc.divBV2.part9.sect23.subsect6.art1.table1.rowh3">
                                         <entry align="center">12.7 mm</entry>
@@ -4185,7 +4185,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                     <text>clad at full height with masonry veneer, or</text>
                                 </subclause>
                                 <subclause xml:id="nbc.divBV2.part9.sect23.subsect6.art1.sent6.clause3.subclause3" number="3">
-                                    <text>clad at full height with stone veneer.</text>
+                                    <text>clad at full height with some stone veneer.</text>
                                 </subclause>
                             </clause>
                         </sentence>
@@ -4241,7 +4241,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         </sentence>
                         <!-- Table 9.23.11.4.-A - Seismic Parameters -->
                         <table xml:id="nbc.divBV2.part9.sect23.subsect11.art4.table1">
-                            <title>Fasteners in Doubled Top Plate Splice Connections in <ref type="term" target="br-wl-bnd">Braced Wall Bands</ref> where S<sub>max</sub> for Site Class C &gt; 0.47 and S<sub>max</sub> &#8804; 2.6</title>
+                            <title>Fasteners in Doubled Top Plate Splice Connections in <ref type="term" target="br-wl-bnd">Braced Wall Bands</ref> where S<sub>max</sub> for Site Class C &gt; 0.47 and S<sub>max</sub> &#8804; 2.6<super>(1)</super></title>
                             <forming-part>
                                 <ref type="internal" target="nbc.divBV2.part9.sect23.subsect11.art4.sent5" display-type="short"/>
                             </forming-part>
