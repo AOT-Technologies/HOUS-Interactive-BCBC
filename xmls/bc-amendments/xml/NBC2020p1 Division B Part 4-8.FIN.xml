@@ -233,6 +233,108 @@
             </replace>
         </amendment>
 
+        <amendment id="bc-165" sequence="3.31"
+                   description="Correct formatting at Sentence 4.1.2.1.(1)">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect2.art1.sent1"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Except as provided in <ref type="internal" target="nbc.divB.part4.sect1.subsect2.art2" display-type="long"/>, the following categories of loads, specified loads and effects shall be taken into consideration in the design of a <ref type="term" target="bldng">building</ref> and its structural members and connections:<list type="symbol">
+                              <item>
+                                 <symbol>D</symbol>
+                                 <description>
+                                    <ref type="term" target="dd-ld">dead load</ref> – a permanent load due to the weight of <ref type="term" target="bldng">building</ref> components, as specified in <ref type="internal" target="nbc.divB.part4.sect1.subsect4" display-type="long"/>,</description>
+                              </item>
+                              <item>
+                                 <symbol>E</symbol>
+                                 <description>earthquake load and effects – a rare load due to an earthquake, as specified in <ref type="internal" target="nbc.divB.part4.sect1.subsect8" display-type="long"/>,</description>
+                              </item>
+                              <item>
+                                 <symbol>H</symbol>
+                                 <description>a permanent load due to lateral earth pressure, including <ref type="term" target="grndwtr">groundwater</ref>,</description>
+                              </item>
+                              <item>
+                                 <symbol>L</symbol>
+                                 <description>
+                                    <ref type="term" target="lv-ld">live load</ref> – a variable load due to intended use and <ref type="term" target="ccpnc">occupancy</ref> (including loads due to cranes and the pressure of liquids in containers), as specified in <ref type="internal" target="nbc.divB.part4.sect1.subsect5" display-type="long"/>,</description>
+                              </item>
+                              <item>
+                                 <symbol>L<sub>XC</sub>
+                                 </symbol>
+                                 <description>
+                                    <ref type="term" target="lv-ld">live load</ref> exclusive of crane loads,</description>
+                              </item>
+                              <item>
+                                 <symbol>C</symbol>
+                                 <description>
+                                    <ref type="term" target="lv-ld">live load</ref> due to cranes including self weight,</description>
+                              </item>
+                              <item>
+                                 <symbol>C<sub>d</sub>
+                                 </symbol>
+                                 <description>self weight of all cranes positioned for maximum effects,</description>
+                              </item>
+                              <item>
+                                 <symbol>C7</symbol>
+                                 <description>crane bumper impact load,</description>
+                              </item>
+                              <item>
+                                 <symbol>P</symbol>
+                                 <description>permanent effects caused by pre-stress,</description>
+                              </item>
+                              <item>
+                                 <symbol>S</symbol>
+                                 <description>variable load due to snow, including ice and associated rain, as specified in <ref type="internal" target="nbc.divB.part4.sect1.subsect6.art2" display-type="long"/>, or due to rain, as specified in <ref type="internal" target="nbc.divB.part4.sect1.subsect6.art4" display-type="long"/>,</description>
+                              </item>
+                              <item>
+                                 <symbol>T</symbol>
+                                 <description>effects due to contraction, expansion, or deflection caused by temperature changes, shrinkage, moisture changes, creep, ground settlement, or a combination thereof (see <ref type="internal" target="nbc.divB.part4.appendix.appnote5" display-type="short"/>), and</description>
+                              </item>
+                              <item>
+                                 <symbol>W</symbol>
+                                 <description>wind load – a variable load due to wind, as specified in <ref type="internal" target="nbc.divB.part4.sect1.subsect7" display-type="long"/>,</description>
+                              </item>
+                           </list>where</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+
+        <amendment id="bc-166" sequence="3.32"
+                   description="Add missing content at Table 4.1.2.1. title">
+            <target type="child-element" parent-id="nbc.divB.part4.sect1.subsect2.art1.table1"
+                    element-name="title" position="1"/>
+            <replace>
+                <new-content source="bc">
+                    <title>Importance Categories for Buildings<ref type="table-note" target="nbc.divB.part4.sect1.subsect2.art1.table1.note1"/></title>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-167" sequence="3.33"
+                   description="Correct punctuation at Sentence 4.1.3.2.(5)">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect3.art2.sent5"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Except as provided in <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art16.sent2" display-type="long"/>, the counteracting factored <ref type="term" target="dd-ld">dead load</ref>—0.9D in load combination cases 2, 3 and 4 and 1.0D in load combination case 5 in <ref type="internal" target="nbc.divB.part4.sect1.subsect3.art2.table1" display-type="long"/>, and 0.9D in load combination cases 1 to 5 and 1.0D in load combination case 6 in <ref type="internal" target="nbc.divB.part4.sect1.subsect3.art2.table2" display-type="long"/>— shall be used when the <ref type="term" target="dd-ld">dead load</ref> acts to resist overturning, uplift, sliding, failure due to stress reversal, and to determine anchorage requirements and the factored resistance of members. (See <ref type="internal" target="nbc.divB.part4.appendix.appnote12" display-type="short"/>.)</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+
+        <amendment id="bc-168" sequence="3.34"
+                   description="Correct formatting at Table 4.1.3.2.-B row7">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect3.art2.table2.row7"/>
+            <modify>
+                <element-replace element="entry" position="2">
+                    <new-content source="bc">
+                        <entry align="center" valign="middle" rowsep="0">(1.25D<ref type="table-note" target="nbc.divB.part4.sect1.subsect3.art2.table2.note2"/> or 0.9D<ref type="table-note" target="nbc.divB.part4.sect1.subsect3.art2.table2.note3"/>) + C7</entry>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+
         <amendment id="bc-160" sequence="3.4"
                    description="Correct content at Sentence 4.1.8.1.(11)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art1.sent11"/>
