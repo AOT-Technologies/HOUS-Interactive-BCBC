@@ -584,6 +584,7 @@
 }
 .table-block[id="nbc.divB.part3.sect3.subsect2.art10.table1"] tbody .table-block__cell--first-col,
 .table-block[id="nbc.divB.part3.sect3.subsect2.art10.table1"] tbody > tr:nth-child(2) > :nth-child(3),
+.table-block[id="nbc.divB.part4.sect1.subsect5.art3.table1"] tbody > tr > .table-block__cell:nth-child(2),
 .table-block[id="nbc.divBV2.part9.sect8.subsect7.art1.table1"] tbody .table-block__cell,
 .table-block[id="nbc.divBV2.part9.sect36.subsect2.art7.table3"] tbody .table-block__cell,
 .table-block[id="nbc.divBV2.part9.sect11.subsect1.art4.table1"] tbody .table-block__cell--first-col,
@@ -597,6 +598,10 @@
 .table-block[id="nbc.divB.part4.sect1.subsect2.art1.table1"] .table-block__notes-title,
 .table-block[id="nbc.divB.part4.sect1.subsect3.art2.table1"] .table-block__notes-title,
 .table-block[id="nbc.divB.part4.sect1.subsect3.art2.table2"] .table-block__notes-title,
+.table-block[id="nbc.divB.part4.sect1.subsect3.art4.table1"] .table-block__notes-title,
+.table-block[id="nbc.divB.part4.sect1.subsect5.art3.table1"] .table-block__notes-title,
+.table-block[id="nbc.divB.part4.sect1.subsect5.art9.table1"] .table-block__notes-title,
+.table-block[id="nbc.divB.part4.sect1.subsect5.art11.table1"] .table-block__notes-title,
 .table-block[id="nbc.divB.part4.sect1.subsect8.art18.table1"] .table-block__notes-title,
 .table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] .table-block__notes-title,
 .table-block[id="nbc.divB.part7.sect2.subsect1.art1.table1"] .table-block__notes-title,
@@ -876,6 +881,10 @@
 .table-block[id="nbc.divBV2.part9.sect5.subsect5.art1.table1"] :is(.table-block__header-cell, .table-block__cell),
 .table-block[id="nbc.divB.part4.sect1.subsect2.art1.table1"] :is(.table-block__header-cell, .table-block__cell),
 .table-block[id="nbc.divB.part4.sect1.subsect3.art2.table1"] :is(.table-block__header-cell, .table-block__cell),
+.table-block[id="nbc.divB.part4.sect1.subsect3.art4.table1"] :is(.table-block__header-cell, .table-block__cell),
+.table-block[id="nbc.divB.part4.sect1.subsect5.art3.table1"] :is(.table-block__header-cell, .table-block__cell),
+.table-block[id="nbc.divB.part4.sect1.subsect5.art9.table1"] :is(.table-block__header-cell, .table-block__cell),
+.table-block[id="nbc.divB.part4.sect1.subsect5.art11.table1"] :is(.table-block__header-cell, .table-block__cell),
 .table-block[id="nbc.divBV2.part9.sect28.subsect5.art1.table1"] :is(.table-block__header-cell, .table-block__cell) {
   text-align: left;
 }
@@ -1308,7 +1317,8 @@
 }
 
 .table-block[id="nbc.divB.part3.sect4.subsect3.art2.table1"] .table-block__note-label,
-.table-block[id="nbc.divB.part3.sect4.subsect3.art2.table2"] .table-block__note-label {
+.table-block[id="nbc.divB.part3.sect4.subsect3.art2.table2"] .table-block__note-label,
+.table-block[id="nbc.divBV2.part9.sect10.subsect14.art4.table1"] .table-block__note-label {
   color: inherit;
   font-size: 1em;
   vertical-align: baseline;
@@ -1340,7 +1350,11 @@
   vertical-align: 0.45em;
 }
 .table-block[id="nbc.divB.part4.sect1.subsect3.art2.table1"] :is(thead, tbody) .cross-reference-link--table-note,
-.table-block[id="nbc.divB.part4.sect1.subsect3.art2.table2"] :is(thead, tbody) .cross-reference-link--table-note {
+.table-block[id="nbc.divB.part4.sect1.subsect3.art2.table2"] :is(thead, tbody) .cross-reference-link--table-note,
+.table-block[id="nbc.divB.part4.sect1.subsect3.art4.table1"] :is(thead, tbody) .cross-reference-link--table-note,
+.table-block[id="nbc.divB.part4.sect1.subsect5.art3.table1"] :is(thead, tbody) .cross-reference-link--table-note,
+.table-block[id="nbc.divB.part4.sect1.subsect5.art9.table1"] :is(thead, tbody) .cross-reference-link--table-note,
+.table-block[id="nbc.divB.part4.sect1.subsect5.art11.table1"] :is(thead, tbody) .cross-reference-link--table-note {
   line-height: 0;
   vertical-align: 0.24em;
   top: 0;
