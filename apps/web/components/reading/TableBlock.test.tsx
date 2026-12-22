@@ -719,6 +719,32 @@ describe('TableBlock', () => {
   });
 
   it.each([
+    [
+      'table1',
+      ['sect1.subsect3.art2.sent2', 'sect1.subsect3.art2.sent5', 'sect1.subsect3.art2.sent10', 'sect2.subsect4.art1.sent3'],
+      'Forming Part of Sentences 4.1.3.2.(2) and (5) to (10), and 4.2.4.1.(3)',
+    ],
+    [
+      'table2',
+      ['sect1.subsect3.art2.sent2', 'sect1.subsect3.art2.sent5', 'sect1.subsect3.art2.sent8', 'sect1.subsect3.art2.sent10'],
+      'Forming Part of Sentences 4.1.3.2.(2), (5) to (8), and (10)',
+    ],
+  ])('writes the forming part caption of 4.1.3.2. %s with the PDF ranges', (tableId, targets, expected) => {
+    const table = {
+      id: `nbc.divB.part4.sect1.subsect3.art2.${tableId}`,
+      type: 'table',
+      title: 'Title',
+      headers: [['Header']],
+      rows: [{ cells: [{ content: 'Data' }] }],
+      forming_part: targets.map((target) => ({ type: 'internal', target: `nbc.divB.part4.${target}`, display_type: 'long' })),
+    } as unknown as Table;
+
+    render(<TableBlock table={table} />);
+
+    expect(screen.getByText(expected)).toBeInTheDocument();
+  });
+
+  it.each([
     ['nbc.divB.part10.sect2.subsect3.art3.table4', 'Forming part of Sentences 10.2.3.3.(1) and (2)'],
     ['nbc.divB.part3.sect1.subsect2.art1.table1', 'Forming Part of Sentences 10.2.3.3.(1) and (2)'],
   ])('writes the forming part caption of %s with the PDF letter case', (id, expected) => {
