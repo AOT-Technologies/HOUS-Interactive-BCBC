@@ -1660,7 +1660,7 @@ lapped or splined to maintain the integrity and thermal insulation
 properties of the assembly for the time period corresponding to the
 calculated fire-resistance rating. (See <ref type="internal"
                              target="nbc.divB.appendixD.appsect2.subsect11.article4.figure1"
-                             display-type="long"/>.)</paragraph>
+                             display-type="title">Figure D-2.11.4.(4)</ref>.)</paragraph>
                 </new-content>
             </replace>
         </amendment>
@@ -1759,8 +1759,7 @@ side using <ref type="internal"
                             <item>Equivalent thickness required of concrete masonry unit =
 98 - 16 = <measurement units="metric">82 mm</measurement>. </item>
                             <item>The fire-resistance rating of a concrete masonry wall having
-an equivalent thickness of <measurement units="metric">82 mm</measurement> = <measurement units="metric">1 h</measurement> for <measurement units="metric">73 mm</measurement> + (<measurement units="metric">9 mm</measurement> × 30/22) = <measurement units="metric">1 h</measurement>
-                                <measurement units="metric">12 min</measurement>.</item>
+an equivalent thickness of <measurement units="metric">82 mm</measurement> = <measurement units="metric">1 h</measurement> for <measurement units="metric">73 mm</measurement> + (<measurement units="metric">9 mm</measurement> × 30/22) = <measurement units="metric">1 h 12 min</measurement>.</item>
                         </list>
                     </paragraph>
                 </new-content>
@@ -1930,6 +1929,15 @@ load to provide a design snow load on a roof.</item>
                                                              display-type="long">(Table D-2.3.4.-D)</ref> if supports for lath are <measurement units="metric">300 mm</measurement> o.c.</entry>
                                                      <entry align="center" valign="middle">10</entry>
                                                   </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-2072" sequence="486.1" description="Correct content at AppD.Tbl14 Note 3">
+            <target type="canonical-id" id="nbc.divB.appendixD.appsect2.subsect3.article4.table7.note3"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <note xml:id="nbc.divB.appendixD.appsect2.subsect3.article4.table7.note3">Applies to cellulose fibre: <list type="none"><item>(i) for wood joists, wood I-joist and wood trusses–that is spray-applied with a minimum density of 50 kg/m<super>3</super>, a minimum depth of 90 mm on the underside of the subfloor, and of 90 mm on the sides of the structural members;</item><item>(ii) for cold-formed-steel joists–that is spray-applied with a minimum density of 50 kg/m<super>3</super> and a minimum thickness of 90 mm on the underside of the subfloor, of 90 mm on the sides of the structural members, and of 13 mm on the underside of the bottom flange other than at resilient metal channel locations.</item></list></note>
                 </new-content>
             </replace>
         </amendment>
@@ -5070,6 +5078,11 @@ load to provide a design snow load on a roof.</item>
                     <paragraph xml:id="nbc.divB.appendixD.appsect2.subsect8.article4.para1">The structural design standards may require minimum column dimensions or concrete cover over vertical steel reinforcement differing from those obtained in <ref type="internal" target="nbc.divB.appendixD.appsect2.subsect8.article2.para1" display-type="long" pretext="Sentences"/> and <ref type="internal" target="nbc.divB.appendixD.appsect2.subsect8.article2.para2" display-type="number">D-2.8.2.(2)</ref>. Where a difference occurs, the greater dimension shall govern. </paragraph>
                 </new-content>
             </replace>
+        </amendment>
+
+        <amendment id="bc-2073" sequence="2061" description="Delete introduction in Appendix D">
+            <target type="child-element" parent-id="nbc.divB.appendixD" element-name="introduction" position="1"/>
+            <delete/>
         </amendment>
     </amendments>
     
