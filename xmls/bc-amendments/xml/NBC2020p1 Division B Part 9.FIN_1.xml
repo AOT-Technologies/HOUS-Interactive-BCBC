@@ -4690,13 +4690,17 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         </sentence>
                         <table xml:id="nbc.divBV2.part9.sect23.subsect13.art5.table1">
                             <title>Spacing and Dimensions of Braced Wall Bands and Braced Wall Panels</title>
+                            <forming-part>
+                                <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art4.sent1" display-type="long"/>
+                                <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art5.sent1" display-type="long"/>
+                            </forming-part>
                             <tgroup cols="2">
                                 <colspec colname="col1" colwidth="60.00*"/>
                                 <colspec colname="col2" colwidth="40.00*"/>
                                 <thead>
                                     <row xml:id="nbc.divBV2.part9.sect23.subsect13.art5.table1.rowh1">
                                         <entry align="center">Description</entry>
-                                        <entry align="center">Spacing and Dimensions of <ref type="term" target="br-wl-bnd">Braced Wall Bands</ref> and <ref type="term" target="br-wl-pnl">Braced Wall Panels</ref></entry>
+                                        <entry align="center">Spacing and Dimensions of <ref type="term" target="br-wl-bnd">Braced Wall Bands</ref> and <ref type="term" target="br-wl-pnl">Braced Wall Panels</ref><super>(1)(2)(3)</super></entry>
                                     </row>
                                 </thead>
                                 <tbody>
@@ -5456,7 +5460,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <!-- K_gyp factor -->
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table2.row25">
                                     <entry rowspan="3">K<sub>gyp</sub></entry>
-                                    <entry rowspan="3">Interior gypsum board: apply factor in accordance with whether gypsum board is installed or omitted on interior side of <ref type="term" target="br-wl-pnl">braced wall panels</ref></entry>
+                                    <entry rowspan="3">Interior gypsum board: apply factor in accordance with whether gypsum board is installed or ommited on interior side of <ref type="term" target="br-wl-pnl">braced wall panels</ref></entry>
                                     <entry rowspan="3">Any <ref type="term" target="tr">storey</ref></entry>
                                     <entry>Installed</entry>
                                     <entry align="center">1.00</entry>
@@ -5518,7 +5522,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         <text>= 1 for normal-weight construction (see <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art2.sent3" display-type="short"/>),</text>
                         <text>K<sub>snow</sub> = roof snow load adjustment factor, and </text>
                         <text>= 1 for a specified roof snow load of <measurement units="metric">2 kPa</measurement> or less, as calculated in accordance with <ref type="internal" target="nbc.divBV2.part9.sect4.subsect2.art2" display-type="long"/>,</text>
-                        <text>K<sub>Sspacing</sub> = <ref type="term" target="br-wl-bnd">braced wall band</ref> spacing adjustment factor for seismic forces (see <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art7.sent5" display-type="short"/>), per <ref type="term" target="bldng">building</ref> plan direction, and </text>
+                        <text>K<sub>Sspacing</sub> = <ref type="term" target="br-wl-bnd">braced wall band</ref> spacing adjustment factor for seismic forces (see <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art7.sent5" display-type="short"/>per <ref type="term" target="bldng">building</ref> plan direction, and </text>
                         <text>= 1 for a <ref type="term" target="br-wl-bnd">braced wall band</ref> spacing of <measurement units="metric">7.6 m</measurement>,</text>
                         <text>K<sub>Snumber</sub> = number of parallel <ref type="term" target="br-wl-bnd">braced wall bands</ref> adjustment factor for seismic forces, per <ref type="term" target="bldng">building</ref> plan direction, and </text>
                         <text>= 1 for two exterior walls and no intermediate <ref type="term" target="br-wl-bnd">braced wall bands</ref>,</text>
@@ -5624,7 +5628,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table3.row2">
                                     <entry>6.1</entry>
                                     <entry>0.11</entry>
-                                    <entry>0.81</entry>
+                                    <entry>.81</entry>
                                     <entry>0.47</entry>
                                     <entry>0.35</entry>
                                     <entry>0.28</entry>
@@ -6939,7 +6943,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                     <entry>1.22</entry>
                                     <entry>DR(4.61)</entry>
                                     <entry>5.36</entry>
-                                    <entry>3.97</entry>
+                                    <entry>3.67</entry>
                                     <entry>3.23</entry>
                                     <entry>2.16</entry>
                                     <entry>1.13</entry>
@@ -8104,7 +8108,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 
                                 <!-- Masonry veneer cladding perpendicular - 2-storey height, partially clad - Storey supporting roof and 1 floor -->
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row57">
-                                    <entry rowspan="12">Masonry veneer cladding perpendicular to the <ref type="term" target="br-wl-bnd">braced wall band</ref>, 2-<ref type="term" target="tr">storey</ref> height, partially clad: <super>(3)</super> apply factor corresponding to Lwl for one <ref type="term" target="bldng">building</ref> face (or two <ref type="term" target="bldng">building</ref> faces)
+                                    <entry rowspan="12">Masonry veneer cladding perpendicular to the <ref type="term" target="br-wl-bnd">braced wall band</ref>, 1-<ref type="term" target="tr">storey</ref> height, partially clad: <super>(3)</super> apply factor corresponding to Lwl for one <ref type="term" target="bldng">building</ref> face (or two <ref type="term" target="bldng">building</ref> faces)
                                         
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row57.figure37">
                                             <graphic src="bc-graphics/figure-9-23-13-7-d-row4" alt="Building depth diagram for 2-storey masonry veneer"/>
@@ -8188,7 +8192,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 
                                 <!-- Masonry veneer cladding perpendicular - 1-storey height, partially clad - Storey supporting roof and 1 floor -->
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row69">
-                                    <entry rowspan="12">Masonry veneer cladding perpendicular to the <ref type="term" target="br-wl-bnd">braced wall band</ref>, 1-<ref type="term" target="tr">storey</ref> height, partially clad: <super>(3)</super> apply factor corresponding to Lwl for one <ref type="term" target="bldng">building</ref> face (or two <ref type="term" target="bldng">building</ref> faces)
+                                    <entry rowspan="12">Masonry veneer cladding perpendicular to the <ref type="term" target="br-wl-bnd">braced wall band</ref>, 2-<ref type="term" target="tr">storey</ref> height, partially clad: <super>(3)</super> apply factor corresponding to Lwl for one <ref type="term" target="bldng">building</ref> face (or two <ref type="term" target="bldng">building</ref> faces)
                                         
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row69.figure40">
                                             <graphic src="bc-graphics/figure-9-23-13-7-d-row5" alt="Building depth diagram for 1-storey masonry veneer"/>
@@ -8272,7 +8276,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 
                                 <!-- Masonry veneer cladding perpendicular - 2-storey height, fully clad - Supporting roof + 1 floor -->
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row81">
-                                    <entry rowspan="12">Masonry veneer cladding perpendicular to the <ref type="term" target="br-wl-bnd">braced wall band</ref>, 2-<ref type="term" target="tr">storey</ref> height, fully clad:
+                                    <entry rowspan="12">Masonry veneer cladding perpendicular to the <ref type="term" target="br-wl-bnd">braced wall band</ref>, 2 <ref type="term" target="tr">storey</ref> height, fully clad:
                                         Apply factor corresponding to <ref type="term" target="bldng">building</ref> depth Lwl in the direction of the <ref type="term" target="br-wl-bnd">braced wall band</ref> for one or two <ref type="term" target="bldng">building</ref> face(s)
                                         
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row81.figure43">
@@ -8357,7 +8361,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 
                                 <!-- Masonry veneer cladding perpendicular - 1-storey height, fully clad - Supporting roof + 1 floor -->
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row93">
-                                    <entry rowspan="12">Masonry veneer cladding perpendicular to the <ref type="term" target="br-wl-bnd">braced wall band</ref>, 1-<ref type="term" target="tr">storey</ref> height, fully clad:
+                                    <entry rowspan="12">Masonry veneer cladding perpendicular to the <ref type="term" target="br-wl-bnd">braced wall band</ref>, 1 <ref type="term" target="tr">storey</ref> height, fully clad:
                                         Apply factor corresponding to <ref type="term" target="bldng">building</ref> depth Lwl in the direction of the <ref type="term" target="br-wl-bnd">braced wall band</ref> for one or two <ref type="term" target="bldng">building</ref> face(s)
                                         
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row93.figure46">
@@ -8584,7 +8588,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <!-- Stone veneer cladding perpendicular - partially clad - Supporting roof only -->
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row125">
                                     <entry rowspan="18">Stone veneer cladding perpendicular to <ref type="term" target="br-wl-bnd">braced wall band</ref>, partially clad<super>(4)</super>:
-                                        Apply factor corresponding to <ref type="term" target="bldng">building</ref> depth in the direction of the braced wall bad for one or two <ref type="term" target="bldng">building</ref> face(s)
+                                        Apply factor corresponding to <ref type="term" target="bldng">building</ref> depth in the direction of the <ref type="term" target="br-wl-bnd">braced wall bad</ref> for one or two <ref type="term" target="bldng">building</ref> face(s)
                                         
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row125.figure53">
                                             <graphic src="bc-graphics/figure-9-23-13-7-d-row9" alt="Building depth diagram for stone veneer partially clad"/>
@@ -8708,7 +8712,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                 <!-- Stone veneer cladding perpendicular - 1-storey height with openings - Supporting roof + 1 floor -->
                                 <row xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row143">
                                     <entry rowspan="12">Stone veneer cladding perpendicular to the <ref type="term" target="br-wl-bnd">braced wall band</ref>, 1 <ref type="term" target="tr">storey</ref> height, with openings:
-                                        Apply factor corresonding to depth Lwl in the direction of the <ref type="term" target="br-wl-bnd">braced wall band</ref> for one or two <ref type="term" target="bldng">building</ref> face(s).
+                                        Apply factor coresonding to depth Lwl in the direction of the <ref type="term" target="br-wl-bnd">braced wall band</ref> for one or two <ref type="term" target="bldng">building</ref> face(s).
                                         
                                         <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.row143.figure57">
                                             <graphic src="bc-graphics/figure-9-23-13-7-d-row10" alt="Building depth diagram for 1-storey stone veneer with openings"/>
@@ -9220,7 +9224,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.note4">"Fully clad" means that there are no openings, and "partially clad" means 50% or less coverage of an elevation.</note>
                             <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.note5">For K<sub>snow</sub>, linear interpolation between roof snow loads is permitted.</note>
                             <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.note6">For K<sub>Sspacing</sub>, linear interpolation between <ref type="term" target="br-wl-bnd">braced wall band</ref> spacings is permitted.</note>
-                            <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.note7">An average <ref type="term" target="br-wl-bnd">braced wall band</ref> spacing is permitted to be used for the determination of KSspacing. See Sentence 9.23.13.2.(3).</note>
+                            <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.note7">An average <ref type="term" target="br-wl-bnd">braced wall band</ref> spacing is permitted to be used for the determination of KSspacing. See Sentence (5).</note>
                             <note xml:id="nbc.divBV2.part9.sect23.subsect13.art7.table4.note8">A <ref type="term" target="br-wl-bnd">braced wall band</ref> spacing of 15 m is only permitted in <ref type="term" target="bmnt">basements</ref> and crawl spaces.</note>
                         </table-notes>
                     </table>
