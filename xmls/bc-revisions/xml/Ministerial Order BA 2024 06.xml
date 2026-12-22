@@ -5281,20 +5281,7 @@ Spaces within Buildings
                 status="current"
                 >
                 <content>
-                  <text
-                    >floor joists are not continuous over the full length of the <ref
-                      type="term"
-                      target="bldng"
-                      >building</ref> and the floor joists are supported on a <ref
-                      type="term"
-                      target="brng-rfc"
-                      >bearing wall</ref> or <ref
-                      type="term"
-                      target="bm"
-                      >beam</ref> at the location of the <ref
-                      type="term"
-                      target="br-wl-pnl"
-                      >braced wall panel</ref>, or</text>
+                  <text>the perpendicular plan dimension,</text>
                 </content>
                 <change-summary
                   >Struck out 'half' from the subclause</change-summary>
@@ -5337,32 +5324,7 @@ Spaces within Buildings
                 status="current"
                 >
                 <content>
-                  <text>The <ref
-                      type="term"
-                      target="flr-r"
-                      >floor</ref> system shall be anchored to the <ref
-                      type="term"
-                      target="fndtn"
-                      >foundation</ref> at intervals not exceeding <measurement
-                      units="metric"
-                      >3 m</measurement> along the length of the <ref
-                      type="term"
-                      target="fndtn"
-                      >foundation</ref> wall, except that where the <ref
-                      type="term"
-                      target="flr-r"
-                      >floor</ref> is anchored to the <ref
-                      type="term"
-                      target="fndtn"
-                      >foundation</ref> at adjacent <ref
-                      type="term"
-                      target="brng-rfc"
-                      >bearing walls</ref> or <ref
-                      type="term"
-                      target="bm"
-                      >beams</ref>, the maximum spacing shall be <measurement
-                      units="metric"
-                      >6 m</measurement>.</text>
+                  <text>Where the exterior wall of the uppermost <ref type="term" target="tr">storey</ref> is set back from the exterior wall of the <ref type="term" target="tr">storey</ref> below, the roof and floor space supporting the setback wall shall be sheathed with a wood-based material between the exterior wall of the <ref type="term" target="tr">storey</ref> below the setback and the adjacent interior <ref type="term" target="br-wl-bnd">braced wall bands</ref> of the <ref type="term" target="tr">storey</ref> below the setback.</text>
                 </content>
                 <change-summary
                   >Struck out 'a72djacent' and substituted 'adjacent'</change-summary>
@@ -5451,6 +5413,9 @@ Spaces within Buildings
                   <title
                     >Minimum Total Length of Braced Wall Panels where HWP ≤ 0.5 kPa and S<sub
                       >max</sub> ≤ 0.3</title>
+                  <forming-part>
+                    <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art11.sent2" display-type="short"/>
+                  </forming-part>
                   <tgroup cols="11">
                     <colspec colname="col1" colwidth="1*" />
                     <colspec colname="col2" colwidth="1*" />
@@ -5514,25 +5479,63 @@ Spaces within Buildings
                     <tbody>
                       <row>
                         <entry>
-                          <figure xml:id="nbc.divBV2.part9.figure23">
-                            <title
-                              >Single storey building configuration</title>
+                          <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art11.table1.rowh3.figure23">
                             <graphic
-                              src="bc-graphics/gg00555a"
+                              src="bc-graphics/gg00556a"
                               alt="Single storey building configuration"
                               />
                           </figure>
                         </entry>
-                        <entry>1.8</entry>
-                        <entry>1.8</entry>
-                        <entry>1.8</entry>
-                        <entry>1.8</entry>
-                        <entry>1.8</entry>
-                        <entry>1.8</entry>
-                        <entry>1.8</entry>
-                        <entry>1.8</entry>
-                        <entry>1.8</entry>
-                        <entry>1.8</entry>
+                        <entry>1.89</entry>
+                        <entry>9.47 (4.74)</entry>
+                        <entry>5.50 (2.75)</entry>
+                        <entry>4.08 (2.04)</entry>
+                        <entry>3.32 (1.66)</entry>
+                        <entry>3.32</entry>
+                        <entry>1.76</entry>
+                        <entry>1.53</entry>
+                        <entry>1.39</entry>
+                        <entry>1.26</entry>
+                      </row>
+                      <row>
+                        <entry>
+                          <figure xml:id="nbc.divBV2.part9.figure23">
+                            <graphic
+                              src="bc-graphics/gg00555a"
+                              alt="Two storey building configuration"
+                              />
+                          </figure>
+                        </entry>
+                        <entry>3.89</entry>
+                        <entry>19.45 (9.73)</entry>
+                        <entry>11.30 (5.65)</entry>
+                        <entry>8.38 (4.19)</entry>
+                        <entry>6.82 (3.41)</entry>
+                        <entry>6.82</entry>
+                        <entry>3.61</entry>
+                        <entry>3.14</entry>
+                        <entry>2.86</entry>
+                        <entry>2.59</entry>
+                      </row>
+                      <row>
+                        <entry>
+                          <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art11.table1.rowh3.figure24">
+                            <graphic
+                              src="bc-graphics/gg00554a"
+                              alt="Three storey building configuration"
+                              />
+                          </figure>
+                        </entry>
+                        <entry>5.88</entry>
+                        <entry>NP (14.71)</entry>
+                        <entry>17.09 (8.55)</entry>
+                        <entry>12.67 (6.34)</entry>
+                        <entry>10.31 (5.16)</entry>
+                        <entry>10.31</entry>
+                        <entry>5.46</entry>
+                        <entry>4.74</entry>
+                        <entry>4.33</entry>
+                        <entry>3.92</entry>
                       </row>
                     </tbody>
                   </tgroup>
@@ -5588,6 +5591,9 @@ Spaces within Buildings
                   <title
                     >Minimum Total Length of Braced Wall Panels Where HWP ≤ 0.6 kPa and S<sub
                       >max</sub> ≤ 0.47</title>
+                  <forming-part>
+                    <ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art11.sent2" display-type="short"/>
+                  </forming-part>
                   <tgroup cols="11">
                     <colspec colname="col1" colwidth="1*" />
                     <colspec colname="col2" colwidth="1*" />
@@ -5651,9 +5657,7 @@ Spaces within Buildings
                     <tbody>
                       <row>
                         <entry>
-                          <figure xml:id="nbc.divBV2.part9.figure25">
-                            <title
-                              >Single storey building configuration</title>
+                          <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art11.table2.rowh3.figure25">
                             <graphic
                               src="bc-graphics/gg00556a"
                               alt="Single storey building configuration"
@@ -5665,11 +5669,51 @@ Spaces within Buildings
                         <entry>6.60 (3.30)</entry>
                         <entry>4.89 (2.45)</entry>
                         <entry>3.98 (1.99)</entry>
-                        <entry>3.47 (1.74)</entry>
-                        <entry>3.07 (1.54)</entry>
-                        <entry>2.75 (1.38)</entry>
-                        <entry>2.49 (1.25)</entry>
-                        <entry>2.27 (1.14)</entry>
+                        <entry>3.98</entry>
+                        <entry>2.11</entry>
+                        <entry>1.83</entry>
+                        <entry>1.67</entry>
+                        <entry>1.51</entry>
+                      </row>
+                      <row>
+                        <entry>
+                          <figure xml:id="nbc.divBV2.part9.figure25">
+                            <graphic
+                              src="bc-graphics/gg00555a"
+                              alt="Two storey building configuration"
+                              />
+                          </figure>
+                        </entry>
+                        <entry>4.66</entry>
+                        <entry>NP (11.68)</entry>
+                        <entry>13.56 (6.78)</entry>
+                        <entry>10.06 (5.03)</entry>
+                        <entry>8.18 (4.09)</entry>
+                        <entry>8.18</entry>
+                        <entry>4.34</entry>
+                        <entry>3.76</entry>
+                        <entry>3.44</entry>
+                        <entry>3.11</entry>
+                      </row>
+                      <row>
+                        <entry>
+                          <figure xml:id="nbc.divBV2.part9.sect23.subsect13.art11.table2.rowh3.figure26">
+                            <graphic
+                              src="bc-graphics/gg00554a"
+                              alt="Three storey building configuration"
+                              />
+                          </figure>
+                        </entry>
+                        <entry>7.05</entry>
+                        <entry>NP (17.96)</entry>
+                        <entry>20.86 (10.43)</entry>
+                        <entry>15.47 (7.74)</entry>
+                        <entry>12.59 (6.30)</entry>
+                        <entry>12.37</entry>
+                        <entry>6.56</entry>
+                        <entry>5.69</entry>
+                        <entry>5.19</entry>
+                        <entry>4.70</entry>
                       </row>
                     </tbody>
                   </tgroup>
