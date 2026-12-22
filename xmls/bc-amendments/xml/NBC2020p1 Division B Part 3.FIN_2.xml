@@ -4496,5 +4496,9 @@ solvents or cleaners</item>
                 </new-content>
             </replace>
         </amendment>
+        <amendment id="bc-689" sequence="2363.1" description="Delete introduction in Notes to Part 3">
+            <target type="child-element" parent-id="nbc.divB.part3.appendix" element-name="introduction" position="1"/>
+            <delete/>
+        </amendment>
     </amendments>
 </bc-overlay>
