@@ -336,6 +336,21 @@ system components.</item>
                 </element-replace>
             </modify>
         </amendment>
+
+        <amendment id="bc-165" sequence="4.61"
+                   description="Correct formatting at Table 4.1.6.10. row3">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect6.art10.table1.row3"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part4.sect1.subsect6.art10.table1.row3">
+                        <entry valign="middle">C<sub>w</sub></entry>
+                        <entry>C<sub>a</sub><lb/>Upwind Side</entry>
+                        <entry valign="middle">C<sub>a</sub><lb/>Downwind Side</entry>
+                        <entry valign="middle">C<sub>a</sub><lb/>Downwind Side</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
         
         <!-- ================================================================== -->
         <!-- Amendment 005: Replace NBC with British Columbia Building Code    -->
