@@ -17,6 +17,20 @@
     </metadata>
     
     <amendments>
+        <amendment id="bc-1121" sequence="334.9" description="Delete introduction in Notes to Part 9">
+            <target type="child-element" parent-id="nbc.divBV2.part9.appendix" element-name="introduction" position="1"/>
+            <delete/>
+        </amendment>
+        <amendment id="bc-1122" sequence="334.91" description="Correct content at Note A-Table 9.36.5.4.">
+            <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote276"/>
+            <modify>
+                <element-replace element="title">
+                    <new-content source="bc">
+                        <title>Terminology Used in Table 9.36.5.4</title>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
         
         <!-- ================================================================== -->
         <!-- Amendment 335: Insert new "Energy Efficiency" note-division        -->
@@ -33,7 +47,7 @@
                 <new-content source="bc">
                     <note-division xml:id="nbc.divBV2.part9.appendix.appnote1.div0">
                         <title>Energy Efficiency</title>
-                        <paragraph xml:id="nbc.divBV2.part9.appendix.appnote1.div0.para1"><ref type="internal" target="nbc.divBV2.part9.sect37.subsect1.art3" display-type="long" pretext="Clause"/> exempts seasonally occupied residential buildings such as summer cottages from the requirements of <ref type="internal" target="nbc.divBV2.part9.sect37" display-type="long" pretext="Section"/>. Cottages intended for continuous or regular winter use such as ski cabins are required to conform to <ref type="internal" target="nbc.divBV2.part9.sect37" display-type="long" pretext="Section"/>.</paragraph>
+                        <paragraph xml:id="nbc.divBV2.part9.appendix.appnote1.div0.para1"><ref type="internal" target="nbc.divBV2.part9.sect36.subsect1.art3.sent5" display-type="long" pretext="Clause">9.36.1.3.(5)(b)</ref> exempts seasonally occupied residential buildings such as summer cottages from the requirements of <ref type="internal" target="nbc.divBV2.part9.sect36" display-type="long" pretext="Section"/>. Cottages intended for continuous or regular winter use such as ski cabins are required to conform to <ref type="internal" target="nbc.divBV2.part9.sect36" display-type="long" pretext="Section"/>.</paragraph>
                     </note-division>
                 </new-content>
             </insert>
@@ -48,7 +62,7 @@
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote1.div1.para1"/>
             <replace preserve-references="false">
                 <new-content source="bc">
-                    <paragraph xml:id="nbc.divBV2.part9.appendix.appnote1.div1.para1"><ref type="internal" target="nbc.divBV2.part9.sect25.subsect2.art1" display-type="long" pretext="Article"/> specifies that insulation is to be installed in walls, ceilings and floors which separate heated space from unheated space. Cottages intended for use only in the summer and which, therefore, have no space heating appliances, would not be required to be insulated. Should a heating system be installed at some later date, insulation should also be installed at that time in accordance with <ref type="internal" target="nbc.divBV2.part9.sect25.subsect1.art1" display-type="long" pretext="Article"/> and the insulation tables in <ref type="internal" target="nbc.divBV2.part9.sect37" display-type="long" pretext="Section"/>. However, if the building were not intended for continuous or regular winter use, it may still be exempted from the remainder of the energy efficiency requirements in <ref type="internal" target="nbc.divBV2.part9.sect37" display-type="long" pretext="Section"/>.</paragraph>
+                    <paragraph xml:id="nbc.divBV2.part9.appendix.appnote1.div1.para1"><ref type="internal" target="nbc.divBV2.part9.sect25.subsect2.art1" display-type="long" pretext="Article"/> specifies that insulation is to be installed in walls, ceilings and floors which separate heated space from unheated space. Cottages intended for use only in the summer and which, therefore, have no space heating appliances, would not be required to be insulated. Should a heating system be installed at some later date, insulation should also be installed at that time in accordance with <ref type="internal" target="nbc.divBV2.part9.sect25.subsect1.art1" display-type="long" pretext="Article"/> and the insulation tables in <ref type="internal" target="nbc.divBV2.part9.sect36" display-type="long" pretext="Section"/>. However, if the building were not intended for continuous or regular winter use, it may still be exempted from the remainder of the energy efficiency requirements in <ref type="internal" target="nbc.divBV2.part9.sect36" display-type="long" pretext="Section"/>.</paragraph>
                 </new-content>
             </replace>
         </amendment>
@@ -62,7 +76,7 @@
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote1.div2.para1"/>
             <replace preserve-references="false">
                 <new-content source="bc">
-                    <paragraph xml:id="nbc.divBV2.part9.appendix.appnote1.div2.para1"><ref type="internal" target="nbc.divBV2.part9.sect25.subsect3.art1" display-type="long" pretext="Articles"/><ref type="internal" target="nbc.divBV2.part9.sect25.subsect4.art1" display-type="long" pretext=" and"/> require the installation of air barrier systems and vapour barriers only where insulation is installed. Dwellings with no heating system would thus be exempt from these requirements. In some cases, seasonally occupied buildings that are conditioned may be required to conform to the air and vapour barrier requirements of <ref type="internal" target="nbc.divBV2.part9.sect25" display-type="long" pretext="Section"/>, but not to the air barrier and other requirements of <ref type="internal" target="nbc.divBV2.part9.sect37" display-type="long" pretext="Section"/>.</paragraph>
+                    <paragraph xml:id="nbc.divBV2.part9.appendix.appnote1.div2.para1"><ref type="internal" target="nbc.divBV2.part9.sect25.subsect3.art1" display-type="long" pretext="Articles"/><ref type="internal" target="nbc.divBV2.part9.sect25.subsect4.art1" display-type="long" pretext=" and"/> require the installation of air barrier systems and vapour barriers only where insulation is installed. Dwellings with no heating system would thus be exempt from these requirements. In some cases, seasonally occupied buildings that are conditioned may be required to conform to the air and vapour barrier requirements of <ref type="internal" target="nbc.divBV2.part9.sect25" display-type="long" pretext="Section">9.25</ref>, but not to the air barrier and other requirements of <ref type="internal" target="nbc.divBV2.part9.sect36" display-type="long" pretext="Section"/>.</paragraph>
                 </new-content>
             </replace>
         </amendment>
@@ -97,7 +111,12 @@
                     <application-note xml:id="nbc.divBV2.part9.appendix.appnote12a">
                         <number>9.4.2.5.</number>
                         <title>Seismic Design Parameter</title>
-                        <paragraph xml:id="nbc.divBV2.part9.appendix.appnote12a.para1">The seismic design parameter, S<sub>max</sub>, is used as a trigger for the application of seismic design provisions in Part 9. It was derived by considering the upper limit on the minimum lateral earthquake force, V, as specified in <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art11.sent2.clause3" display-type="long"/>, and is taken as the larger of 2/3 S(0.2) and S(0.5), with S(0.2) and S(0.5) calculated in accordance with <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art4.sent6" display-type="long"/>.</paragraph>
+                        <paragraph xml:id="nbc.divBV2.part9.appendix.appnote12a.para1">The seismic design parameter, S<sub>max</sub>, is used as a trigger for the application of seismic design provisions in Part 9. It was derived by considering the upper limit on the minimum lateral earthquake force, V, as specified in <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art11.sent2.clause3" display-type="long"/>, and is taken as the larger of (2/3) S(0.2) and S(0.5), with S(0.2) and S(0.5) calculated in accordance with <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art4.sent6" display-type="long"/>.</paragraph>
+                    </application-note>
+                    <application-note xml:id="nbc.divBV2.part9.appendix.appnote12a1">
+                        <number>9.4.2.5.(1)</number>
+                        <title>Seismic Design Parameter for Site Class C</title>
+                        <paragraph xml:id="nbc.divBV2.part9.appendix.appnote12a1.para1">The seismic design parameter, S<sub>max</sub>, for Site Class C is used as a trigger for the application of certain seismic design provisions in Part 9, where indicated.</paragraph>
                     </application-note>
                     <application-note xml:id="nbc.divBV2.part9.appendix.appnote12b">
                         <number>9.4.2.5.(2)</number>
@@ -602,7 +621,7 @@
                 <text-change xpath-within-target=".//text()">
                     <find-replace>
                         <find> Impact noise requirements
-                            are being considered for inclusion in future editions of the NBC.</find>
+are being considered for inclusion in future editions of the NBC.</find>
                         <replace></replace>
                     </find-replace>
                 </text-change>
@@ -768,7 +787,7 @@
                                         <entry align="center">200 mm o.c. for nail 300 mm o.c. for screw</entry>
                                         <entry align="center">n/a</entry>
                                         <entry align="center">n/a</entry>
-                                        <entry align="center">0.61<note xml:id="nbc.divBV2.part9.appendix.appnote118a.table1.note7">All framing types are based on resistances derived from CSA O86. Factored shear resistances of WSP and DWB framing types include a contribution of 0.61 kN/m from GWB-O on opposite face of the braced wall panel. DWB resistance based on Spruce-Pine-Fir (SPF) studs and Northern Species diagonal lumber boards. Compared to CSA O86, WSP-C was reduced by a factor of 0.20, WSP-D was reduced by a factor of 0.30, and WSP-E was reduced by a factor of 0.40, to account for no hold-downs.</note></entry>
+                                        <entry align="center">0.61<note xml:id="nbc.divBV2.part9.appendix.appnote118a.table1.note7">All framing types are based on resistances derived from CSA O86. Factored shear resistances of WSP and DWB framing types include a contribution of 0.61 kN/m from GWB-O on opposite face of the braced wall panel. DWB resistance based on Spruce-Pine-Fir (SPF) studs and Northern Species diagonal lumber boards. Compared to CSA O86, WSP-C was reduced by a factor of 0.20, WSP-D was reducd by a factor of 0.30, and WSP-E was reduced by a factor of 0.40, to account for no hold-downs.</note></entry>
                                     </row>
                                     <row xml:id="nbc.divBV2.part9.appendix.appnote118a.table1.row2">
                                         <entry align="center">GWB-A</entry>
@@ -776,7 +795,7 @@
                                         <entry align="center">200 mm o.c. for nail 300 mm o.c. for screw</entry>
                                         <entry align="center">2.85</entry>
                                         <entry align="center">4.28</entry>
-                                        <entry align="center">1.15<note xml:id="nbc.divBV2.part9.appendix.appnote118a.table1.note8">GWB framing types are derived from allowable stress shear resistances (average peak shear divided by safety factor of 3) and soft converting to specified shear resistances consistent with practice used in CSA O86. The resulting factored resistance value is determined same as WSP framing types, except a resistance factor of 0.7 is applied for GWB instead of 0.8 applicable to WSP. The K<sub>Sframe</sub> factor also accounts for difference in seismic force modifiers for WSP (R<sub>d</sub> = 3) and GWB (R<sub>d</sub> = 2).</note></entry>
+                                        <entry align="center">1.15<note xml:id="nbc.divBV2.part9.appendix.appnote118a.table1.note8">GWB framing types are derived from allowable stress shear resistances (average peak shear divided by safety factor of 3) and soft converting to specified shear resistances consistent with practice used in CSA O86. The resulting factored resistance value is determined same as WSP framing types, except a resistance factor of 0.7 is applied for GWB instead of 0.8 applicable to WSP. The K<sub>sframe</sub> factor also accounts for difference in seismic force modifiers for WSP (R<sub>d</sub> = 3) and GWB (R<sub>d</sub> = 2).</note></entry>
                                     </row>
                                     <row>
                                         <entry align="center">GWB-B</entry>
@@ -844,7 +863,7 @@
                                     </row>
                                     <row xml:id="nbc.divBV2.part9.appendix.appnote118a.table1.row10">
                                         <entry align="center">WSP-E</entry>
-                                        <entry align="center">15.5 mm plywood, OSB or waferboard, blocked<ref type="internal" target="nbc.divBV2.part9.appendix.appnote118a.table1.note9"/> for 600 mm stud spacing</entry>
+                                        <entry align="center">15,5 mm plywood, OSB or waferboard, blocked<ref type="internal" target="nbc.divBV2.part9.appendix.appnote118a.table1.note9"/> for 600 mm stud spacing</entry>
                                         <entry align="center">3.66 mm x 63 mm<ref type="internal" target="nbc.divBV2.part9.appendix.appnote118a.table1.note10"/></entry>
                                         <entry align="center">NP<ref type="internal" target="nbc.divBV2.part9.appendix.appnote118a.table1.note11"/></entry>
                                         <entry align="center">75 mm o.c.</entry>
@@ -1061,7 +1080,7 @@
                         </note-division>
                         <note-division xml:id="nbc.divBV2.part9.appendix.appnote129a.div5">
                             <title>Example: Area-weighted average floor calculation</title>
-                            <paragraph xml:id="nbc.divBV2.part9.appendix.appnote129a.div5.para1">For example, if a building has <measurement units="metric">400 m<super>2</super></measurement> of floor area, and <measurement units="metric">25 m<super>2</super></measurement> of that floor area has a concrete topping (floor assembly = <measurement units="metric">1.25 kPa</measurement>), and the remaining <measurement units="metric">375 m<super>2</super></measurement> has hardwood floors (floor assembly = <measurement units="metric">0.45 kPa</measurement>), the area-weighted average dead weight is:<equation type="display" xml:id="nbc.divBV2.part9.appendix.appnote129a.div5.eq1">
+                            <paragraph xml:id="nbc.divBV2.part9.appendix.appnote129a.div5.para1">For example, if a building has <measurement units="metric">400 m<super>2</super></measurement> of floor area, and <measurement units="metric">25 m<super>2</super></measurement> of that floor area has a concrete topping (floor assembly = <measurement units="metric">1.25 kPa</measurement>), and the remaining <measurement units="metric">375 square metres</measurement> has hardwood floors (floor assembly = <measurement units="metric">0.45 kPa</measurement>), the area-weighted average dead weight is:<equation type="display" xml:id="nbc.divBV2.part9.appendix.appnote129a.div5.eq1">
                                     <latex>\frac{(1.25\ \mathrm{kPa})(25\ \mathrm{m}^2) + (0.45\ \mathrm{kPa})(375\ \mathrm{m}^2)}{400\ \mathrm{m}^2} = 0.5\ \mathrm{kPa}</latex>
                                 </equation></paragraph>
                             <paragraph xml:id="nbc.divBV2.part9.appendix.appnote129a.div5.para2">Therefore, qualifies as normal weight construction.</paragraph>
@@ -1096,7 +1115,7 @@
                             <graphic src="graphics/eg/006/eg00683a" alt="Lapping bands and building perimeter within braced wall bands [Clauses 9.23.13.4.(1)(a) and (c)]"/>
                         </figure>
                         <figure xml:id="nbc.divBV2.part9.appendix.appnote130.figure3">
-                            <title>Braced wall bands at changes in floor level in split-level buildings [<ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art4" display-type="long"/>]</title>
+                            <title>Braced wall bands at changes in floor level in split-level buildings [<ref type="internal" target="nbc.divBV2.part9.sect23.subsect13.art4.sent2" display-type="long"/>]</title>
                             <graphic src="graphics/eg/001/eg00171c" alt="Braced wall bands at changes in floor level in split-level buildings [Sentence 9.23.13.4.(3)]"/>
                         </figure>
                     </application-note>
@@ -1286,9 +1305,6 @@
                             </list></paragraph>
                         <table xml:id="nbc.divBV2.part9.appendix.appnote134b.table1">
                             <title>Wind-related Framing Adjustment Factor, K<sub>Wframe</sub></title>
-                            <forming-part>
-                                <ref type="internal" target="nbc.divBV2.part9.appendix.appnote134b" display-type="short"/>
-                            </forming-part>
                             <tgroup cols="2">
                                 <colspec colname="col1" colwidth="1*"/>
                                 <colspec colname="col2" colwidth="1*"/>
@@ -1399,9 +1415,6 @@
                             </list></paragraph>
                         <table xml:id="nbc.divBV2.part9.appendix.appnote134c.table1">
                             <title>Seismic Related Coefficients, C<sub>walls</sub> and C<sub>roof</sub></title>
-                            <forming-part>
-                                <ref type="internal" target="nbc.divBV2.part9.appendix.appnote134c" display-type="short"/>
-                            </forming-part>
                             <tgroup cols="3">
                                 <colspec colname="col1" colwidth="2*"/>
                                 <colspec colname="col2" colwidth="1*"/>
@@ -1409,7 +1422,7 @@
                                 <thead>
                                     <row>
                                         <entry align="center">Building dimension parallel to braced wall band, m</entry>
-                                        <entry align="center">C<sub>walls</sub><note xml:id="nbc.divBV2.part9.appendix.appnote134c.table1.note2">Linear interpolation is permitted</note></entry>
+                                        <entry align="center">C<sub>walls</sub><note xml:id="nbc.divBV2.part9.appendix.appnote134c.table1.note1">Linear interpolation is permitted</note></entry>
                                         <entry align="center">C<sub>roof</sub></entry>
                                     </row>
                                 </thead>
@@ -1424,17 +1437,14 @@
                             </tgroup>
                         </table>
                         <table xml:id="nbc.divBV2.part9.appendix.appnote134c.table2">
-                            <title>Seismic Related Framing Adjustment Factor, K<sub>Sframe</sub></title>
-                            <forming-part>
-                                <ref type="internal" target="nbc.divBV2.part9.appendix.appnote134c" display-type="short"/>
-                            </forming-part>
+                            <title>Siesmic Related Framing Adjustment Factor, K<sub>Sframe</sub></title>
                             <tgroup cols="2">
                                 <colspec colname="col1" colwidth="1*"/>
                                 <colspec colname="col2" colwidth="1*"/>
                                 <thead>
                                     <row xml:id="nbc.divBV2.part9.appendix.appnote134c.table2.rowh1">
                                         <entry align="center">Reference Framing Type</entry>
-                                        <entry align="center">K<sub>Sframe</sub></entry>
+                                        <entry align="center">K<sub>Wframe</sub></entry>
                                     </row>
                                 </thead>
                                 <tbody>
@@ -2233,7 +2243,7 @@
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote215.para1"/>
             <replace preserve-references="false">
                 <new-content source="bc">
-                    <paragraph xml:id="nbc.divBV2.part9.appendix.appnote215.para1"><ref type="internal" target="nbc.divBV2.part9.appendix.appnote215.table1" display-type="long"/> describes the types and sizes of Part 9 buildings to which various compliance paths within <ref type="internal" target="nbc.divBV2.part9.sect37" display-type="long"/> apply.</paragraph>
+                    <paragraph xml:id="nbc.divBV2.part9.appendix.appnote215.para1"><ref type="internal" target="nbc.divBV2.part9.appendix.appnote215.table1" display-type="long"/> describes the types and sizes of Part 9 buildings to which various compliance paths within <ref type="internal" target="nbc.divBV2.part9.sect36" display-type="long"/> apply.</paragraph>
                 </new-content>
             </replace>
         </amendment>
@@ -2331,7 +2341,7 @@
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote216.div1.para1"/>
             <replace preserve-references="false">
                 <new-content source="bc">
-                    <paragraph xml:id="nbc.divBV2.part9.appendix.appnote216.div1.para1">For the purpose of <ref type="internal" target="nbc.divBV2.part9.sect37.subsect1.art3" display-type="long"/> and <ref type="internal" target="nbc.divBV2.part9.sect37.subsect1.art3" display-type="number"/>, the term "houses" includes detached houses, semi-detached houses, duplexes, triplexes, townhouses, row houses and boarding houses.</paragraph>
+                    <paragraph xml:id="nbc.divBV2.part9.appendix.appnote216.div1.para1">For the purpose of <ref type="internal" target="nbc.divBV2.part9.sect36.subsect1.art3.sent3" display-type="long"/> and <ref type="internal" target="nbc.divBV2.part9.sect36.subsect1.art3.sent6" display-type="number">9.36.1.3.(6)</ref>, the term "houses" includes detached houses, semi-detached houses, duplexes, triplexes, townhouses, row houses and boarding houses.</paragraph>
                 </new-content>
             </replace>
         </amendment>
@@ -2345,7 +2355,7 @@
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote217.para1"/>
             <replace preserve-references="false">
                 <new-content source="bc">
-                    <paragraph xml:id="nbc.divBV2.part9.appendix.appnote217.para1">Examples of buildings and spaces that are exempted from the requirements of <ref type="internal" target="nbc.divBV2.part9.sect37" display-type="long"/> include seasonally heated buildings, storage and parking garages, small service buildings or service rooms and unconditioned spaces in buildings and unconditioned buildings such as storage warehouses. However, note that, where a building envelope assembly of an exempted building is adjacent to a conditioned space, this assembly must meet the requirements of <ref type="internal" target="nbc.divBV2.part9.sect37" display-type="long"/>.</paragraph>
+                    <paragraph xml:id="nbc.divBV2.part9.appendix.appnote217.para1">Examples of buildings and spaces that are exempted from the requirements of <ref type="internal" target="nbc.divBV2.part9.sect36" display-type="long"/> include seasonally heated buildings, storage and parking garages, small service buildings or service rooms and unconditioned spaces in buildings and unconditioned buildings such as storage warehouses. However, note that, where a building envelope assembly of an exempted building is adjacent to a conditioned space, this assembly must meet the requirements of <ref type="internal" target="nbc.divBV2.part9.sect36" display-type="long"/>.</paragraph>
                 </new-content>
             </replace>
         </amendment>
@@ -2359,7 +2369,7 @@
             <target type="canonical-id" id="nbc.divBV2.part9.appendix.appnote236.para1"/>
             <replace preserve-references="false">
                 <new-content source="bc">
-                    <paragraph xml:id="nbc.divBV2.part9.appendix.appnote236.para1">Site-built windows are often installed in custom-built homes or in unique configurations for which manufactured units are not available. <ref type="internal" target="nbc.divBV2.part9.sect7.subsect4.art1" display-type="long"/> requires windows, doors and skylights to conform to either the standards referenced in <ref type="internal" target="nbc.divBV2.part9.sect7.subsect4.art2" display-type="long"/> or to Part 5. Regardless of the compliance path chosen, the requirements of <ref type="internal" target="nbc.divBV2.part9.sect7" display-type="long" pretext="Section"/> and <ref type="internal" target="nbc.divBV2.part9.sect37" display-type="number"/> must also be met. Windows, doors and skylights and other glazed products that comply with Part 5 and are installed in a Part 9 building may use the site-built provisions of <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2.art7.sent3" display-type="long"/> rather than complying with the requirements in <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2.art7.sent1" display-type="long"/>.</paragraph>
+                    <paragraph xml:id="nbc.divBV2.part9.appendix.appnote236.para1">Site-built windows are often installed in custom-built homes or in unique configurations for which manufactured units are not available. <ref type="internal" target="nbc.divBV2.part9.sect7.subsect4.art1" display-type="long"/> requires windows, doors and skylights to conform to either the standards referenced in <ref type="internal" target="nbc.divBV2.part9.sect7.subsect4.art2" display-type="long"/> or to Part 5. Regardless of the compliance path chosen, the requirements of <ref type="internal" target="nbc.divBV2.part9.sect7" display-type="long" pretext="Section"/> and <ref type="internal" target="nbc.divBV2.part9.sect36" display-type="number"/> must also be met. Windows, doors and skylights and other glazed products that comply with Part 5 and are installed in a Part 9 building may use the site-built provisions of <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2.art7.sent3" display-type="long"/> rather than complying with the requirements in <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2.art7.sent1" display-type="long"/>.</paragraph>
                 </new-content>
             </replace>
         </amendment>
@@ -2466,7 +2476,7 @@
                     <application-note xml:id="nbc.divBV2.part9.appendix.appnote295c">
                         <number>9.36.6.2.(2)</number>
                         <title>Term "House"</title>
-                        <paragraph xml:id="nbc.divBV2.part9.appendix.appnote295c.para1">The term "house" is used for consistency and is intended to be applied to both houses and buildings within the scope of <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long"/> and <ref type="internal" target="nbc.divBV2.part9.sect38" display-type="long"/>. Except for houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref>, when a building contains more than one house or suite, the requirements of <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long"/> and <ref type="internal" target="nbc.divBV2.part9.sect38" display-type="long"/> apply to the entire building.</paragraph>
+                        <paragraph xml:id="nbc.divBV2.part9.appendix.appnote295c.para1">The term "house" is used for consistency and is intended to be applied to both houses and buildings within the scope of <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long"/> and <ref type="internal" target="nbc.divBV2.part9.sect37" display-type="long"/>. Except for houses with a <ref type="term" target="bc-scnd-t">secondary suite</ref>, when a building contains more than one house or suite, the requirements of <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6" display-type="long"/> and <ref type="internal" target="nbc.divBV2.part9.sect37" display-type="long"/> apply to the entire building.</paragraph>
                     </application-note>
                 </new-content>
             </insert>
@@ -2501,7 +2511,7 @@
                                 <thead>
                                     <row xml:id="nbc.divBV2.part9.appendix.appnote295d.table1.rowh1">
                                         <entry align="center">Degree-Days Below 18°C</entry>
-                                        <entry align="center">Thermal Energy Demand Intensity, kWh/(m²·year)</entry>
+                                        <entry align="center">Thermal Energy Demand Intensity, kWh/(m<super>2</super>/year)</entry>
                                     </row>
                                     <row xml:id="nbc.divBV2.part9.appendix.appnote295d.table1.rowh2">
                                         <entry align="center"></entry>
