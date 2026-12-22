@@ -768,6 +768,13 @@ const FORMING_PART_RANGE_END_TARGETS = new Set<string>([
   'nbc.divBV2.part9.sect36.subsect2.art8.sent9',
 ]);
 
+const FORMING_PART_TEXT_BY_TABLE_ID: Record<string, string> = {
+  'nbc.divB.part4.sect1.subsect3.art2.table1':
+    'Forming Part of Sentences 4.1.3.2.(2) and (5) to (10), and 4.2.4.1.(3)',
+  'nbc.divB.part4.sect1.subsect3.art2.table2':
+    'Forming Part of Sentences 4.1.3.2.(2), (5) to (8), and (10)',
+};
+
 const NO_FORMING_PART_TABLE_IDS = new Set<string>([
   'nbc.divBV2.part9.appendix.appnote134b.table1',
   'nbc.divBV2.part9.appendix.appnote134c.table1',
@@ -1568,7 +1575,7 @@ export const TableBlock: React.FC<TableBlockProps> = ({
     ? null
     : appnoteFormingPartNumber
       ? `Forming Part of Note ${appnoteFormingPartNumber}`
-      : formatFormingPartText(formingPartEntries);
+      : FORMING_PART_TEXT_BY_TABLE_ID[rawTable.id ?? ''] ?? formatFormingPartText(formingPartEntries);
   const formingPartText = LOWERCASE_FORMING_PART_TABLE_IDS.has(rawTable.id)
     ? formattedFormingPartText?.replace(/^Forming Part/, 'Forming part') ?? null
     : rawTable.id === 'nbc.divBV2.part9.sect36.subsect2.art8.table3'
