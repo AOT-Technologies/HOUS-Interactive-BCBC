@@ -12627,6 +12627,18 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
         <!-- ================================================================== -->
         <!-- Amendment 255: Replace Article 9.33.5.2 Installation Standards   -->
         <!-- Article 9.33.5.2 - Simplify standards and remove regulations ref  -->
+        <amendment id="bc-1123" sequence="254.1"
+                   description="Correct punctuation at Sentence 9.33.4.3.(1)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect33.subsect4.art3.sent1"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Where a single heating system serves a house with a <ref type="term" target="scnd-t">secondary suite</ref>, individual temperature controls shall be provided in each <ref type="term" target="dwllng-n">dwelling unit</ref> served by the system. (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote204" display-type="short">Note A- 9.33.4.3.(1)</ref>.)</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+
         <!-- ================================================================== -->
         <amendment id="bc-255" sequence="255"
                    description="Replace Article 9.33.5.2 to simplify installation standards">
@@ -12634,7 +12646,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divBV2.part9.sect33.subsect5.art2.sent1" number="1">
-                        <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect33.subsect5.art3" display-type="long" pretext="Articles"/><ref type="internal" target="nbc.divBV2.part9.sect33.subsect5.art4" display-type="long" pretext="and"/>, the installation of heating and air-conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform to</text>
+                        <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect33.subsect5.art3" display-type="long" pretext="Articles"/><ref type="internal" target="nbc.divBV2.part9.sect33.subsect5.art4" display-type="long" pretext="and"/>, the installation of heating and air- conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform to</text>
                         <clause xml:id="nbc.divBV2.part9.sect33.subsect5.art2.sent1.clause1" letter="a">
                             <text>the Safety Standards Act and pursuant regulations,</text>
                         </clause>
@@ -12848,6 +12860,18 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
         <!-- ================================================================== -->
         <!-- Amendment 266: Replace note reference with plain text              -->
         <!-- Article 9.33.8.2.(5) - Insulation and Coverings                  -->
+        <amendment id="bc-1124" sequence="265.1"
+                   description="Correct punctuation at Sentence 9.33.8.2.(3)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect33.subsect8.art2.sent3"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect33.subsect8.art2.sent6" display-type="short"/>, where <ref type="term" target="cmbtbl">combustible</ref> insulation is used on piping in a horizontal or <ref type="term" target="vrtcl-rv">vertical service space</ref>, the insulation and coverings on such pipes shall have a <ref type="term" target="flm-prd-">flame- spread rating</ref> throughout the material of not more than</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+
         <!-- ================================================================== -->
         <amendment id="bc-266" sequence="266"
                    description="Replace note reference with plain text in Article 9.33.8.2.(5)">
