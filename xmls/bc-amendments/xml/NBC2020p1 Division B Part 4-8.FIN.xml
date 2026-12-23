@@ -275,7 +275,7 @@
                                  <description>self weight of all cranes positioned for maximum effects,</description>
                               </item>
                               <item>
-                                 <symbol>C7</symbol>
+                                 <symbol>C<sub>7</sub></symbol>
                                  <description>crane bumper impact load,</description>
                               </item>
                               <item>
@@ -329,7 +329,7 @@
             <modify>
                 <element-replace element="entry" position="2">
                     <new-content source="bc">
-                        <entry align="center" valign="middle" rowsep="0">(1.25D<ref type="table-note" target="nbc.divB.part4.sect1.subsect3.art2.table2.note2"/> or 0.9D<ref type="table-note" target="nbc.divB.part4.sect1.subsect3.art2.table2.note3"/>) + C7</entry>
+                        <entry align="center" valign="middle" rowsep="0">(1.25D<ref type="table-note" target="nbc.divB.part4.sect1.subsect3.art2.table2.note2"/> or 0.9D<ref type="table-note" target="nbc.divB.part4.sect1.subsect3.art2.table2.note3"/>) + C<sub>7</sub></entry>
                     </new-content>
                 </element-replace>
             </modify>
