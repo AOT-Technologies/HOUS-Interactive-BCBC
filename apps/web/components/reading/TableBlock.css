@@ -894,12 +894,17 @@
 .table-block[id="nbc.divB.part4.sect1.subsect3.art2.table1"] :is(.table-block__header-cell, .table-block__cell),
 .table-block[id="nbc.divB.part4.sect1.subsect3.art2.table2"] :is(.table-block__header-cell, .table-block__cell),
 .table-block[id="nbc.divBV2.part9.sect6.subsect1.art3.table7"] :is(.table-block__header-cell, .table-block__cell),
+.table-block[id="nbc.divB.appendixC.table1"] :is(.table-block__header-cell, .table-block__cell),
+.table-block[id="nbc.divB.appendixC.table2"] :is(.table-block__header-cell, .table-block__cell),
 .table-block[id="nbc.divB.part4.sect1.subsect3.art4.table1"] :is(.table-block__header-cell, .table-block__cell),
 .table-block[id="nbc.divB.part4.sect1.subsect5.art3.table1"] :is(.table-block__header-cell, .table-block__cell),
 .table-block[id="nbc.divB.part4.sect1.subsect5.art9.table1"] :is(.table-block__header-cell, .table-block__cell),
 .table-block[id="nbc.divB.part4.sect1.subsect5.art11.table1"] :is(.table-block__header-cell, .table-block__cell),
 .table-block[id="nbc.divBV2.part9.sect28.subsect5.art1.table1"] :is(.table-block__header-cell, .table-block__cell) {
   text-align: left;
+}
+.table-block[id="nbc.divB.appendixC.table2"] tr:is([data-row-id$=".row20a"], [data-row-id$=".row20b"], [data-row-id$=".row20c"]) .table-block__cell--first-col {
+  padding-left: 2.5rem;
 }
 .table-block[id="nbc.divB.part4.sect1.subsect8.art18.table1"] .table-block__col:nth-child(1) {
   --table-column-width-rem: 4.8 !important;

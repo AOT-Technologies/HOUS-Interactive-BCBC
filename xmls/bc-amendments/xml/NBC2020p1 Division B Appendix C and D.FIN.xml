@@ -20,6 +20,11 @@
     
     <amendments>
         
+        <amendment id="bc-041" sequence="0.5" description="Delete introduction in Appendix C">
+            <target type="child-element" parent-id="nbc.divB.appendixC" element-name="introduction" position="1"/>
+            <delete/>
+        </amendment>
+
         <!-- ================================================================== -->
         <!-- Amendment 001: Replace "Canada" with "British Columbia" in para 1 -->
         <!-- Appendix C Introduction - First paragraph                         -->
@@ -47,6 +52,12 @@
                         <replace>regionally</replace>
                     </find-replace>
                 </text-change>
+                <text-change xpath-within-target="text()">
+                    <find-replace regex="true">
+                        <find>British\s+Columbia\s+and\s+the\s+British\s+Columbia\s+Building\s+Code\s+can\s+be\s+applied\s+regionally\.</find>
+                        <replace>British Columbia Building Code can be applied regionally</replace>
+                    </find-replace>
+                </text-change>
             </modify>
         </amendment>
         
@@ -60,9 +71,9 @@
             <target type="canonical-id" id="nbc.divB.appendixC.div1.para3"/>
             <modify>
                 <text-change xpath-within-target="text()">
-                    <find-replace>
-                        <find>Canada</find>
-                        <replace>British Columbia</replace>
+                    <find-replace regex="true">
+                        <find>municipalities\s+in\s+Canada</find>
+                        <replace>municipalities in British Columbia</replace>
                     </find-replace>
                 </text-change>
                 <text-change xpath-within-target="text()">
@@ -109,6 +120,15 @@
                 </text-change>
             </modify>
         </amendment>
+
+        <amendment id="bc-042" sequence="4.1" description="Correct content at Appendix C, Snow Loads">
+            <target type="canonical-id" id="nbc.divB.appendixC.div8.para10"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <paragraph xml:id="nbc.divB.appendixC.div8.para10">The ground snow load values, S<sub>s</sub>, were updated for the 2015 edition of the Code using a similar approach to the one used for the ground snow load update in the 1990 edition, which was the basis for the 1992 British Columbia Building Code. The Gumbel extreme value distribution was fitted to the annual maxima of daily snow depth observations made at over 1400 weather stations, which were compiled from 1990 onward—to as recently as 2012 for some stations—to calculate the 50-year return period snow depth. The 50-year ground snow load was then calculated for each weather station by combining the 50-year snow pack depth with the assigned snow pack density. The S<sub>s</sub> values for each location in <ref type="internal" target="nbc.divB.appendixC.table2" display-type="long"/> were compared with the updated weather station values and revised accordingly.</paragraph>
+                </new-content>
+            </replace>
+        </amendment>
         
         <!-- ================================================================== -->
         <!-- Amendment 005: Update rainfall intensity edition year             -->
@@ -127,6 +147,15 @@
                 </text-change>
             </modify>
         </amendment>
+
+        <amendment id="bc-043" sequence="5.1" description="Correct content at Appendix C, Rainfall Intensity">
+            <target type="canonical-id" id="nbc.divB.appendixC.div11.para2"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <paragraph xml:id="nbc.divB.appendixC.div11.para2">In Canada, it has been customary to use the 15-minute rainfall that will probably be exceeded on an average of once in 10 years. The concentration time for small roofs is much less than <measurement units="metric">15 minutes</measurement> and hence the design intensity will be exceeded more frequently than once in 10 years. The safety factors in Book II (Plumbing Systems) of this Code will probably reduce the frequency to a reasonable value and, in addition, the occasional failure of a roof drainage system will not be particularly serious in most cases.</paragraph>
+                </new-content>
+            </replace>
+        </amendment>
         
         <!-- ================================================================== -->
         <!-- Amendment 006: Update wind velocity pressures edition year        -->
@@ -140,7 +169,7 @@
                 <text-change xpath-within-target="text()">
                     <find-replace>
                         <find>2010 edition</find>
-                        <replace>2012 edition</replace>
+                        <replace>20102 edition</replace>
                     </find-replace>
                 </text-change>
             </modify>
@@ -164,7 +193,7 @@
                 <text-change xpath-within-target="text()">
                     <find-replace>
                         <find>previous update for the 2010 edition</find>
-                        <replace>previous update for the 2012 edition</replace>
+                        <replace>previous update for the 20102 edition</replace>
                     </find-replace>
                 </text-change>
             </modify>
@@ -182,7 +211,7 @@
                 <new-content source="bc">
                     <paragraph xml:id="nbc.divB.appendixC.div18.para11">The 1-in-50 hourly
                         wind speeds, after adjusting for roughness to represent open exposure,
-                        were mapped and compared to the <ref type="standard" target="bcbc2018" standardId="bcbc2018"/> values for the locations in <ref type="internal"
+                        were mapped and compared to the BCBC 2018 values for the locations in <ref type="internal"
                                                                                                                                                         target="nbc.divB.appendixC.table2"
                                                                                                                                                         display-type="long"/>. This updating procedure resulted in small changes
                         to the 1-in-50 reference wind velocity pressures for <measurement units="metric">some locations</measurement>. </paragraph>
@@ -206,6 +235,24 @@
                     </find-replace>
                 </text-change>
             </modify>
+        </amendment>
+
+        <amendment id="bc-044" sequence="10.1" description="Correct formatting at Table C-1 row1">
+            <target type="canonical-id" id="nbc.divB.appendixC.table1.row1"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.appendixC.table1.row1">
+                        <entry align="center" valign="middle" colsep="0" rowsep="1">q<lb/>kPa</entry>
+                        <entry align="center" valign="middle" rowsep="1">V<lb/>m/s</entry>
+                        <entry align="center" valign="middle" colsep="0" rowsep="1">q<lb/>kPa</entry>
+                        <entry align="center" valign="middle" rowsep="1">V<lb/>m/s</entry>
+                        <entry align="center" valign="middle" colsep="0" rowsep="1">q<lb/>kPa</entry>
+                        <entry align="center" valign="middle" rowsep="1">V<lb/>m/s</entry>
+                        <entry align="center" valign="middle" colsep="0" rowsep="1">q<lb/>kPa</entry>
+                        <entry align="center" valign="middle" rowsep="1">V<lb/>m/s</entry>
+                    </row>
+                </new-content>
+            </replace>
         </amendment>
         
         <!-- ================================================================== -->
@@ -426,9 +473,9 @@
                         <item xml:id="nbc.divB.appendixC.div20.list2.item2">Select "Site Class (X<sub>s</sub>)" as the site designation.</item>
                         <item xml:id="nbc.divB.appendixC.div20.list2.item3">Select the appropriate Site Class (A, B, C, D or E).</item>
                         <item xml:id="nbc.divB.appendixC.div20.list2.item4">Enter the latitude and longitude of the site’s location manually, or determine the latitude and longitude from an address or current location.</item>
-                        <item xml:id="nbc.divB.appendixC.div20.list2.item5">Click "Obtain Seismic Hazard Values." The following values are needed to determine S<sub>max</sub>: S<sub>a</sub>(0.2,XS) and S<sub>a</sub>(0.5,XS).</item>
+                        <item xml:id="nbc.divB.appendixC.div20.list2.item5">Click "Obtain Seismic Hazard Values." The following values are needed to determine S<sub>max</sub>: S<sub>a</sub>(0.2,X<sub>S</sub>) and S<sub>a</sub>(0.5,X<sub>S</sub>).</item>
                         <item xml:id="nbc.divB.appendixC.div20.list2.item6">Determine S(0.2,X<sub>S</sub>) in accordance with <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art4.sent6" display-type="long"/>:
-                            S(0.2,X<sub>S</sub>) = S<sub>a</sub>(0.2,XS) or S<sub>a</sub>(0.5,XS), whichever is greater</item>
+                            S(0.2,X<sub>S</sub>) = S<sub>a</sub>(0.2,X<sub>S</sub>) or S<sub>a</sub>(0.5,X<sub>S</sub>), whichever is greater</item>
                         <item xml:id="nbc.divB.appendixC.div20.list2.item7">Determine S(0.5,X<sub>S</sub>) in accordance with <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art4.sent6" display-type="long"/>:
                             S(0.5,X<sub>S</sub>) = Sa(0.5,X<sub>S</sub>)</item>
                         <item xml:id="nbc.divB.appendixC.div20.list2.item8">Determine Smax:
@@ -452,9 +499,9 @@
                 <new-content source="bc">
                     <paragraph xml:id="nbc.divB.appendixC.div22.para0"><emphasis style="bold">Example</emphasis></paragraph>
                     <paragraph xml:id="nbc.divB.appendixC.div22.para1">Consider a site in Strathmore, Alberta, a location not listed in Table C-3. The latitude and longitude of Strathmore are 51.04040 and −113.40205, respectively. In this example, the Site Class is determined by a geotechnical investigation to be Site Class C.</paragraph>
-                    <paragraph xml:id="nbc.divB.appendixC.div22.para2">Using the 2020 National Building Code of Canada Seismic Hazard Tool (Step 1), select "Site Class (X<sub>S</sub>)" as the site designation (Step 2). Select "C" as the Site Class (Step 3). Under "Location," enter the latitude, 51.04040, and longitude, −113.40205, and then click "Set coordinates" (Step 4). Click "Obtain Seismic Hazard Values" to obtain the values for S<sub>a</sub>(0.2,XC) and S<sub>a</sub>(0.5,XC), which are 0.191 and 0.125, respectively (Step 5).</paragraph>
+                    <paragraph xml:id="nbc.divB.appendixC.div22.para2">Using the 2020 National Building Code of Canada Seismic Hazard Tool (Step 1), select "Site Class (X<sub>S</sub>)" as the site designation (Step 2). Select "C" as the Site Class (Step 3). Under "Location," enter the latitude, 51.04040, and longitude, −113.40205, and then click "Set coordinates" (Step 4). Click "Obtain Seismic Hazard Values" to obtain the values for S<sub>a</sub>(0.2,X<sub>C</sub>) and S<sub>a</sub>(0.5,X<sub>C</sub>), which are 0.191 and 0.125, respectively (Step 5).</paragraph>
                     <paragraph xml:id="nbc.divB.appendixC.div22.para3">Next, determine S(0.2,X<sub>C</sub>) as follows (Step 6):</paragraph>
-                    <paragraph xml:id="nbc.divB.appendixC.div22.para4">S(0.2,X<sub>C</sub>) = S<sub>a</sub>(0.2,XC) or S<sub>a</sub>(0.5,XC), whichever is greater</paragraph>
+                    <paragraph xml:id="nbc.divB.appendixC.div22.para4">S(0.2,X<sub>C</sub>) = S<sub>a</sub>(0.2,X<sub>C</sub>) or S<sub>a</sub>(0.5,X<sub>C</sub>), whichever is greater</paragraph>
                     <paragraph xml:id="nbc.divB.appendixC.div22.para5">S(0.2,X<sub>C</sub>) = 0.191 or 0.125, whichever is greater</paragraph>
                     <paragraph xml:id="nbc.divB.appendixC.div22.para6">S(0.2,X<sub>C</sub>) = 0.191</paragraph>
                     <paragraph xml:id="nbc.divB.appendixC.div22.para7">Now, determine S(0.5,X<sub>C</sub>) as follows (Step 7):</paragraph>
