@@ -1355,7 +1355,7 @@
 
     <xsl:template match="revision" mode="bc-to-canonical">
         <revision>
-            <xsl:copy-of select="@seq | @type | @effective-date | @id | @status"/>
+            <xsl:copy-of select="@seq | @type | @effective-date | @id | @status | @number"/>
             <xsl:apply-templates select="content | change-summary | note" mode="bc-to-canonical"/>
         </revision>
     </xsl:template>
