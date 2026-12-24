@@ -761,6 +761,12 @@ function formatInternalReference(referenceId: string, format?: InternalRefFormat
         : `Sentence ${baseNumber}.(${paragraph}).`;
     }
 
+    if (appendixLetter && !appendixSection && !subsection && !article && (table || figure)) {
+      const appendixLevelNumber = `${appendixLetter}-${table || figure}`;
+      if (isShortNumeric) return appendixLevelNumber;
+      return table ? `Table ${appendixLevelNumber}` : `Figure ${appendixLevelNumber}`;
+    }
+
     if (table) {
       // Appendix tables are always suffixed with a letter: table1 → -A,
       // table2 → -B, etc. This matches the BC Building Code convention

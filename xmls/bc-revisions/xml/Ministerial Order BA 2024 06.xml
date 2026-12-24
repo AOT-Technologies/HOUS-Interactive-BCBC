@@ -3794,7 +3794,7 @@
                 >
                 <content>
                   <text
-                    >For the purposes of compliance with the standard referenced in Clause 9.7.4.2.(1)(b), windows, doors and their components in a building of no more than <measurement units="metric">10 m</measurement> in height, measured from <ref type="term" target="grade">grade</ref>, may conform to the design pressure values in Table C-2 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA/WDMA/CSA 101/I.S.2/A440, North American Fenestration Standard/Specification for Windows, Doors, and Skylights.”</text>
+                    >For the purposes of compliance with the standard referenced in <ref type="internal" target="nbc.divBV2.part9.sect7.subsect4.art2.sent1.clause2" display-type="long"/>, windows, doors and their components in a building of no more than <measurement units="metric">10 m</measurement> in height, measured from <ref type="term" target="grade">grade</ref>, may conform to the design pressure values in Table C-2 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA/WDMA/CSA 101/I.S.2/A440, North American Fenestration Standard/Specification for Windows, Doors, and Skylights.”</text>
                 </content>
                 <change-summary
                   >Amended Sentence 9.7.4.3.(1) by striking out ', performance grade and water resistance' and striking out 'Table C-5' and substituting 'Table C-2'</change-summary>
@@ -3868,7 +3868,7 @@
                     xml:id="nbc.divBV2.part9.sect7.subsect5.art2.sent2.seealso"
                     >(See <ref
                       type="internal"
-                      target="en001211"
+                      target="nbc.divBV2.part9.appendix.appnote24"
                       vendor-target="en001211"
                       display-type="short"
                       />.)</see-also>
@@ -5985,52 +5985,7 @@ Spaces within Buildings
                 >
                 <content>
                   <text
-                    >The installation of boilers, including provisions for mounting, clearances and air supply, shall conform to</text>
-                  <clause
-                    xml:id="nbc.divBV2.part9.sect33.subsect5.art3.sent2.clause1"
-                    letter="a"
-                    >
-                    <text
-                      >the Safety Standards Act and pursuant regulations,</text>
-                  </clause>
-                  <clause
-                    xml:id="nbc.divBV2.part9.sect33.subsect5.art3.sent2.clause2"
-                    letter="b"
-                    >
-                    <text>reserved,</text>
-                  </clause>
-                  <clause
-                    xml:id="nbc.divBV2.part9.sect33.subsect5.art3.sent2.clause3"
-                    letter="c"
-                    >
-                    <text><ref
-                        type="standard"
-                        target="csab139"
-                        standardId="csab139"
-                        />, "Installation code for oil-burning equipment,"</text>
-                  </clause>
-                  <clause
-                    xml:id="nbc.divBV2.part9.sect33.subsect5.art3.sent2.clause4"
-                    letter="d"
-                    >
-                    <text>reserved,</text>
-                  </clause>
-                  <clause
-                    xml:id="nbc.divBV2.part9.sect33.subsect5.art3.sent2.clause5"
-                    letter="e"
-                    >
-                    <text><ref
-                        type="standard"
-                        target="csab365"
-                        standardId="csab365"
-                        />, "Installation Code for Solid-Fuel-Burning Appliances and Equipment," or</text>
-                  </clause>
-                  <clause
-                    xml:id="nbc.divBV2.part9.sect33.subsect5.art3.sent2.clause6"
-                    letter="f"
-                    >
-                    <text>a combination thereof.</text>
-                  </clause>
+                    >For the purposes of <ref type="internal" target="nbc.divBV2.part9.sect33.subsect5.art3.sent1" display-type="short"/>, solid-fuel-burning boilers that are approved for use under section 10 of the Safety Standards Act satisfy section 4.1 of CAN/CSA-B365 “Installation Code for Solid-Fuel-Burning Appliances and Equipment.” (See also Subclause 9.33.5.2.(1)(a)(ii).)</text>
                 </content>
                 <change-summary
                   >Struck out 'boiler appliances' and substituted 'boilers'</change-summary>
@@ -8466,11 +8421,8 @@ Spaces within Buildings
                 <content>As a result of the updating procedure, the 1-in-50 reference
                   wind velocity pressures remained unchanged for most of
                   the locations listed in <ref type="internal"
-                                               target="nbc.divB.appendixC.table1"
-                                               display-type="long"/>. However, the reference wind velocity pressures for some locations were
-                  revised to reflect the availability of additional wind data. The reference wind velocity pressures for
-                  locations in British Columbia were revised to reflect the availability of additional wind data and the
-                  use of a different extreme value distribution.</content>
+                                               target="nbc.divB.appendixC.table2"
+                                               display-type="long"/>; both increases and decreases were noted for the remaining locations. Many of the decreases resulted from the fact that anemometers at most of the stations used in the previous analysis were installed on lighthouses, airport hangers and other structures. Wind speeds on the tops of buildings are often much higher compared to those registered by a standard 10 m tower. Eliminating anemometer data recorded on the tops of buildings from the analysis resulted in lower values at several locations.</content>
                 <change-summary>Struck out "for the 2010 edition of the Code"</change-summary>
                 <note>Ministerial Order BA 2024 06</note>
               </revision>
