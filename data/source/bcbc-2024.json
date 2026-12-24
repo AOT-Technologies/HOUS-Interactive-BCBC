@@ -2,7 +2,7 @@
  { "document_type" : "bc_building_code",
   "version" : "2020",
   "canonical_version" : "1.0",
-  "generated_timestamp" : "2026-12-22T16:01:34.0192231+05:30",
+  "generated_timestamp" : "2026-12-24T10:51:35.3552974+05:30",
   "metadata" : 
   { "title" : "National Building Code of Canada 2020",
    "subtitle" : "Volume 1",
@@ -131074,7 +131074,7 @@
                    { "symbol" : "C_{d}",
                     "description" : "self weight of all cranes positioned for maximum effects," },
                    
-                   { "symbol" : "C7",
+                   { "symbol" : "C_{7}",
                     "description" : "crane bumper impact load," },
                    
                    { "symbol" : "P",
@@ -131855,7 +131855,7 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "(1.25D [REF:table-note:nbc.divB.part4.sect1.subsect3.art2.table2.note2] or 0.9D [REF:table-note:nbc.divB.part4.sect1.subsect3.art2.table2.note3] ) + C7" } ],
+                       "value" : "(1.25D [REF:table-note:nbc.divB.part4.sect1.subsect3.art2.table2.note2] or 0.9D [REF:table-note:nbc.divB.part4.sect1.subsect3.art2.table2.note3] ) + C_{7}" } ],
                      "align" : "center",
                      "valign" : "middle",
                      "rowsep" : "0" },
@@ -184669,7 +184669,6 @@
         "letter" : "C",
         "number" : "3",
         "title" : "Climatic and Seismic Information for Building Design in Canada",
-        "introduction" : "This information is included for explanatory purposes only and does not form part of the requirements.",
         "sections" : 
         [ 
          { "id" : "nbc.divB.appendixC.div1",
@@ -184679,7 +184678,7 @@
           [ 
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div1.para1",
-            "content" : "The great diversity of climate in British Columbia has a considerable effect on the performance of buildings; consequently, building design must reflect this diversity. This Appendix briefly describes how climatic design values are computed and provides recommended design data for a number of cities, towns, and lesser populated locations. Through the use of such data, appropriate allowances can be made for climate variations in different localities of British Columbia and the British Columbia Building Code can be applied regionally." },
+            "content" : "The great diversity of climate in British Columbia has a considerable effect on the performance of buildings; consequently, building design must reflect this diversity. This Appendix briefly describes how climatic design values are computed and provides recommended design data for a number of cities, towns, and lesser populated locations. Through the use of such data, appropriate allowances can be made for climate variations in different localities of British Columbia Building Code can be applied regionally" },
            
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div1.para2",
@@ -184687,7 +184686,7 @@
            
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div1.para3",
-            "content" : "As it is not practical to list values for all municipalities in British Columbia, recommended climatic design values for locations not listed can be obtained by e-mail from the Engineering Climate Services Unit of Environment and Climate Change British Columbia at scg-ecs@ec.gc.ca. It should be noted, however, that these recommended values may differ from the legal requirements set by local government building authorities." },
+            "content" : "As it is not practical to list values for all municipalities in British Columbia, recommended climatic design values for locations not listed can be obtained by e-mail from the Engineering Climate Services Unit of Environment and Climate Change Canada at scg-ecs@ec.gc.ca. It should be noted, however, that these recommended values may differ from the legal requirements set by local government building authorities." },
            
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div1.para4",
@@ -184871,7 +184870,7 @@
            
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div8.para10",
-            "content" : "The ground snow load values, S_{s}, were updated for the 2015 edition of the Code using a similar approach to the one used for the ground snow load update in the 1990 edition, which was the basis for the 1992 British Columbia Building Code. The Gumbel extreme value distribution was fitted to the annual maxima of daily snow depth observations made at over 1400 weather stations, which were compiled from 1990 onward—to as recently as 2012 for some stations—to calculate the 50-year return period snow depth. The 50-year ground snow load was then calculated for each weather station by combining the 50-year snow pack depth with the assigned snow pack density. The S_{s} values for each location in [REF:internal:nbc.divB.appendixC.table2:long] were compared with the updated weather station values and revised accordingly. As a result, S_{s} values remain unchanged for about 84% of the locations, have increased for 11% of the locations, and have decreased for 4% of the locations. The greatest proportion of increases was for locations in the Yukon, Northwest Territories, and Nunavut." } ] },
+            "content" : "The ground snow load values, S_{s}, were updated for the 2015 edition of the Code using a similar approach to the one used for the ground snow load update in the 1990 edition, which was the basis for the 1992 British Columbia Building Code. The Gumbel extreme value distribution was fitted to the annual maxima of daily snow depth observations made at over 1400 weather stations, which were compiled from 1990 onward—to as recently as 2012 for some stations—to calculate the 50-year return period snow depth. The 50-year ground snow load was then calculated for each weather station by combining the 50-year snow pack depth with the assigned snow pack density. The S_{s} values for each location in [REF:internal:nbc.divB.appendixC.table2:long] were compared with the updated weather station values and revised accordingly." } ] },
          
          { "id" : "nbc.divB.appendixC.div9",
           "type" : "note_division",
@@ -184906,7 +184905,7 @@
            
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div11.para2",
-            "content" : "In Canada, it has been customary to use the 15-minute rainfall that will probably be exceeded on an average of once in 10 years. The concentration time for small roofs is much less than 15 minutes and hence the design intensity will be exceeded more frequently than once in 10 years. The safety factors in the NPC will probably reduce the frequency to a reasonable value and, in addition, the occasional failure of a roof drainage system will not be particularly serious in most cases." },
+            "content" : "In Canada, it has been customary to use the 15-minute rainfall that will probably be exceeded on an average of once in 10 years. The concentration time for small roofs is much less than 15 minutes and hence the design intensity will be exceeded more frequently than once in 10 years. The safety factors in Book II (Plumbing Systems) of this Code will probably reduce the frequency to a reasonable value and, in addition, the occasional failure of a roof drainage system will not be particularly serious in most cases." },
            
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div11.para3",
@@ -185049,7 +185048,7 @@
            
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div18.para5",
-            "content" : "The reference wind velocity pressures were reviewed and updated for the 2012 edition of the Code. The primary data set used for the analysis comprised wind records compiled from about 135 stations with hourly averaged wind speeds and from 465 stations with aviation (one- or two-minute average) speeds or surface weather (ten-minute average) speeds observed once per hour at the top of the hour; the periods of record used ranged from 10 to 54 years. In addition, peak wind gust records from 400 stations with periods of record ranging from 10 to 43 years were used. Peak wind gusts (gust durations of approximately 3 to 7 seconds) were used to supplement the primary once-per-hour observations in the analysis." },
+            "content" : "The reference wind velocity pressures were reviewed and updated for the 20102 edition of the Code. The primary data set used for the analysis comprised wind records compiled from about 135 stations with hourly averaged wind speeds and from 465 stations with aviation (one- or two-minute average) speeds or surface weather (ten-minute average) speeds observed once per hour at the top of the hour; the periods of record used ranged from 10 to 54 years. In addition, peak wind gust records from 400 stations with periods of record ranging from 10 to 43 years were used. Peak wind gusts (gust durations of approximately 3 to 7 seconds) were used to supplement the primary once-per-hour observations in the analysis." },
            
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div18.para6",
@@ -185074,7 +185073,7 @@
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div18.para9",
             "revised" : true,
-            "content" : "As a result of the updating procedure, the 1-in-50 reference wind velocity pressures remained unchanged for most of the locations listed in [REF:internal:nbc.divB.appendixC.table1:long] . However, the reference wind velocity pressures for some locations were revised to reflect the availability of additional wind data. The reference wind velocity pressures for locations in British Columbia were revised to reflect the availability of additional wind data and the use of a different extreme value distribution.",
+            "content" : "As a result of the updating procedure, the 1-in-50 reference wind velocity pressures remained unchanged for most of the locations listed in [REF:internal:nbc.divB.appendixC.table2:long] ; both increases and decreases were noted for the remaining locations. Many of the decreases resulted from the fact that anemometers at most of the stations used in the previous analysis were installed on lighthouses, airport hangers and other structures. Wind speeds on the tops of buildings are often much higher compared to those registered by a standard 10 m tower. Eliminating anemometer data recorded on the tops of buildings from the analysis resulted in lower values at several locations.",
             "revisions" : 
             [ 
              { "type" : "original",
@@ -185087,17 +185086,17 @@
               "sequence" : 1,
               "effective_date" : "2025-06-16",
               "status" : "current",
-              "content" : "As a result of the updating procedure, the 1-in-50 reference wind velocity pressures remained unchanged for most of the locations listed in [REF:internal:nbc.divB.appendixC.table1:long] . However, the reference wind velocity pressures for some locations were revised to reflect the availability of additional wind data. The reference wind velocity pressures for locations in British Columbia were revised to reflect the availability of additional wind data and the use of a different extreme value distribution.",
+              "content" : "As a result of the updating procedure, the 1-in-50 reference wind velocity pressures remained unchanged for most of the locations listed in [REF:internal:nbc.divB.appendixC.table2:long] ; both increases and decreases were noted for the remaining locations. Many of the decreases resulted from the fact that anemometers at most of the stations used in the previous analysis were installed on lighthouses, airport hangers and other structures. Wind speeds on the tops of buildings are often much higher compared to those registered by a standard 10 m tower. Eliminating anemometer data recorded on the tops of buildings from the analysis resulted in lower values at several locations.",
               "change_summary" : "Struck out \"for the 2010 edition of the Code\"",
               "note" : "Ministerial Order BA 2024 06" } ] },
            
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div18.para10",
-            "content" : "For the 2023 edition of the Code, the reference wind velocity pressures were updated to reflect the new data collected in the approximately 10 years since the previous update for the 2012 edition. Only data collected at stations with a period of record of at least 20 years were used in the analysis. As a result, the data set comprised wind records from 368 hourly and 222 daily peak wind gust stations with periods of record ranging from 20 to 65 years. The annual maximum wind speed data were fitted to the Gumbel distribution." },
+            "content" : "For the 2023 edition of the Code, the reference wind velocity pressures were updated to reflect the new data collected in the approximately 10 years since the previous update for the 20102 edition. Only data collected at stations with a period of record of at least 20 years were used in the analysis. As a result, the data set comprised wind records from 368 hourly and 222 daily peak wind gust stations with periods of record ranging from 20 to 65 years. The annual maximum wind speed data were fitted to the Gumbel distribution." },
            
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div18.para11",
-            "content" : "The 1-in-50 hourly wind speeds, after adjusting for roughness to represent open exposure, were mapped and compared to the [REF:standard:bcbc2018] values for the locations in [REF:internal:nbc.divB.appendixC.table2:long] . This updating procedure resulted in small changes to the 1-in-50 reference wind velocity pressures for some locations." },
+            "content" : "The 1-in-50 hourly wind speeds, after adjusting for roughness to represent open exposure, were mapped and compared to the BCBC 2018 values for the locations in [REF:internal:nbc.divB.appendixC.table2:long] . This updating procedure resulted in small changes to the 1-in-50 reference wind velocity pressures for some locations." },
            
            { "type" : "paragraph",
             "id" : "nbc.divB.appendixC.div18.para12",
@@ -185166,7 +185165,7 @@
               { "content" : 
                [ 
                 { "type" : "text",
-                 "value" : "q kPa" } ],
+                 "value" : "q\nkPa" } ],
                "align" : "center",
                "valign" : "middle",
                "colsep" : "0",
@@ -185175,7 +185174,7 @@
               { "content" : 
                [ 
                 { "type" : "text",
-                 "value" : "V m\/s" } ],
+                 "value" : "V\nm\/s" } ],
                "align" : "center",
                "valign" : "middle",
                "rowsep" : "1" },
@@ -185183,24 +185182,7 @@
               { "content" : 
                [ 
                 { "type" : "text",
-                 "value" : "q kPa" } ],
-               "align" : "center",
-               "valign" : "middle",
-               "colsep" : "0",
-               "rowsep" : "1" },
-              
-              { "content" : 
-               [ 
-                { "type" : "text",
-                 "value" : "V m\/s" } ],
-               "align" : "center",
-               "valign" : "middle",
-               "rowsep" : "1" },
-              
-              { "content" : 
-               [ 
-                { "type" : "text",
-                 "value" : "q kPa" } ],
+                 "value" : "q\nkPa" } ],
                "align" : "center",
                "valign" : "middle",
                "colsep" : "0",
@@ -185209,7 +185191,7 @@
               { "content" : 
                [ 
                 { "type" : "text",
-                 "value" : "V m\/s" } ],
+                 "value" : "V\nm\/s" } ],
                "align" : "center",
                "valign" : "middle",
                "rowsep" : "1" },
@@ -185217,7 +185199,7 @@
               { "content" : 
                [ 
                 { "type" : "text",
-                 "value" : "q kPa" } ],
+                 "value" : "q\nkPa" } ],
                "align" : "center",
                "valign" : "middle",
                "colsep" : "0",
@@ -185226,7 +185208,24 @@
               { "content" : 
                [ 
                 { "type" : "text",
-                 "value" : "V m\/s" } ],
+                 "value" : "V\nm\/s" } ],
+               "align" : "center",
+               "valign" : "middle",
+               "rowsep" : "1" },
+              
+              { "content" : 
+               [ 
+                { "type" : "text",
+                 "value" : "q\nkPa" } ],
+               "align" : "center",
+               "valign" : "middle",
+               "colsep" : "0",
+               "rowsep" : "1" },
+              
+              { "content" : 
+               [ 
+                { "type" : "text",
+                 "value" : "V\nm\/s" } ],
                "align" : "center",
                "valign" : "middle",
                "rowsep" : "1" } ] } ],
@@ -200369,10 +200368,10 @@
               "content" : "Enter the latitude and longitude of the site’s location manually, or determine the latitude and longitude from an address or current location." },
              
              { "id" : "nbc.divB.appendixC.div20.list2.item5",
-              "content" : "Click “Obtain Seismic Hazard Values.” The following values are needed to determine S_{max}: S_{a}(0.2,XS) and S_{a}(0.5,XS)." },
+              "content" : "Click “Obtain Seismic Hazard Values.” The following values are needed to determine S_{max}: S_{a}(0.2,X_{S}) and S_{a}(0.5,X_{S})." },
              
              { "id" : "nbc.divB.appendixC.div20.list2.item6",
-              "content" : "Determine S(0.2,X_{S}) in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent6:long] : S(0.2,X_{S}) = S_{a}(0.2,XS) or S_{a}(0.5,XS), whichever is greater" },
+              "content" : "Determine S(0.2,X_{S}) in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent6:long] : S(0.2,X_{S}) = S_{a}(0.2,X_{S}) or S_{a}(0.5,X_{S}), whichever is greater" },
              
              { "id" : "nbc.divB.appendixC.div20.list2.item7",
               "content" : "Determine S(0.5,X_{S}) in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent6:long] : S(0.5,X_{S}) = Sa(0.5,X_{S})" },
@@ -200397,7 +200396,7 @@
          
          { "type" : "paragraph",
           "id" : "nbc.divB.appendixC.div22.para2",
-          "content" : "Using the 2020 National Building Code of Canada Seismic Hazard Tool (Step 1), select “Site Class (X_{S})” as the site designation (Step 2). Select “C” as the Site Class (Step 3). Under “Location,” enter the latitude, 51.04040, and longitude, −113.40205, and then click “Set coordinates” (Step 4). Click “Obtain Seismic Hazard Values” to obtain the values for S_{a}(0.2,XC) and S_{a}(0.5,XC), which are 0.191 and 0.125, respectively (Step 5)." },
+          "content" : "Using the 2020 National Building Code of Canada Seismic Hazard Tool (Step 1), select “Site Class (X_{S})” as the site designation (Step 2). Select “C” as the Site Class (Step 3). Under “Location,” enter the latitude, 51.04040, and longitude, −113.40205, and then click “Set coordinates” (Step 4). Click “Obtain Seismic Hazard Values” to obtain the values for S_{a}(0.2,X_{C}) and S_{a}(0.5,X_{C}), which are 0.191 and 0.125, respectively (Step 5)." },
          
          { "type" : "paragraph",
           "id" : "nbc.divB.appendixC.div22.para3",
@@ -200405,7 +200404,7 @@
          
          { "type" : "paragraph",
           "id" : "nbc.divB.appendixC.div22.para4",
-          "content" : "S(0.2,X_{C}) = S_{a}(0.2,XC) or S_{a}(0.5,XC), whichever is greater" },
+          "content" : "S(0.2,X_{C}) = S_{a}(0.2,X_{C}) or S_{a}(0.5,X_{C}), whichever is greater" },
          
          { "type" : "paragraph",
           "id" : "nbc.divB.appendixC.div22.para5",
@@ -272070,7 +272069,7 @@
                 "type" : "sentence",
                 "number" : 1,
                 "source" : "bc",
-                "text" : "Except as provided in Sentence (2) and unless otherwise indicated, the value of the seismic design parameter, S_{max}, at a location listed in Table C-3 of Appendix C shall be taken as S_{max} for unknown Site Class. (See Note A-9.4.2.5.(1).)" },
+                "text" : "Except as provided in Sentence (2) and unless otherwise indicated, the value of the seismic design parameter, S_{max}, at a location listed in Table C-3 of Appendix C shall be taken as S_{max} for unknown Site Class. (See [REF:internal:nbc.divBV2.part9.appendix.appnote12a1:short] .)" },
                
                { "id" : "nbc.divBV2.part9.sect4.subsect2.art5.sent2",
                 "type" : "sentence",
@@ -272082,7 +272081,7 @@
                 [ 
                  { "type" : "original",
                   "effective_date" : "2024-03-08",
-                  "text" : "Where the Site Class is determined in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent3:long] , the value of the seismic design parameter, S_{max}, at a location listed in Table C-3 of Appendix C, is permitted to be taken as S_{max} for the value for the determined Site Class. (See  Note [REF:internal:nbc.divBV2.part9.appendix.appnote12b:short:A-9.4.2.5.(2)] .)" },
+                  "text" : "Where the Site Class is determined in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent3:long] , the value of the seismic design parameter, S_{max}, at a location listed in Table C-3 of Appendix C, is permitted to be taken as S_{max} for the value for the determined Site Class. (See [REF:internal:nbc.divBV2.part9.appendix.appnote12b:short] .)" },
                  
                  { "type" : "revision",
                   "revision_type" : "amendment",
@@ -273639,7 +273638,7 @@
                 "see_also" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect6.subsect1.art1.sent1.seealso",
-                  "content" : "(See Note A-9.6.1.1.(1).)" } ] } ] },
+                  "content" : "(See [REF:internal:nbc.divBV2.part9.appendix.appnote17a:short] .)" } ] } ] },
              
              { "id" : "nbc.divBV2.part9.sect6.subsect1.art2",
               "type" : "article",
@@ -274345,7 +274344,7 @@
                 "type" : "sentence",
                 "number" : 3,
                 "source" : "bc",
-                "text" : "Windows, doors and skylights with or without storm doors or sash that are installed in portions of [REF:term:bldng:buildings] where the intended use of the interior space will result in high moisture generation shall be designed in conformance with Section 5.3. (See Note A-9.25.5.2.)" },
+                "text" : "Windows, doors and skylights with or without storm doors or sash that are installed in portions of [REF:term:bldng:buildings] where the intended use of the interior space will result in high moisture generation shall be designed in conformance with [REF:internal:nbc.divB.part5.sect3:long] . (See [REF:internal:nbc.divBV2.part9.appendix.appnote155:short] .)" },
                
                { "id" : "nbc.divBV2.part9.sect7.subsect3.art3.sent4",
                 "type" : "sentence",
@@ -274378,7 +274377,7 @@
                   "type" : "clause",
                   "letter" : "a",
                   "source" : "bc",
-                  "text" : "Article 9.7.4.2., or" },
+                  "text" : "[REF:internal:nbc.divBV2.part9.sect7.subsect4.art2:long] , or" },
                  
                  { "id" : "nbc.divBV2.part9.sect7.subsect4.art1.sent1.clause2",
                   "type" : "clause",
@@ -274435,7 +274434,7 @@
                   "type" : "sentence",
                   "number" : 1,
                   "source" : "bc",
-                  "text" : "Except as permitted by Sentence (2) and Article 9.7.4.3., windows, doors and skylights and their components shall conform to",
+                  "text" : "Except as permitted by Sentence (2) and [REF:internal:nbc.divBV2.part9.sect7.subsect4.art3:long] , windows, doors and skylights and their components shall conform to",
                   "clauses" : 
                   [ 
                    { "id" : "nbc.divBV2.part9.sect7.subsect4.art2.sent1.clause1",
@@ -274452,7 +274451,7 @@
                   "see_also" : 
                   [ 
                    { "id" : "nbc.divBV2.part9.sect7.subsect4.art2.sent1.seealso",
-                    "content" : "(See Note A-9.7.4.2.(1).)" } ] },
+                    "content" : "(See [REF:internal:nbc.divBV2.part9.appendix.appnote22:short] .)" } ] },
                  
                  { "id" : "nbc.divBV2.part9.sect7.subsect4.art2.sent2",
                   "type" : "sentence",
@@ -274471,13 +274470,13 @@
                     "type" : "clause",
                     "letter" : "b",
                     "source" : "bc",
-                    "text" : "is designed with a clear width, a clear and level space, a door-opening device and a door closer in conformance with Subsection 3.8.3. (see Article 3.8.3.6.), or" },
+                    "text" : "is designed with a clear width, a clear and level space, a door-opening device and a door closer in conformance with [REF:internal:nbc.divB.part3.sect8.subsect3:long] (see [REF:internal:nbc.divB.part3.sect8.subsect3.art6:long] ), or" },
                    
                    { "id" : "nbc.divBV2.part9.sect7.subsect4.art2.sent2.clause3",
                     "type" : "clause",
                     "letter" : "c",
                     "source" : "bc",
-                    "text" : "meets the criteria in Sentence 9.27.3.8.(3) such that flashing would not be required." } ] } ] },
+                    "text" : "meets the criteria in [REF:internal:nbc.divBV2.part9.sect27.subsect3.art8.sent3:long] such that flashing would not be required." } ] } ] },
                
                { "type" : "revision",
                 "revision_type" : "amendment",
@@ -274527,12 +274526,12 @@
                 "number" : 1,
                 "revised" : true,
                 "source" : "bc",
-                "text" : "For the purposes of compliance with the standard referenced in Clause 9.7.4.2.(1)(b), windows, doors and their components in a building of no more than 10 m in height, measured from [REF:term:grade:grade] , may conform to the design pressure values in Table C-2 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for Windows, Doors, and Skylights.”",
+                "text" : "For the purposes of compliance with the standard referenced in [REF:internal:nbc.divBV2.part9.sect7.subsect4.art2.sent1.clause2:long] , windows, doors and their components in a building of no more than 10 m in height, measured from [REF:term:grade:grade] , may conform to the design pressure values in Table C-2 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for Windows, Doors, and Skylights.”",
                 "revisions" : 
                 [ 
                  { "type" : "original",
                   "effective_date" : "2024-03-08",
-                  "text" : "For the purposes of compliance with the standard referenced in Clause 9.7.4.2.(1)(b), windows, doors and their components in a building of no more than 10 m in height, measured from [REF:term:grade:grade] , may conform to the design pressure, performance grade and water resistance values in Table C-5 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for Windows, Doors, and Skylights.”" },
+                  "text" : "For the purposes of compliance with the standard referenced in [REF:internal:nbc.divBV2.part9.sect7.subsect4.art2.sent1.clause2:long] , windows, doors and their components in a building of no more than 10 m in height, measured from [REF:term:grade:grade] , may conform to the design pressure, performance grade and water resistance values in Table C-5 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for Windows, Doors, and Skylights.”" },
                  
                  { "type" : "revision",
                   "revision_type" : "amendment",
@@ -274540,7 +274539,7 @@
                   "sequence" : 1,
                   "effective_date" : "2025-06-16",
                   "status" : "current",
-                  "text" : "For the purposes of compliance with the standard referenced in Clause 9.7.4.2.(1)(b), windows, doors and their components in a building of no more than 10 m in height, measured from [REF:term:grade:grade] , may conform to the design pressure values in Table C-2 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for Windows, Doors, and Skylights.”",
+                  "text" : "For the purposes of compliance with the standard referenced in [REF:internal:nbc.divBV2.part9.sect7.subsect4.art2.sent1.clause2:long] , windows, doors and their components in a building of no more than 10 m in height, measured from [REF:term:grade:grade] , may conform to the design pressure values in Table C-2 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for Windows, Doors, and Skylights.”",
                   "change_summary" : "Amended Sentence 9.7.4.3.(1) by striking out ', performance grade and water resistance' and striking out 'Table C-5' and substituting 'Table C-2'",
                   "note" : "Ministerial Order BA 2024 06" } ] },
                
@@ -274548,7 +274547,7 @@
                 "type" : "sentence",
                 "number" : 2,
                 "source" : "bc",
-                "text" : "For [REF:term:bldng:buildings] described in Sentence 1.3.3.3.(1) of Division A, where design pressure, performance grade and water resistance values are calculated in accordance with the standard referenced in Clause 9.7.4.2.(1)(b), the driving rain wind pressure (DRWP) values in Table A.1 of CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, NAFS – North American Fenestration Standard\/Specification for Windows, Doors, and Skylights,” shall be used. (See Note A-9.7.4.3.(2).)" },
+                "text" : "For [REF:term:bldng:buildings] described in [REF:internal:nbc.divA.part1.sect3.subsect3.art3.sent1:long:Sentence 1.3.3.3.(1) of Division A], where design pressure, performance grade and water resistance values are calculated in accordance with the standard referenced in [REF:internal:nbc.divBV2.part9.sect7.subsect4.art2.sent1.clause2:long] , the driving rain wind pressure (DRWP) values in Table A.1 of CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, NAFS – North American Fenestration Standard\/Specification for Windows, Doors, and Skylights,” shall be used. (See [REF:internal:nbc.divBV2.part9.appendix.appnote22a:short] .)" },
                
                { "id" : "nbc.divBV2.part9.sect7.subsect4.art3.sent3",
                 "type" : "sentence",
@@ -274659,7 +274658,7 @@
                 "see_also" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect7.subsect5.art2.sent2.seealso",
-                  "content" : "(See [REF:internal:en001211:short] .)" } ],
+                  "content" : "(See [REF:internal:nbc.divBV2.part9.appendix.appnote24:short] .)" } ],
                 "revisions" : 
                 [ 
                  { "type" : "original",
@@ -274689,7 +274688,7 @@
                   "see_also" : 
                   [ 
                    { "id" : "nbc.divBV2.part9.sect7.subsect5.art2.sent2.seealso",
-                    "content" : "(See [REF:internal:en001211:short] .)" } ],
+                    "content" : "(See [REF:internal:nbc.divBV2.part9.appendix.appnote24:short] .)" } ],
                   "change_summary" : "Amended Sentence 9.7.5.2.(2) by repealing and substituting with new content about door security requirements",
                   "note" : "Ministerial Order BA 2024 06" } ] },
                
@@ -346053,7 +346052,8 @@
                { "id" : "nbc.divBV2.part9.sect33.subsect4.art3.sent1",
                 "type" : "sentence",
                 "number" : 1,
-                "text" : "Where a single heating system serves a house with a [REF:term:scnd-t:secondary suite] , individual temperature controls shall be provided in each [REF:term:dwllng-n:dwelling unit] served by the system. (See [REF:internal:nbc.divBV2.part9.appendix.appnote204:short] .)" } ] },
+                "source" : "bc",
+                "text" : "Where a single heating system serves a house with a [REF:term:scnd-t:secondary suite] , individual temperature controls shall be provided in each [REF:term:dwllng-n:dwelling unit] served by the system. (See [REF:internal:nbc.divBV2.part9.appendix.appnote204:short:Note A- 9.33.4.3.(1)] .)" } ] },
              
              { "id" : "nbc.divBV2.part9.sect33.subsect4.art4",
               "type" : "article",
@@ -346163,7 +346163,7 @@
                 "number" : 1,
                 "revised" : true,
                 "source" : "bc",
-                "text" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art4:number:9.33.5.4.] , the installation of heating and air-conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform to",
+                "text" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art4:number:9.33.5.4.] , the installation of heating and air- conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform to",
                 "clauses" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect33.subsect5.art2.sent1.clause1",
@@ -346215,7 +346215,7 @@
                 [ 
                  { "type" : "original",
                   "effective_date" : "2024-03-08",
-                  "text" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art4:long:9.33.5.4.] , the installation of heating and air-conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform to",
+                  "text" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art4:long:9.33.5.4.] , the installation of heating and air- conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform to",
                   "clauses" : 
                   [ 
                    { "id" : "",
@@ -346246,7 +346246,7 @@
                   "sequence" : 1,
                   "effective_date" : "2024-05-24",
                   "status" : "current",
-                  "text" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art4:number:9.33.5.4.] , the installation of heating and air-conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform to",
+                  "text" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art4:number:9.33.5.4.] , the installation of heating and air- conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform to",
                   "clauses" : 
                   [ 
                    { "id" : "nbc.divBV2.part9.sect33.subsect5.art2.sent1.clause1",
@@ -346314,44 +346314,7 @@
                 "number" : 2,
                 "revised" : true,
                 "source" : "bc",
-                "text" : "The installation of boilers, including provisions for mounting, clearances and air supply, shall conform to",
-                "clauses" : 
-                [ 
-                 { "id" : "nbc.divBV2.part9.sect33.subsect5.art3.sent2.clause1",
-                  "type" : "clause",
-                  "letter" : "a",
-                  "source" : "bc",
-                  "text" : "the Safety Standards Act and pursuant regulations," },
-                 
-                 { "id" : "nbc.divBV2.part9.sect33.subsect5.art3.sent2.clause2",
-                  "type" : "clause",
-                  "letter" : "b",
-                  "source" : "bc",
-                  "text" : "reserved," },
-                 
-                 { "id" : "nbc.divBV2.part9.sect33.subsect5.art3.sent2.clause3",
-                  "type" : "clause",
-                  "letter" : "c",
-                  "source" : "bc",
-                  "text" : "[REF:standard:csab139] , “Installation code for oil-burning equipment,”" },
-                 
-                 { "id" : "nbc.divBV2.part9.sect33.subsect5.art3.sent2.clause4",
-                  "type" : "clause",
-                  "letter" : "d",
-                  "source" : "bc",
-                  "text" : "reserved," },
-                 
-                 { "id" : "nbc.divBV2.part9.sect33.subsect5.art3.sent2.clause5",
-                  "type" : "clause",
-                  "letter" : "e",
-                  "source" : "bc",
-                  "text" : "[REF:standard:csab365] , “Installation Code for Solid-Fuel-Burning Appliances and Equipment,” or" },
-                 
-                 { "id" : "nbc.divBV2.part9.sect33.subsect5.art3.sent2.clause6",
-                  "type" : "clause",
-                  "letter" : "f",
-                  "source" : "bc",
-                  "text" : "a combination thereof." } ],
+                "text" : "For the purposes of [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:short] , solid-fuel-burning boilers that are approved for use under section 10 of the Safety Standards Act satisfy section 4.1 of CAN\/CSA-B365 “Installation Code for Solid-Fuel-Burning Appliances and Equipment.” (See also Subclause 9.33.5.2.(1)(a)(ii).)",
                 "revisions" : 
                 [ 
                  { "type" : "original",
@@ -346364,44 +346327,7 @@
                   "sequence" : 1,
                   "effective_date" : "2025-06-16",
                   "status" : "current",
-                  "text" : "The installation of boilers, including provisions for mounting, clearances and air supply, shall conform to",
-                  "clauses" : 
-                  [ 
-                   { "id" : "nbc.divBV2.part9.sect33.subsect5.art3.sent2.clause1",
-                    "type" : "clause",
-                    "letter" : "a",
-                    "source" : "bc",
-                    "text" : "the Safety Standards Act and pursuant regulations," },
-                   
-                   { "id" : "nbc.divBV2.part9.sect33.subsect5.art3.sent2.clause2",
-                    "type" : "clause",
-                    "letter" : "b",
-                    "source" : "bc",
-                    "text" : "reserved," },
-                   
-                   { "id" : "nbc.divBV2.part9.sect33.subsect5.art3.sent2.clause3",
-                    "type" : "clause",
-                    "letter" : "c",
-                    "source" : "bc",
-                    "text" : "[REF:standard:csab139] , “Installation code for oil-burning equipment,”" },
-                   
-                   { "id" : "nbc.divBV2.part9.sect33.subsect5.art3.sent2.clause4",
-                    "type" : "clause",
-                    "letter" : "d",
-                    "source" : "bc",
-                    "text" : "reserved," },
-                   
-                   { "id" : "nbc.divBV2.part9.sect33.subsect5.art3.sent2.clause5",
-                    "type" : "clause",
-                    "letter" : "e",
-                    "source" : "bc",
-                    "text" : "[REF:standard:csab365] , “Installation Code for Solid-Fuel-Burning Appliances and Equipment,” or" },
-                   
-                   { "id" : "nbc.divBV2.part9.sect33.subsect5.art3.sent2.clause6",
-                    "type" : "clause",
-                    "letter" : "f",
-                    "source" : "bc",
-                    "text" : "a combination thereof." } ],
+                  "text" : "For the purposes of [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:short] , solid-fuel-burning boilers that are approved for use under section 10 of the Safety Standards Act satisfy section 4.1 of CAN\/CSA-B365 “Installation Code for Solid-Fuel-Burning Appliances and Equipment.” (See also Subclause 9.33.5.2.(1)(a)(ii).)",
                   "change_summary" : "Struck out 'boiler appliances' and substituted 'boilers'",
                   "note" : "Ministerial Order BA 2024 06" } ] } ] },
              
@@ -347583,7 +347509,8 @@
                { "id" : "nbc.divBV2.part9.sect33.subsect8.art2.sent3",
                 "type" : "sentence",
                 "number" : 3,
-                "text" : "Except as provided in [REF:internal:nbc.divBV2.part9.sect33.subsect8.art2.sent6:short] , where [REF:term:cmbtbl:combustible] insulation is used on piping in a horizontal or [REF:term:vrtcl-rv:vertical service space] , the insulation and coverings on such pipes shall have a [REF:term:flm-prd-:flame-spread rating] throughout the material of not more than",
+                "source" : "bc",
+                "text" : "Except as provided in [REF:internal:nbc.divBV2.part9.sect33.subsect8.art2.sent6:short] , where [REF:term:cmbtbl:combustible] insulation is used on piping in a horizontal or [REF:term:vrtcl-rv:vertical service space] , the insulation and coverings on such pipes shall have a [REF:term:flm-prd-:flame- spread rating] throughout the material of not more than",
                 "clauses" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect33.subsect8.art2.sent3.clause1",
@@ -350260,12 +350187,12 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "Zone 7A\n5000 to 5999" } ] },
+                       "value" : "Zone 7A\n5000 to 5999" } ] },
                     
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "Zone 7B\n6000 to 6999" } ] },
+                       "value" : "Zone 7B\n6000 to 6999" } ] },
                     
                     { "content" : 
                      [ 
@@ -350285,7 +350212,7 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "Max. U-value, W\/(m^{2}×K)" } ] },
+                       "value" : "Max. U-value,\nW\/(m^{2}×K)" } ] },
                     
                     { "content" : 
                      [ 
@@ -624093,7 +624020,7 @@
     "sequence" : 1,
     "effective_date" : "2025-06-16",
     "status" : "current",
-    "content" : "As a result of the updating procedure, the 1-in-50 reference wind velocity pressures remained unchanged for most of the locations listed in [REF:internal:nbc.divB.appendixC.table1:long] . However, the reference wind velocity pressures for some locations were revised to reflect the availability of additional wind data. The reference wind velocity pressures for locations in British Columbia were revised to reflect the availability of additional wind data and the use of a different extreme value distribution.",
+    "content" : "As a result of the updating procedure, the 1-in-50 reference wind velocity pressures remained unchanged for most of the locations listed in [REF:internal:nbc.divB.appendixC.table2:long] ; both increases and decreases were noted for the remaining locations. Many of the decreases resulted from the fact that anemometers at most of the stations used in the previous analysis were installed on lighthouses, airport hangers and other structures. Wind speeds on the tops of buildings are often much higher compared to those registered by a standard 10 m tower. Eliminating anemometer data recorded on the tops of buildings from the analysis resulted in lower values at several locations.",
     "change_summary" : "Struck out \"for the 2010 edition of the Code\"",
     "note" : "Ministerial Order BA 2024 06" },
    
@@ -624148,7 +624075,7 @@
    { "location_id" : "nbc.divBV2.part9.sect4.subsect2.art5.sent2",
     "type" : "original",
     "effective_date" : "2024-03-08",
-    "content" : "Where the Site Class is determined in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent3:long] , the value of the seismic design parameter, S_{max}, at a location listed in Table C-3 of Appendix C, is permitted to be taken as S_{max} for the value for the determined Site Class. (See  Note [REF:internal:nbc.divBV2.part9.appendix.appnote12b:short:A-9.4.2.5.(2)] .)" },
+    "content" : "Where the Site Class is determined in accordance with [REF:internal:nbc.divB.part4.sect1.subsect8.art4.sent3:long] , the value of the seismic design parameter, S_{max}, at a location listed in Table C-3 of Appendix C, is permitted to be taken as S_{max} for the value for the determined Site Class. (See [REF:internal:nbc.divBV2.part9.appendix.appnote12b:short] .)" },
    
    { "location_id" : "nbc.divBV2.part9.sect4.subsect2.art5.sent2",
     "type" : "revision",
@@ -624228,7 +624155,7 @@
    { "location_id" : "nbc.divBV2.part9.sect7.subsect4.art2",
     "type" : "original",
     "effective_date" : "2024-03-08",
-    "content" : "StandardsExcept as permitted by Sentence (2) and Article 9.7.4.3., windows, doors and skylights and their components shall conform toAAMA\/WDMA\/CSA 101\/I.S.2\/A440, “North American Fenestration Standard\/Specification for windows, doors, and skylights” (Harmonized Standard), andCSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for windows, doors, and skylights,”(See Note A-9.7.4.2.(1).)A door designated as a “Limited Water” door in accordance with the standard referenced in Clause (1)(a) shall not be used unless the doorseparates a [REF:term:dwllng-n:dwelling unit] from an unconditioned [REF:term:trg-grg:storage garage] or a carport,is designed with a clear width, a clear and level space, a door-opening device and a door closer in conformance with Subsection 3.8.3. (see Article 3.8.3.6.), ormeets the criteria in Sentence 9.27.3.8.(3) such that flashing would not be required." },
+    "content" : "StandardsExcept as permitted by Sentence (2) and [REF:internal:nbc.divBV2.part9.sect7.subsect4.art3:long] , windows, doors and skylights and their components shall conform toAAMA\/WDMA\/CSA 101\/I.S.2\/A440, “North American Fenestration Standard\/Specification for windows, doors, and skylights” (Harmonized Standard), andCSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for windows, doors, and skylights,”(See [REF:internal:nbc.divBV2.part9.appendix.appnote22:short] .)A door designated as a “Limited Water” door in accordance with the standard referenced in Clause (1)(a) shall not be used unless the doorseparates a [REF:term:dwllng-n:dwelling unit] from an unconditioned [REF:term:trg-grg:storage garage] or a carport,is designed with a clear width, a clear and level space, a door-opening device and a door closer in conformance with [REF:internal:nbc.divB.part3.sect8.subsect3:long] (see [REF:internal:nbc.divB.part3.sect8.subsect3.art6:long] ), ormeets the criteria in [REF:internal:nbc.divBV2.part9.sect27.subsect3.art8.sent3:long] such that flashing would not be required." },
    
    { "location_id" : "nbc.divBV2.part9.sect7.subsect4.art2",
     "type" : "revision",
@@ -624244,7 +624171,7 @@
    { "location_id" : "nbc.divBV2.part9.sect7.subsect4.art3.sent1",
     "type" : "original",
     "effective_date" : "2024-03-08",
-    "content" : "For the purposes of compliance with the standard referenced in Clause 9.7.4.2.(1)(b), windows, doors and their components in a building of no more than 10 m in height, measured from [REF:term:grade:grade] , may conform to the design pressure, performance grade and water resistance values in Table C-5 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for Windows, Doors, and Skylights.”" },
+    "content" : "For the purposes of compliance with the standard referenced in [REF:internal:nbc.divBV2.part9.sect7.subsect4.art2.sent1.clause2:long] , windows, doors and their components in a building of no more than 10 m in height, measured from [REF:term:grade:grade] , may conform to the design pressure, performance grade and water resistance values in Table C-5 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for Windows, Doors, and Skylights.”" },
    
    { "location_id" : "nbc.divBV2.part9.sect7.subsect4.art3.sent1",
     "type" : "revision",
@@ -624253,7 +624180,7 @@
     "sequence" : 1,
     "effective_date" : "2025-06-16",
     "status" : "current",
-    "content" : "For the purposes of compliance with the standard referenced in Clause 9.7.4.2.(1)(b), windows, doors and their components in a building of no more than 10 m in height, measured from [REF:term:grade:grade] , may conform to the design pressure values in Table C-2 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for Windows, Doors, and Skylights.”",
+    "content" : "For the purposes of compliance with the standard referenced in [REF:internal:nbc.divBV2.part9.sect7.subsect4.art2.sent1.clause2:long] , windows, doors and their components in a building of no more than 10 m in height, measured from [REF:term:grade:grade] , may conform to the design pressure values in Table C-2 of Appendix C instead of the values calculated in the CSA A440S1, “Canadian Supplement to AAMA\/WDMA\/CSA 101\/I.S.2\/A440, North American Fenestration Standard\/Specification for Windows, Doors, and Skylights.”",
     "change_summary" : "Amended Sentence 9.7.4.3.(1) by striking out ', performance grade and water resistance' and striking out 'Table C-5' and substituting 'Table C-2'",
     "note" : "Ministerial Order BA 2024 06" },
    
@@ -624269,7 +624196,7 @@
     "sequence" : 1,
     "effective_date" : "2025-06-16",
     "status" : "current",
-    "content" : "Doors, frames and hardware are not required to conform to  Sentences [REF:internal:nbc.divBV2.part9.sect7.subsect5.art2.sent3:short] to [REF:internal:nbc.divBV2.part9.sect7.subsect5.art2.sent7:shortNum] if they conform toa security level of at least Grade 10 as described in the Annex to ASTM F476, “Standard Test Methods for Security of Swinging Door Assemblies,” orAAMA 1304, “Voluntary Specification for Forced Entry Resistance of Side-Hinged Door Systems.”(See [REF:internal:en001211:short] .)",
+    "content" : "Doors, frames and hardware are not required to conform to  Sentences [REF:internal:nbc.divBV2.part9.sect7.subsect5.art2.sent3:short] to [REF:internal:nbc.divBV2.part9.sect7.subsect5.art2.sent7:shortNum] if they conform toa security level of at least Grade 10 as described in the Annex to ASTM F476, “Standard Test Methods for Security of Swinging Door Assemblies,” orAAMA 1304, “Voluntary Specification for Forced Entry Resistance of Side-Hinged Door Systems.”(See [REF:internal:nbc.divBV2.part9.appendix.appnote24:short] .)",
     "change_summary" : "Amended Sentence 9.7.5.2.(2) by repealing and substituting with new content about door security requirements",
     "note" : "Ministerial Order BA 2024 06" },
    
@@ -624900,7 +624827,7 @@
    { "location_id" : "nbc.divBV2.part9.sect33.subsect5.art2.sent1",
     "type" : "original",
     "effective_date" : "2024-03-08",
-    "content" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art4:long:9.33.5.4.] , the installation of heating and air-conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform tothe Safety Standards Act and pursuant regulations,CSA B139 Series, “Installation code for oil-burning equipment,” andCAN\/CSA-C448 Series, “Design and installation of earth energy systems.”(See also [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:medium] .)" },
+    "content" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art4:long:9.33.5.4.] , the installation of heating and air- conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform tothe Safety Standards Act and pursuant regulations,CSA B139 Series, “Installation code for oil-burning equipment,” andCAN\/CSA-C448 Series, “Design and installation of earth energy systems.”(See also [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:medium] .)" },
    
    { "location_id" : "nbc.divBV2.part9.sect33.subsect5.art2.sent1",
     "type" : "revision",
@@ -624909,7 +624836,7 @@
     "sequence" : 1,
     "effective_date" : "2024-05-24",
     "status" : "current",
-    "content" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art4:number:9.33.5.4.] , the installation of heating and air-conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform tothe Safety Standards Act and pursuant regulations,reservedCSA B139 Series, “Installation code for oil-burning equipment,”reserved,reserved,CAN\/CSA-C448 Series, “Design and installation of earth energy systems,” ora combination thereof.(See also  Sentence [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:long] .)",
+    "content" : "Except as provided in  Articles [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3:long] and [REF:internal:nbc.divBV2.part9.sect33.subsect5.art4:number:9.33.5.4.] , the installation of heating and air- conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform tothe Safety Standards Act and pursuant regulations,reservedCSA B139 Series, “Installation code for oil-burning equipment,”reserved,reserved,CAN\/CSA-C448 Series, “Design and installation of earth energy systems,” ora combination thereof.(See also  Sentence [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:long] .)",
     "change_summary" : "Repealed and substituted Sentence 9.33.5.2.(1) with new clauses (a) through (g) for installation standards",
     "note" : "Ministerial Order BA 2024 02" },
    
@@ -624925,7 +624852,7 @@
     "sequence" : 1,
     "effective_date" : "2025-06-16",
     "status" : "current",
-    "content" : "The installation of boilers, including provisions for mounting, clearances and air supply, shall conform tothe Safety Standards Act and pursuant regulations,reserved,[REF:standard:csab139] , “Installation code for oil-burning equipment,”reserved,[REF:standard:csab365] , “Installation Code for Solid-Fuel-Burning Appliances and Equipment,” ora combination thereof.",
+    "content" : "For the purposes of [REF:internal:nbc.divBV2.part9.sect33.subsect5.art3.sent1:short] , solid-fuel-burning boilers that are approved for use under section 10 of the Safety Standards Act satisfy section 4.1 of CAN\/CSA-B365 “Installation Code for Solid-Fuel-Burning Appliances and Equipment.” (See also Subclause 9.33.5.2.(1)(a)(ii).)",
     "change_summary" : "Struck out 'boiler appliances' and substituted 'boilers'",
     "note" : "Ministerial Order BA 2024 06" },
    
