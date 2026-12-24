@@ -737,9 +737,24 @@
                 <xsl:otherwise>
                     <fn:string key="title"><xsl:apply-templates select="title" mode="text-only"/></fn:string>
                     
-                    <xsl:if test="see-also">
-                        <fn:string key="see_also"><xsl:apply-templates select="see-also" mode="rich-text-json"/></fn:string>
-                    </xsl:if>
+                    <xsl:choose>
+                        <xsl:when test="see-also[1]/revision-history">
+                            <xsl:variable name="sa-history" select="see-also[1]/revision-history"/>
+                            <xsl:variable name="sa-current" select="($sa-history/revision[@status = 'current'][last()]/content, $sa-history/original)[1]"/>
+                            <fn:string key="see_also"><xsl:apply-templates select="$sa-current/node()" mode="rich-text-json"/></fn:string>
+                            <fn:array key="see_also_revisions">
+                                <xsl:for-each select="$sa-history/original | $sa-history/revision">
+                                    <fn:map>
+                                        <fn:string key="effective_date"><xsl:value-of select="@effective-date"/></fn:string>
+                                        <fn:string key="content"><xsl:apply-templates select="(if (self::original) then . else content)/node()" mode="rich-text-json"/></fn:string>
+                                    </fn:map>
+                                </xsl:for-each>
+                            </fn:array>
+                        </xsl:when>
+                        <xsl:when test="see-also">
+                            <fn:string key="see_also"><xsl:apply-templates select="see-also" mode="rich-text-json"/></fn:string>
+                        </xsl:when>
+                    </xsl:choose>
                     
                     <!-- Article-level note (e.g. "See Note A-9.36.5.3.") -->
                     <xsl:if test="note">
@@ -3514,26 +3529,30 @@
                 </xsl:choose>
                 <fn:string key="effective_date"><xsl:value-of select="@effective-date"/></fn:string>
                 <fn:string key="status"><xsl:value-of select="@status"/></fn:string>
+                <xsl:variable name="src" select="if (@number and not(content)) then ../original else content"/>
+                <xsl:if test="@number">
+                    <fn:string key="number"><xsl:value-of select="@number"/></fn:string>
+                </xsl:if>
                 
                 <!-- Deleted flag for revision (check if content is empty indicating deletion) -->
                 <xsl:choose>
-                    <xsl:when test="not(content/node()) or normalize-space(content) = ''">
+                    <xsl:when test="not(@number) and (not(content/node()) or normalize-space(content) = '')">
                         <fn:boolean key="deleted">true</fn:boolean>
                     </xsl:when>
                 </xsl:choose>
                 
-                <fn:string key="text"><xsl:apply-templates select="content/text" mode="rich-text-json"/></fn:string>
+                <fn:string key="text"><xsl:apply-templates select="$src/text" mode="rich-text-json"/></fn:string>
                 
                 <!-- Clauses in revision -->
-                <xsl:if test="content/clause">
+                <xsl:if test="$src/clause">
                     <fn:array key="clauses">
-                        <xsl:apply-templates select="content/clause" mode="json"/>
+                        <xsl:apply-templates select="$src/clause" mode="json"/>
                     </fn:array>
                 </xsl:if>
                 
-                <xsl:if test="content/see-also">
+                <xsl:if test="$src/see-also">
                     <fn:array key="see_also">
-                        <xsl:for-each select="content/see-also">
+                        <xsl:for-each select="$src/see-also">
                             <fn:map>
                                 <fn:string key="id"><xsl:value-of select="@xml:id"/></fn:string>
                                 <fn:string key="content"><xsl:apply-templates select="." mode="rich-text-json"/></fn:string>
@@ -3582,20 +3601,24 @@
                 </xsl:choose>
                 <fn:string key="effective_date"><xsl:value-of select="@effective-date"/></fn:string>
                 <fn:string key="status"><xsl:value-of select="@status"/></fn:string>
+                <xsl:variable name="src" select="if (@number and not(content)) then ../original else content"/>
+                <xsl:if test="@number">
+                    <fn:number key="number"><xsl:value-of select="@number"/></fn:number>
+                </xsl:if>
                 
                 <!-- Deleted flag for revision (check if content is empty indicating deletion) -->
                 <xsl:choose>
-                    <xsl:when test="not(content/node()) or (not(content/sentence) and not(content/table) and not(content/figure) and normalize-space(content) = '')">
+                    <xsl:when test="not(@number) and (not(content/node()) or (not(content/sentence) and not(content/table) and not(content/figure) and normalize-space(content) = ''))">
                         <fn:boolean key="deleted">true</fn:boolean>
                     </xsl:when>
                 </xsl:choose>
                 
-                <fn:string key="title"><xsl:apply-templates select="content/title" mode="text-only"/></fn:string>
-                <xsl:if test="content/see-also">
-                    <fn:string key="see_also"><xsl:apply-templates select="content/see-also" mode="rich-text-json"/></fn:string>
+                <fn:string key="title"><xsl:apply-templates select="$src/title" mode="text-only"/></fn:string>
+                <xsl:if test="$src/see-also">
+                    <fn:string key="see_also"><xsl:apply-templates select="$src/see-also" mode="rich-text-json"/></fn:string>
                 </xsl:if>
                 <fn:array key="content">
-                    <xsl:apply-templates select="content/sentence | content/table | content/figure" mode="json"/>
+                    <xsl:apply-templates select="$src/sentence | $src/table | $src/figure" mode="json"/>
                 </fn:array>
                 <xsl:if test="change-summary">
                     <fn:string key="change_summary"><xsl:value-of select="change-summary"/></fn:string>
