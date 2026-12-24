@@ -55,13 +55,7 @@
   font-weight: var(--typography-font-weights-regular, 400);
 }
 
-.table-block[id="nbc.divB.part3.sect4.subsect3.art2.table2"] .table-block__forming-part,
 .table-block[id="nbc.divB.part3.sect5.subsect3.art1.table1"] .table-block__forming-part,
-.table-block[id="nbc.divBV2.part9.sect36.subsect6.art3.tableC"] .table-block__forming-part,
-.table-block[id="nbc.divBV2.part9.sect36.subsect6.art3.tableD"] .table-block__forming-part,
-.table-block[id="nbc.divBV2.part9.sect36.subsect6.art3.tableE"] .table-block__forming-part,
-.table-block[id="nbc.divBV2.part9.sect36.subsect6.art3.tableF"] .table-block__forming-part,
-.table-block[id="nbc.divBV2.part9.sect36.subsect6.art3.tableG"] .table-block__forming-part,
 .table-block[id="nbc.divB.part3.sect1.subsect3.art1.table1"] .table-block__forming-part {
   font-weight: var(--typography-font-weights-regular, 400);
 }
@@ -404,19 +398,9 @@
 }
 
 .table-block[id="nbc.divBV2.part9.sect8.subsect4.art2.table1"] :is(.table-block__number, .table-block__title),
-.table-block[id="nbc.divBV2.part9.sect10.subsect13.art1.table1"] :is(.table-block__number, .table-block__title),
-.table-block[id="nbc.divBV2.part9.sect10.subsect14.art4.table2"] :is(.table-block__number, .table-block__title),
-.table-block[id="nbc.divBV2.part9.sect23.subsect16.art7.table2"] :is(.table-block__number, .table-block__title),
 .table-block[id="nbc.divBV2.part9.sect26.subsect3.art1.table1"] :is(.table-block__number, .table-block__title),
 .table-block[id="nbc.divBV2.part9.sect29.subsect6.art1.table1"] :is(.table-block__number, .table-block__title),
-.table-block[id="nbc.divBV2.part9.sect36.subsect6.art3.tableB"] :is(.table-block__number, .table-block__title),
-.table-block[id="nbc.divBV2.part9.sect36.subsect6.art3.tableD"] :is(.table-block__number, .table-block__title),
-.table-block[id="nbc.divBV2.part9.sect36.subsect6.art3.tableE"] :is(.table-block__number, .table-block__title),
-.table-block[id="nbc.divBV2.part9.sect36.subsect6.art3.tableF"] :is(.table-block__number, .table-block__title),
-.table-block[id="nbc.divBV2.part9.sect36.subsect6.art3.tableG"] :is(.table-block__number, .table-block__title),
-.table-block[id="nbc.divBV2.part9.sect24.subsect2.art5.table1"] :is(.table-block__number, .table-block__title),
-.table-block[id="nbc.divBV2.part9.appendix.appnote82.table4"] :is(.table-block__number, .table-block__title),
-.table-block[id="nbc.divB.appendixD.appsect2.subsect6.article1.table2"] :is(.table-block__number, .table-block__title) {
+.table-block[id="nbc.divBV2.part9.sect24.subsect2.art5.table1"] :is(.table-block__number, .table-block__title) {
   font-weight: var(--typography-font-weights-regular, 400);
 }
 .table-block[id="nbc.divB.part10.sect3.subsect1.art3.table1"] thead > tr:nth-child(2) > :nth-child(1),
