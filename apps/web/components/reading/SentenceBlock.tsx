@@ -87,7 +87,7 @@ export const SentenceBlock: React.FC<SentenceBlockProps> = ({
 
   return (
     <div className="sentenceBlock" id={filteredSentence.id}>
-      <span className="sentenceNumber">{filteredSentence.number})</span>
+      {String(filteredSentence.number ?? '') !== '' ? <span className="sentenceNumber">{filteredSentence.number})</span> : null}
       <div className="sentenceContent">
         <div className="sentenceText">
           {parseTextWithMarkers(
