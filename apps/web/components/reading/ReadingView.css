@@ -223,7 +223,13 @@
   margin-top: 0;
 }
 
-.reading-view__appendix-division[id="nbc.divA.part1.appendix.appnote7.div16"] > p + p {
+.reading-view__appendix-division[id="nbc.divA.part1.appendix.appnote4.div1"] > p + p,
+.reading-view__appendix-division[id="nbc.divA.part1.appendix.appnote7.div4"] > p + p,
+.reading-view__appendix-division[id="nbc.divA.part1.appendix.appnote7.div5"] > p + p,
+.reading-view__appendix-division[id="nbc.divA.part1.appendix.appnote7.div7"] > p + p,
+.reading-view__appendix-division[id="nbc.divA.part1.appendix.appnote7.div13"] > p + p,
+.reading-view__appendix-division[id="nbc.divA.part1.appendix.appnote7.div16"] > p + p,
+.reading-view__appendix-division[id="nbc.divA.part1.appendix.appnote7.div20"] > p + p {
   margin-top: 0.75rem;
 }
 
