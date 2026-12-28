@@ -2524,7 +2524,7 @@
         
         <!-- Add leading space if preceded by non-whitespace text OR another ref element -->
         <!-- BUT: Don't add leading space if this ref has pretext (pretext will provide the separation) -->
-        <xsl:if test="not(@pretext) and ($prev-significant[self::text() and not(matches(., '\s$')) and not(current()/@type = 'term' and matches(., '[\-/]$|(^|\W)inter$|(^|\s)[&quot;“‘]$')) and not(matches(., '\($') and current()/@type != 'external') and not(matches(., '\[$') and current()/@type = 'internal')] or $prev-significant[self::ref] or (current()/@type = 'term' and $prev-significant[self::measurement][not(node()[normalize-space(.) != ''][last()][self::super or self::sub])] and preceding-sibling::node()[1][self::text()][normalize-space(.) = '' and string-length(.) &gt; 0]))">
+        <xsl:if test="not(@pretext) and ($prev-significant[self::text() and not(matches(., '\s$')) and not(current()/@type = 'term' and matches(., '[\-/]$|(^|\W)inter$|(^|\s)[&quot;“‘]$')) and not(matches(., '\($')) and not(matches(., '\[$') and current()/@type = 'internal')] or $prev-significant[self::ref] or (current()/@type = 'term' and $prev-significant[self::measurement][not(node()[normalize-space(.) != ''][last()][self::super or self::sub])] and preceding-sibling::node()[1][self::text()][normalize-space(.) = '' and string-length(.) &gt; 0]))">
             <xsl:text> </xsl:text>
         </xsl:if>
         
