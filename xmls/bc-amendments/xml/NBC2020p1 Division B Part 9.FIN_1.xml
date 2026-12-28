@@ -33,6 +33,102 @@
                 </new-content>
             </replace>
         </amendment>
+
+        <amendment id="bc-1125" sequence="1.1"
+                   description="Correct formatting at Table 9.3.2.1. row7">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row7"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row7" valign="top">
+                        <entry align="left" rowsep="0">Plank frame construction (<ref type="term" target="ldbrng">loadbearing</ref> members)</entry>
+                        <entry align="center" rowsep="0">No. 3<lb/>Common</entry>
+                        <entry align="center" rowsep="0">—</entry>
+                        <entry align="center" rowsep="0">No. 3<lb/>Common</entry>
+                        <entry align="center" rowsep="0">No. 2</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-1126" sequence="1.2"
+                   description="Correct formatting at Table 9.3.2.1. row8">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row8"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row8" valign="top">
+                        <entry align="left" rowsep="0">Plank frame construction (non-<ref type="term" target="ldbrng">loadbearing</ref> members)</entry>
+                        <entry align="center" rowsep="0">No. 5<lb/>Common</entry>
+                        <entry align="center" rowsep="0">—</entry>
+                        <entry align="center" rowsep="0">No. 5<lb/>Common</entry>
+                        <entry align="center" rowsep="0">Economy, No. 3</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-1127" sequence="1.3"
+                   description="Correct formatting at Table 9.3.2.1. row11">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row11"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row11" valign="top">
+                        <entry align="left" rowsep="0">Roof sheathing</entry>
+                        <entry align="center" rowsep="0">No. 3<lb/>Common</entry>
+                        <entry align="center" rowsep="0">Standard</entry>
+                        <entry align="center" rowsep="0">No. 4<lb/>Common</entry>
+                        <entry align="center" rowsep="0">—</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-1128" sequence="1.4"
+                   description="Correct formatting at Table 9.3.2.1. row12">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row12"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row12" valign="top">
+                        <entry align="left" rowsep="0">Subflooring</entry>
+                        <entry align="center" rowsep="0">No. 3<lb/>Common</entry>
+                        <entry align="center" rowsep="0">Standard</entry>
+                        <entry align="center" rowsep="0">No. 3<lb/>Common</entry>
+                        <entry align="center" rowsep="0">—</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-1129" sequence="1.5"
+                   description="Correct formatting at Table 9.3.2.1. row13">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row13"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row13" valign="top">
+                        <entry align="left" rowsep="0">Wall sheathing when required as a nailing base</entry>
+                        <entry align="center" rowsep="0">No. 4<lb/>Common</entry>
+                        <entry align="center" rowsep="0">Utility</entry>
+                        <entry align="center" rowsep="0">No. 4<lb/>Common</entry>
+                        <entry align="center" rowsep="0">—</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-1130" sequence="1.6"
+                   description="Correct formatting at Table 9.3.2.1. row14">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row14"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row14" valign="top">
+                        <entry align="left" rowsep="0">Wall sheathing not required as a nailing base</entry>
+                        <entry align="center" rowsep="0">No. 5<lb/>Common</entry>
+                        <entry align="center" rowsep="0">Economy</entry>
+                        <entry align="center" rowsep="0">No. 5<lb/>Common</entry>
+                        <entry align="center" rowsep="0">—</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
         
         <!-- ================================================================== -->
         <!-- Amendment 002: Add "the" before CWC reference                      -->
@@ -66,6 +162,16 @@
                     </find-replace>
                 </text-change>
             </modify>
+        </amendment>
+
+        <amendment id="bc-1131" sequence="3.1"
+                   description="Correct punctuation at Article 9.4.1.1.">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect4.subsect1.art1.seealso"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <see-also xml:id="nbc.divBV2.part9.sect4.subsect1.art1.seealso">(See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote9" display-type="short"/> and <ref type="internal" target="nbc.divC.part2.sect2.subsect7.art6" display-type="long"/>. )</see-also>
+                </new-content>
+            </replace>
         </amendment>
         
         <!-- ================================================================== -->

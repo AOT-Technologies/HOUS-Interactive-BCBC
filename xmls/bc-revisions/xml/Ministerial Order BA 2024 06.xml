@@ -3605,7 +3605,7 @@
                     target="nbc.divBV2.part9.appendix.appnote9"
                     vendor-target="en001205"
                     display-type="short"
-                    />.)</content>
+                    />. )</content>
                 <change-summary
                   >Amended Article 9.4.1.1. title note by striking out "and Article 2.2.7.6. of Division C"</change-summary>
                 <note>Ministerial Order BA 2024 06</note>
@@ -6991,35 +6991,23 @@ Spaces within Buildings
     <!-- ================================================================== -->
     <amendment id="bc-mo-2024-06-133" sequence="4102.01"
                description="Amend Table 9.38.1.1., entry for Article 9.7.4.2., title by striking out 'General' and substituting 'Standards'">
-      <target type="canonical-id" id="nbc.divBV2.part9.sect7.subsect4.art2"/>
+      <target type="canonical-id" id="nbc.divBV2.part9.sect38.subsect1.art1.table1.row302"/>
       <replace preserve-references="false">
         <new-content source="bc">
-          <article xml:id="nbc.divBV2.part9.sect7.subsect4.art2" number="2" revised="yes">
+          <row xml:id="nbc.divBV2.part9.sect38.subsect1.art1.table1.row302" rowsep="1" revised="yes">
             <revision-history>
               <original effective-date="2024-03-08">
-                <!-- Merge engine will auto-populate from bc-building-code.xml -->
+                <entry colspan="2"><emphasis style="bold"><ref type="internal" target="nbc.divBV2.part9.sect7.subsect4.art2" display-type="title"/></emphasis></entry>
               </original>
               <revision seq="1" type="amendment" effective-date="2025-06-16" id="bc-mo-2024-06-133" status="current">
                 <content>
-                  <title>Standards</title>
-                  <sentence xml:id="nbc.divBV2.part9.sect7.subsect4.art2.sent1" number="1">
-                    <text>Except as permitted by Sentence (2) and Article 9.7.4.3., windows, doors and skylights and their components shall conform to</text>
-                    <clause xml:id="nbc.divBV2.part9.sect7.subsect4.art2.sent1.clause1" letter="a">
-                      <text><ref type="standard" target="csa101a440"/> (Harmonized Standard), and</text>
-                    </clause>
-                    <clause xml:id="nbc.divBV2.part9.sect7.subsect4.art2.sent1.clause2" letter="b">
-                      <text>CSA A440S1, “Canadian Supplement to AAMA/WDMA/CSA 101/I.S.2/A440, North American Fenestration Standard/Specification for windows, doors, and skylights,”</text>
-                    </clause>
-                  </sentence>
-                  <sentence xml:id="nbc.divBV2.part9.sect7.subsect4.art2.sent2" number="2">
-                    <text>Reserved.</text>
-                  </sentence>
+                  <entry colspan="2"><emphasis style="bold"><ref type="internal" target="nbc.divBV2.part9.sect7.subsect4.art2" display-type="title"/></emphasis></entry>
                 </content>
                 <change-summary>Struck out "General" and substituted "Standards" in title</change-summary>
                 <note>Ministerial Order BA 2024 06</note>
               </revision>
             </revision-history>
-          </article>
+          </row>
         </new-content>
       </replace>
     </amendment>
