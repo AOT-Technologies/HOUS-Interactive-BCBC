@@ -33,6 +33,102 @@
                 </new-content>
             </replace>
         </amendment>
+
+        <amendment id="bc-1125" sequence="1.1"
+                   description="Correct formatting at Table 9.3.2.1. row7">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row7"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row7" valign="top">
+                        <entry align="left" rowsep="0">Plank frame construction (<ref type="term" target="ldbrng">loadbearing</ref> members)</entry>
+                        <entry align="center" rowsep="0">No. 3<lb/>Common</entry>
+                        <entry align="center" rowsep="0">—</entry>
+                        <entry align="center" rowsep="0">No. 3<lb/>Common</entry>
+                        <entry align="center" rowsep="0">No. 2</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-1126" sequence="1.2"
+                   description="Correct formatting at Table 9.3.2.1. row8">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row8"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row8" valign="top">
+                        <entry align="left" rowsep="0">Plank frame construction (non-<ref type="term" target="ldbrng">loadbearing</ref> members)</entry>
+                        <entry align="center" rowsep="0">No. 5<lb/>Common</entry>
+                        <entry align="center" rowsep="0">—</entry>
+                        <entry align="center" rowsep="0">No. 5<lb/>Common</entry>
+                        <entry align="center" rowsep="0">Economy, No. 3</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-1127" sequence="1.3"
+                   description="Correct formatting at Table 9.3.2.1. row11">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row11"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row11" valign="top">
+                        <entry align="left" rowsep="0">Roof sheathing</entry>
+                        <entry align="center" rowsep="0">No. 3<lb/>Common</entry>
+                        <entry align="center" rowsep="0">Standard</entry>
+                        <entry align="center" rowsep="0">No. 4<lb/>Common</entry>
+                        <entry align="center" rowsep="0">—</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-1128" sequence="1.4"
+                   description="Correct formatting at Table 9.3.2.1. row12">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row12"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row12" valign="top">
+                        <entry align="left" rowsep="0">Subflooring</entry>
+                        <entry align="center" rowsep="0">No. 3<lb/>Common</entry>
+                        <entry align="center" rowsep="0">Standard</entry>
+                        <entry align="center" rowsep="0">No. 3<lb/>Common</entry>
+                        <entry align="center" rowsep="0">—</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-1129" sequence="1.5"
+                   description="Correct formatting at Table 9.3.2.1. row13">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row13"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row13" valign="top">
+                        <entry align="left" rowsep="0">Wall sheathing when required as a nailing base</entry>
+                        <entry align="center" rowsep="0">No. 4<lb/>Common</entry>
+                        <entry align="center" rowsep="0">Utility</entry>
+                        <entry align="center" rowsep="0">No. 4<lb/>Common</entry>
+                        <entry align="center" rowsep="0">—</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-1130" sequence="1.6"
+                   description="Correct formatting at Table 9.3.2.1. row14">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row14"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect3.subsect2.art1.table1.row14" valign="top">
+                        <entry align="left" rowsep="0">Wall sheathing not required as a nailing base</entry>
+                        <entry align="center" rowsep="0">No. 5<lb/>Common</entry>
+                        <entry align="center" rowsep="0">Economy</entry>
+                        <entry align="center" rowsep="0">No. 5<lb/>Common</entry>
+                        <entry align="center" rowsep="0">—</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
         
         <!-- ================================================================== -->
         <!-- Amendment 002: Add "the" before CWC reference                      -->
@@ -66,6 +162,16 @@
                     </find-replace>
                 </text-change>
             </modify>
+        </amendment>
+
+        <amendment id="bc-1131" sequence="3.1"
+                   description="Correct punctuation at Article 9.4.1.1.">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect4.subsect1.art1.seealso"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <see-also xml:id="nbc.divBV2.part9.sect4.subsect1.art1.seealso">(See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote9" display-type="short"/> and <ref type="internal" target="nbc.divC.part2.sect2.subsect7.art6" display-type="long"/>. )</see-also>
+                </new-content>
+            </replace>
         </amendment>
         
         <!-- ================================================================== -->
@@ -12633,7 +12739,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <text>Where a single heating system serves a house with a <ref type="term" target="scnd-t">secondary suite</ref>, individual temperature controls shall be provided in each <ref type="term" target="dwllng-n">dwelling unit</ref> served by the system. (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote204" display-type="short">Note A- 9.33.4.3.(1)</ref>.)</text>
+                        <text>Where a single heating system serves a house with a <ref type="term" target="scnd-t">secondary suite</ref>, individual temperature controls shall be provided in each <ref type="term" target="dwllng-n">dwelling unit</ref> served by the system. (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote204" display-type="short">Note A-9.33.4.3.(1)</ref>.)</text>
                     </new-content>
                 </element-replace>
             </modify>
@@ -12646,7 +12752,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <replace preserve-references="true">
                 <new-content source="bc">
                     <sentence xml:id="nbc.divBV2.part9.sect33.subsect5.art2.sent1" number="1">
-                        <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect33.subsect5.art3" display-type="long" pretext="Articles"/><ref type="internal" target="nbc.divBV2.part9.sect33.subsect5.art4" display-type="long" pretext="and"/>, the installation of heating and air- conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform to</text>
+                        <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect33.subsect5.art3" display-type="long" pretext="Articles"/><ref type="internal" target="nbc.divBV2.part9.sect33.subsect5.art4" display-type="long" pretext="and"/>, the installation of heating and air-conditioning equipment, including mechanical refrigeration equipment, and including provisions for mounting, clearances and air supply, shall conform to</text>
                         <clause xml:id="nbc.divBV2.part9.sect33.subsect5.art2.sent1.clause1" letter="a">
                             <text>the Safety Standards Act and pursuant regulations,</text>
                         </clause>
@@ -12866,7 +12972,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect33.subsect8.art2.sent6" display-type="short"/>, where <ref type="term" target="cmbtbl">combustible</ref> insulation is used on piping in a horizontal or <ref type="term" target="vrtcl-rv">vertical service space</ref>, the insulation and coverings on such pipes shall have a <ref type="term" target="flm-prd-">flame- spread rating</ref> throughout the material of not more than</text>
+                        <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect33.subsect8.art2.sent6" display-type="short"/>, where <ref type="term" target="cmbtbl">combustible</ref> insulation is used on piping in a horizontal or <ref type="term" target="vrtcl-rv">vertical service space</ref>, the insulation and coverings on such pipes shall have a <ref type="term" target="flm-prd-">flame-spread rating</ref> throughout the material of not more than</text>
                     </new-content>
                 </element-replace>
             </modify>

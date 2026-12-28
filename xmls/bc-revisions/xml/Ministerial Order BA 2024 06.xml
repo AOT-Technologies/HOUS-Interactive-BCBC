@@ -3605,7 +3605,7 @@
                     target="nbc.divBV2.part9.appendix.appnote9"
                     vendor-target="en001205"
                     display-type="short"
-                    />.)</content>
+                    />. )</content>
                 <change-summary
                   >Amended Article 9.4.1.1. title note by striking out "and Article 2.2.7.6. of Division C"</change-summary>
                 <note>Ministerial Order BA 2024 06</note>
@@ -6309,7 +6309,7 @@ Spaces within Buildings
                 >
                 <content>
                   <text
-                    >For the purposes of <ref type="internal" target="nbc.divBV2.part9.sect33.subsect5.art3.sent1" display-type="short"/>, solid-fuel-burning boilers that are approved for use under section 10 of the Safety Standards Act satisfy section 4.1 of CAN/CSA-B365 “Installation Code for Solid-Fuel-Burning Appliances and Equipment.” (See also Subclause 9.33.5.2.(1)(a)(ii).)</text>
+                    >For the purposes of <ref type="internal" target="nbc.divBV2.part9.sect33.subsect5.art3.sent1" display-type="short"/>, solid-fuel-burning <ref type="term" target="blr">boilers</ref> that are approved for use under section 10 of the Safety Standards Act satisfy section 4.1 of CAN/CSA-B365 “Installation Code for Solid-Fuel-Burning Appliances and Equipment.” (See also Subclause 9.33.5.2.(1)(a)(ii).)</text>
                 </content>
                 <change-summary
                   >Struck out 'boiler appliances' and substituted 'boilers'</change-summary>
@@ -7315,35 +7315,23 @@ Spaces within Buildings
     <!-- ================================================================== -->
     <amendment id="bc-mo-2024-06-133" sequence="4102.01"
                description="Amend Table 9.38.1.1., entry for Article 9.7.4.2., title by striking out 'General' and substituting 'Standards'">
-      <target type="canonical-id" id="nbc.divBV2.part9.sect7.subsect4.art2"/>
+      <target type="canonical-id" id="nbc.divBV2.part9.sect38.subsect1.art1.table1.row302"/>
       <replace preserve-references="false">
         <new-content source="bc">
-          <article xml:id="nbc.divBV2.part9.sect7.subsect4.art2" number="2" revised="yes">
+          <row xml:id="nbc.divBV2.part9.sect38.subsect1.art1.table1.row302" rowsep="1" revised="yes">
             <revision-history>
               <original effective-date="2024-03-08">
-                <!-- Merge engine will auto-populate from bc-building-code.xml -->
+                <entry colspan="2"><emphasis style="bold"><ref type="internal" target="nbc.divBV2.part9.sect7.subsect4.art2" display-type="title"/></emphasis></entry>
               </original>
               <revision seq="1" type="amendment" effective-date="2025-06-16" id="bc-mo-2024-06-133" status="current">
                 <content>
-                  <title>Standards</title>
-                  <sentence xml:id="nbc.divBV2.part9.sect7.subsect4.art2.sent1" number="1">
-                    <text>Except as permitted by Sentence (2) and Article 9.7.4.3., windows, doors and skylights and their components shall conform to</text>
-                    <clause xml:id="nbc.divBV2.part9.sect7.subsect4.art2.sent1.clause1" letter="a">
-                      <text><ref type="standard" target="csa101a440"/> (Harmonized Standard), and</text>
-                    </clause>
-                    <clause xml:id="nbc.divBV2.part9.sect7.subsect4.art2.sent1.clause2" letter="b">
-                      <text>CSA A440S1, “Canadian Supplement to AAMA/WDMA/CSA 101/I.S.2/A440, North American Fenestration Standard/Specification for windows, doors, and skylights,”</text>
-                    </clause>
-                  </sentence>
-                  <sentence xml:id="nbc.divBV2.part9.sect7.subsect4.art2.sent2" number="2">
-                    <text>Reserved.</text>
-                  </sentence>
+                  <entry colspan="2"><emphasis style="bold"><ref type="internal" target="nbc.divBV2.part9.sect7.subsect4.art2" display-type="title"/></emphasis></entry>
                 </content>
                 <change-summary>Struck out "General" and substituted "Standards" in title</change-summary>
                 <note>Ministerial Order BA 2024 06</note>
               </revision>
             </revision-history>
-          </article>
+          </row>
         </new-content>
       </replace>
     </amendment>
@@ -9097,6 +9085,56 @@ Spaces within Buildings
               </revision>
             </revision-history>
           </article>
+        </new-content>
+      </replace>
+    </amendment>
+
+    <amendment id="bc-mo-2024-06-215" sequence="4168"
+               description="Correct punctuation at Sentence 9.33.4.3.(1)">
+      <target type="canonical-id" id="nbc.divBV2.part9.sect33.subsect4.art3.sent1"/>
+      <replace preserve-references="false">
+        <new-content source="bc">
+          <sentence xml:id="nbc.divBV2.part9.sect33.subsect4.art3.sent1" number="1" vendor-id="es016199" source="bc" revised="yes">
+            <revision-history>
+              <original effective-date="2024-03-08">
+              </original>
+              <revision seq="1" type="amendment" effective-date="2025-06-16" id="bc-mo-2024-06-215" status="current">
+                <content>
+                  <text>Where a single heating system serves a house with a <ref type="term" target="scnd-t">secondary suite</ref>, individual temperature controls shall be provided in each <ref type="term" target="dwllng-n">dwelling unit</ref> served by the system. (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote204" display-type="short">Note A- 9.33.4.3.(1)</ref>.)</text>
+                </content>
+                <change-summary>Corrected spacing in "A- 9.33.4.3.(1)" as printed in Revision 6</change-summary>
+                <note>Ministerial Order BA 2024 06</note>
+              </revision>
+            </revision-history>
+          </sentence>
+        </new-content>
+      </replace>
+    </amendment>
+
+    <amendment id="bc-mo-2024-06-217" sequence="4169"
+               description="Correct punctuation at Sentence 9.33.8.2.(3)">
+      <target type="canonical-id" id="nbc.divBV2.part9.sect33.subsect8.art2.sent3"/>
+      <replace preserve-references="false">
+        <new-content source="bc">
+          <sentence xml:id="nbc.divBV2.part9.sect33.subsect8.art2.sent3" number="3" vendor-id="es003680" source="bc" revised="yes">
+            <revision-history>
+              <original effective-date="2024-03-08">
+              </original>
+              <revision seq="1" type="amendment" effective-date="2025-06-16" id="bc-mo-2024-06-217" status="current">
+                <content>
+                  <text>Except as provided in <ref type="internal" target="nbc.divBV2.part9.sect33.subsect8.art2.sent6" display-type="short"/>, where <ref type="term" target="cmbtbl">combustible</ref> insulation is used on piping in a horizontal or <ref type="term" target="vrtcl-rv">vertical service space</ref>, the insulation and coverings on such pipes shall have a <ref type="term" target="flm-prd-">flame- spread rating</ref> throughout the material of not more than</text>
+                  <clause xml:id="nbc.divBV2.part9.sect33.subsect8.art2.sent3.clause1" letter="a">
+                    <text>25 in <ref type="term" target="bldng">buildings</ref> of <ref type="term" target="ncmbtbl">noncombustible construction</ref>, and</text>
+                  </clause>
+                  <clause xml:id="nbc.divBV2.part9.sect33.subsect8.art2.sent3.clause2" letter="b">
+                    <text>75 in <ref type="term" target="bldng">buildings</ref> of <ref type="term" target="cmbtbl-c">combustible construction</ref>.</text>
+                  </clause>
+                </content>
+                <change-summary>Corrected spacing in "flame- spread" as printed in Revision 6</change-summary>
+                <note>Ministerial Order BA 2024 06</note>
+              </revision>
+            </revision-history>
+          </sentence>
         </new-content>
       </replace>
     </amendment>
