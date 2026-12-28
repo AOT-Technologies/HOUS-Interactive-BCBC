@@ -164,10 +164,14 @@ export const GlossaryTerm: React.FC<GlossaryTermProps> = ({
     };
   }, [showTooltip, updateTooltipPosition]);
 
+  const hasNoDefinition = glossaryMap.size > 0 && !definition;
+
   // Non-interactive mode: plain italic text, no icon, no interactions
-  if (!interactive) {
+  if (!interactive || hasNoDefinition) {
     return (
-      <span className="glossary-term glossary-term--non-interactive">
+      <span
+        className={`glossary-term glossary-term--non-interactive${hasNoDefinition ? ' glossary-term--undefined' : ''}`}
+      >
         {text}
       </span>
     );

@@ -9,6 +9,7 @@ import { SentenceBlock } from '../components/reading/SentenceBlock';
 import type { ReferenceRenderContext } from './cross-reference';
 import type { Sentence } from '@bc-building-code/bcbc-parser';
 import { useStandardsMapStore } from '../stores/standards-map-store';
+import { useGlossaryStore } from '../stores/glossary-store';
 import { useVersionStore } from '../stores/version-store';
 
 const getElementsByType = (
@@ -939,5 +940,20 @@ describe('parseTextWithMarkers - superscripts', () => {
     expect(note.hasAttribute('data-note-reference')).toBe(true);
     expect(exponent.textContent).toBe('3');
     expect(exponent.hasAttribute('data-note-reference')).toBe(false);
+  });
+});
+
+describe('parseTextWithMarkers - terms without a definition', () => {
+  it('shows the term without hover or click', () => {
+    useGlossaryStore.setState({
+      glossaryMap: new Map([['trt', { id: 'trt', term: 'Street', definition: 'means a highway' }]]),
+    });
+    render(<p>{parseTextWithMarkers('[REF:term:swg:sewage] in a [REF:term:trt:street]', [], true)}</p>);
+    expect(screen.getByText('sewage')).toHaveClass(
+      'glossary-term--non-interactive',
+      'glossary-term--undefined'
+    );
+    expect(screen.getAllByRole('button')).toHaveLength(1);
+    expect(screen.getByRole('button')).toHaveTextContent('street');
   });
 });
