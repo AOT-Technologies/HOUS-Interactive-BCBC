@@ -1025,6 +1025,9 @@
 .table-block[id="nbc.divB.appendixC.table2"] tr:is([data-row-id$=".row20a"], [data-row-id$=".row20b"], [data-row-id$=".row20c"]) .table-block__cell--first-col {
   padding-left: 2.5rem;
 }
+.table-block[id="nbc.divB.part4.sect1.subsect3.art4.table1"] .table-block__col:nth-child(5) {
+  --table-column-width-rem: 8.5 !important;
+}
 .table-block[id="nbc.divBV2.part9.sect6.subsect1.art3.table7"] .table-block__col:nth-child(6) {
   --table-column-width-rem: 9 !important;
 }
