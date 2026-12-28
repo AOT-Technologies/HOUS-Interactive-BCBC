@@ -278,6 +278,20 @@
                 </text-change>
             </modify>
         </amendment>
+
+        <amendment id="bc-045" sequence="11.1" description="Correct formatting at Table C-2 row3">
+            <target type="canonical-id" id="nbc.divB.appendixC.table2.row3"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.appendixC.table2.row3" valign="middle">
+                        <entry align="center">2.5%<lb/>°C</entry>
+                        <entry align="center">1%<lb/>°C</entry>
+                        <entry align="center">Dry<lb/>°C</entry>
+                        <entry align="center">Wet<lb/>°C</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
         
         <!-- ================================================================== -->
         <!-- Amendment 012: Insert Colwood Region and location rows            -->
@@ -328,7 +342,7 @@
                         <entry align="center">0.63</entry>
                     </row>
                     <row xml:id="nbc.divB.appendixC.table2.row20b">
-                        <entry>Colwood (Royal Bay Village)</entry>
+                        <entry>Colwood (Royal<lb/>Bay Village)</entry>
                         <entry align="center">20</entry>
                         <entry align="center">-5</entry>
                         <entry align="center">-7</entry>

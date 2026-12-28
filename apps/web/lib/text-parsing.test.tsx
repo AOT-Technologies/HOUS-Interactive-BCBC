@@ -930,3 +930,14 @@ describe('parseTextWithMarkers - nested lists', () => {
     expect(screen.getAllByText(/not supported by mullions/)).toHaveLength(1);
   });
 });
+
+describe('parseTextWithMarkers - superscripts', () => {
+  it('marks bracketed note numbers in superscript apart from exponents', () => {
+    const { container } = render(<p>{parseTextWithMarkers('plans.^{(1)} and 2 kN/m^{3}', [], true)}</p>);
+    const [note, exponent] = Array.from(container.querySelectorAll('sup'));
+    expect(note.textContent).toBe('(1)');
+    expect(note.hasAttribute('data-note-reference')).toBe(true);
+    expect(exponent.textContent).toBe('3');
+    expect(exponent.hasAttribute('data-note-reference')).toBe(false);
+  });
+});
