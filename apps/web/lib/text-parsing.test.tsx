@@ -686,6 +686,18 @@ describe('parseTextWithMarkers - objective-based code references', () => {
     expect(crossRefs[0].props.displayText).toBe('(www.scc.ca)');
   });
 
+  it('keeps the brackets around a web address on the same line as the link', () => {
+    const url = 'https://doi.org/10.23687/b1bd3cf0-0672-47f4-8bfa-290ae75fde9b';
+    const nodes = parseTextWithMarkers(`Go to the Tool ([REF:external:${url}:${url}] ). Next.`, [], true);
+    const [link] = getElementsByType(nodes, CrossReferenceLink);
+
+    expect(link.props.displayText).toBe(url);
+    expect(link.props.openingText).toBe('(');
+    expect(link.props.closingText).toBe(').');
+    expect(nodes[0]).toBe('Go to the Tool ');
+    expect(nodes[nodes.length - 1]).toBe(' Next.');
+  });
+
   it('parses external references with explicit label text', () => {
     useStandardsMapStore.setState({
       cache: new Map([
