@@ -18976,6 +18976,17 @@ channels on one side spaced 400 mm or 600 mm o.c.• 1 layer of gypsum board o
                 </element-replace>
             </modify>
         </amendment>
+        <amendment id="bc-1125" sequence="2394"
+                   description="Correct formatting at Clause 9.15.3.4.(2)(b)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect15.subsect3.art4.sent2.clause2"/>
+            <modify>
+                <element-replace element="text" position="1">
+                    <new-content source="bc">
+                        <text>the following formula<equation type="display" xml:id="es008333q1" html-src="graphics/eg/025/eg02525a"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>W</mi><mo>=</mo><mi>w</mi><mo>×</mo><mo>[</mo><mi>Σ</mi><mi>sjs</mi><mo>/</mo><mo>(</mo><mi><mi>storeys</mi></mi><mspace width="0.5em"/><mo>×</mo><mspace width="0.5em"/><mn>4.9</mn><mo>)</mo><mo>]</mo></math></equation>where <list type="variable"><item><variable>W</variable><description>= minimum footing width,</description></item><item><variable>w</variable><description>= minimum width of footings supporting joists not exceeding <measurement units="metric">4.9 m</measurement>, as defined by <ref type="internal" target="nbc.divBV2.part9.sect15.subsect3.art4.table1" display-type="long"/>,</description></item><item><variable>Σ sjs</variable><description>= sum of the supported joist spans on each <ref type="term" target="tr">storey</ref> bearing on an exterior wall whose load is transferred to the footing, or sum of half of the supported joist spans on each <ref type="term" target="tr">storey</ref> bearing on both sides of an interior wall whose load is transferred to the footing, and</description></item><item><variable> <emphasis style="italic">storeys</emphasis></variable><description>= number of <ref type="term" target="tr">storeys</ref> supported by the footing.</description></item></list> </text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
     </amendments>
     
 </bc-overlay>

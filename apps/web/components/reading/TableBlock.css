@@ -826,6 +826,8 @@
 .table-block[id="nbc.divBV2.part9.sect10.subsect14.art5.table1"] :is(.table-block__header-cell, .table-block__cell),
 .table-block[id="nbc.divBV2.part9.sect10.subsect14.art5.table2"] :is(.table-block__header-cell, .table-block__cell),
 .table-block[id="nbc.divBV2.part9.sect15.subsect3.art4.table1"] :is(.table-block__header-cell, .table-block__cell),
+.table-block[id="nbc.divBV2.part9.sect15.subsect4.art2.table1"] :is(.table-block__header-cell, .table-block__cell),
+.table-block[id="nbc.divBV2.part9.sect15.subsect4.art2.table2"] :is(.table-block__header-cell, .table-block__cell),
 .table-block[id="nbc.divBV2.part9.sect15.subsect4.art5.table1"] thead .table-block__header-cell,
 .table-block[id="nbc.divBV2.part9.sect15.subsect4.art5.table2"] thead .table-block__header-cell,
 .table-block[id="nbc.divBV2.part9.sect15.subsect4.art5.table3"] thead .table-block__header-cell {
@@ -1021,6 +1023,9 @@
 .table-block[id="nbc.divBV2.part9.appendix.appnote199a.tableA"] :is(thead > tr > :first-child, tbody .table-block__cell--first-col),
 .table-block[id="nbc.divBV2.part9.sect23.subsect17.art2.table1"] :is(tbody .table-block__cell, thead > tr:first-child > :is(:nth-child(1), :nth-child(2))) {
   text-align: left;
+}
+.table-block[id="nbc.divB.appendixC.table2"] .table-block__table--split-header:not(.table-block__table--pinned-col) thead > tr:nth-child(3) > .table-block__header-cell:last-child {
+  border-right: var(--layout-border-width-small) solid var(--surface-color-border-default, #e0e0e0);
 }
 .table-block[id="nbc.divB.appendixC.table2"] tr:is([data-row-id$=".row20a"], [data-row-id$=".row20b"], [data-row-id$=".row20c"]) .table-block__cell--first-col {
   padding-left: 2.5rem;

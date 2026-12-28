@@ -1427,4 +1427,33 @@ describe('TableBlock', () => {
     expect(headingAt('2025-06-16')).toBe(false);
     expect(headingAt(undefined)).toBe(false);
   });
+
+  it('places the reinforcement spacing values of Table 9.15.4.2.-B on the lines used in the PDF', () => {
+    const table = {
+      id: 'nbc.divBV2.part9.sect15.subsect4.art2.table2',
+      type: 'table',
+      title: 'Test Table',
+      structure: {
+        body_rows: [
+          {
+            id: 'row1',
+            type: 'body_row',
+            cells: ['1-15M at 1 800', '2-15M at 800', '1-20M at 800 or 2-15M at 1000', '1-20M at1 200'].map((value) => ({
+              content: [{ type: 'text', value }],
+            })),
+          },
+        ],
+      },
+    } as unknown as Table;
+
+    const { container } = render(<TableBlock table={table} />);
+    expect(Array.from(container.querySelectorAll('td')).map((cell) =>
+      cell.innerHTML.replace(/<br\s*\/?>/g, '\n').replace(/&nbsp;/g, '\u00a0').replace(/<[^>]+>/g, '')
+    )).toEqual([
+      '1-15M at\n1\u00a0800',
+      '2-15M at 800',
+      '1-20M at 800 or\n2-15M at\n1000',
+      '1-20M at\n1\u00a0200',
+    ]);
+  });
 });

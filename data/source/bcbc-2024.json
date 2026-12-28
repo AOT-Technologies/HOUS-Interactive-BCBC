@@ -2,7 +2,7 @@
  { "document_type" : "bc_building_code",
   "version" : "2020",
   "canonical_version" : "1.0",
-  "generated_timestamp" : "2026-12-28T10:58:38.2839062+05:30",
+  "generated_timestamp" : "2026-12-28T13:36:55.3487477+05:30",
   "metadata" : 
   { "title" : "National Building Code of Canada 2020",
    "subtitle" : "Volume 1",
@@ -187872,25 +187872,25 @@
               { "content" : 
                [ 
                 { "type" : "text",
-                 "value" : "2.5% °C" } ],
+                 "value" : "2.5%\n°C" } ],
                "align" : "center" },
               
               { "content" : 
                [ 
                 { "type" : "text",
-                 "value" : "1% °C" } ],
+                 "value" : "1%\n°C" } ],
                "align" : "center" },
               
               { "content" : 
                [ 
                 { "type" : "text",
-                 "value" : "Dry °C" } ],
+                 "value" : "Dry\n°C" } ],
                "align" : "center" },
               
               { "content" : 
                [ 
                 { "type" : "text",
-                 "value" : "Wet °C" } ],
+                 "value" : "Wet\n°C" } ],
                "align" : "center" } ] } ],
            "body_rows" : 
            [ 
@@ -189914,7 +189914,7 @@
               { "content" : 
                [ 
                 { "type" : "text",
-                 "value" : "Colwood (Royal Bay Village)" } ] },
+                 "value" : "Colwood (Royal\nBay Village)" } ] },
               
               { "content" : 
                [ 
@@ -289490,14 +289490,15 @@
                  { "id" : "nbc.divBV2.part9.sect15.subsect3.art4.sent2.clause2",
                   "type" : "clause",
                   "letter" : "b",
+                  "source" : "bc",
                   "text" : "the following formula[EQ:display:es008333q1]where [LIST:variable]",
                   "equations" : 
                   [ 
                    { "id" : "es008333q1",
                     "type" : "display",
-                    "latex" : "W=w\\\\times[Σsjs\/(\n                                       storeys\n                                    \\\\times4.9)]",
+                    "latex" : "\n                                    W\n                                    =\n                                    w\n                                    \\\\times\n                                    [\n                                    Σ\n                                    sjs\n                                    \/\n                                    (\n                                    \n                                       storeys\n                                    \n                                    \n                                    \\\\times\n                                    \n                                    4.9\n                                    )\n                                    ]\n                                 ",
                     "plainText" : "W=w×[Σsjs\/(\n                                       storeys\n                                    ×4.9)]",
-                    "mathml" : "<math xmlns=\"http:\/\/www.w3.org\/1998\/Math\/MathML\" display=\"block\">\n                                    <mi mathvariant=\"normal\">W<\/mi>\n                                    <mo>=<\/mo>\n                                    <mi mathvariant=\"normal\">w<\/mi>\n                                    <mo>×<\/mo>\n                                    <mo>[<\/mo>\n                                    <mi mathvariant=\"normal\">Σ<\/mi>\n                                    <mspace width=\"0.5em\"\/>\n                                    <mi mathvariant=\"normal\">sjs<\/mi>\n                                    <mo>\/<\/mo>\n                                    <mo>(<\/mo>\n                                    <mi mathvariant=\"normal\">\n                                       <mi mathvariant=\"normal\">storeys<\/mi>\n                                    <\/mi>\n                                    <mspace width=\"0.5em\"\/>\n                                    <mo>×<\/mo>\n                                    <mspace width=\"0.5em\"\/>\n                                    <mn>4.9<\/mn>\n                                    <mo>)<\/mo>\n                                    <mo>]<\/mo>\n                                 <\/math>",
+                    "mathml" : "<math display=\"block\">\n                                    <mi mathvariant=\"normal\">W<\/mi>\n                                    <mo>=<\/mo>\n                                    <mi mathvariant=\"normal\">w<\/mi>\n                                    <mo>×<\/mo>\n                                    <mo>[<\/mo>\n                                    <mi mathvariant=\"normal\">Σ<\/mi>\n                                    <mi mathvariant=\"normal\">sjs<\/mi>\n                                    <mo>\/<\/mo>\n                                    <mo>(<\/mo>\n                                    <mi mathvariant=\"normal\">\n                                       <mi mathvariant=\"normal\">storeys<\/mi>\n                                    <\/mi>\n                                    <mspace width=\"0.5em\"\/>\n                                    <mo>×<\/mo>\n                                    <mspace width=\"0.5em\"\/>\n                                    <mn>4.9<\/mn>\n                                    <mo>)<\/mo>\n                                    <mo>]<\/mo>\n                                 <\/math>",
                     "htmlSrc" : "graphics\/eg\/025\/eg02525a" } ],
                   "lists" : 
                   [ 
@@ -289868,579 +289869,1193 @@
                
                { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1",
                 "type" : "table",
-                "title" : "Thickness of Solid Concrete, Concrete Core in Flat Wall Insulating Concrete Form and Unreinforced Concrete Block Foundation Walls",
-                "forming_part" : 
-                [ 
-                 { "type" : "internal",
-                  "target" : "nbc.divBV2.part9.sect15.subsect4.art2.sent1",
-                  "display_type" : "long" } ],
+                "source" : "bc",
+                "revised" : true,
+                "title" : "",
                 "frame" : "all",
-                "table_notes" : 
-                [ 
-                 { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.note1",
-                  "vendor_id" : "et001056-1",
-                  "content" : "See [REF:internal:nbc.divBV2.part9.sect15.subsect4.art3:long]" },
-                 
-                 { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.note2",
-                  "vendor_id" : "et001056-2",
-                  "content" : "See [REF:internal:nbc.divBV2.part9.sect15.subsect4.art6:long]" },
-                 
-                 { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.note3",
-                  "vendor_id" : "et001056-4",
-                  "content" : "See [REF:internal:nbc.divBV2.part9.appendix.appnote97:short] ." },
-                 
-                 { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.note4",
-                  "vendor_id" : "et001056-3",
-                  "content" : "See [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.table2:long:Table 9.15.4.2.-B] ." } ],
                 "structure" : 
-                { "columns" : 6,
-                 "column_specs" : 
-                 [ 
-                  { "name" : "col1",
-                   "width" : "42.00*" },
-                  
-                  { "name" : "col2",
-                   "width" : "42.00*" },
-                  
-                  { "name" : "col3",
-                   "width" : "42.00*" },
-                  
-                  { "name" : "col4",
-                   "width" : "42.00*" },
-                  
-                  { "name" : "COLSPEC1",
-                   "width" : "42.00*" },
-                  
-                  { "name" : "COLSPEC0",
-                   "width" : "42.00*" } ],
-                 "header_rows" : 
-                 [ 
-                  { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row1",
-                   "type" : "header_row",
-                   "valign" : "middle",
-                   "cells" : 
-                   [ 
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "Type of [REF:term:fndtn:Foundation] Wall" } ],
-                     "rowsep" : "1",
-                     "rowspan" : 3 },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "Minimum Thickness of Concrete or Concrete Block, mm" } ],
-                     "rowsep" : "1",
-                     "rowspan" : 3 },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "Maximum Height of Finished Ground Above [REF:term:bmnt:Basement] Floor or Crawl Space Ground Cover, m" } ],
-                     "colsep" : "1",
-                     "colspan" : 4 } ] },
-                  
-                  { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row2",
-                   "type" : "header_row",
-                   "cells" : 
-                   [ 
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "Height of [REF:term:fndtn:Foundation] Wall Laterally Unsupported at the Top [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note1]  [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note2]" } ],
-                     "valign" : "middle" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "Height of [REF:term:fndtn:Foundation] Wall Laterally Supported at the Top [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note1]  [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note2]" } ],
-                     "valign" : "middle",
-                     "colsep" : "1",
-                     "colspan" : 3 } ] },
-                  
-                  { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row3",
-                   "type" : "header_row",
-                   "valign" : "middle",
-                   "cells" : 
-                   [ 
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "≤ 3.0 m" } ] },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "≤ 2.5 m" } ] },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "> 2.5 m and ≤ 2.75 m" } ] },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "> 2.75 m and ≤ 3.0 m" } ] } ] } ],
+                { "columns" : null,
                  "body_rows" : 
-                 [ 
-                  { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row4",
-                   "type" : "body_row",
-                   "source" : "bc",
-                   "valign" : "middle",
-                   "cells" : 
+                 [  ] },
+                "revisions" : 
+                [ 
+                 { "type" : "original",
+                  "effective_date" : "2024-03-08",
+                  "title" : "Thickness of Solid Concrete, Concrete Core in Flat Wall Insulating Concrete Form and Unreinforced Concrete Block Foundation Walls",
+                  "forming_part" : 
+                  [ 
+                   { "type" : "internal",
+                    "target" : "nbc.divBV2.part9.sect15.subsect4.art2.sent1",
+                    "display_type" : "long" } ],
+                  "table_notes" : 
+                  [ 
+                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.note1",
+                    "content" : "See [REF:internal:nbc.divBV2.part9.sect15.subsect4.art3:long]" },
+                   
+                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.note2",
+                    "content" : "See [REF:internal:nbc.divBV2.part9.sect15.subsect4.art6:long]" },
+                   
+                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.note3",
+                    "content" : "See [REF:internal:nbc.divBV2.part9.appendix.appnote97:short] ." },
+                   
+                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.note4",
+                    "content" : "See [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.table2:long:Table 9.15.4.2.-B] ." } ],
+                  "structure" : 
+                  { "columns" : 6,
+                   "column_specs" : 
                    [ 
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "Solid concrete and concrete core in flat wall insulating concrete forms, [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note3] 15 MPa min. strength" } ],
-                     "rowspan" : 4 },
+                    { "name" : "col1",
+                     "width" : "42.00*" },
                     
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "150" } ],
-                     "rowsep" : "0" },
+                    { "name" : "col2",
+                     "width" : "42.00*" },
                     
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "0.8" } ],
-                     "rowsep" : "0" },
+                    { "name" : "col3",
+                     "width" : "42.00*" },
                     
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "1.5" } ],
-                     "rowsep" : "0" },
+                    { "name" : "col4",
+                     "width" : "42.00*" },
                     
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "1.5" } ],
-                     "rowsep" : "0" },
+                    { "name" : "COLSPEC1",
+                     "width" : "42.00*" },
                     
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "1.4" } ],
-                     "rowsep" : "0" } ] },
-                  
-                  { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row5",
-                   "type" : "body_row",
-                   "valign" : "middle",
-                   "cells" : 
+                    { "name" : "COLSPEC0",
+                     "width" : "42.00*" } ],
+                   "header_rows" : 
                    [ 
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row1",
+                     "type" : "header_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "200" } ],
-                     "rowsep" : "0" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "Type of [REF:term:fndtn:Foundation] Wall" } ],
+                       "rowsep" : "1",
+                       "rowspan" : 3 },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "Minimum Thickness of Concrete or Concrete Block, mm" } ],
+                       "rowsep" : "1",
+                       "rowspan" : 3 },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "Maximum Height of Finished Ground Above [REF:term:bmnt:Basement] Floor or Crawl Space Ground Cover, m" } ],
+                       "colsep" : "1",
+                       "colspan" : 4 } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row2",
+                     "type" : "header_row",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "1.2" } ],
-                     "rowsep" : "0" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "Height of [REF:term:fndtn:Foundation] Wall Laterally Unsupported at the Top [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note1]  [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note2]" } ],
+                       "valign" : "middle" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "Height of [REF:term:fndtn:Foundation] Wall Laterally Supported at the Top [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note1]  [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note2]" } ],
+                       "valign" : "middle",
+                       "colsep" : "1",
+                       "colspan" : 3 } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row3",
+                     "type" : "header_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "2.15" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "2.15" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "2.1" } ],
-                     "rowsep" : "0" } ] },
-                  
-                  { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row6",
-                   "type" : "body_row",
-                   "valign" : "middle",
-                   "cells" : 
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "≤ 3.0 m" } ] },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "≤ 2.5 m" } ] },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "> 2.5 m and ≤ 2.75 m" } ] },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "> 2.75 m and ≤ 3.0 m" } ] } ] } ],
+                   "body_rows" : 
                    [ 
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row4",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "250" } ],
-                     "rowsep" : "0" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "Solid concrete and concrete core in flat wall insulating concrete forms, [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note3] 15 MPa min. strength" } ],
+                       "rowspan" : 4 },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "150" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "0.8" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.5" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.5" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.4" } ],
+                       "rowsep" : "0" } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row5",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "1.4" } ],
-                     "rowsep" : "0" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "200" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.2" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.15" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.15" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.1" } ],
+                       "rowsep" : "0" } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row6",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "2.3" } ],
-                     "rowsep" : "0" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "250" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.4" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.3" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.6" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.5" } ],
+                       "rowsep" : "0" } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row7",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "2.6" } ],
-                     "rowsep" : "0" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "300" } ],
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.5" } ],
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.3" } ],
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.6" } ] },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.85" } ] } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row8",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "2.5" } ],
-                     "rowsep" : "0" } ] },
-                  
-                  { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row7",
-                   "type" : "body_row",
-                   "valign" : "middle",
-                   "cells" : 
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "Solid concrete and concrete core in flat wall insulating concrete forms, [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note3] 20 MPa min. strength" } ],
+                       "rowspan" : 4 },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "150" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "0.8" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.8" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.6" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.6" } ],
+                       "rowsep" : "0" } ] },
+                    
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row9",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
+                     [ 
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "200" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.2" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.3" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.3" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.2" } ],
+                       "rowsep" : "0" } ] },
+                    
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row10",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
+                     [ 
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "250" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.4" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.3" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.6" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.85" } ],
+                       "rowsep" : "0" } ] },
+                    
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row11",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
+                     [ 
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "300" } ],
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.5" } ],
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.3" } ],
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.6" } ] },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.85" } ] } ] },
+                    
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row12",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
+                     [ 
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "Unreinforced concrete block" } ],
+                       "rowspan" : 4 },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "140" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "0.6" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "0.8" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "—" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "—" } ],
+                       "rowsep" : "0" } ] },
+                    
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row13",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
+                     [ 
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "190" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "0.9" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.2" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "[REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4]" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "[REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4]" } ],
+                       "rowsep" : "0" } ] },
+                    
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row14",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
+                     [ 
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "240" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.2" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.8" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "[REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4]" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "[REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4]" } ],
+                       "rowsep" : "0" } ] },
+                    
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row15",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
+                     [ 
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "290" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.4" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.2" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "—" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "—" } ],
+                       "rowsep" : "0" } ] } ] } },
+                 
+                 { "type" : "revision",
+                  "revision_type" : "amendment",
+                  "revision_id" : "bc-mo-2024-06-215",
+                  "sequence" : 1,
+                  "effective_date" : "2025-06-16",
+                  "status" : "current",
+                  "title" : "Thickness of Solid Concrete, Concrete Core in Flat Wall Insulating Concrete Form and Unreinforced Concrete Block Foundation Walls",
+                  "forming_part" : 
+                  [ 
+                   { "type" : "internal",
+                    "target" : "nbc.divBV2.part9.sect15.subsect4.art2.sent1",
+                    "display_type" : "long" } ],
+                  "table_notes" : 
+                  [ 
+                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.note1",
+                    "content" : "See [REF:internal:nbc.divBV2.part9.sect15.subsect4.art3:long]" },
+                   
+                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.note2",
+                    "content" : "See [REF:internal:nbc.divBV2.part9.sect15.subsect4.art6:long]" },
+                   
+                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.note3",
+                    "content" : "See [REF:internal:nbc.divBV2.part9.appendix.appnote97:short]" },
+                   
+                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.note4",
+                    "content" : "See [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.table2:long:Table 9.15.4.2.-B] ." } ],
+                  "structure" : 
+                  { "columns" : 6,
+                   "column_specs" : 
                    [ 
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "300" } ],
-                     "rowsep" : "1" },
+                    { "name" : "col1",
+                     "width" : "42.00*" },
                     
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "1.5" } ],
-                     "rowsep" : "1" },
+                    { "name" : "col2",
+                     "width" : "42.00*" },
                     
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "2.3" } ],
-                     "rowsep" : "1" },
+                    { "name" : "col3",
+                     "width" : "42.00*" },
                     
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "2.6" } ] },
+                    { "name" : "col4",
+                     "width" : "42.00*" },
                     
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "2.85" } ] } ] },
-                  
-                  { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row8",
-                   "type" : "body_row",
-                   "source" : "bc",
-                   "valign" : "middle",
-                   "cells" : 
+                    { "name" : "COLSPEC1",
+                     "width" : "42.00*" },
+                    
+                    { "name" : "COLSPEC0",
+                     "width" : "42.00*" } ],
+                   "header_rows" : 
                    [ 
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row1",
+                     "type" : "header_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "Solid concrete and concrete core in flat wall insulating concrete forms, [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note3] 20 MPa min. strength" } ],
-                     "rowspan" : 4 },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "Type of [REF:term:fndtn:Foundation] Wall" } ],
+                       "rowsep" : "1",
+                       "rowspan" : 3 },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "Minimum Thickness of Concrete or Concrete Block, mm" } ],
+                       "rowsep" : "1",
+                       "rowspan" : 3 },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "Maximum Height of Finished Ground Above [REF:term:bmnt:Basement] Floor or Crawl Space Ground Cover, m" } ],
+                       "colsep" : "1",
+                       "colspan" : 4 } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row2",
+                     "type" : "header_row",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "150" } ],
-                     "rowsep" : "0" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "Height of [REF:term:fndtn:Foundation] Wall Laterally Unsupported at the Top [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note1]  [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note2]" } ],
+                       "valign" : "middle" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "Height of [REF:term:fndtn:Foundation] Wall Laterally Supported at the Top [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note1]  [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note2]" } ],
+                       "valign" : "middle",
+                       "colsep" : "1",
+                       "colspan" : 3 } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row3",
+                     "type" : "header_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "0.8" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "1.8" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "1.6" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "1.6" } ],
-                     "rowsep" : "0" } ] },
-                  
-                  { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row9",
-                   "type" : "body_row",
-                   "valign" : "middle",
-                   "cells" : 
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "≤ 3.0 m" } ] },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "≤ 2.5 m" } ] },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "> 2.5 m and ≤ 2.75 m" } ] },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "> 2.75 m and ≤ 3.0 m" } ] } ] } ],
+                   "body_rows" : 
                    [ 
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row4",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "200" } ],
-                     "rowsep" : "0" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "Solid concrete and concrete core in flat wall insulating concrete forms, [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note3] 15 MPa min. strength" } ],
+                       "rowspan" : 4 },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "150" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "0.8" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.5" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.5" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.4" } ],
+                       "rowsep" : "0" } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row5",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "1.2" } ],
-                     "rowsep" : "0" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "200" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.2" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.15" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.15" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.1" } ],
+                       "rowsep" : "0" } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row6",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "2.3" } ],
-                     "rowsep" : "0" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "250" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.4" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.3" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.6" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.5" } ],
+                       "rowsep" : "0" } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row7",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "2.3" } ],
-                     "rowsep" : "0" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "300" } ],
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.5" } ],
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.3" } ],
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.6" } ] },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.85" } ] } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row8",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "2.2" } ],
-                     "rowsep" : "0" } ] },
-                  
-                  { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row10",
-                   "type" : "body_row",
-                   "valign" : "middle",
-                   "cells" : 
-                   [ 
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "250" } ],
-                     "rowsep" : "0" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "Solid concrete and concrete core in flat wall insulating concrete forms, [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note3] 20 MPa min. strength" } ],
+                       "rowspan" : 4 },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "150" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "0.8" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.8" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.6" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.6" } ],
+                       "rowsep" : "0" } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row9",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "1.4" } ],
-                     "rowsep" : "0" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "200" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.2" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.3" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.3" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.2" } ],
+                       "rowsep" : "0" } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row10",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "2.3" } ],
-                     "rowsep" : "0" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "250" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.4" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.3" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.6" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.85" } ],
+                       "rowsep" : "0" } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row11",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "2.6" } ],
-                     "rowsep" : "0" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "300" } ],
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.5" } ],
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.3" } ],
+                       "rowsep" : "1" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.6" } ] },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.85" } ] } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row12",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "2.85" } ],
-                     "rowsep" : "0" } ] },
-                  
-                  { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row11",
-                   "type" : "body_row",
-                   "valign" : "middle",
-                   "cells" : 
-                   [ 
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "300" } ],
-                     "rowsep" : "1" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "Unreinforced concrete block" } ],
+                       "rowspan" : 4 },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "140" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "0.6" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "0.8" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "—" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "—" } ],
+                       "rowsep" : "0" } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row13",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "1.5" } ],
-                     "rowsep" : "1" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "190" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "0.9" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.2" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "[REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4]" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "[REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4]" } ],
+                       "rowsep" : "0" } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row14",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "2.3" } ],
-                     "rowsep" : "1" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "240" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.2" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.8" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "[REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4]" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "[REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4]" } ],
+                       "rowsep" : "0" } ] },
                     
-                    { "content" : 
+                    { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row15",
+                     "type" : "body_row",
+                     "valign" : "middle",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "2.6" } ] },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "2.85" } ] } ] },
-                  
-                  { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row12",
-                   "type" : "body_row",
-                   "valign" : "middle",
-                   "cells" : 
-                   [ 
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "Unreinforced concrete block" } ],
-                     "rowspan" : 4 },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "140" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "0.6" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "0.8" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "—" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "—" } ],
-                     "rowsep" : "0" } ] },
-                  
-                  { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row13",
-                   "type" : "body_row",
-                   "valign" : "middle",
-                   "cells" : 
-                   [ 
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "190" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "0.9" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "1.2" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "[REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4]" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "[REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4]" } ],
-                     "rowsep" : "0" } ] },
-                  
-                  { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row14",
-                   "type" : "body_row",
-                   "valign" : "middle",
-                   "cells" : 
-                   [ 
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "240" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "1.2" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "1.8" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "[REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4]" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "[REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4]" } ],
-                     "rowsep" : "0" } ] },
-                  
-                  { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1.row15",
-                   "type" : "body_row",
-                   "valign" : "middle",
-                   "cells" : 
-                   [ 
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "290" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "1.4" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "2.2" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "—" } ],
-                     "rowsep" : "0" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "—" } ],
-                     "rowsep" : "0" } ] } ] } },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "290" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "1.4" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "2.2" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "—" } ],
+                       "rowsep" : "0" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "—" } ],
+                       "rowsep" : "0" } ] } ] },
+                  "change_summary" : "Removed the period after \"9.15.4.2.-A\" in Note (3)",
+                  "note" : "Ministerial Order BA 2024 06" } ] },
                
                { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.sent3",
                 "type" : "sentence",
                 "number" : 3,
-                "text" : "The thickness and reinforcing of [REF:term:fndtn:foundation] walls made of reinforced concrete block and subject to lateral earth pressure shall conform to [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.table2:long:Table 9.15.4.2.-B] and  Sentences [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.sent4:short] to [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.sent7:shortNum] , where",
+                "revised" : true,
+                "source" : "bc",
+                "text" : "The Thickness and reinforcing of <italic>the <\/italic>[REF:term:fndtn:foundation] walls made of reinforced concrete block and subject to lateral earth pressure shall conform to [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.table2:long:Table 9.15.4.2.-B] and  Sentences [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.sent4:short] to [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.sent7:shortNum] , where",
                 "clauses" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.sent3.clause1",
                   "type" : "clause",
                   "letter" : "a",
+                  "source" : "bc",
                   "text" : "the walls are laterally supported at the top," },
                  
                  { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.sent3.clause2",
                   "type" : "clause",
                   "letter" : "b",
+                  "source" : "bc",
                   "text" : "average stable [REF:term:l:soils] are encountered, and" },
                  
                  { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.sent3.clause3",
                   "type" : "clause",
                   "letter" : "c",
-                  "text" : "wind loads on the exposed portion of the [REF:term:fndtn:foundation] are no greater than 0.70 kPa." } ] },
+                  "source" : "bc",
+                  "text" : "wind loads on the exposed portion of the [REF:term:fndtn:foundation] are no greater than 0.70 kPa." } ],
+                "revisions" : 
+                [ 
+                 { "type" : "original",
+                  "effective_date" : "2024-03-08",
+                  "text" : "The thickness and reinforcing of [REF:term:fndtn:foundation] walls made of reinforced concrete block and subject to lateral earth pressure shall conform to [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.table2:long:Table 9.15.4.2.-B] and  Sentences [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.sent4:short] to [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.sent7:shortNum] , where",
+                  "clauses" : 
+                  [ 
+                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.sent3.clause1",
+                    "type" : "clause",
+                    "letter" : "a",
+                    "text" : "the walls are laterally supported at the top," },
+                   
+                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.sent3.clause2",
+                    "type" : "clause",
+                    "letter" : "b",
+                    "text" : "average stable [REF:term:l:soils] are encountered, and" },
+                   
+                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.sent3.clause3",
+                    "type" : "clause",
+                    "letter" : "c",
+                    "text" : "wind loads on the exposed portion of the [REF:term:fndtn:foundation] are no greater than 0.70 kPa." } ] },
+                 
+                 { "type" : "revision",
+                  "revision_type" : "amendment",
+                  "revision_id" : "bc-mo-2024-06-216",
+                  "sequence" : 1,
+                  "effective_date" : "2025-06-16",
+                  "status" : "current",
+                  "text" : "The Thickness and reinforcing of <italic>the <\/italic>[REF:term:fndtn:foundation] walls made of reinforced concrete block and subject to lateral earth pressure shall conform to [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.table2:long:Table 9.15.4.2.-B] and  Sentences [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.sent4:short] to [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.sent7:shortNum] , where",
+                  "clauses" : 
+                  [ 
+                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.sent3.clause1",
+                    "type" : "clause",
+                    "letter" : "a",
+                    "source" : "bc",
+                    "text" : "the walls are laterally supported at the top," },
+                   
+                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.sent3.clause2",
+                    "type" : "clause",
+                    "letter" : "b",
+                    "source" : "bc",
+                    "text" : "average stable [REF:term:l:soils] are encountered, and" },
+                   
+                   { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.sent3.clause3",
+                    "type" : "clause",
+                    "letter" : "c",
+                    "source" : "bc",
+                    "text" : "wind loads on the exposed portion of the [REF:term:fndtn:foundation] are no greater than 0.70 kPa." } ],
+                  "change_summary" : "Struck out \"thickness and reinforcing of\" and substituted \"Thickness and reinforcing of the\"",
+                  "note" : "Ministerial Order BA 2024 06" } ] },
                
                { "id" : "nbc.divBV2.part9.sect15.subsect4.art2.sent4",
                 "type" : "sentence",
@@ -625210,6 +625825,38 @@
     "status" : "current",
     "content" : "[REF:internal:nbc.divBV2.part9.sect13.subsect4.art3.sent2.clause6:medium:Clause (2)(f)] where it terminates outside the [REF:term:bldng:building] , not less than 1.8 m from a property line, and located in accordance with either 7.2.4.6 or 7.3.4 of CAN\/CGSB-149.11, “Radon control options for new construction in low-rise residential buildings,” with the opening of the pipe fitted with a corrosion-resistant screen or grille with a mesh opening size of 10 mm to 12.5 mm or a product of equivalent air flow performance. (see [REF:internal:nbc.divBV2.part9.appendix.appnote91:short] )",
     "change_summary" : "Added '(see A-9.13.4.3)' after 'air flow performance'",
+    "note" : "Ministerial Order BA 2024 06" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1",
+    "type" : "original",
+    "effective_date" : "2024-03-08",
+    "content" : "Thickness of Solid Concrete, Concrete Core in Flat Wall Insulating Concrete Form and Unreinforced Concrete Block Foundation Walls[REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.sent1:long]Type of [REF:term:fndtn:Foundation] WallMinimum Thickness of Concrete or Concrete Block, mmMaximum Height of Finished Ground Above [REF:term:bmnt:Basement] Floor or Crawl Space Ground Cover, mHeight of [REF:term:fndtn:Foundation] Wall Laterally Unsupported at the Top [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note1]  [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note2]Height of [REF:term:fndtn:Foundation] Wall Laterally Supported at the Top [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note1]  [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note2]≤ 3.0 m≤ 2.5 m> 2.5 m and ≤ 2.75 m> 2.75 m and ≤ 3.0 mSolid concrete and concrete core in flat wall insulating concrete forms, [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note3] 15 MPa min. strength1500.81.51.51.42001.22.152.152.12501.42.32.62.53001.52.32.62.85Solid concrete and concrete core in flat wall insulating concrete forms, [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note3] 20 MPa min. strength1500.81.81.61.62001.22.32.32.22501.42.32.62.853001.52.32.62.85Unreinforced concrete block1400.60.8——1900.91.2[REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4][REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4]2401.21.8[REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4][REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4]2901.42.2——See [REF:internal:nbc.divBV2.part9.sect15.subsect4.art3:long]See [REF:internal:nbc.divBV2.part9.sect15.subsect4.art6:long]See [REF:internal:nbc.divBV2.part9.appendix.appnote97:short] .See [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.table2:long:Table 9.15.4.2.-B] ." },
+   
+   { "location_id" : "nbc.divBV2.part9.sect15.subsect4.art2.table1",
+    "type" : "revision",
+    "revision_type" : "amendment",
+    "revision_id" : "bc-mo-2024-06-215",
+    "sequence" : 1,
+    "effective_date" : "2025-06-16",
+    "status" : "current",
+    "content" : "Thickness of Solid Concrete, Concrete Core in Flat Wall Insulating Concrete Form and Unreinforced Concrete Block Foundation Walls[REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.sent1:long]Type of [REF:term:fndtn:Foundation] WallMinimum Thickness of Concrete or Concrete Block, mmMaximum Height of Finished Ground Above [REF:term:bmnt:Basement] Floor or Crawl Space Ground Cover, mHeight of [REF:term:fndtn:Foundation] Wall Laterally Unsupported at the Top [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note1]  [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note2]Height of [REF:term:fndtn:Foundation] Wall Laterally Supported at the Top [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note1]  [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note2]≤ 3.0 m≤ 2.5 m> 2.5 m and ≤ 2.75 m> 2.75 m and ≤ 3.0 mSolid concrete and concrete core in flat wall insulating concrete forms, [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note3] 15 MPa min. strength1500.81.51.51.42001.22.152.152.12501.42.32.62.53001.52.32.62.85Solid concrete and concrete core in flat wall insulating concrete forms, [REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note3] 20 MPa min. strength1500.81.81.61.62001.22.32.32.22501.42.32.62.853001.52.32.62.85Unreinforced concrete block1400.60.8——1900.91.2[REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4][REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4]2401.21.8[REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4][REF:table-note:nbc.divBV2.part9.sect15.subsect4.art2.table1.note4]2901.42.2——See [REF:internal:nbc.divBV2.part9.sect15.subsect4.art3:long]See [REF:internal:nbc.divBV2.part9.sect15.subsect4.art6:long]See [REF:internal:nbc.divBV2.part9.appendix.appnote97:short]See [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.table2:long:Table 9.15.4.2.-B] .",
+    "change_summary" : "Removed the period after \"9.15.4.2.-A\" in Note (3)",
+    "note" : "Ministerial Order BA 2024 06" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect15.subsect4.art2.sent3",
+    "type" : "original",
+    "effective_date" : "2024-03-08",
+    "content" : "The thickness and reinforcing of [REF:term:fndtn:foundation] walls made of reinforced concrete block and subject to lateral earth pressure shall conform to [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.table2:long:Table 9.15.4.2.-B] and  Sentences [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.sent4:short] to [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.sent7:shortNum] , wherethe walls are laterally supported at the top,average stable [REF:term:l:soils] are encountered, andwind loads on the exposed portion of the [REF:term:fndtn:foundation] are no greater than 0.70 kPa." },
+   
+   { "location_id" : "nbc.divBV2.part9.sect15.subsect4.art2.sent3",
+    "type" : "revision",
+    "revision_type" : "amendment",
+    "revision_id" : "bc-mo-2024-06-216",
+    "sequence" : 1,
+    "effective_date" : "2025-06-16",
+    "status" : "current",
+    "content" : "The Thickness and reinforcing of <italic>the <\/italic>[REF:term:fndtn:foundation] walls made of reinforced concrete block and subject to lateral earth pressure shall conform to [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.table2:long:Table 9.15.4.2.-B] and  Sentences [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.sent4:short] to [REF:internal:nbc.divBV2.part9.sect15.subsect4.art2.sent7:shortNum] , wherethe walls are laterally supported at the top,average stable [REF:term:l:soils] are encountered, andwind loads on the exposed portion of the [REF:term:fndtn:foundation] are no greater than 0.70 kPa.",
+    "change_summary" : "Struck out \"thickness and reinforcing of\" and substituted \"Thickness and reinforcing of the\"",
     "note" : "Ministerial Order BA 2024 06" },
    
    { "location_id" : "nbc.divBV2.part9.sect15.subsect4.art2.table2.row11",

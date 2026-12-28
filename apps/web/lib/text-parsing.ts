@@ -407,7 +407,14 @@ function parseInlineFormatting(text: string, interactive: boolean = true, startI
     } else if (token.startsWith('^{')) {
       // Superscript
       nodes.push(
-        React.createElement('sup', { key: `sup-${keyIndex}` }, token.slice(2, -1))
+        React.createElement(
+          'sup',
+          {
+            key: `sup-${keyIndex}`,
+            ...(/^\^\{\(\d+\)\}$/.test(token) ? { 'data-note-reference': true } : {}),
+          },
+          token.slice(2, -1)
+        )
       );
     }
 
