@@ -1339,6 +1339,9 @@
   <xsl:template match="sub" mode="rich-text"><sub><xsl:value-of
                 select="."
             /></sub></xsl:template>
+  <xsl:template match="ref.bib" mode="rich-text"><super><xsl:value-of
+                select="."
+            /></super></xsl:template>
 
   <xsl:template match="meas" mode="rich-text">
     <xsl:if test="not(@units = 'imperial')">
