@@ -11342,12 +11342,11 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                    description="Replace barrier-free with accessible terminology in Article 9.31.1.1.(2)">
             <target type="canonical-id" id="nbc.divBV2.part9.sect31.subsect1.art1.sent2"/>
             <modify>
-                <text-change xpath-within-target="text()">
-                    <find-replace>
-                        <find>barrier-free</find>
-                        <replace>accessible</replace>
-                    </find-replace>
-                </text-change>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>In <ref type="term" target="ccpnc">occupancies</ref> other than <ref type="term" target="dwllng-n">dwelling units</ref>, plumbing facilities, grab bars, floor drains, and floor and wall finishes around urinals shall conform to <ref type="internal" target="nbc.divB.part3.sect7.subsect2" display-type="long"/> (See also <ref type="internal" target="nbc.divB.part3.sect8" display-type="long"/> regarding <ref type="term" target="bc-cc-t-ccbl">accessible</ref> plumbing facilities.)</text>
+                    </new-content>
+                </element-replace>
             </modify>
         </amendment>
         
@@ -11471,7 +11470,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect1.art2.sent3.clause3" letter="c">
                                 <text>ancillary spaces that are not within a <ref type="term" target="dwllng-n">dwelling unit</ref>, except as provided in <ref type="internal" target="nbc.divBV2.part9.sect32.subsect1.art2.sent4" display-type="short"/>.</text>
                             </clause>
-                            <see-also xml:id="nbc.divBV2.part9.sect32.subsect1.art2.sent3.seealso">(See Note A-9.32.1.2.(2).)</see-also>
+                            <see-also xml:id="nbc.divBV2.part9.sect32.subsect1.art2.sent3.seealso">(See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote185" display-type="short"/>.)</see-also>
                         </sentence>
                         <sentence xml:id="nbc.divBV2.part9.sect32.subsect1.art2.sent4" number="4">
                             <text>Where ancillary spaces described in <ref type="internal" target="nbc.divBV2.part9.sect32.subsect1.art2.sent3.clause3" display-type="medium"/> contain exhaust devices, these spaces shall be provided with make-up air in accordance with Article <ref type="internal" target="nbc.divBV2.part9.sect32.subsect4.art1" display-type="number">9.32.4.</ref></text>
@@ -11581,7 +11580,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <text>The mechanical components of a mechanical ventilation system shall be installed so as to be accessible for inspection, maintenance, repair, and cleaning.</text>
                         </sentence>
                         <sentence xml:id="nbc.divBV2.part9.sect32.subsect3.art2.sent4" number="4">
-                            <text>In a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, where a heating or ventilation system serves more than a single <ref type="term" target="dwllng-n">dwelling unit</ref>, the system shall be designed and installed to prevent the circulation of smoke upon a signal from a duct-type <ref type="term" target="mk-dtctr">smoke detector</ref>. (See Note A-9.32.3.2.(4).)</text>
+                            <text>In a house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> including their common spaces, where a heating or ventilation system serves more than a single <ref type="term" target="dwllng-n">dwelling unit</ref>, the system shall be designed and installed to prevent the circulation of smoke upon a signal from a duct-type <ref type="term" target="mk-dtctr">smoke detector</ref>. (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote188a" display-type="short"/>.)</text>
                         </sentence>
                         <sentence xml:id="nbc.divBV2.part9.sect32.subsect3.art2.sent5" number="5">
                             <text>Except as provided in Sentence <ref type="internal" target="nbc.divBV2.part9.sect10.subsect9.art6" display-type="number">9.10.9.6.(14)</ref>, ducts penetrating <ref type="term" target="fr-prtn">fire separations</ref> shall be equipped with <ref type="term" target="fr-dmpr">fire dampers</ref> in conformance with <ref type="internal" target="nbc.divB.part3.sect1.subsect8.art10" display-type="long"/>.</text>
@@ -11744,7 +11743,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                                     <text>is located where the January design temperature, on a 2.5% basis determined in conformance with <ref type="internal" target="nbc.divB.part1.sect1.subsect3.art1" display-type="long">Article 1.1.3.1.</ref>, is greater than −20°C,</text>
                                 </subclause>
                                 <subclause xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent6.clause1.subclause2" number="2">
-                                    <text>has only 1 <ref type="term" target="tr">storey</ref> and a <ref type="term" target="flr-r">floor area</ref> of less than <measurement units="metric">168 m<super>2</super></measurement> within the <ref type="term" target="bldng">building</ref> envelope (see Note A-9.32.3.4.(6)(a)(ii)),</text>
+                                    <text>has only 1 <ref type="term" target="tr">storey</ref> and a <ref type="term" target="flr-r">floor area</ref> of less than <measurement units="metric">168 m<super>2</super></measurement> within the <ref type="term" target="bldng">building</ref> envelope (see <ref type="internal" target="nbc.divBV2.part9.appendix.appnote193b" display-type="short"/>),</text>
                                 </subclause>
                                 <subclause xml:id="nbc.divBV2.part9.sect32.subsect3.art4.sent6.clause1.subclause3" number="3">
                                     <text>does not have a ducted forced-air heating system, and</text>
@@ -12322,7 +12321,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                         <article xml:id="nbc.divBV2.part9.sect32.subsect4.art1" number="1">
                             <title>Protection Requirements</title>
                             <sentence xml:id="nbc.divBV2.part9.sect32.subsect4.art1.sent1" number="1">
-                                <text>Additional make-up air for the actual <ref type="term" target="pplnc">appliance</ref> exhaust rate shall be provided for any <ref type="term" target="pplnc">appliance</ref> that discharges air to the exterior at an installed rate exceeding 0.5 air changes per hour when it is located within a <ref type="term" target="dwllng-n">dwelling unit</ref> or house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> that contains a vented <ref type="term" target="pplnc">appliance</ref> that is subject to back drafting (Naturally Aspirating Fuel Fired Vented Appliance). (See Note A-9.32.4.1.)</text>
+                                <text>Additional make-up air for the actual <ref type="term" target="pplnc">appliance</ref> exhaust rate shall be provided for any <ref type="term" target="pplnc">appliance</ref> that discharges air to the exterior at an installed rate exceeding 0.5 air changes per hour when it is located within a <ref type="term" target="dwllng-n">dwelling unit</ref> or house with a <ref type="term" target="bc-scnd-t">secondary suite</ref> that contains a vented <ref type="term" target="pplnc">appliance</ref> that is subject to back drafting (Naturally Aspirating Fuel Fired Vented Appliance). (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote199a" display-type="short"/>)</text>
                             </sentence>
                             <sentence xml:id="nbc.divBV2.part9.sect32.subsect4.art1.sent2" number="2">
                                 <text>Where additional make-up air is required for <ref type="term" target="pplnc">appliances</ref> described in <ref type="internal" target="nbc.divBV2.part9.sect32.subsect4.art1.sent1" display-type="short"/>, it shall be provided by a supply fan rated to deliver outdoor air at the rate of the installed exhaust <ref type="term" target="pplnc">appliance</ref>.</text>
@@ -12359,9 +12358,9 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                 <new-content source="bc">
                     <article xml:id="nbc.divBV2.part9.sect32.subsect4.art2" number="2">
                         <title>Carbon Monoxide Alarms</title>
-                        <see-also xml:id="nbc.divBV2.part9.sect32.subsect4.art2.seealso1">(See Note A-9.32.4.2.)</see-also>
+                        <see-also xml:id="nbc.divBV2.part9.sect32.subsect4.art2.seealso1">(See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote199" display-type="short"/>)</see-also>
                         <sentence xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent1" number="1">
-                            <text>This Article applies to every <ref type="term" target="bldng">building</ref> that contains a <ref type="term" target="rdntl-cc">residential occupancy</ref>, a <ref type="term" target="bn-nd-pr">business and personal services occupancy</ref>, or a <ref type="term" target="mrcntl-c">mercantile occupancy</ref> and that</text>
+                            <text>This Article applies to every <ref type="term" target="bldng">building</ref> that contains a <ref type="term" target="rdntl-cc">residential occupancy</ref>, <emphasis style="italic">a&#160;</emphasis><ref type="term" target="bn-nd-pr">business and personal services occupancy</ref>, <emphasis style="italic">or a&#160;</emphasis><ref type="term" target="mrcntl-c">mercantile occupancy</ref> and that</text>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent1.clause1" letter="a">
                                 <text>is served by or contains a fuel-burning <ref type="term" target="pplnc">appliance</ref>, or</text>
                             </clause>
@@ -12434,7 +12433,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent8.clause3" letter="c">
                                 <text>good engineering practice.</text>
                             </clause>
-                            <see-also xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent8.seealso1">(See Note A-6.9.3.1.(6).)</see-also>
+                            <see-also xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent8.seealso1">(See <ref type="internal" target="nbc.divB.part6.appendix.appnote23a" display-type="short"/>.)</see-also>
                         </sentence>
                         
                         
@@ -12446,7 +12445,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent9.clause2" letter="b">
                                 <text>installed in the room or space in which the fuel-burning <ref type="term" target="pplnc">appliance</ref> is located.</text>
                             </clause>
-                            <see-also xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent9.seealso1">(See Note A-6.9.3.1.(7).)</see-also>
+                            <see-also xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent9.seealso1">(See <ref type="internal" target="nbc.divB.part6.appendix.appnote23b" display-type="short"/>.)</see-also>
                         </sentence>
                         
                         <sentence xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent10" number="10">
@@ -12457,7 +12456,7 @@ need for additional support. (See Note A-9.9.10.1.(2).)</replace>
                             <clause xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent10.clause2" letter="b">
                                 <text>in each <ref type="term" target="rvc-rm">service room</ref> containing a fuel-burning <ref type="term" target="pplnc">appliance</ref>.</text>
                             </clause>
-                            <see-also xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent10.seealso1">(See Note A-6.9.3.1.(8).)</see-also>
+                            <see-also xml:id="nbc.divBV2.part9.sect32.subsect4.art2.sent10.seealso1">(See <ref type="internal" target="nbc.divB.part6.appendix.appnote23c" display-type="short"/>.)</see-also>
                         </sentence>
                     </article>
                 </new-content>
