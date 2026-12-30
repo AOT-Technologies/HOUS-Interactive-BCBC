@@ -3,21 +3,25 @@
   display: none;
 }
 
-@media print {
-  .print-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    padding: 3pt 0 2pt;
+@page {
+  @bottom-left {
+    content: var(--print-footer-edition, "BC Building Code");
+    vertical-align: top;
+    padding-top: 3pt;
     border-top: 0.5pt solid #999;
     font-family: var(--typography-font-families-bc-sans, 'BC Sans', sans-serif);
     font-size: 8pt;
     font-style: italic;
     color: #555;
-    background-color: #fff;
+  }
+  @bottom-right {
+    content: var(--print-footer-date, "");
+    vertical-align: top;
+    padding-top: 3pt;
+    border-top: 0.5pt solid #999;
+    font-family: var(--typography-font-families-bc-sans, 'BC Sans', sans-serif);
+    font-size: 8pt;
+    font-style: italic;
+    color: #555;
   }
 }
