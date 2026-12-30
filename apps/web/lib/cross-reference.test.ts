@@ -91,6 +91,18 @@ describe('shouldSuppressReferenceInContext', () => {
       ['nbc.divBV2.part9.sect24.subsect2.art5', 'nbc.divBV2.part9.sect24.subsect2.art5.table1'],
       ['nbc.divB.part4.sect1.subsect2.art1', 'nbc.divB.part4.sect1.subsect2.art1.table1'],
       ['nbc.divB.part5.sect9.subsect1.art1', 'nbc.divB.part5.sect9.subsect1.art1.table1'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table1'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table2'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table3'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table4'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table5'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table6'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table7'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table8'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table9'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table10'],
+      ['nbc.divB.part10.sect3.subsect1.art3', 'nbc.divB.part10.sect3.subsect1.art3.table1'],
+      ['nbc.divB.part10.sect4.subsect1.art1', 'nbc.divB.part10.sect4.subsect1.art1.table1'],
     ];
 
     for (const [article, table] of tables) {
