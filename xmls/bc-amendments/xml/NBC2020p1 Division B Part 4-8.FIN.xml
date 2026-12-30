@@ -389,7 +389,7 @@
             <modify>
                 <element-replace element="text">
                     <new-content source="bc">
-                        <text>0.025h<sub>s</sub> for all other <ref type="term" target="bldng">buildings</ref>, where h<sub>s</sub> is the inter<ref type="term" target="tr">storey</ref> height as defined in <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art2" display-type="long"/></text>
+                        <text>0.025h<sub>s</sub> for all other <ref type="term" target="bldng">buildings</ref>,<lb/>where h<sub>s</sub> is the inter<ref type="term" target="tr">storey</ref> height as defined in <ref type="internal" target="nbc.divB.part4.sect1.subsect8.art2" display-type="long"/></text>
                     </new-content>
                 </element-replace>
             </modify>
@@ -405,6 +405,289 @@
                     </new-content>
                 </element-replace>
             </modify>
+        </amendment>
+
+        <amendment id="bc-173" sequence="3.61"
+                   description="Correct formatting at Sentence 4.1.8.1.(7)">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art1.sent7"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>The specified lateral earthquake force, V<sub>s</sub>, at the
+                            base of the structure in the direction under consideration shall be
+                            calculated as follows:<equation type="display" html-src="graphics/eg/026/eg02673b">
+                            <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                            <msub>
+                            <mrow>
+                            <mi>V</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>s</mi>
+                            </mrow>
+                            </msub>
+                            <mo>=</mo>
+                            <msub>
+                            <mrow>
+                            <mi>F</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>s</mi>
+                            </mrow>
+                            </msub>
+                            <msub>
+                            <mrow>
+                            <mi>S</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>a</mi>
+                            </mrow>
+                            </msub>
+                            <mo>(</mo>
+                            <msub>
+                            <mrow>
+                            <mi>T</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>s</mi>
+                            </mrow>
+                            </msub>
+                            <mtext>,</mtext>
+                            <msub>
+                            <mrow>
+                            <mi>X</mi>
+                            </mrow>
+                            <mrow>
+                            <mn>450</mn>
+                            </mrow>
+                            </msub>
+                            <mo>)</mo>
+                            <msub>
+                            <mrow>
+                            <mi>I</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>E</mi>
+                            </mrow>
+                            </msub>
+                            <mi>W</mi>
+                            <mo>/</mo>
+                            <msub>
+                            <mrow>
+                            <mi>R</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>s</mi>
+                            </mrow>
+                            </msub>
+                            </math>
+                            </equation>where<list type="variable">
+                            <item>
+                            <variable>S<sub>a</sub>(T<sub>s</sub>,X<sub>450</sub>)</variable>
+                            <description>= value of S<sub>a</sub>(T<sub>s</sub>,X<sub>450</sub>) determined
+                            by linear interpolation between the values of S<sub>a</sub>(0.2,X<sub>450</sub> ), S<sub>a</sub>(0.5,X<sub>450</sub>) and S<sub>a</sub>(1.0,X<sub>450</sub>),<lb/>= S<sub>a</sub>(0.2,X<sub>450</sub>) for T<sub>s</sub> ≤ <measurement units="metric">0.2 s</measurement>, and<lb/>= S<sub>a</sub>(1.0,X<sub>450</sub>) for T<sub>s</sub> ≥ <measurement units="metric">1.0 s</measurement>,</description>
+                            </item>
+                            <item>
+                            <variable>W</variable>
+                            <description>= sum of W<sub>i</sub> over the height of the <ref type="term" target="bldng">building</ref>, where W<sub>i</sub> is defined in <ref type="internal"
+                            target="nbc.divB.part4.sect1.subsect8.art2"
+                            display-type="long"/>, and</description>
+                            </item>
+                            <item>
+                            <variable>R<sub>s</sub>
+                            </variable>
+                            <description>= 1.5, except <measurement units="metric">R<sub>s</sub> = 1.0</measurement> for structures
+                            where the <ref type="term" target="tr">storey</ref> strength is less than that
+                            in the <ref type="term" target="tr">storey</ref> above and for an unreinforced
+                            masonry SFRS, </description>
+                            </item>
+                            </list>where<list type="variable">
+                            <item>
+                            <variable>T<sub>s</sub>
+                            </variable>
+                            <description>= fundamental lateral period of vibration of the <ref type="term" target="bldng">building</ref>, as defined in <ref type="internal"
+                            target="nbc.divB.part4.sect1.subsect8.art2"
+                            display-type="long"/>,<lb/>= 0.085(h<sub>n</sub>)<super>¾</super> for steel moment frames,<lb/>= 0.075(h<sub>n</sub>)<super>¾</super> for concrete moment
+                            frames,<lb/>= 0.1N for other moment frames,<lb/>= 0.025h<sub>n</sub> for braced frames, and<lb/>= 0.05(h<sub>n</sub>)<super>¾</super> for shear walls and
+                            other structures,</description>
+                            </item>
+                            </list>where <list type="variable">
+                            <item>
+                            <variable>h<sub>n</sub>
+                            </variable>
+                            <description>= height, in m, above the base to <measurement units="metric">level n</measurement>, as
+                            defined in <ref type="internal"
+                            target="nbc.divB.part4.sect1.subsect8.art2"
+                            display-type="long"/>, and</description>
+                            </item>
+                            <item>
+                            <variable>N</variable>
+                            <description>= total number of <ref type="term" target="tr">storeys</ref> above exterior <ref type="term" target="grade">grade</ref> to <measurement units="metric">level n</measurement>, as defined in <ref type="internal"
+                            target="nbc.divB.part4.sect1.subsect8.art2"
+                            display-type="long"/>,</description>
+                            </item>
+                            </list>except that, in cases where <measurement units="metric">R<sub>s</sub> = 1.5, V<sub>s</sub>
+                            </measurement> need not be greater than <measurement units="metric">F<sub>s</sub>S<sub>a</sub>(0.5,X<sub>450</sub>)I<sub>E</sub>W/R<sub>s</sub>
+                            </measurement>.</text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-174" sequence="3.62"
+                   description="Correct formatting at Table 4.1.8.4.-A row2">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art4.table1.row2"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part4.sect1.subsect8.art4.table1.row2">
+                            <entry align="center" valign="middle">Average Shear
+                            Wave Velocity in Top <measurement units="metric">30&#160;m</measurement>, V<sub>s30</sub>, Calculated
+                            from In Situ Measurements, in m/s</entry>
+                            <entry align="center" valign="middle">Additional Characteristics</entry>
+                            </row>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-175" sequence="3.63"
+                   description="Add missing content at Table 4.1.8.6. title">
+            <target type="child-element" parent-id="nbc.divB.part4.sect1.subsect8.art6.table1"
+                    element-name="title" position="1"/>
+            <replace>
+                <new-content source="bc">
+                    <title>Structural Irregularities<ref type="table-note" target="nbc.divB.part4.sect1.subsect8.art6.table1.note1"/><ref type="table-note" target="nbc.divB.part4.sect1.subsect8.art6.table1.note2"/></title>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-176" sequence="3.64"
+                   description="Add missing content at Table 4.1.8.9. title">
+            <target type="child-element" parent-id="nbc.divB.part4.sect1.subsect8.art9.table1"
+                    element-name="title" position="1"/>
+            <replace>
+                <new-content source="bc">
+                    <title>SFRS Ductility-Related Force Modification Factors, R<sub>d</sub>, Overstrength-Related Force Modification Factors, R<sub>o</sub>, and General Restrictions<ref type="table-note" target="nbc.divB.part4.sect1.subsect8.art9.table1.note1"/></title>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-177" sequence="3.65"
+                   description="Correct formatting at Note (2) to Table 4.1.8.9.">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art9.table1.note2"/>
+            <replace preserve-references="false">
+                <new-content source="bc">
+                    <note xml:id="nbc.divB.part4.sect1.subsect8.art9.table1.note2"
+                            vendor-id="et001038-2">NP = system is not permitted.<lb/>NL = system is permitted and not limited in height as an
+                            SFRS.<lb/>Numbers in this Table are maximum height
+                            limits above <ref type="term" target="grade">grade</ref>, in m.<lb/>Height may be limited in other Parts of the Code.<lb/>The most stringent requirement governs.</note>
+                </new-content>
+            </replace>
+        </amendment>
+        <amendment id="bc-178" sequence="3.66"
+                   description="Correct formatting at Clause 4.1.8.11.(2)(c)">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art11.sent2.clause3"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>for <ref type="term" target="bldng">buildings</ref> located on a site designated as other than X<sub>F</sub> and having an
+                            SFRS with an R<sub>d</sub> equal to or greater than 1.5, V need not
+                            be greater than the larger of<equation type="display"
+                            xml:id="es007913q3"
+                            html-src="graphics/eg/025/eg02513b">
+                            <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                            <mtable columnalign="left">
+                            <mtr>
+                            <mtd>
+                            <mo>(</mo>
+                            <mn>2</mn>
+                            <mo>/</mo>
+                            <mn>3</mn>
+                            <mo>)</mo>
+                            <mi>S</mi>
+                            <mo>(</mo>
+                            <mn>0.2</mn>
+                            <mo>)</mo>
+                            <msub>
+                            <mrow>
+                            <mi>I</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>E</mi>
+                            </mrow>
+                            </msub>
+                            <mi>W</mi>
+                            <mo>/</mo>
+                            <mo>(</mo>
+                            <msub>
+                            <mrow>
+                            <mi>R</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>d</mi>
+                            </mrow>
+                            </msub>
+                            <msub>
+                            <mrow>
+                            <mi>R</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>o</mi>
+                            </mrow>
+                            </msub>
+                            <mo>)</mo>
+                            <mspace width="0.5em"/>
+                            <mi>and</mi>
+                            </mtd>
+                            </mtr>
+                            <mtr>
+                            <mtd>
+                            <mspace width="2em"/>
+                            <mi>S</mi>
+                            <mo>(</mo>
+                            <mn>0.5</mn>
+                            <mo>)</mo>
+                            <msub>
+                            <mrow>
+                            <mi>I</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>E</mi>
+                            </mrow>
+                            </msub>
+                            <mi>W</mi>
+                            <mo>/</mo>
+                            <mo>(</mo>
+                            <msub>
+                            <mrow>
+                            <mi>R</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>d</mi>
+                            </mrow>
+                            </msub>
+                            <msub>
+                            <mrow>
+                            <mi>R</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>o</mi>
+                            </mrow>
+                            </msub>
+                            <mo>)</mo>
+                            </mtd>
+                            </mtr>
+                            </mtable>
+                            </math>
+                            </equation>
+                            </text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+        <amendment id="bc-179" sequence="3.67"
+                   description="Add missing content at Table 4.1.8.11. title">
+            <target type="child-element" parent-id="nbc.divB.part4.sect1.subsect8.art11.table1"
+                    element-name="title" position="1"/>
+            <replace>
+                <new-content source="bc">
+                    <title>Higher Mode Factor, M<sub>v</sub>, and Base Overturning Moment Reduction Factor, J<ref type="table-note" target="nbc.divB.part4.sect1.subsect8.art11.table1.note1"/><ref type="table-note" target="nbc.divB.part4.sect1.subsect8.art11.table1.note2"/><ref type="table-note" target="nbc.divB.part4.sect1.subsect8.art11.table1.note3"/><ref type="table-note" target="nbc.divB.part4.sect1.subsect8.art11.table1.note4"/></title>
+                </new-content>
+            </replace>
         </amendment>
         
         <!-- ================================================================== -->
@@ -1725,7 +2008,7 @@ system components.</item>
                                                   <ref type="internal"
                                                        target="nbc.divB.part4.sect1.subsect8.art11.sent4.clause2"
                                                        display-type="short"
-                                                       pretext="or"/>, as applicable, where L is the shortest length of the diaphragm, in m, between adjacent vertical elements of the SFRS in the direction perpendicular to the direction under consideration.</text>
+                                                       pretext="or"/>, as applicable,<lb/>where L is the shortest length of the diaphragm, in m, between adjacent vertical elements of the SFRS in the direction perpendicular to the direction under consideration.</text>
                                             </clause>
                                          </sentence>
                 </new-content>
@@ -2125,7 +2408,7 @@ system components.</item>
                     <subclause xml:id="nbc.divB.part4.sect1.subsect8.art11.sent11.clause1.subclause2"
                                                           number="2"
                                                           vendor-id="es007920a2">
-                        <text>T<sub>x</sub> = F<sub>x</sub>(e<sub>x</sub> − 0.10D<sub>nx</sub>) where Fx is determined in accordance with Sentence (7) and where each element of the <ref type="term" target="bldng">building</ref> is designed for the most severe effect of the above load cases, or</text>
+                        <text>T<sub>x</sub> = F<sub>x</sub>(e<sub>x</sub> − 0.10D<sub>nx</sub>)<lb/>where F<sub>x</sub> is determined in accordance with Sentence (7) and where each element of the <ref type="term" target="bldng">building</ref> is designed for the most severe effect of the above load cases, or</text>
                                                </subclause>
                 </new-content>
             </replace>
