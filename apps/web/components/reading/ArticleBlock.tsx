@@ -35,6 +35,8 @@ const LETTERED_TABLE_ARTICLE_IDS = new Set([
   'nbc.divBV2.part9.sect10.subsect14.art5',
   'nbc.divBV2.part9.sect15.subsect4.art2',
   'nbc.divBV2.part9.sect27.subsect5.art4',
+  'nbc.divB.part4.sect1.subsect8.art4',
+  'nbc.divB.part4.sect1.subsect8.art5',
 ]);
 
 const REGULAR_HEADING_BEFORE_DATE: Record<string, string> = {
