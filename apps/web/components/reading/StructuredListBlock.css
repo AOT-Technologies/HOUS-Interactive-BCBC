@@ -135,3 +135,15 @@ li .structuredList--symbol .structuredList__row--variable {
   text-align: left;
   vertical-align: top;
 }
+[id="nbc.divB.part4.sect1.subsect7.art13.sent2"] .structuredList__row--variable:first-child,
+[id="nbc.divB.part4.sect1.subsect7.art13.sent6"] .structuredList__row--variable:first-child {
+  display: block;
+}
+[id="nbc.divB.part4.sect1.subsect7.art13.sent2"] .structuredList__row--variable:first-child > :is(.structuredList__term, .structuredList__description),
+[id="nbc.divB.part4.sect1.subsect7.art13.sent6"] .structuredList__row--variable:first-child > :is(.structuredList__term, .structuredList__description) {
+  display: inline;
+}
+[id="nbc.divB.part4.sect1.subsect7.art13.sent2"] .structuredList__row--variable:first-child > .structuredList__term,
+[id="nbc.divB.part4.sect1.subsect7.art13.sent6"] .structuredList__row--variable:first-child > .structuredList__term {
+  margin-right: 0.5rem;
+}

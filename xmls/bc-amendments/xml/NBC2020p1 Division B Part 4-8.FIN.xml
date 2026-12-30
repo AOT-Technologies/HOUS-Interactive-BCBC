@@ -1705,6 +1705,144 @@ system components.</item>
             </replace>
         </amendment>
         
+        <amendment id="bc-180" sequence="43.5"
+                   description="Correct formatting at Sentence 4.1.7.4.(2)">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect7.art4.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                            <text>For <ref type="term" target="bldng">buildings</ref> on hills or escarpments
+                            with a slope, <measurement units="metric">H<sub>h</sub>/(2L<sub>h</sub>)</measurement>, greater
+                            than 0.1 (see <ref type="internal"
+                            target="nbc.divB.part4.sect1.subsect7.art4.figure1"
+                            display-type="long"/>), the topographic factor,
+                            C<sub>t</sub>, shall be calculated as follows:<equation type="display" html-src="graphics/eg/026/eg02657a">
+                            <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                            <msub>
+                            <mrow>
+                            <mi>C</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>t</mi>
+                            </mrow>
+                            </msub>
+                            <mo>=</mo>
+                            <mo>(</mo>
+                            <mn>1</mn>
+                            <mo>+</mo>
+                            <mfrac>
+                            <mrow>
+                            <mi>Δ</mi>
+                            <mi>S</mi>
+                            </mrow>
+                            <mrow>
+                            <msub>
+                            <mrow>
+                            <mi>C</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>g</mi>
+                            </mrow>
+                            </msub>
+                            </mrow>
+                            </mfrac>
+                            <mo>)</mo>
+                            <mo stretchy="false">(</mo>
+                            <mn>1</mn>
+                            <mo>+</mo>
+                            <mi>Δ</mi>
+                            <mi>S</mi>
+                            <mo stretchy="false">)</mo>
+                            </math>
+                            </equation>where <equation type="display" html-src="graphics/eg/026/eg02658a">
+                            <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                            <mi>Δ</mi>
+                            <mi>S</mi>
+                            <mo>=</mo>
+                            <mi>Δ</mi>
+                            <msub>
+                            <mrow>
+                            <mi>S</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>max</mi>
+                            </mrow>
+                            </msub>
+                            <mo>(</mo>
+                            <mn>1</mn>
+                            <mo>-</mo>
+                            <mfrac>
+                            <mrow>
+                            <mo>|</mo>
+                            <mi>x</mi>
+                            <mo>|</mo>
+                            </mrow>
+                            <mrow>
+                            <mi>k</mi>
+                            <msub>
+                            <mrow>
+                            <mi>L</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>h</mi>
+                            </mrow>
+                            </msub>
+                            </mrow>
+                            </mfrac>
+                            <mo>)</mo>
+                            <mi>exp</mi>
+                            <mo stretchy="false">(</mo>
+                            <mo>-</mo>
+                            <mi>α</mi>
+                            <mi>z</mi>
+                            <mo>/</mo>
+                            <msub>
+                            <mrow>
+                            <mi>L</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>h</mi>
+                            </mrow>
+                            </msub>
+                            <mo stretchy="false">)</mo>
+                            </math>
+                            </equation>where<list type="variable">
+                            <item>
+                            <variable>ΔS<sub>max</sub>
+                            </variable>
+                            <description>= applicable value from <ref type="internal"
+                            target="nbc.divB.part4.sect1.subsect7.art4.table1"
+                            display-type="long"/>,</description>
+                            </item>
+                            <item>
+                            <variable>x</variable>
+                            <description>= horizontal distance from the peak of the hill or escarpment,</description>
+                            </item>
+                            <item>
+                            <variable>L<sub>h</sub>
+                            </variable>
+                            <description>= horizontal distance upwind from the peak to the point where
+                            the ground surface lies at half the height of the hill or escarpment,
+                            or 2H<sub>h</sub> (where <measurement units="metric">H<sub>h</sub> = height of hill or escarpment</measurement>), whichever is greater,</description>
+                            </item>
+                            <item>
+                            <variable>z</variable>
+                            <description>= height above ground, and</description>
+                            </item>
+                            <item>
+                            <variable>k and α</variable>
+                            <description>= applicable constants from <ref type="internal"
+                            target="nbc.divB.part4.sect1.subsect7.art4.table1"
+                            display-type="long"/> based
+                            on shape of hill or escarpment.</description>
+                            </item>
+                            </list>
+                            </text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+
         <!-- ================================================================== -->
         <!-- Amendment 044: Rewrite equation as LaTeX                           -->
         <!-- Article 4.1.7.8.(2) - Ce subscript and 0.28 superscript rendered   -->
@@ -1772,6 +1910,181 @@ system components.</item>
                     <note xml:id="nbc.divB.part4.sect1.subsect7.art12.figure1.note2">The reference height, h, is the mid-height of the roof or 6 m, whichever is greater.</note>
                 </new-content>
             </replace>
+        </amendment>
+
+        <amendment id="bc-181" sequence="47.1"
+                   description="Correct formatting at Sentence 4.1.7.12.(2)">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect7.art12.sent2"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                            <text>The specified external wind pressure, p, and the specified net
+                            external wind pressure, p<sub>net</sub>, for attached canopies on
+                            exterior walls of low <ref type="term" target="bldng">buildings</ref> with a
+                            height <measurement units="metric">H ≤ 20 m</measurement> shall be determined as follows:<equation type="display"
+                            xml:id="es013711q1"
+                            html-src="graphics/eg/028/eg02843a">
+                            <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                            <mtable columnalign="left">
+                            <mtr>
+                            <mtd>
+                            <mi>p</mi>
+                            <mo>=</mo>
+                            <msub>
+                            <mrow>
+                            <mi>I</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>W</mi>
+                            </mrow>
+                            </msub>
+                            <mi>q</mi>
+                            <msub>
+                            <mrow>
+                            <mi>C</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>e</mi>
+                            </mrow>
+                            </msub>
+                            <msub>
+                            <mrow>
+                            <mi>C</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>t</mi>
+                            </mrow>
+                            </msub>
+                            <msub>
+                            <mrow>
+                            <mi>C</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>g</mi>
+                            </mrow>
+                            </msub>
+                            <msub>
+                            <mrow>
+                            <mi>C</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>p</mi>
+                            </mrow>
+                            </msub>
+                            <mtext>,</mtext>
+                            <mspace width="0.5em"/>
+                            <mi>and</mi>
+                            </mtd>
+                            </mtr>
+                            <mtr>
+                            <mtd>
+                            <msub>
+                            <mrow>
+                            <mi>p</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>net</mi>
+                            </mrow>
+                            </msub>
+                            <mo>=</mo>
+                            <msub>
+                            <mrow>
+                            <mi>I</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>W</mi>
+                            </mrow>
+                            </msub>
+                            <mi>q</mi>
+                            <msub>
+                            <mrow>
+                            <mi>C</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>e</mi>
+                            </mrow>
+                            </msub>
+                            <msub>
+                            <mrow>
+                            <mi>C</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>t</mi>
+                            </mrow>
+                            </msub>
+                            <msub>
+                            <mrow>
+                            <mo>(</mo>
+                            <msub>
+                            <mrow>
+                            <mi>C</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>g</mi>
+                            </mrow>
+                            </msub>
+                            <msub>
+                            <mrow>
+                            <mi>C</mi>
+                            </mrow>
+                            <mrow>
+                            <mi>p</mi>
+                            </mrow>
+                            </msub>
+                            <mo>)</mo>
+                            </mrow>
+                            <mrow>
+                            <mi>net</mi>
+                            </mrow>
+                            </msub>
+                            </mtd>
+                            </mtr>
+                            </mtable>
+                            </math>
+                            </equation>where<list type="variable">
+                            <item>
+                            <variable>p</variable>
+                            <description>= specified external wind pressure acting statically and
+                            in a direction normal to the upper or lower surface of the canopy,
+                            considered positive when acting towards the surface and negative when
+                            acting away from the surface,</description>
+                            </item>
+                            <item>
+                            <variable>p<sub>net</sub>
+                            </variable>
+                            <description>= specified net external wind pressure acting statically
+                            on the canopy, considered positive when acting in a downward direction
+                            and negative when acting in an upward direction,</description>
+                            </item>
+                            <item>
+                            <variable>I<sub>W</sub>, q, C<sub>e</sub>, C<sub>t</sub>
+                            </variable>
+                            <description>= as defined in <ref type="internal"
+                            target="nbc.divB.part4.sect1.subsect7.art3.sent1"
+                            display-type="long"/>,</description>
+                            </item>
+                            <item>
+                            <variable>C<sub>g</sub>C<sub>p</sub>
+                            </variable>
+                            <description>= gust pressure coefficient on the upper or lower surface
+                            of the canopy, as given in <ref type="internal"
+                            target="nbc.divB.part4.sect1.subsect7.art12.figure1"
+                            display-type="long"/>, and</description>
+                            </item>
+                            <item>
+                            <variable>(C<sub>g</sub>C<sub>p</sub>)<sub>net</sub>
+                            </variable>
+                            <description>= net gust pressure coefficient on the canopy, considering
+                            simultaneous contributions from the upper and lower surfaces of the
+                            canopy, as given in <ref type="internal"
+                            target="nbc.divB.part4.sect1.subsect7.art12.figure2"
+                            display-type="long"/>.</description>
+                            </item>
+                            </list>
+                            </text>
+                    </new-content>
+                </element-replace>
+            </modify>
         </amendment>
 
         <!-- ================================================================== -->
@@ -2178,7 +2491,7 @@ system components.</item>
                                                      <item>
                                                         <variable>C<sub>p</sub>
                                                         </variable>
-                                                        <description>= 0.6 for H/D &lt; 0.25 = 0.27(H/D + 2) for 0.25 ≤ H/D &lt; 1.0, and = 0.8 for H/D ≥ 1.0,</description>
+                                                        <description>= 0.6 for H/D &lt; 0.25<lb/>= 0.27(H/D + 2) for 0.25 ≤ H/D &lt; 1.0, and<lb/>= 0.8 for H/D ≥ 1.0,</description>
                                                      </item>
                                                   </list>
                                                </text>
@@ -2197,7 +2510,7 @@ system components.</item>
                                                      <item>
                                                         <variable>C<sub>p</sub>
                                                         </variable>
-                                                        <description>= –0.3 for H/D &lt; 0.25, = –0.27(H/D + 0.88) for 0.25 ≤ H/D &lt; 1.0, and = –0.5 for H/D ≥ 1.0, and</description>
+                                                        <description>= –0.3 for H/D &lt; 0.25,<lb/>= –0.27(H/D + 0.88) for 0.25 ≤ H/D &lt; 1.0, and<lb/>= –0.5 for H/D ≥ 1.0, and</description>
                                                      </item>
                                                   </list>
                                                </text>
@@ -2216,7 +2529,7 @@ system components.</item>
                                                      <item>
                                                         <variable>C<sub>p</sub>
                                                         </variable>
-                                                        <description>= –1.0 for x ≤ H, and = –0.5 for x &gt; H.</description>
+                                                        <description>= –1.0 for x ≤ H, and<lb/>= –0.5 for x &gt; H.</description>
                                                      </item>
                                                   </list>
                                                </text>

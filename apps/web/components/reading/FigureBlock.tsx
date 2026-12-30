@@ -82,6 +82,14 @@ const PDF_FIGURE_NUMBERS: Record<string, string> = {
   'nbc.divB.appendixD.appsect2.subsect11.article4.figure1': 'D-2.11.4.(4)',
   'nbc.divBV2.part9.appendix.appnote223.div2.example1.figure1': '1-1',
   'nbc.divBV2.part9.appendix.appnote223.div3.example1.figure1': '2-1',
+  'nbc.divB.part4.sect1.subsect7.art4.figure1': '4.1.7.4.',
+  'nbc.divB.part4.sect1.subsect7.art8.figure1': '4.1.7.8.',
+};
+
+const FORMING_PART_TEXT_BY_FIGURE_ID: Record<string, string> = {
+  'nbc.divB.part4.sect1.subsect7.art6.figure1': 'Forming Part of Sentence 4.1.7.6.(2) and Table 4.1.7.6.',
+  'nbc.divB.part4.sect1.subsect7.art6.figure3': 'Forming Part of Sentences 4.1.7.6.(4), (7), (8) and (9)',
+  'nbc.divB.part4.sect1.subsect7.art13.figure1': 'Forming Part of Clause 4.1.7.13.(3)(b)',
 };
 
 function getFigureNoteNumber(noteId: string): string {
@@ -231,7 +239,7 @@ export const FigureBlock: React.FC<FigureBlockProps> = ({
   const figureLabel = figureNumber ? `Figure ${figureNumber}` : 'Figure';
   const hideLabel = figure.hide_label === true;
   const formingPartEntries = figure.formingPart ?? figure.forming_part;
-  const formingPartText = formatFormingPartText(formingPartEntries);
+  const formingPartText = FORMING_PART_TEXT_BY_FIGURE_ID[figure.id] ?? formatFormingPartText(formingPartEntries);
   const figureNotes = Array.isArray(figure.notes) ? figure.notes.filter((note) => note?.content) : [];
 
   return (
