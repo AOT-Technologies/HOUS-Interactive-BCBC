@@ -2,7 +2,7 @@
  { "document_type" : "bc_building_code",
   "version" : "2020",
   "canonical_version" : "1.0",
-  "generated_timestamp" : "2026-12-30T01:12:26.0085141-07:00",
+  "generated_timestamp" : "2026-12-30T01:31:44.5258918-07:00",
   "metadata" : 
   { "title" : "National Building Code of Canada 2020",
    "subtitle" : "Volume 1",
@@ -355215,14 +355215,15 @@
                { "id" : "nbc.divBV2.part9.sect36.subsect3.art8.sent5",
                 "type" : "sentence",
                 "number" : 5,
+                "source" : "bc",
                 "text" : "The sensible heat, in kW, referred to in [REF:internal:nbc.divBV2.part9.sect36.subsect3.art8.sent4.clause1:medium:Clause (4)(a)] , which is the sensible heat content of the total quantity of exhausted air, shall be calculated as follows:[EQ:display:eg02637a]where[LIST:variable]",
                 "equations" : 
                 [ 
                  { "id" : "eg02637a",
                   "type" : "display",
-                  "latex" : "SensibleHeat=0.00123\\\\timesQ\\\\times(T_{e}-T_{o})",
+                  "latex" : "\n                                 Sensible\n                                 \n                                 Heat\n                                 =\n                                 0.00123\n                                 \\\\times\n                                 Q\n                                 \\\\times\n                                 (\n                                 T_{e}\n                                 -\n                                 T_{o}\n                                 )\n                              ",
                   "plainText" : "SensibleHeat=0.00123×Q×(T_e-T_o)",
-                  "mathml" : "<math xmlns=\"http:\/\/www.w3.org\/1998\/Math\/MathML\" display=\"block\">\n                                 <mi mathvariant=\"normal\">Sensible<\/mi>\n                                 <mspace width=\"0.5em\"\/>\n                                 <mspace width=\"0.5em\"\/>\n                                 <mi mathvariant=\"normal\">Heat<\/mi>\n                                 <mo>=<\/mo>\n                                 <mn>0.00123<\/mn>\n                                 <mo>×<\/mo>\n                                 <mi mathvariant=\"normal\">Q<\/mi>\n                                 <mo>×<\/mo>\n                                 <mo>(<\/mo>\n                                 <msub>\n                                    <mrow>\n                                       <mi mathvariant=\"normal\">T<\/mi>\n                                    <\/mrow>\n                                    <mrow>\n                                       <mi mathvariant=\"normal\">e<\/mi>\n                                    <\/mrow>\n                                 <\/msub>\n                                 <mo>-<\/mo>\n                                 <msub>\n                                    <mrow>\n                                       <mi mathvariant=\"normal\">T<\/mi>\n                                    <\/mrow>\n                                    <mrow>\n                                       <mi mathvariant=\"normal\">o<\/mi>\n                                    <\/mrow>\n                                 <\/msub>\n                                 <mo>)<\/mo>\n                              <\/math>",
+                  "mathml" : "<math display=\"block\">\n                                 <mi mathvariant=\"normal\">Sensible<\/mi>\n                                 <mspace width=\"0.25em\"\/>\n                                 <mi mathvariant=\"normal\">Heat<\/mi>\n                                 <mo>=<\/mo>\n                                 <mn>0.00123<\/mn>\n                                 <mo>×<\/mo>\n                                 <mi mathvariant=\"normal\">Q<\/mi>\n                                 <mo>×<\/mo>\n                                 <mo>(<\/mo>\n                                 <msub>\n                                    <mrow>\n                                       <mi mathvariant=\"normal\">T<\/mi>\n                                    <\/mrow>\n                                    <mrow>\n                                       <mi mathvariant=\"normal\">e<\/mi>\n                                    <\/mrow>\n                                 <\/msub>\n                                 <mo>-<\/mo>\n                                 <msub>\n                                    <mrow>\n                                       <mi mathvariant=\"normal\">T<\/mi>\n                                    <\/mrow>\n                                    <mrow>\n                                       <mi mathvariant=\"normal\">o<\/mi>\n                                    <\/mrow>\n                                 <\/msub>\n                                 <mo>)<\/mo>\n                              <\/math>",
                   "htmlSrc" : "graphics\/eg\/026\/eg02637a" } ],
                 "lists" : 
                 [ 
@@ -356599,7 +356600,7 @@
                     { "content" : 
                      [ 
                       { "type" : "text",
-                       "value" : "E_{t} ≥ 78.5% AFUE ≥ 90%" } ],
+                       "value" : "E_{t} ≥ 78.5%\nAFUE ≥ 90%" } ],
                      "align" : "center",
                      "valign" : "middle",
                      "rowsep" : "0" } ] },
@@ -358217,25 +358218,25 @@
                 "see_also" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect36.subsect5.art3.sent1.seealso1",
-                  "content" : "(See [REF:internal:en001475:short] .)" } ] },
+                  "content" : "(See [REF:internal:nbc.divBV2.part9.appendix.appnote274:short] .)" } ] },
                
                { "id" : "nbc.divBV2.part9.sect36.subsect5.art3.sent2",
                 "type" : "sentence",
                 "number" : 2,
                 "source" : "bc",
-                "text" : "Except as permitted by [REF:internal:nbc.divBV2.part9.sect36.subsect5.art3.sent7:short] , the annual energy consumption of the proposed house in comparison to the house energy target of the reference house shall demonstrate a percent improvement in accordance with Table 9.36.6.3.-G. (See [REF:internal:nbc.divBV2.part9.appendix.appnote275:short] .)" },
+                "text" : "Except as permitted by [REF:internal:nbc.divBV2.part9.sect36.subsect5.art3.sent7:short] , the annual energy consumption of the proposed house in comparison to the house energy target of the reference house shall demonstrate a percent improvement in accordance with [REF:internal:nbc.divBV2.part9.sect36.subsect6.art3.tableG:long] . (See [REF:internal:nbc.divBV2.part9.appendix.appnote275:short] .)" },
                
                { "id" : "nbc.divBV2.part9.sect36.subsect5.art3.sent3",
                 "type" : "sentence",
                 "number" : 3,
                 "source" : "bc",
-                "text" : "Except for Tables 9.36.2.6.-C, 9.36.2.7.-D, and 9.36.2.8.-C, in establishing the house energy target, [REF:term:bldng:building] components, systems and assemblies shall be accounted for in accordance with the prescriptive requirements of Subsections 9.36.2. to 9.36.4. for the climate zone under consideration." },
+                "text" : "Except for  Tables [REF:internal:nbc.divBV2.part9.sect36.subsect2.art6.table3:long:Table 9.36.2.6.-C] , [REF:internal:nbc.divBV2.part9.sect36.subsect2.art7.table4:long:9.36.2.7.-D] , and [REF:internal:nbc.divBV2.part9.sect36.subsect2.art8.table3:long:9.36.2.8.-C] , in establishing the house energy target, [REF:term:bldng:building] components, systems and assemblies shall be accounted for in accordance with the prescriptive requirements of  Subsections [REF:internal:nbc.divBV2.part9.sect36.subsect2:long]  to [REF:internal:nbc.divBV2.part9.sect36.subsect4:number:9.36.4.] for the climate zone under consideration." },
                
                { "id" : "nbc.divBV2.part9.sect36.subsect5.art3.sent4",
                 "type" : "sentence",
                 "number" : 4,
                 "source" : "bc",
-                "text" : "In establishing the annual energy consumption, [REF:term:bldng:building] components, systems and assemblies that are addressed in the scope of the prescriptive requirements of Subsections 9.36.2. to 9.36.4. shall be accounted for for the climate zone under consideration." },
+                "text" : "In establishing the annual energy consumption, [REF:term:bldng:building] components, systems and assemblies that are addressed in the scope of the prescriptive requirements of  Subsections [REF:internal:nbc.divBV2.part9.sect36.subsect2:long]  to [REF:internal:nbc.divBV2.part9.sect36.subsect4:number:9.36.4.] shall be accounted for for the climate zone under consideration." },
                
                { "id" : "nbc.divBV2.part9.sect36.subsect5.art3.sent5",
                 "type" : "sentence",
@@ -358330,7 +358331,7 @@
                
                { "id" : "nbc.divBV2.part9.sect36.subsect5.art4.table1",
                 "type" : "table",
-                "title" : "Default Schedule for Internal Heat Gain Loads",
+                "title" : "Default Schedule for Internal Heat Gain Loads [REF:table-note:nbc.divBV2.part9.sect36.subsect5.art4.table1.note1]",
                 "forming_part" : 
                 [ 
                  { "type" : "internal",
