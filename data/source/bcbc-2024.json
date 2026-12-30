@@ -2,7 +2,7 @@
  { "document_type" : "bc_building_code",
   "version" : "2020",
   "canonical_version" : "1.0",
-  "generated_timestamp" : "2026-12-29T16:31:52.0212187+05:30",
+  "generated_timestamp" : "2026-12-29T22:37:44.2865517-07:00",
   "metadata" : 
   { "title" : "National Building Code of Canada 2020",
    "subtitle" : "Volume 1",
@@ -341506,6 +341506,8 @@
                   "target" : "nbc.divBV2.part9.sect29.subsect5.art3.sent1",
                   "display_type" : "long" } ],
                 "frame" : "all",
+                "table_notes" : 
+                [  ],
                 "structure" : 
                 { "columns" : 5,
                  "column_specs" : 
@@ -341794,76 +341796,133 @@
                   
                   { "id" : "nbc.divBV2.part9.sect29.subsect5.art3.table1.row11",
                    "type" : "body_row",
+                   "revised" : true,
                    "cells" : 
+                   [  ],
+                   "revisions" : 
                    [ 
-                    { "content" : 
+                    { "type" : "original",
+                     "effective_date" : "2024-03-08",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "Gypsum ceiling board conforming to [REF:internal:nbc.divBV2.part9.sect29.subsect5.art2.sent1.clause2:long] (only [REF:external:astmc1396m:Section 12 of ] ASTM C1396\/C1396M)" } ],
-                     "colspan" : 5 } ] },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "Gypsum ceiling board conforming to [REF:internal:nbc.divBV2.part9.sect29.subsect5.art2.sent1.clause2:long] (only [REF:external:astmc1396m:Section 12 of ] ASTM C1396\/C1396M)" } ],
+                       "colspan" : 5 } ] },
+                    
+                    { "type" : "revision",
+                     "revision_type" : "amendment",
+                     "revision_id" : "bc-mo-2024-06-220",
+                     "sequence" : 1,
+                     "effective_date" : "2025-06-16",
+                     "status" : "current",
+                     "deleted" : true,
+                     "cells" : 
+                     [  ],
+                     "change_summary" : "Struck out row11 of Table 9.29.5.3.",
+                     "note" : "Ministerial Order BA 2024 06" } ] },
                   
                   { "id" : "nbc.divBV2.part9.sect29.subsect5.art3.table1.row12",
                    "type" : "body_row",
+                   "revised" : true,
                    "cells" : 
+                   [  ],
+                   "revisions" : 
                    [ 
-                    { "content" : 
+                    { "type" : "original",
+                     "effective_date" : "2024-03-08",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "12.7" } ],
-                     "align" : "center",
-                     "rowspan" : 2 },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "12.7" } ],
+                       "align" : "center",
+                       "rowspan" : 2 },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "parallel" } ],
+                       "align" : "center" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "600" } ],
+                       "align" : "center" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "400" } ],
+                       "align" : "center" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "—" } ],
+                       "align" : "center" } ] },
                     
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "parallel" } ],
-                     "align" : "center" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "600" } ],
-                     "align" : "center" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "400" } ],
-                     "align" : "center" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "—" } ],
-                     "align" : "center" } ] },
+                    { "type" : "revision",
+                     "revision_type" : "amendment",
+                     "revision_id" : "bc-mo-2024-06-221",
+                     "sequence" : 1,
+                     "effective_date" : "2025-06-16",
+                     "status" : "current",
+                     "deleted" : true,
+                     "cells" : 
+                     [  ],
+                     "change_summary" : "Struck out row12 of Table 9.29.5.3.",
+                     "note" : "Ministerial Order BA 2024 06" } ] },
                   
                   { "id" : "nbc.divBV2.part9.sect29.subsect5.art3.table1.row13",
                    "type" : "body_row",
+                   "revised" : true,
                    "cells" : 
+                   [  ],
+                   "revisions" : 
                    [ 
-                    { "content" : 
+                    { "type" : "original",
+                     "effective_date" : "2024-03-08",
+                     "cells" : 
                      [ 
-                      { "type" : "text",
-                       "value" : "perpendicular" } ],
-                     "align" : "center" },
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "perpendicular" } ],
+                       "align" : "center" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "600" } ],
+                       "align" : "center" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "600" } ],
+                       "align" : "center" },
+                      
+                      { "content" : 
+                       [ 
+                        { "type" : "text",
+                         "value" : "600" } ],
+                       "align" : "center" } ] },
                     
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "600" } ],
-                     "align" : "center" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "600" } ],
-                     "align" : "center" },
-                    
-                    { "content" : 
-                     [ 
-                      { "type" : "text",
-                       "value" : "600" } ],
-                     "align" : "center" } ] } ] } } ] },
+                    { "type" : "revision",
+                     "revision_type" : "amendment",
+                     "revision_id" : "bc-mo-2024-06-222",
+                     "sequence" : 1,
+                     "effective_date" : "2025-06-16",
+                     "status" : "current",
+                     "deleted" : true,
+                     "cells" : 
+                     [  ],
+                     "change_summary" : "Struck out row13 of Table 9.29.5.3.",
+                     "note" : "Ministerial Order BA 2024 06" } ] } ] } } ] },
              
              { "id" : "nbc.divBV2.part9.sect29.subsect5.art4",
               "type" : "article",
@@ -343584,7 +343643,8 @@
                { "id" : "nbc.divBV2.part9.sect31.subsect1.art1.sent2",
                 "type" : "sentence",
                 "number" : 2,
-                "text" : "In [REF:term:ccpnc:occupancies] other than [REF:term:dwllng-n:dwelling units] , plumbing facilities, grab bars, floor drains, and floor and wall finishes around urinals shall conform to [REF:internal:nbc.divB.part3.sect7.subsect2:long] (See also [REF:internal:nbc.divB.part3.sect8:long] regarding [REF:term:brrr-fr:accessible] plumbing facilities.)" },
+                "source" : "bc",
+                "text" : "In [REF:term:ccpnc:occupancies] other than [REF:term:dwllng-n:dwelling units] , plumbing facilities, grab bars, floor drains, and floor and wall finishes around urinals shall conform to [REF:internal:nbc.divB.part3.sect7.subsect2:long] (See also [REF:internal:nbc.divB.part3.sect8:long] regarding [REF:term:bc-cc-t-ccbl:accessible] plumbing facilities.)" },
                
                { "id" : "nbc.divBV2.part9.sect31.subsect1.art1.sent3",
                 "type" : "sentence",
@@ -343992,7 +344052,7 @@
                 "see_also" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect32.subsect1.art2.sent3.seealso",
-                  "content" : "(See Note A-9.32.1.2.(2).)" } ] },
+                  "content" : "(See [REF:internal:nbc.divBV2.part9.appendix.appnote185:short] .)" } ] },
                
                { "id" : "nbc.divBV2.part9.sect32.subsect1.art2.sent4",
                 "type" : "sentence",
@@ -344441,7 +344501,7 @@
                 "type" : "sentence",
                 "number" : 4,
                 "source" : "bc",
-                "text" : "In a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces, where a heating or ventilation system serves more than a single [REF:term:dwllng-n:dwelling unit] , the system shall be designed and installed to prevent the circulation of smoke upon a signal from a duct-type [REF:term:mk-dtctr:smoke detector] . (See Note A-9.32.3.2.(4).)" },
+                "text" : "In a house with a [REF:term:bc-scnd-t:secondary suite] including their common spaces, where a heating or ventilation system serves more than a single [REF:term:dwllng-n:dwelling unit] , the system shall be designed and installed to prevent the circulation of smoke upon a signal from a duct-type [REF:term:mk-dtctr:smoke detector] . (See [REF:internal:nbc.divBV2.part9.appendix.appnote188a:short] .)" },
                
                { "id" : "nbc.divBV2.part9.sect32.subsect3.art2.sent5",
                 "type" : "sentence",
@@ -344751,7 +344811,7 @@
                     "type" : "subclause",
                     "number" : 2,
                     "source" : "bc",
-                    "text" : "has only 1 [REF:term:tr:storey] and a [REF:term:flr-r:floor area] of less than 168 m^{2} within the [REF:term:bldng:building] envelope (see Note A-9.32.3.4.(6)(a)(ii))," },
+                    "text" : "has only 1 [REF:term:tr:storey] and a [REF:term:flr-r:floor area] of less than 168 m^{2} within the [REF:term:bldng:building] envelope (see [REF:internal:nbc.divBV2.part9.appendix.appnote193b:short] )," },
                    
                    { "id" : "nbc.divBV2.part9.sect32.subsect3.art4.sent6.clause1.subclause3",
                     "type" : "subclause",
@@ -346177,7 +346237,7 @@
                 "type" : "sentence",
                 "number" : 1,
                 "source" : "bc",
-                "text" : "Additional make-up air for the actual [REF:term:pplnc:appliance] exhaust rate shall be provided for any [REF:term:pplnc:appliance] that discharges air to the exterior at an installed rate exceeding 0.5 air changes per hour when it is located within a [REF:term:dwllng-n:dwelling unit] or house with a [REF:term:bc-scnd-t:secondary suite] that contains a vented [REF:term:pplnc:appliance] that is subject to back drafting (Naturally Aspirating Fuel Fired Vented Appliance). (See Note A-9.32.4.1.)" },
+                "text" : "Additional make-up air for the actual [REF:term:pplnc:appliance] exhaust rate shall be provided for any [REF:term:pplnc:appliance] that discharges air to the exterior at an installed rate exceeding 0.5 air changes per hour when it is located within a [REF:term:dwllng-n:dwelling unit] or house with a [REF:term:bc-scnd-t:secondary suite] that contains a vented [REF:term:pplnc:appliance] that is subject to back drafting (Naturally Aspirating Fuel Fired Vented Appliance). (See [REF:internal:nbc.divBV2.part9.appendix.appnote199a:short] )" },
                
                { "id" : "nbc.divBV2.part9.sect32.subsect4.art1.sent2",
                 "type" : "sentence",
@@ -346215,14 +346275,14 @@
               "number" : 2,
               "source" : "bc",
               "title" : "Carbon Monoxide Alarms",
-              "see_also" : "(See Note A-9.32.4.2.)",
+              "see_also" : "(See [REF:internal:nbc.divBV2.part9.appendix.appnote199:short] )",
               "content" : 
               [ 
                { "id" : "nbc.divBV2.part9.sect32.subsect4.art2.sent1",
                 "type" : "sentence",
                 "number" : 1,
                 "source" : "bc",
-                "text" : "This Article applies to every [REF:term:bldng:building] that contains a [REF:term:rdntl-cc:residential occupancy] , a [REF:term:bn-nd-pr:business and personal services occupancy] , or a [REF:term:mrcntl-c:mercantile occupancy] and that",
+                "text" : "This Article applies to every [REF:term:bldng:building] that contains a [REF:term:rdntl-cc:residential occupancy] , <italic>a <\/italic>[REF:term:bn-nd-pr:business and personal services occupancy] , <italic>or a <\/italic>[REF:term:mrcntl-c:mercantile occupancy] and that",
                 "clauses" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect32.subsect4.art2.sent1.clause1",
@@ -346377,7 +346437,7 @@
                 "see_also" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect32.subsect4.art2.sent8.seealso1",
-                  "content" : "(See Note A-6.9.3.1.(6).)" } ] },
+                  "content" : "(See [REF:internal:nbc.divB.part6.appendix.appnote23a:short] .)" } ] },
                
                { "id" : "nbc.divBV2.part9.sect32.subsect4.art2.sent9",
                 "type" : "sentence",
@@ -346400,7 +346460,7 @@
                 "see_also" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect32.subsect4.art2.sent9.seealso1",
-                  "content" : "(See Note A-6.9.3.1.(7).)" } ] },
+                  "content" : "(See [REF:internal:nbc.divB.part6.appendix.appnote23b:short] .)" } ] },
                
                { "id" : "nbc.divBV2.part9.sect32.subsect4.art2.sent10",
                 "type" : "sentence",
@@ -346423,7 +346483,7 @@
                 "see_also" : 
                 [ 
                  { "id" : "nbc.divBV2.part9.sect32.subsect4.art2.sent10.seealso1",
-                  "content" : "(See Note A-6.9.3.1.(8).)" } ] } ] } ] } ] },
+                  "content" : "(See [REF:internal:nbc.divB.part6.appendix.appnote23c:short] .)" } ] } ] } ] } ] },
          
          { "id" : "nbc.divBV2.part9.sect33",
           "type" : "section",
@@ -626281,6 +626341,54 @@
     "status" : "current",
     "content" : "reserved.",
     "change_summary" : "Struck out 'Reserved.' and substituted 'reserved.'",
+    "note" : "Ministerial Order BA 2024 06" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect29.subsect5.art3.table1.row11",
+    "type" : "original",
+    "effective_date" : "2024-03-08",
+    "content" : "Gypsum ceiling board conforming to [REF:internal:nbc.divBV2.part9.sect29.subsect5.art2.sent1.clause2:long] (only [REF:external:astmc1396m:Section 12 of ] ASTM C1396\/C1396M)" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect29.subsect5.art3.table1.row11",
+    "type" : "revision",
+    "revision_type" : "amendment",
+    "revision_id" : "bc-mo-2024-06-220",
+    "sequence" : 1,
+    "effective_date" : "2025-06-16",
+    "status" : "current",
+    "content" : "",
+    "change_summary" : "Struck out row11 of Table 9.29.5.3.",
+    "note" : "Ministerial Order BA 2024 06" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect29.subsect5.art3.table1.row12",
+    "type" : "original",
+    "effective_date" : "2024-03-08",
+    "content" : "12.7parallel600400—" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect29.subsect5.art3.table1.row12",
+    "type" : "revision",
+    "revision_type" : "amendment",
+    "revision_id" : "bc-mo-2024-06-221",
+    "sequence" : 1,
+    "effective_date" : "2025-06-16",
+    "status" : "current",
+    "content" : "",
+    "change_summary" : "Struck out row12 of Table 9.29.5.3.",
+    "note" : "Ministerial Order BA 2024 06" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect29.subsect5.art3.table1.row13",
+    "type" : "original",
+    "effective_date" : "2024-03-08",
+    "content" : "perpendicular600600600" },
+   
+   { "location_id" : "nbc.divBV2.part9.sect29.subsect5.art3.table1.row13",
+    "type" : "revision",
+    "revision_type" : "amendment",
+    "revision_id" : "bc-mo-2024-06-222",
+    "sequence" : 1,
+    "effective_date" : "2025-06-16",
+    "status" : "current",
+    "content" : "",
+    "change_summary" : "Struck out row13 of Table 9.29.5.3.",
     "note" : "Ministerial Order BA 2024 06" },
    
    { "location_id" : "nbc.divBV2.part9.sect31.subsect6.art2.sent1",
