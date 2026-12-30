@@ -707,6 +707,254 @@
             </modify>
         </amendment>
 
+        <amendment id="bc-182" sequence="4.1"
+                   description="Correct formatting at Note A-4.1.6.2.(2)">
+            <target type="canonical-id" id="nbc.divB.part4.appendix.appnote36.para1"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <paragraph xml:id="nbc.divB.part4.appendix.appnote36.para1">
+                       <ref type="internal"
+                            target="nbc.divB.part4.appendix.appnote36.figure1"
+                            display-type="long"/> shows the basic roof snow load
+factor, C<sub>b</sub>, plotted against <equation type="inline" html-src="graphics/eg/026/eg02687a">
+                          <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline">
+                             <msub>
+                                <mrow>
+                                   <mi>l</mi>
+                                </mrow>
+                                <mrow>
+                                   <mi>c</mi>
+                                </mrow>
+                             </msub>
+                             <msubsup>
+                                <mrow>
+                                   <mi>C</mi>
+                                </mrow>
+                                <mrow>
+                                   <mi>w</mi>
+                                </mrow>
+                                <mrow>
+                                   <mn>2</mn>
+                                </mrow>
+                             </msubsup>
+                          </math>
+                       </equation>.</paragraph>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-183" sequence="4.2"
+                   description="Correct content at Note A-4.1.6.7.(2) title">
+            <target type="child-element" parent-id="nbc.divB.part4.appendix.appnote41" element-name="title" position="1"/>
+            <replace>
+                <new-content source="bc">
+                    <title>Values of C<sub>a</sub>&#160;for Small Roof Projections</title>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-184" sequence="4.3"
+                   description="Correct content at Note A-4.1.6.16.(6)(c) title">
+            <target type="child-element" parent-id="nbc.divB.part4.appendix.appnote50" element-name="title" position="1"/>
+            <replace>
+                <new-content source="bc">
+                    <title>Variation of C<sub>a</sub>&#160;with h<sub>g</sub>&#160;− C<sub>b</sub>C<sub>w</sub>S<sub>s</sub>/γ</title>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-185" sequence="4.35"
+                   description="Delete Figure A-4.1.7.13. in Note A-4.1.7.13.">
+            <target type="canonical-id" id="nbc.divB.part4.appendix.appnote63.figure1"/>
+            <delete/>
+        </amendment>
+
+        <amendment id="bc-186" sequence="4.36"
+                   description="Correct alignment at Note A-4.1.7.13.">
+            <target type="position" parent-id="nbc.divB.part4.appendix.appnote63" position="after" reference-id="nbc.divB.part4.appendix.appnote63.para5"/>
+            <insert>
+                <new-content source="bc">
+                    <figure xml:id="nbc.divB.part4.appendix.appnote63.figure1"
+                            vendor-id="en001291f1">
+                       <title>Plan view of a roof-mounted solar array
+with exposed and unexposed panels</title>
+                       <graphic src="graphics/eg/007/eg00792a"
+                                alt="Plan view of a roof-mounted solar array with exposed and unexposed panels"/>
+                    </figure>
+                </new-content>
+            </insert>
+        </amendment>
+
+        <amendment id="bc-187" sequence="4.4"
+                   description="Correct formatting at Note A-4.1.8.4.(6)">
+            <target type="canonical-id" id="nbc.divB.part4.appendix.appnote71.para1"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <paragraph xml:id="nbc.divB.part4.appendix.appnote71.para1">The value of S(T) for <measurement units="metric">T<sub>i</sub> &lt; T &lt; T<sub>j</sub>
+                       </measurement> can be determined using log–log interpolation as follows: <equation type="display" html-src="graphics/eg/028/eg02845a">
+                          <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                             <mtable>
+                                <mtr>
+                                   <mtd>
+                                      <mtext>
+                                         <mi>log</mi>
+                                      </mtext>
+                                      <mo>(</mo>
+                                      <mi>S</mi>
+                                      <mo>(</mo>
+                                      <mi>T</mi>
+                                      <mo>)</mo>
+                                      <mo>)</mo>
+                                      <mo>=</mo>
+                                      <mtext>
+                                         <mi>log</mi>
+                                      </mtext>
+                                      <mo>(</mo>
+                                      <mi>S</mi>
+                                      <mo>(</mo>
+                                      <msub>
+                                         <mrow>
+                                            <mi>T</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>i</mi>
+                                         </mrow>
+                                      </msub>
+                                      <mo>)</mo>
+                                      <mo>)</mo>
+                                      <mo>+</mo>
+                                      <mfrac>
+                                         <mrow>
+                                            <mtext>
+                                               <mi>log</mi>
+                                            </mtext>
+                                            <mo>(</mo>
+                                            <mi>T</mi>
+                                            <mo>)</mo>
+                                            <mo>-</mo>
+                                            <mtext>
+                                               <mi>log</mi>
+                                            </mtext>
+                                            <mo>(</mo>
+                                            <msub>
+                                               <mrow>
+                                                  <mi>T</mi>
+                                               </mrow>
+                                               <mrow>
+                                                  <mi>i</mi>
+                                               </mrow>
+                                            </msub>
+                                            <mo>)</mo>
+                                         </mrow>
+                                         <mrow>
+                                            <mtext>
+                                               <mi>log</mi>
+                                            </mtext>
+                                            <mo>(</mo>
+                                            <msub>
+                                               <mrow>
+                                                  <mi>T</mi>
+                                               </mrow>
+                                               <mrow>
+                                                  <mi>j</mi>
+                                               </mrow>
+                                            </msub>
+                                            <mo>)</mo>
+                                            <mo>-</mo>
+                                            <mtext>
+                                               <mi>log</mi>
+                                            </mtext>
+                                            <mo>(</mo>
+                                            <msub>
+                                               <mrow>
+                                                  <mi>T</mi>
+                                               </mrow>
+                                               <mrow>
+                                                  <mi>i</mi>
+                                               </mrow>
+                                            </msub>
+                                            <mo>)</mo>
+                                         </mrow>
+                                      </mfrac>
+                                      <mo>[</mo>
+                                      <mtext>
+                                         <mi>log</mi>
+                                      </mtext>
+                                      <mo>(</mo>
+                                      <mi>S</mi>
+                                      <mo>(</mo>
+                                      <msub>
+                                         <mrow>
+                                            <mi>T</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>j</mi>
+                                         </mrow>
+                                      </msub>
+                                      <mo>)</mo>
+                                      <mo>)</mo>
+                                      <mo>-</mo>
+                                      <mtext>
+                                         <mi>log</mi>
+                                      </mtext>
+                                      <mo>(</mo>
+                                      <mi>S</mi>
+                                      <mo>(</mo>
+                                      <msub>
+                                         <mrow>
+                                            <mi>T</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>i</mi>
+                                         </mrow>
+                                      </msub>
+                                      <mo>)</mo>
+                                      <mo>)</mo>
+                                      <mo>]</mo>
+                                      <mo>=</mo>
+                                      <mi>A</mi>
+                                   </mtd>
+                                </mtr>
+                                <mtr>
+                                   <mtd>
+                                      <mi>S</mi>
+                                      <mo>(</mo>
+                                      <mi>T</mi>
+                                      <mo>)</mo>
+                                      <mo>=</mo>
+                                      <msup>
+                                         <mrow>
+                                            <mn>10</mn>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>A</mi>
+                                         </mrow>
+                                      </msup>
+                                   </mtd>
+                                </mtr>
+                             </mtable>
+                          </math>
+                       </equation>where <list type="variable">
+                          <item>
+                             <variable>log</variable>
+                             <description>= logarithm to base 10.</description>
+                          </item>
+                       </list>
+                    </paragraph>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-188" sequence="4.45"
+                   description="Correct content at Note A-4.1.8.9.(5) title">
+            <target type="child-element" parent-id="nbc.divB.part4.appendix.appnote77" element-name="title" position="1"/>
+            <replace>
+                <new-content source="bc">
+                    <title>R<sub>d</sub>R<sub>o</sub>&#160;and Equivalent Systems</title>
+                </new-content>
+            </replace>
+        </amendment>
+
         <amendment id="bc-054" sequence="4.5"
                    description="Note A-4.1.8.19.(2): lettered list as in the BC PDF">
             <target type="canonical-id" id="nbc.divB.part4.appendix.appnote111.para1"/>

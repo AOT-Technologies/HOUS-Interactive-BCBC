@@ -73,6 +73,27 @@ describe('shouldSuppressReferenceInContext', () => {
     ).toBe(true);
   });
 
+  it('links the Part 4 Note figures QA asked for from their own Note', () => {
+    const notes = [
+      'nbc.divB.part4.appendix.appnote36',
+      'nbc.divB.part4.appendix.appnote42',
+      'nbc.divB.part4.appendix.appnote44',
+      'nbc.divB.part4.appendix.appnote45',
+      'nbc.divB.part4.appendix.appnote46',
+      'nbc.divB.part4.appendix.appnote47',
+      'nbc.divB.part4.appendix.appnote48',
+      'nbc.divB.part4.appendix.appnote49',
+      'nbc.divB.part4.appendix.appnote50',
+      'nbc.divB.part4.appendix.appnote63',
+    ];
+
+    for (const note of notes) {
+      expect(
+        shouldSuppressReferenceInContext(`${note}.figure1`, { kind: 'appendix', referenceId: note })
+      ).toBe(false);
+    }
+  });
+
   it('links the tables QA asked for even when they are in the same article', () => {
     const tables = [
       ['nbc.divB.part3.sect10.subsect1.art1', 'nbc.divB.part3.sect10.subsect1.art1.table1'],

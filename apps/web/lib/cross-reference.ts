@@ -234,6 +234,16 @@ const ALWAYS_LINKED_REFERENCE_IDS = new Set([
   'nbc.divB.part10.sect2.subsect3.art3.table10',
   'nbc.divB.part10.sect3.subsect1.art3.table1',
   'nbc.divB.part10.sect4.subsect1.art1.table1',
+  'nbc.divB.part4.appendix.appnote36.figure1',
+  'nbc.divB.part4.appendix.appnote42.figure1',
+  'nbc.divB.part4.appendix.appnote44.figure1',
+  'nbc.divB.part4.appendix.appnote45.figure1',
+  'nbc.divB.part4.appendix.appnote46.figure1',
+  'nbc.divB.part4.appendix.appnote47.figure1',
+  'nbc.divB.part4.appendix.appnote48.figure1',
+  'nbc.divB.part4.appendix.appnote49.figure1',
+  'nbc.divB.part4.appendix.appnote50.figure1',
+  'nbc.divB.part4.appendix.appnote63.figure1',
   'nbc.divA.part1.sect2.subsect1.art1.sent1.clause2',
 ]);
 
