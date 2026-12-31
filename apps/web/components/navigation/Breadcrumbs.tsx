@@ -6,6 +6,8 @@ import { usePathname } from 'next/navigation';
 import { useNavigationStore, NavigationNode } from '@/stores/navigation-store';
 import { TESTID_BREADCRUMBS } from '@repo/constants/src/testids';
 import { formatNavigationNodeTitle } from '../../lib/title-formatting';
+import { useAmendmentDateStore } from '@/stores/amendment-date-store';
+import { navigationNodesInForce } from '../../lib/revision-resolver';
 import './Breadcrumbs.css';
 
 interface BreadcrumbsProps {
@@ -50,7 +52,12 @@ interface BreadcrumbsProps {
  */
 export function Breadcrumbs({ className = '', onBreadcrumbClick, maxVisibleItems = 3 }: BreadcrumbsProps) {
   const pathname = usePathname();
-  const { navigationTree, currentPath } = useNavigationStore();
+  const { navigationTree: fullNavigationTree, currentPath } = useNavigationStore();
+  const selectedDate = useAmendmentDateStore((state) => state.selectedDate);
+  const navigationTree = useMemo(
+    () => (fullNavigationTree ? navigationNodesInForce(fullNavigationTree, selectedDate) : fullNavigationTree),
+    [fullNavigationTree, selectedDate]
+  );
   const [isExpanded, setIsExpanded] = useState(false);
   const isContentPage = pathname?.startsWith('/code');
   const maxTitleChars = 24;

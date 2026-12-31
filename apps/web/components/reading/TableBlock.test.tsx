@@ -438,6 +438,36 @@ describe('TableBlock', () => {
     expect(secondPrintWidth).toBeGreaterThan(firstPrintWidth);
   });
 
+  it('fits the six columns of Table 4.1.6.10. in the page width', () => {
+    const cell = (value: string) => ({ content: [{ type: 'text', value }] });
+    const table: Table = {
+      id: 'nbc.divB.part4.sect1.subsect6.art10.table1',
+      type: 'table',
+      number: '4.1.6.10.',
+      title: 'Load Cases for Arch Roofs, Curved Roofs and Domes',
+      rows: [
+        {
+          type: 'header_row',
+          cells: ['Load Case', 'Range of Application', 'Cw', 'Ca Upwind Side', 'Ca Downwind Side', 'Ca Downwind Side'].map(
+            (content) => ({ content, isHeader: true })
+          ),
+        },
+        { type: 'body_row', cells: ['Case I', 'All values of h/b', 'As stated', '1.0', '1.0', '1.0'].map(cell) },
+        {
+          type: 'body_row',
+          cells: ['Case II', 'Slope at edge ≤ 30°', '1.0', '0.0', '[EQ:display:eg02651a]', '[EQ:display:eg02652a]'].map(cell),
+        },
+      ],
+    } as unknown as Table;
+
+    const { container } = render(<TableBlock table={table} />);
+    const widths = Array.from(container.querySelectorAll('.table-block__col')).map((column) =>
+      Number.parseFloat((column as HTMLElement).style.getPropertyValue('--table-column-width-rem'))
+    );
+
+    expect(widths.slice(0, 6).reduce((total, width) => total + width, 0)).toBeLessThanOrEqual(52);
+  });
+
   it('marks extra-wide print tables for landscape scaling', () => {
     const table: Table = {
       id: 'test-table-print-scale',
@@ -1398,6 +1428,30 @@ describe('TableBlock', () => {
     expect(screen.getByText('Table 9.20.3.2.-A')).toBeInTheDocument();
     expect(screen.getByText('Table 9.20.3.2.-B')).toBeInTheDocument();
     expect(screen.getByText('Table 9.20.3.2.-C')).toBeInTheDocument();
+  });
+
+  it('names the two tables of Article 4.1.6.2. -A and -B, as in the PDF', () => {
+    const prefix = 'nbc.divB.part4.sect1.subsect6.art2';
+    const makeTable = (index: number, sentence: number) => ({
+      id: `${prefix}.table${index}`,
+      type: 'table',
+      title: `Table ${index}`,
+      forming_part: [{ type: 'internal', target: `${prefix}.sent${sentence}`, display_type: 'long' }],
+      headers: [['Col']],
+      rows: [{ cells: [{ content: `Data ${index}` }] }],
+    });
+    const article = {
+      id: prefix,
+      type: 'article',
+      number: '4.1.6.2',
+      title: 'Specified Snow Load',
+      content: [makeTable(1, 1), makeTable(2, 2)],
+    };
+
+    render(<ArticleBlock article={article as unknown as Article} interactive={false} />);
+
+    expect(screen.getByText('Table 4.1.6.2.-A')).toBeInTheDocument();
+    expect(screen.getByText('Table 4.1.6.2.-B')).toBeInTheDocument();
   });
 
   it('shows the Article 9.10.16.3. heading in regular weight before Revision 6 and bold from Revision 6, as in the PDF', () => {

@@ -55,6 +55,7 @@ import {
 
 import {
   collectAddedNodeDates,
+  collectRemovedAndRenumberedNodes,
   markNavigationNodesWithEffectiveDates,
 } from '../apps/web/lib/revision-resolver.js';
 
@@ -456,7 +457,8 @@ async function generateQuickAccess(document: BCBCDocument, rawData: any, outputD
     const metadata = extractMetadata(document);
     const navigationTreeWithAppendices = markNavigationNodesWithEffectiveDates(
       injectPartAppendixNodes(metadata.navigationTree, rawData),
-      collectAddedNodeDates(rawData)
+      collectAddedNodeDates(rawData),
+      collectRemovedAndRenumberedNodes(rawData)
     );
     
     // Extract functional statements and objectives from raw data

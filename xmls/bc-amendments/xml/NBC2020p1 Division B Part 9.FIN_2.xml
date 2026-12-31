@@ -1098,6 +1098,68 @@
             <delete/>
         </amendment>
         
+        <amendment id="bc-1134" sequence="291.05" description="Correct formatting at Sentence 9.36.3.8.(5)">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect36.subsect3.art8.sent5"/>
+            <modify>
+                <element-replace element="text">
+                    <new-content source="bc">
+                        <text>The sensible heat, in kW, referred to in <ref type="internal"
+                                target="nbc.divBV2.part9.sect36.subsect3.art8.sent4.clause1"
+                                display-type="medium"/>, which is the sensible heat content
+                            of the total quantity of exhausted air, shall be calculated as follows:<equation type="display" html-src="graphics/eg/026/eg02637a">
+                              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                                 <mi>Sensible</mi>
+                                 <mspace width="0.25em"/>
+                                 <mi>Heat</mi>
+                                 <mo>=</mo>
+                                 <mn>0.00123</mn>
+                                 <mo>×</mo>
+                                 <mi>Q</mi>
+                                 <mo>×</mo>
+                                 <mo>(</mo>
+                                 <msub>
+                                    <mrow>
+                                       <mi>T</mi>
+                                    </mrow>
+                                    <mrow>
+                                       <mi>e</mi>
+                                    </mrow>
+                                 </msub>
+                                 <mo>-</mo>
+                                 <msub>
+                                    <mrow>
+                                       <mi>T</mi>
+                                    </mrow>
+                                    <mrow>
+                                       <mi>o</mi>
+                                    </mrow>
+                                 </msub>
+                                 <mo>)</mo>
+                              </math>
+                           </equation>where<list type="variable">
+                              <item>
+                                 <variable>T<sub>e</sub>
+                                 </variable>
+                                 <description>= temperature of exhausted air before heat recovery, in °C,</description>
+                              </item>
+                              <item>
+                                 <variable>T<sub>o</sub>
+                                 </variable>
+                                 <description>= outdoor 2.5% January design temperature as listed in Appendix
+                            C, in °C, and</description>
+                              </item>
+                              <item>
+                                 <variable>Q</variable>
+                                 <description>= rated capacity of exhaust system at normal temperature
+                            of exhausted air, in L/s.</description>
+                              </item>
+                           </list>
+                        </text>
+                    </new-content>
+                </element-replace>
+            </modify>
+        </amendment>
+
         <amendment id="bc-1109" sequence="291.1" description="Correct punctuation at Table 9.36.3.10. row 60">
             <target type="canonical-id" id="nbc.divBV2.part9.sect36.subsect3.art10.table1.row60"/>
             <replace preserve-references="true">
@@ -1152,6 +1214,19 @@ outdoor packaged <ref type="term" target="frnc">furnaces</ref> (rooftop units)<r
                                target="nbc.divBV2.part9.sect36.subsect3.art10.table1.note8"
                                vendor-target="nbc.divBV2.part9.sect36.subsect3.art10.table1.note8"/>
                        </entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-1133" sequence="291.3" description="Correct formatting at Table 9.36.3.10. row 57">
+            <target type="canonical-id" id="nbc.divBV2.part9.sect36.subsect3.art10.table1.row57"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divBV2.part9.sect36.subsect3.art10.table1.row57">
+                       <entry align="center" valign="middle" rowsep="0">≤ 66, through-the- wall <ref type="term" target="frnc">furnace</ref>
+                       </entry>
+                       <entry align="center" valign="middle" rowsep="0">E<sub>t</sub> ≥ 78.5%<lb/>AFUE ≥ 90%</entry>
                     </row>
                 </new-content>
             </replace>
@@ -1218,16 +1293,16 @@ outdoor packaged <ref type="term" target="frnc">furnaces</ref> (rooftop units)<r
                             <clause xml:id="nbc.divBV2.part9.sect36.subsect5.art3.sent1.clause2" letter="b">
                                 <text>the EnerGuide Rating System, version 15, and <ref type="internal" target="nbc.divBV2.part9.sect36.subsect5.art3.sent2" display-type="short"/>.</text>
                             </clause>
-                            <see-also xml:id="nbc.divBV2.part9.sect36.subsect5.art3.sent1.seealso1">(See <ref type="internal" target="en001475" vendor-target="en001475" display-type="short"/>.)</see-also>
+                            <see-also xml:id="nbc.divBV2.part9.sect36.subsect5.art3.sent1.seealso1">(See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote274" vendor-target="en001475" display-type="short"/>.)</see-also>
                         </sentence>
                         <sentence xml:id="nbc.divBV2.part9.sect36.subsect5.art3.sent2" number="2">
-                            <text>Except as permitted by <ref type="internal" target="nbc.divBV2.part9.sect36.subsect5.art3.sent7" display-type="short"/>, the annual energy consumption of the proposed house in comparison to the house energy target of the reference house shall demonstrate a percent improvement in accordance with Table 9.36.6.3.-G. (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote275" vendor-target="en001765" display-type="short"/>.)</text>
+                            <text>Except as permitted by <ref type="internal" target="nbc.divBV2.part9.sect36.subsect5.art3.sent7" display-type="short"/>, the annual energy consumption of the proposed house in comparison to the house energy target of the reference house shall demonstrate a percent improvement in accordance with <ref type="internal" target="nbc.divBV2.part9.sect36.subsect6.art3.tableG" display-type="long"/>. (See <ref type="internal" target="nbc.divBV2.part9.appendix.appnote275" vendor-target="en001765" display-type="short"/>.)</text>
                         </sentence>
                         <sentence xml:id="nbc.divBV2.part9.sect36.subsect5.art3.sent3" number="3">
-                            <text>Except for Tables 9.36.2.6.-C, 9.36.2.7.-D, and 9.36.2.8.-C, in establishing the house energy target, <ref type="term" target="bldng">building</ref> components, systems and assemblies shall be accounted for in accordance with the prescriptive requirements of Subsections 9.36.2. to 9.36.4. for the climate zone under consideration.</text>
+                            <text>Except for <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2.art6.table3" display-type="long" pretext="Tables"/><ref type="internal" target="nbc.divBV2.part9.sect36.subsect2.art7.table4" display-type="long" pretext=","/><ref type="internal" target="nbc.divBV2.part9.sect36.subsect2.art8.table3" display-type="long" pretext=", and">9.36.2.8.-C</ref>, in establishing the house energy target, <ref type="term" target="bldng">building</ref> components, systems and assemblies shall be accounted for in accordance with the prescriptive requirements of <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2" display-type="long" pretext="Subsections"/><ref type="internal" target="nbc.divBV2.part9.sect36.subsect4" display-type="long" pretext=" to"/> for the climate zone under consideration.</text>
                         </sentence>
                         <sentence xml:id="nbc.divBV2.part9.sect36.subsect5.art3.sent4" number="4">
-                            <text>In establishing the annual energy consumption, <ref type="term" target="bldng">building</ref> components, systems and assemblies that are addressed in the scope of the prescriptive requirements of Subsections 9.36.2. to 9.36.4. shall be accounted for for the climate zone under consideration.</text>
+                            <text>In establishing the annual energy consumption, <ref type="term" target="bldng">building</ref> components, systems and assemblies that are addressed in the scope of the prescriptive requirements of <ref type="internal" target="nbc.divBV2.part9.sect36.subsect2" display-type="long" pretext="Subsections"/><ref type="internal" target="nbc.divBV2.part9.sect36.subsect4" display-type="long" pretext=" to"/> shall be accounted for for the climate zone under consideration.</text>
                         </sentence>
                         <sentence xml:id="nbc.divBV2.part9.sect36.subsect5.art3.sent5" number="5">
                             <text>Where the construction techniques or <ref type="term" target="bldng">building</ref> components, systems or assemblies used are more energy-efficient than those prescribed by the prescriptive requirements, the performance compliance calculations are permitted to take this increased performance level into account in the determination of the annual energy consumption, provided it can be quantified and is not dependent on occupant interaction.</text>
@@ -1243,6 +1318,16 @@ outdoor packaged <ref type="term" target="frnc">furnaces</ref> (rooftop units)<r
             </replace>
         </amendment>
         
+        <amendment id="bc-1135" sequence="295.5" description="Add missing content at Table 9.36.5.4. title">
+            <target type="child-element" parent-id="nbc.divBV2.part9.sect36.subsect5.art4.table1"
+                    element-name="title" position="1"/>
+            <replace>
+                <new-content source="bc">
+                    <title>Default Schedule for Internal Heat Gain Loads<ref type="table-note" target="nbc.divBV2.part9.sect36.subsect5.art4.table1.note1"/></title>
+                </new-content>
+            </replace>
+        </amendment>
+
         <!-- ================================================================== -->
         <!-- Amendment 296: Add note reference to Subsection 9.36.2            -->
         <!-- Article 9.36.5.6.(2) - Add reference to Subsection 9.36.2         -->

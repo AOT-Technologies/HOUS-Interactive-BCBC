@@ -262,6 +262,7 @@ describe('Navigation Store', () => {
   });
 
   describe('loadNavigationTree', () => {
+    const { loadNavigationTree } = useNavigationStore.getState();
     const mockNavigationData = {
       divisions: [
         {
@@ -301,6 +302,40 @@ describe('Navigation Store', () => {
 
       useNavigationStore.setState({ loading: false });
       expect(useNavigationStore.getState().loading).toBe(false);
+    });
+
+    it('keeps the dates when an Article is removed or renumbered by a revision', async () => {
+      (global.fetch as any).mockResolvedValue({
+        ok: true,
+        json: async () => ({
+          tree: [
+            {
+              id: 'art-6',
+              number: '9.33.6.6',
+              title: 'Removed',
+              type: 'article',
+              path: '/code/nbc.divBV2/9/33/6/6',
+              effective_until: '2025-06-16',
+            },
+            {
+              id: 'art-7',
+              number: '9.33.6.7',
+              title: 'Moved Up',
+              type: 'article',
+              path: '/code/nbc.divBV2/9/33/6/7',
+              revised_numbers: [{ effective_date: '2025-06-16', number: '6' }],
+            },
+          ],
+        }),
+      });
+
+      await act(async () => {
+        await loadNavigationTree('2024');
+      });
+
+      const [removed, moved] = useNavigationStore.getState().navigationTree;
+      expect(removed.effective_until).toBe('2025-06-16');
+      expect(moved.revised_numbers).toEqual([{ effective_date: '2025-06-16', number: '6' }]);
     });
   });
 

@@ -229,8 +229,21 @@
 .reading-view__appendix-division[id="nbc.divA.part1.appendix.appnote7.div7"] > p + p,
 .reading-view__appendix-division[id="nbc.divA.part1.appendix.appnote7.div13"] > p + p,
 .reading-view__appendix-division[id="nbc.divA.part1.appendix.appnote7.div16"] > p + p,
-.reading-view__appendix-division[id="nbc.divA.part1.appendix.appnote7.div20"] > p + p {
+.reading-view__appendix-division[id="nbc.divA.part1.appendix.appnote7.div20"] > p + p,
+.reading-view__appendix-division[id="nbc.divB.part4.appendix.appnote7.div2"] > p + p,
+.reading-view__appendix-division[id="nbc.divB.part4.appendix.appnote7.div3"] > div + p,
+.reading-view__appendix-division[id="nbc.divB.part4.appendix.appnote27.div7"] > p + p {
   margin-top: 0.75rem;
+}
+
+.reading-view__appendix-note[id^="nbc.divB.part4.appendix."] sub:not([class]) {
+  font-size: 0.65em;
+  bottom: 0;
+}
+
+.reading-view__appendix-division[id="nbc.divB.part4.appendix.appnote7.div1"] sup:not([class]) {
+  font-size: 0.6em;
+  top: -0.35em;
 }
 
 .reading-view__appendix-division[id^="nbc.divB.appendixC."] > :is(p, div, ul, ol) + :is(p, div) {

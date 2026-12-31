@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect } from 'react';
 import { useVersionStore } from '@/stores/version-store';
 import { useAmendmentDateStore } from '@/stores/amendment-date-store';
 import './PrintFooter.css';
@@ -22,6 +22,12 @@ export const PrintFooter: React.FC = () => {
 
   const editionText = version?.title ?? 'BC Building Code';
   const effectiveText = `Effective: ${dateLabel}`;
+
+  useEffect(() => {
+    const root = document.documentElement.style;
+    root.setProperty('--print-footer-edition', JSON.stringify(editionText));
+    root.setProperty('--print-footer-date', JSON.stringify(effectiveText));
+  }, [editionText, effectiveText]);
 
   return (
     <div className="print-footer" aria-hidden="true">

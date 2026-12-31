@@ -714,7 +714,6 @@ describe('table indexing with actual data format', () => {
       divisions: [{ id: 'nbc.divA', type: 'division', letter: 'A', title: 'Compliance', parts: [part] }],
     };
 
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const { documents } = buildSearchIndex(mockData as any);
     const tableDoc = documents.find((d) => d.type === 'table');
 

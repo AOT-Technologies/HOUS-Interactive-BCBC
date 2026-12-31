@@ -73,6 +73,27 @@ describe('shouldSuppressReferenceInContext', () => {
     ).toBe(true);
   });
 
+  it('links the Part 4 Note figures QA asked for from their own Note', () => {
+    const notes = [
+      'nbc.divB.part4.appendix.appnote36',
+      'nbc.divB.part4.appendix.appnote42',
+      'nbc.divB.part4.appendix.appnote44',
+      'nbc.divB.part4.appendix.appnote45',
+      'nbc.divB.part4.appendix.appnote46',
+      'nbc.divB.part4.appendix.appnote47',
+      'nbc.divB.part4.appendix.appnote48',
+      'nbc.divB.part4.appendix.appnote49',
+      'nbc.divB.part4.appendix.appnote50',
+      'nbc.divB.part4.appendix.appnote63',
+    ];
+
+    for (const note of notes) {
+      expect(
+        shouldSuppressReferenceInContext(`${note}.figure1`, { kind: 'appendix', referenceId: note })
+      ).toBe(false);
+    }
+  });
+
   it('links the tables QA asked for even when they are in the same article', () => {
     const tables = [
       ['nbc.divB.part3.sect10.subsect1.art1', 'nbc.divB.part3.sect10.subsect1.art1.table1'],
@@ -91,6 +112,18 @@ describe('shouldSuppressReferenceInContext', () => {
       ['nbc.divBV2.part9.sect24.subsect2.art5', 'nbc.divBV2.part9.sect24.subsect2.art5.table1'],
       ['nbc.divB.part4.sect1.subsect2.art1', 'nbc.divB.part4.sect1.subsect2.art1.table1'],
       ['nbc.divB.part5.sect9.subsect1.art1', 'nbc.divB.part5.sect9.subsect1.art1.table1'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table1'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table2'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table3'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table4'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table5'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table6'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table7'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table8'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table9'],
+      ['nbc.divB.part10.sect2.subsect3.art3', 'nbc.divB.part10.sect2.subsect3.art3.table10'],
+      ['nbc.divB.part10.sect3.subsect1.art3', 'nbc.divB.part10.sect3.subsect1.art3.table1'],
+      ['nbc.divB.part10.sect4.subsect1.art1', 'nbc.divB.part10.sect4.subsect1.art1.table1'],
     ];
 
     for (const [article, table] of tables) {
