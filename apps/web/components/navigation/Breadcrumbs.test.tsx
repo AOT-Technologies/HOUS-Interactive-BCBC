@@ -5,6 +5,7 @@ import { Breadcrumbs } from './Breadcrumbs';
 import { useNavigationStore, NavigationNode } from '@/stores/navigation-store';
 import { usePathname } from 'next/navigation';
 import { TESTID_BREADCRUMBS } from '@repo/constants/src/testids';
+import { useAmendmentDateStore } from '@/stores/amendment-date-store';
 
 // Mock the navigation store
 vi.mock('@/stores/navigation-store', () => ({
@@ -402,6 +403,49 @@ describe('Breadcrumbs', () => {
       expect(getTitleByText(container, 'General')).toBeTruthy();
       expect(getTitleByText(container, 'Application')).toBeTruthy();
       expect(getTitleByText(container, 'Scope')).toBeTruthy();
+    });
+  });
+
+  describe('Revision dates', () => {
+    const subsectionPath = '/code/nbc.divBV2/9/33/6';
+    const revisedTree = [
+      {
+        id: 'subsection-9-33-6',
+        number: '9.33.6',
+        title: 'Air Duct Systems',
+        type: 'subsection',
+        path: subsectionPath,
+        children: [
+          {
+            id: 'article-9-33-6-6',
+            number: '9.33.6.6',
+            title: 'Removed Article',
+            type: 'article',
+            path: `${subsectionPath}/6`,
+            effective_until: '2025-06-16',
+          },
+          {
+            id: 'article-9-33-6-7',
+            number: '9.33.6.7',
+            title: 'Moved Up',
+            type: 'article',
+            path: `${subsectionPath}/7`,
+            revised_numbers: [{ effective_date: '2025-06-16', number: '6' }],
+          },
+        ],
+      },
+    ] as NavigationNode[];
+
+    it('shows the Article that has the number at the selected date', () => {
+      useAmendmentDateStore.setState({ selectedDate: '2025-06-16' });
+      (usePathname as any).mockReturnValue(`${subsectionPath}/6`);
+      (useNavigationStore as any).mockReturnValue({ navigationTree: revisedTree, currentPath: `${subsectionPath}/6` });
+
+      const { container } = render(<Breadcrumbs maxVisibleItems={10} />);
+
+      expect(getTitleByText(container, '9.33.6.6. Moved Up')).toBeTruthy();
+      expect(container.textContent).not.toContain('Removed Article');
+      useAmendmentDateStore.setState({ selectedDate: null });
     });
   });
 });

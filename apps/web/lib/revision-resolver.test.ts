@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   collectAddedNodeDates,
+  collectRemovedAndRenumberedNodes,
   markNavigationNodesWithEffectiveDates,
   navigationNodesInForce,
   resolvePartAppendixForEffectiveDate,
@@ -635,5 +636,66 @@ describe('navigationNodesInForce', () => {
   it('returns the same tree when nothing is left out', () => {
     const nodes = marked();
     expect(navigationNodesInForce(nodes, '2025-06-16')).toBe(nodes);
+  });
+});
+
+describe('navigation nodes removed or renumbered by a revision', () => {
+  const article = (n: number, title: string, revision?: Record<string, unknown>) => ({
+    id: `art-${n}`,
+    type: 'article',
+    number: String(n),
+    title,
+    revisions: [
+      { type: 'original', effective_date: '2024-03-08', title },
+      ...(revision ? [{ type: 'revision', effective_date: '2025-06-16', ...revision }] : []),
+    ],
+  });
+  const renumberedRaw = {
+    subsections: [
+      {
+        id: 'sub-6',
+        articles: [
+          article(5, 'Kept'),
+          article(6, 'Removed', { deleted: true }),
+          article(7, 'Moved Up', { number: 6 }),
+        ],
+      },
+    ],
+  };
+  const navArticle = (n: number, title: string) => ({
+    id: `art-${n}`,
+    number: `9.33.6.${n}`,
+    title: `9.33.6.${n} ${title}`,
+    path: `/code/nbc.divBV2/9/33/6/${n}`,
+  });
+  const navTree = () => [
+    { id: 'sub-6', children: [navArticle(5, 'Kept'), navArticle(6, 'Removed'), navArticle(7, 'Moved Up')] },
+  ];
+  const marked = () =>
+    markNavigationNodesWithEffectiveDates(
+      navTree(),
+      collectAddedNodeDates(renumberedRaw),
+      collectRemovedAndRenumberedNodes(renumberedRaw)
+    );
+  const articles = (nodes: any[]) => nodes[0].children.map((n: any) => [n.number, n.title, n.path]);
+
+  it('finds the nodes a revision removes and the new numbers it gives', () => {
+    expect(Object.fromEntries(collectRemovedAndRenumberedNodes(renumberedRaw))).toEqual({
+      'art-6': { effective_until: '2025-06-16' },
+      'art-7': { revised_numbers: [{ effective_date: '2025-06-16', number: '6' }] },
+    });
+  });
+
+  it('keeps the original numbers before the revision', () => {
+    expect(articles(navigationNodesInForce(marked(), '2025-03-10'))).toEqual(articles(navTree()));
+  });
+
+  it('leaves out the removed node and shows the new number from the revision date', () => {
+    const expected = [
+      ['9.33.6.5', '9.33.6.5 Kept', '/code/nbc.divBV2/9/33/6/5'],
+      ['9.33.6.6', '9.33.6.6 Moved Up', '/code/nbc.divBV2/9/33/6/6'],
+    ];
+    expect(articles(navigationNodesInForce(marked(), '2025-06-16'))).toEqual(expected);
+    expect(articles(navigationNodesInForce(marked(), null))).toEqual(expected);
   });
 });

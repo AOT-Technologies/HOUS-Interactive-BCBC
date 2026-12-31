@@ -554,9 +554,22 @@ export function resolvePartAppendixForEffectiveDate<T extends PartAppendixNode>(
   };
 }
 
-export interface DatedNavigationNode {
+export interface RevisedNumber {
+  effective_date: string;
+  number: string;
+}
+
+export interface NavigationNodeRevisions {
+  effective_until?: string;
+  revised_numbers?: RevisedNumber[];
+}
+
+export interface DatedNavigationNode extends NavigationNodeRevisions {
   id: string;
   effective_from?: string;
+  number?: string;
+  title?: string;
+  path?: string;
   children?: DatedNavigationNode[];
 }
 
@@ -610,44 +623,101 @@ export function collectAddedNodeDates(raw: unknown): Map<string, string> {
   return dates;
 }
 
+function removedOrRenumbered(node: Record<string, unknown>): NavigationNodeRevisions | undefined {
+  const revisions = node.revisions;
+  if (!Array.isArray(revisions)) return undefined;
+  const later = revisions
+    .filter((revision) => revision?.type === 'revision' && revision?.effective_date)
+    .sort((a, b) => String(a.effective_date).localeCompare(String(b.effective_date)));
+  const removed = later.find((revision) => revision.deleted);
+  const revisedNumbers = later
+    .filter((revision) => !revision.deleted && revision.number != null && revision.number !== '')
+    .map((revision) => ({ effective_date: String(revision.effective_date), number: String(revision.number) }))
+    .filter((revision) => revision.number !== String(node.number ?? ''));
+  if (!removed && revisedNumbers.length === 0) return undefined;
+  return {
+    ...(removed ? { effective_until: String(removed.effective_date) } : {}),
+    ...(revisedNumbers.length > 0 ? { revised_numbers: revisedNumbers } : {}),
+  };
+}
+
+export function collectRemovedAndRenumberedNodes(raw: unknown): Map<string, NavigationNodeRevisions> {
+  const changes = new Map<string, NavigationNodeRevisions>();
+  const visit = (value: unknown): void => {
+    if (Array.isArray(value)) {
+      value.forEach(visit);
+      return;
+    }
+    if (!value || typeof value !== 'object') return;
+    const node = value as Record<string, unknown>;
+    if (typeof node.id === 'string' && !changes.has(node.id)) {
+      const change = removedOrRenumbered(node);
+      if (change) changes.set(node.id, change);
+    }
+    Object.values(node).forEach(visit);
+  };
+  visit(raw);
+  return changes;
+}
+
 export function markNavigationNodesWithEffectiveDates<T extends DatedNavigationNode>(
   nodes: T[],
-  dates: Map<string, string>
+  dates: Map<string, string>,
+  revisions: Map<string, NavigationNodeRevisions> = new Map()
 ): T[] {
   return nodes.map((node) => {
     const date = dates.get(node.id);
     const children = node.children
-      ? markNavigationNodesWithEffectiveDates(node.children as T[], dates)
+      ? markNavigationNodesWithEffectiveDates(node.children as T[], dates, revisions)
       : undefined;
     return {
       ...node,
       ...(date ? { effective_from: date } : {}),
+      ...(revisions.get(node.id) || {}),
       ...(children ? { children } : {}),
     };
   });
+}
+
+function replaceLastSegment(value: string, separator: string, segment: string): string {
+  const index = value.lastIndexOf(separator);
+  return index < 0 ? segment : `${value.slice(0, index + 1)}${segment}`;
+}
+
+function withNumberInForce<T extends DatedNavigationNode>(node: T, date?: string | null): T {
+  const inForce = (node.revised_numbers || []).filter((revision) => !date || revision.effective_date <= date);
+  const revised = inForce[inForce.length - 1];
+  if (!revised || !node.number) return node;
+  const oldSegment = node.number.slice(node.number.lastIndexOf('.') + 1);
+  const number = replaceLastSegment(node.number, '.', revised.number);
+  const title = node.title?.startsWith(`${node.number} `)
+    ? `${number}${node.title.slice(node.number.length)}`
+    : node.title;
+  const path = node.path?.endsWith(`/${oldSegment}`) ? replaceLastSegment(node.path, '/', revised.number) : node.path;
+  return { ...node, number, title, path };
 }
 
 export function navigationNodesInForce<T extends DatedNavigationNode>(
   nodes: T[],
   date?: string | null
 ): T[] {
-  if (!date) return nodes;
   let changed = false;
   const kept: T[] = [];
   for (const node of nodes) {
-    if (node.effective_from && node.effective_from > date) {
+    if (
+      (date && node.effective_from && node.effective_from > date) ||
+      (node.effective_until && (!date || node.effective_until <= date))
+    ) {
       changed = true;
       continue;
     }
-    if (node.children && node.children.length > 0) {
-      const children = navigationNodesInForce(node.children as T[], date);
-      if (children !== node.children) {
-        changed = true;
-        kept.push({ ...node, children });
-        continue;
-      }
+    let current = withNumberInForce(node, date);
+    if (current.children && current.children.length > 0) {
+      const children = navigationNodesInForce(current.children as T[], date);
+      if (children !== current.children) current = { ...current, children };
     }
-    kept.push(node);
+    if (current !== node) changed = true;
+    kept.push(current);
   }
   return changed ? kept : nodes;
 }
