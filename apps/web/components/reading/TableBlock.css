@@ -598,6 +598,7 @@
 .table-block[id="nbc.divB.part4.sect1.subsect5.art3.table1"] .table-block__notes-title,
 .table-block[id="nbc.divB.part4.sect1.subsect5.art9.table1"] .table-block__notes-title,
 .table-block[id="nbc.divB.part4.sect1.subsect5.art11.table1"] .table-block__notes-title,
+.table-block[id="nbc.divB.part4.sect1.subsect6.art5.table1"] .table-block__notes-title,
 .table-block[id="nbc.divB.part4.sect1.subsect8.art18.table1"] .table-block__notes-title,
 .table-block[id="nbc.divB.part4.appendix.appnote42.table1"] .table-block__notes-title,
 .table-block[id="nbc.divB.part6.sect10.subsect1.art1.table1"] .table-block__notes-title,
@@ -1897,4 +1898,10 @@
   .table-block__body-viewport {
     max-height: 200px;
   }
+}
+.table-block[id="nbc.divB.part4.sect1.subsect6.art10.table1"] .equation-block--block .equation-block__mathml {
+  overflow: hidden;
+}
+.table-block[id="nbc.divB.part4.sect1.subsect6.art10.table1"] .equation-block--block .equation-block__mathml mjx-container[jax='CHTML'] {
+  font-size: 0.9rem;
 }

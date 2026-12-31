@@ -371,6 +371,711 @@
             </modify>
         </amendment>
 
+        <amendment id="bc-189" sequence="3.38"
+                   description="Correct formatting at Table 4.1.6.2.-A title">
+            <target type="child-element" parent-id="nbc.divB.part4.sect1.subsect6.art2.table1"
+                    element-name="title" position="1"/>
+            <replace>
+                <new-content source="bc">
+                    <title>Importance Factor for Snow Load, IS</title>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-190" sequence="3.381"
+                   description="Correct formatting at Sentence 4.1.6.5.(1)">
+            <target type="canonical-id" id="eg02639a"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <equation type="display" xml:id="eg02639a" html-src="graphics/eg/026/eg02639a">
+                        <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mtable columnalign="left" displaystyle="true"><mtr><mtd><msub>
+                              <mrow>
+                                 <mi>C</mi>
+                              </mrow>
+                              <mrow>
+                                 <mi>a</mi>
+                              </mrow>
+                           </msub>
+                           <mo>=</mo>
+                           <msub>
+                              <mrow>
+                                 <mi>C</mi>
+                              </mrow>
+                              <mrow>
+                                 <mi>a</mi>
+                                 <mn>0</mn>
+                              </mrow>
+                           </msub>
+                           <mo>-</mo>
+                           <mtext>(</mtext>
+                           <msub>
+                              <mrow>
+                                 <mi>C</mi>
+                              </mrow>
+                              <mrow>
+                                 <mi>a</mi>
+                                 <mn>0</mn>
+                              </mrow>
+                           </msub>
+                           <mo>-</mo>
+                           <mn>1</mn>
+                           <mtext>)(</mtext>
+                           <mi>x</mi>
+                           <mo>/</mo>
+                           <msub>
+                              <mrow>
+                                 <mi>x</mi>
+                              </mrow>
+                              <mrow>
+                                 <mi>d</mi>
+                              </mrow>
+                           </msub>
+                           <mtext>)</mtext>
+                           <mspace width="0.5em"/>
+                           <mspace width="0.5em"/>
+                           <mi>for</mi>
+                           <mspace width="0.5em"/>
+                           <mspace width="0.5em"/>
+                           <mn>0</mn>
+                           <mo>≤</mo>
+                           <mi>x</mi>
+                           <mo>≤</mo>
+                           <msub>
+                              <mrow>
+                                 <mi>x</mi>
+                              </mrow>
+                              <mrow>
+                                 <mi>d</mi>
+                              </mrow>
+                           </msub>
+                           <mtext>,</mtext></mtd></mtr><mtr><mtd><mi>or</mi></mtd></mtr><mtr><mtd><msub>
+                              <mrow>
+                                 <mi>C</mi>
+                              </mrow>
+                              <mrow>
+                                 <mi>a</mi>
+                              </mrow>
+                           </msub>
+                           <mo>=</mo>
+                           <mn>1.0</mn>
+                           <mspace width="0.5em"/>
+                           <mi>for</mi>
+                           <mspace width="0.5em"/>
+                           <mi>x</mi>
+                           <mo>&gt;</mo>
+                           <msub>
+                              <mrow>
+                                 <mi>x</mi>
+                              </mrow>
+                              <mrow>
+                                 <mi>d</mi>
+                              </mrow>
+                           </msub></mtd></mtr></mtable></math>
+                     </equation>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-191" sequence="3.382"
+                   description="Correct formatting at Sentence 4.1.6.5.(3)">
+            <target type="canonical-id" id="eg02641a"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <equation type="display" xml:id="eg02641a" html-src="graphics/eg/026/eg02641a">
+                        <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mtable columnalign="left" displaystyle="true"><mtr><mtd><msub>
+                              <mrow>
+                                 <mi>C</mi>
+                              </mrow>
+                              <mrow>
+                                 <mi>a</mi>
+                                 <mn>0</mn>
+                              </mrow>
+                           </msub>
+                           <mo>=</mo>
+                           <mi>β</mi>
+                           <mfrac>
+                              <mrow>
+                                 <mi>γ</mi>
+                                 <mi>h</mi>
+                              </mrow>
+                              <mrow>
+                                 <msub>
+                                    <mrow>
+                                       <mi>C</mi>
+                                    </mrow>
+                                    <mrow>
+                                       <mi>b</mi>
+                                    </mrow>
+                                 </msub>
+                                 <msub>
+                                    <mrow>
+                                       <mi>S</mi>
+                                    </mrow>
+                                    <mrow>
+                                       <mi>s</mi>
+                                    </mrow>
+                                 </msub>
+                              </mrow>
+                           </mfrac></mtd></mtr><mtr><mtd><mi>and</mi></mtd></mtr><mtr><mtd><msub>
+                              <mrow>
+                                 <mi>C</mi>
+                              </mrow>
+                              <mrow>
+                                 <mi>a</mi>
+                                 <mn>0</mn>
+                              </mrow>
+                           </msub>
+                           <mo>=</mo>
+                           <mfrac>
+                              <mrow>
+                                 <mi>F</mi>
+                              </mrow>
+                              <mrow>
+                                 <msub>
+                                    <mrow>
+                                       <mi>C</mi>
+                                    </mrow>
+                                    <mrow>
+                                       <mi>b</mi>
+                                    </mrow>
+                                 </msub>
+                              </mrow>
+                           </mfrac></mtd></mtr></mtable></math>
+                     </equation>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-192" sequence="3.383"
+                   description="Correct formatting at Sentence 4.1.6.5.(4)">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect6.art5.sent4"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <sentence xml:id="nbc.divB.part4.sect1.subsect6.art5.sent4"
+                              number="4"
+                              vendor-id="es013696">
+                       <text>Where h ≥<measurement units="metric"> 5 m</measurement>, the value of C<sub>a0</sub> for
+                    Case I is permitted to be taken as <equation type="display" html-src="graphics/eg/027/eg02762a1">
+                             <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mtable columnalign="left" displaystyle="true"><mtr><mtd><msub>
+                                   <mrow>
+                                      <mi>C</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>a</mi>
+                                      <mn>0</mn>
+                                   </mrow>
+                                </msub>
+                                <mo>=</mo>
+                                <mo>(</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mn>25</mn>
+                                      <mo>-</mo>
+                                      <mi>h</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mn>20</mn>
+                                   </mrow>
+                                </mfrac>
+                                <mo>)</mo>
+                                <mo>(</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mi>F</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <msub>
+                                         <mrow>
+                                            <mi>C</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>b</mi>
+                                         </mrow>
+                                      </msub>
+                                   </mrow>
+                                </mfrac>
+                                <mo>-</mo>
+                                <mn>1</mn>
+                                <mo>)</mo>
+                                <mo>+</mo>
+                                <mn>1</mn>
+                                <mspace width="0.5em"/>
+                                <mi>for</mi>
+                                <mspace width="0.5em"/>
+                                <mn>5</mn>
+                                <mspace width="0.5em"/>
+                                <mi>m</mi>
+                                <mo>≤</mo>
+                                <mi>h</mi>
+                                <mo>≤</mo>
+                                <mn>25</mn>
+                                <mspace width="0.5em"/>
+                                <mi>m</mi>
+                                <mtext>,</mtext>
+                                <mspace width="0.5em"/>
+                                <mi>and</mi></mtd></mtr><mtr><mtd><msub>
+                                   <mrow>
+                                      <mi>C</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>a</mi>
+                                      <mn>0</mn>
+                                   </mrow>
+                                </msub>
+                                <mspace width="0.5em"/>
+                                <mo>=</mo>
+                                <mn>1</mn>
+                                <mspace width="0.5em"/>
+                                <mi>for</mi>
+                                <mspace width="0.5em"/>
+                                <mi>h</mi>
+                                <mo>&gt;</mo>
+                                <mn>25</mn>
+                                <mspace width="0.5em"/>
+                                <mi>m</mi></mtd></mtr></mtable></math>
+                          </equation>
+                       </text>
+                    </sentence>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-193" sequence="3.384"
+                   description="Correct formatting at Table 4.1.6.5.-A row6">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect6.art5.table1.row6"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part4.sect1.subsect6.art5.table1.row6" valign="middle">
+                       <entry rowspan="3">x&gt; 10h′</entry>
+                       <entry align="left" rowsep="0">1.0 for unexposed roof areas</entry>
+                       <entry rowspan="3">f(α)</entry>
+                       <entry rowspan="3">1.0</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-194" sequence="3.385"
+                   description="Correct formatting at Subclause 4.1.6.10.(4)(b)(i)">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect6.art10.sent4.clause2.subclause1"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <subclause xml:id="nbc.divB.part4.sect1.subsect6.art10.sent4.clause2.subclause1"
+                               number="1"
+                               vendor-id="es014406b1">
+                       <text>for the part of the roof between the peak and point where the
+                    slope α = 30°, taken as<equation type="display" html-src="graphics/eg/026/eg02648a">
+                             <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mtable columnalign="left" displaystyle="true"><mtr><mtd><msub>
+                                   <mrow>
+                                      <mi>C</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>a</mi>
+                                   </mrow>
+                                </msub>
+                                <mo>=</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mi>xh</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mn>0.06</mn>
+                                      <msub>
+                                         <mrow>
+                                            <mi>C</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>b</mi>
+                                         </mrow>
+                                      </msub>
+                                      <msub>
+                                         <mrow>
+                                            <mi>x</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mn>30</mn>
+                                         </mrow>
+                                      </msub>
+                                      <mi>b</mi>
+                                   </mrow>
+                                </mfrac>
+                                <mspace width="0.5em"/>
+                                <mi>for</mi>
+                                <mspace width="0.5em"/>
+                                <mn>0.05</mn>
+                                <mo>&lt;</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mi>h</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>b</mi>
+                                   </mrow>
+                                </mfrac>
+                                <mo>≤</mo>
+                                <mn>0.12</mn>
+                                <mtext>,</mtext>
+                                <mspace width="0.5em"/>
+                                <mi>and</mi></mtd></mtr><mtr><mtd><msub>
+                                   <mrow>
+                                      <mi>C</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>a</mi>
+                                   </mrow>
+                                </msub>
+                                <mo>=</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mn>2</mn>
+                                      <mi>x</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <msub>
+                                         <mrow>
+                                            <mi>C</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>b</mi>
+                                         </mrow>
+                                      </msub>
+                                      <msub>
+                                         <mrow>
+                                            <mi>x</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mn>30</mn>
+                                         </mrow>
+                                      </msub>
+                                   </mrow>
+                                </mfrac>
+                                <mspace width="0.5em"/>
+                                <mi>for</mi>
+                                <mspace width="0.5em"/>
+                                <mfrac>
+                                   <mrow>
+                                      <mi>h</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>b</mi>
+                                   </mrow>
+                                </mfrac>
+                                <mo>&gt;</mo>
+                                <mn>0.1</mn>
+                                <mn>2</mn></mtd></mtr></mtable></math>
+                          </equation>where<list type="variable">
+                             <item>
+                                <variable>x, h, b</variable>
+                                <description>= as specified in <ref type="internal"
+                                        target="nbc.divB.part4.sect1.subsect6.art10.sent2"
+                                        display-type="short"/>, and</description>
+                             </item>
+                             <item>
+                                <variable>x<sub>30</sub>
+                                </variable>
+                                <description>= value of x where the slope α = 30°, and</description>
+                             </item>
+                          </list>
+                       </text>
+                    </subclause>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-195" sequence="3.386"
+                   description="Correct formatting at Subclause 4.1.6.10.(4)(b)(ii)">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect6.art10.sent4.clause2.subclause2"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <subclause xml:id="nbc.divB.part4.sect1.subsect6.art10.sent4.clause2.subclause2"
+                               number="2"
+                               vendor-id="es014406b2">
+                       <text>for the part of the roof where the slope α &gt; 30°, taken as<equation type="display" html-src="graphics/eg/026/eg02649a">
+                             <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mtable columnalign="left" displaystyle="true"><mtr><mtd><msub>
+                                   <mrow>
+                                      <mi>C</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>a</mi>
+                                   </mrow>
+                                </msub>
+                                <mo>=</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mi>h</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mn>0.06</mn>
+                                      <msub>
+                                         <mrow>
+                                            <mi>C</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>b</mi>
+                                         </mrow>
+                                      </msub>
+                                      <mi>b</mi>
+                                   </mrow>
+                                </mfrac>
+                                <mspace width="0.5em"/>
+                                <mi>for</mi>
+                                <mspace width="0.5em"/>
+                                <mn>0.05</mn>
+                                <mo>&lt;</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mi>h</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>b</mi>
+                                   </mrow>
+                                </mfrac>
+                                <mo>≤</mo>
+                                <mn>0.12</mn>
+                                <mtext>,</mtext>
+                                <mspace width="0.5em"/>
+                                <mi>and</mi></mtd></mtr><mtr><mtd><msub>
+                                   <mrow>
+                                      <mi>C</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>a</mi>
+                                   </mrow>
+                                </msub>
+                                <mo>=</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mn>2</mn>
+                                   </mrow>
+                                   <mrow>
+                                      <msub>
+                                         <mrow>
+                                            <mi>C</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>b</mi>
+                                         </mrow>
+                                      </msub>
+                                   </mrow>
+                                </mfrac>
+                                <mspace width="0.5em"/>
+                                <mi>for</mi>
+                                <mspace width="0.5em"/>
+                                <mfrac>
+                                   <mrow>
+                                      <mi>h</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>b</mi>
+                                   </mrow>
+                                </mfrac>
+                                <mo>&gt;</mo>
+                                <mn>0.12</mn></mtd></mtr></mtable></math>
+                          </equation>
+                       </text>
+                    </subclause>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-196" sequence="3.387"
+                   description="Correct formatting at Sentence 4.1.6.12.(2)">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect6.art12.sent2"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <sentence xml:id="nbc.divB.part4.sect1.subsect6.art12.sent2"
+                              number="2"
+                              vendor-id="es014416">
+                       <text>For case II (see <ref type="internal"
+                               target="nbc.divB.part4.sect1.subsect6.art12.figure1"
+                               display-type="long"/>),  the accumulation
+                    factor, C<sub>a</sub>, shall be calculated as follows:<equation type="display" html-src="graphics/eg/026/eg02645a">
+                             <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mtable columnalign="left" displaystyle="true"><mtr><mtd><msub>
+                                   <mrow>
+                                      <mi>C</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>a</mi>
+                                   </mrow>
+                                </msub>
+                                <mo>=</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mn>1</mn>
+                                   </mrow>
+                                   <mrow>
+                                      <msub>
+                                         <mrow>
+                                            <mi>C</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>b</mi>
+                                         </mrow>
+                                      </msub>
+                                   </mrow>
+                                </mfrac>
+                                <mspace width="0.5em"/>
+                                <mi>for</mi>
+                                <mspace width="0.5em"/>
+                                <mn>0</mn>
+                                <mo>&lt;</mo>
+                                <mi>x</mi>
+                                <mo>≤</mo>
+                                <mi>b</mi>
+                                <mo>/</mo>
+                                <mn>4</mn>
+                                <mtext>,</mtext>
+                                <mspace width="0.5em"/>
+                                <mi>and</mi></mtd></mtr><mtr><mtd><msub>
+                                   <mrow>
+                                      <mi>C</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>a</mi>
+                                   </mrow>
+                                </msub>
+                                <mo>=</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mn>0.5</mn>
+                                   </mrow>
+                                   <mrow>
+                                      <msub>
+                                         <mrow>
+                                            <mi>C</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>b</mi>
+                                         </mrow>
+                                      </msub>
+                                   </mrow>
+                                </mfrac>
+                                <mspace width="0.5em"/>
+                                <mi>for</mi>
+                                <mspace width="0.5em"/>
+                                <mi>b</mi>
+                                <mo>/</mo>
+                                <mn>4</mn>
+                                <mo>&lt;</mo>
+                                <mi>x</mi>
+                                <mo>≤</mo>
+                                <mi>b</mi>
+                                <mo>/</mo>
+                                <mn>2</mn></mtd></mtr></mtable></math>
+                          </equation>where<list type="variable">
+                             <item>
+                                <variable>x</variable>
+                                <description>= horizontal distance from the bottom of the valley, and</description>
+                             </item>
+                             <item>
+                                <variable>b</variable>
+                                <description>= twice the horizontal distance between the bottom of the
+                    valley and the peak of the roof surface in question.</description>
+                             </item>
+                          </list>
+                       </text>
+                    </sentence>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-197" sequence="3.388"
+                   description="Correct formatting at Sentence 4.1.6.12.(3)">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect6.art12.sent3"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <sentence xml:id="nbc.divB.part4.sect1.subsect6.art12.sent3"
+                              number="3"
+                              vendor-id="es014417">
+                       <text>For case III (see <ref type="internal"
+                               target="nbc.divB.part4.sect1.subsect6.art12.figure1"
+                               display-type="long"/>), C<sub>a</sub> shall be calculated as follows:<equation type="display" html-src="graphics/eg/026/eg02646a">
+                             <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mtable columnalign="left" displaystyle="true"><mtr><mtd><msub>
+                                   <mrow>
+                                      <mi>C</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>a</mi>
+                                   </mrow>
+                                </msub>
+                                <mo>=</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mn>1.5</mn>
+                                   </mrow>
+                                   <mrow>
+                                      <msub>
+                                         <mrow>
+                                            <mi>C</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>b</mi>
+                                         </mrow>
+                                      </msub>
+                                   </mrow>
+                                </mfrac>
+                                <mspace width="0.5em"/>
+                                <mi>for</mi>
+                                <mspace width="0.5em"/>
+                                <mn>0</mn>
+                                <mo>&lt;</mo>
+                                <mi>x</mi>
+                                <mo>≤</mo>
+                                <mi>b</mi>
+                                <mo>/</mo>
+                                <mn>8</mn>
+                                <mtext>,</mtext>
+                                <mspace width="0.5em"/>
+                                <mi>and</mi></mtd></mtr><mtr><mtd><msub>
+                                   <mrow>
+                                      <mi>C</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>a</mi>
+                                   </mrow>
+                                </msub>
+                                <mo>=</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mn>0.5</mn>
+                                   </mrow>
+                                   <mrow>
+                                      <msub>
+                                         <mrow>
+                                            <mi>C</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>b</mi>
+                                         </mrow>
+                                      </msub>
+                                   </mrow>
+                                </mfrac>
+                                <mspace width="0.5em"/>
+                                <mi>for</mi>
+                                <mspace width="0.5em"/>
+                                <mi>b</mi>
+                                <mo>/</mo>
+                                <mn>8</mn>
+                                <mo>&lt;</mo>
+                                <mi>x</mi>
+                                <mo>≤</mo>
+                                <mi>b</mi>
+                                <mo>/</mo>
+                                <mn>2</mn></mtd></mtr></mtable></math>
+                          </equation>where<list type="variable">
+                             <item>
+                                <variable>x, b</variable>
+                                <description>= as specified in <ref type="internal"
+                                        target="nbc.divB.part4.sect1.subsect6.art12.sent2"
+                                        display-type="short"/>.</description>
+                             </item>
+                          </list>
+                       </text>
+                    </sentence>
+                </new-content>
+            </replace>
+        </amendment>
+
         <amendment id="bc-160" sequence="3.4"
                    description="Correct content at Sentence 4.1.8.1.(11)">
             <target type="canonical-id" id="nbc.divB.part4.sect1.subsect8.art1.sent11"/>
@@ -1016,6 +1721,363 @@ system components.</item>
                         <entry>C<sub>a</sub><lb/>Upwind Side</entry>
                         <entry valign="middle">C<sub>a</sub><lb/>Downwind Side</entry>
                         <entry valign="middle">C<sub>a</sub><lb/>Downwind Side</entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-198" sequence="4.62"
+                   description="Correct formatting at Table 4.1.6.10. row5">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect6.art10.table1.row5"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part4.sect1.subsect6.art10.table1.row5"
+                         valign="middle">
+                       <entry rowspan="3">Case II</entry>
+                       <entry rowsep="1">Slope at edge ≤ 30°<lb/>h/b &gt; 0.05<lb/>all values of x</entry>
+                       <entry>1.0</entry>
+                       <entry>0.0</entry>
+                       <entry rowsep="1">
+                          <equation type="display" html-src="graphics/eg/026/eg02651a">
+                             <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mtable columnalign="left" displaystyle="true"><mtr><mtd><msub>
+                                   <mrow>
+                                      <mi>C</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>a</mi>
+                                   </mrow>
+                                </msub>
+                                <mo>=</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mi>xh</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mn>0.03</mn>
+                                      <msub>
+                                         <mrow>
+                                            <mi>C</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>b</mi>
+                                         </mrow>
+                                      </msub>
+                                      <msup>
+                                         <mrow>
+                                            <mi>b</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mn>2</mn>
+                                         </mrow>
+                                      </msup>
+                                   </mrow>
+                                </mfrac>
+                                <mspace width="0.5em"/>
+                                <mi>for</mi>
+                                <mspace width="0.5em"/>
+                                <mfrac>
+                                   <mrow>
+                                      <mi>h</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>b</mi>
+                                   </mrow>
+                                </mfrac>
+                                <mo>≤</mo>
+                                <mn>0.12</mn></mtd></mtr><mtr><mtd><msub>
+                                   <mrow>
+                                      <mi>C</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>a</mi>
+                                   </mrow>
+                                </msub>
+                                <mo>=</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mn>4</mn>
+                                      <mi>x</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <msub>
+                                         <mrow>
+                                            <mi>C</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>b</mi>
+                                         </mrow>
+                                      </msub>
+                                      <mi>b</mi>
+                                   </mrow>
+                                </mfrac>
+                                <mspace width="0.5em"/>
+                                <mi>for</mi>
+                                <mspace width="0.5em"/>
+                                <mfrac>
+                                   <mrow>
+                                      <mi>h</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>b</mi>
+                                   </mrow>
+                                </mfrac>
+                                <mo>&gt;</mo>
+                                <mn>0.12</mn></mtd></mtr></mtable></math>
+                          </equation>
+                       </entry>
+                       <entry rowspan="3">
+                          <equation type="display" html-src="graphics/eg/026/eg02652a">
+                             <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                                <msub>
+                                   <mrow>
+                                      <mi>C</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>a</mi>
+                                   </mrow>
+                                </msub>
+                                <mo>(</mo>
+                                <mi>x</mi>
+                                <mtext>,</mtext>
+                                <mi>y</mi>
+                                <mo>)</mo>
+                                <mo>=</mo>
+                                <msub>
+                                   <mrow>
+                                      <mi>C</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>a</mi>
+                                   </mrow>
+                                </msub>
+                                <mo>(</mo>
+                                <mi>x</mi>
+                                <mtext>,</mtext>
+                                <mn>0</mn>
+                                <mo>)</mo>
+                                <mo>(</mo>
+                                <mn>1</mn>
+                                <mo>-</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mi>y</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>r</mi>
+                                   </mrow>
+                                </mfrac>
+                                <mo>)</mo>
+                             </math>
+                          </equation>
+                       </entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-199" sequence="4.63"
+                   description="Correct formatting at Table 4.1.6.10. row6">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect6.art10.table1.row6"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part4.sect1.subsect6.art10.table1.row6"
+                         valign="middle">
+                       <entry rowsep="1">Slope at edge &gt; 30°<lb/>h/b &gt; 0.05<lb/>0 &lt; x &lt; x<sub>30</sub>
+                       </entry>
+                       <entry>1.0</entry>
+                       <entry>0.0</entry>
+                       <entry rowsep="1">
+                          <equation type="display" html-src="graphics/eg/026/eg02653a">
+                             <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mtable columnalign="left" displaystyle="true"><mtr><mtd><msub>
+                                   <mrow>
+                                      <mi>C</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>a</mi>
+                                   </mrow>
+                                </msub>
+                                <mo>=</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mi>xh</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mn>0.06</mn>
+                                      <msub>
+                                         <mrow>
+                                            <mi>C</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>b</mi>
+                                         </mrow>
+                                      </msub>
+                                      <msub>
+                                         <mrow>
+                                            <mi>x</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mn>30</mn>
+                                         </mrow>
+                                      </msub>
+                                      <mi>b</mi>
+                                   </mrow>
+                                </mfrac>
+                                <mspace width="0.5em"/>
+                                <mi>for</mi>
+                                <mspace width="0.5em"/>
+                                <mfrac>
+                                   <mrow>
+                                      <mi>h</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>b</mi>
+                                   </mrow>
+                                </mfrac>
+                                <mo>≤</mo>
+                                <mn>0.12</mn></mtd></mtr><mtr><mtd><msub>
+                                   <mrow>
+                                      <mi>C</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>a</mi>
+                                   </mrow>
+                                </msub>
+                                <mo>=</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mn>2</mn>
+                                      <mi>x</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <msub>
+                                         <mrow>
+                                            <mi>C</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>b</mi>
+                                         </mrow>
+                                      </msub>
+                                      <msub>
+                                         <mrow>
+                                            <mi>x</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mn>30</mn>
+                                         </mrow>
+                                      </msub>
+                                   </mrow>
+                                </mfrac>
+                                <mspace width="0.5em"/>
+                                <mi>for</mi>
+                                <mspace width="0.5em"/>
+                                <mfrac>
+                                   <mrow>
+                                      <mi>h</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>b</mi>
+                                   </mrow>
+                                </mfrac>
+                                <mo>&gt;</mo>
+                                <mn>0.1</mn>
+                                <mn>2</mn></mtd></mtr></mtable></math>
+                          </equation>
+                       </entry>
+                    </row>
+                </new-content>
+            </replace>
+        </amendment>
+
+        <amendment id="bc-200" sequence="4.64"
+                   description="Correct formatting at Table 4.1.6.10. row7">
+            <target type="canonical-id" id="nbc.divB.part4.sect1.subsect6.art10.table1.row7"/>
+            <replace preserve-references="true">
+                <new-content source="bc">
+                    <row xml:id="nbc.divB.part4.sect1.subsect6.art10.table1.row7">
+                       <entry valign="middle" rowsep="0">Slope at edge &gt; 30°<lb/>h/b &gt; 0.05<lb/>x ≥ x<sub>30</sub>
+                       </entry>
+                       <entry valign="middle">1.0</entry>
+                       <entry valign="middle">0.0</entry>
+                       <entry valign="middle" rowsep="1">
+                          <equation type="display" html-src="graphics/eg/026/eg02655a">
+                             <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mtable columnalign="left" displaystyle="true"><mtr><mtd><msub>
+                                   <mrow>
+                                      <mi>C</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>a</mi>
+                                   </mrow>
+                                </msub>
+                                <mo>=</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mi>h</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mn>0.06</mn>
+                                      <msub>
+                                         <mrow>
+                                            <mi>C</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>b</mi>
+                                         </mrow>
+                                      </msub>
+                                      <mi>b</mi>
+                                   </mrow>
+                                </mfrac>
+                                <mspace width="0.5em"/>
+                                <mi>for</mi>
+                                <mspace width="0.5em"/>
+                                <mfrac>
+                                   <mrow>
+                                      <mi>h</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>b</mi>
+                                   </mrow>
+                                </mfrac>
+                                <mo>≤</mo>
+                                <mn>0</mn>
+                                <mn>.12</mn></mtd></mtr><mtr><mtd><msub>
+                                   <mrow>
+                                      <mi>C</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>a</mi>
+                                   </mrow>
+                                </msub>
+                                <mo>=</mo>
+                                <mfrac>
+                                   <mrow>
+                                      <mn>2</mn>
+                                   </mrow>
+                                   <mrow>
+                                      <msub>
+                                         <mrow>
+                                            <mi>C</mi>
+                                         </mrow>
+                                         <mrow>
+                                            <mi>b</mi>
+                                         </mrow>
+                                      </msub>
+                                   </mrow>
+                                </mfrac>
+                                <mspace width="0.5em"/>
+                                <mi>for</mi>
+                                <mspace width="0.5em"/>
+                                <mfrac>
+                                   <mrow>
+                                      <mi>h</mi>
+                                   </mrow>
+                                   <mrow>
+                                      <mi>b</mi>
+                                   </mrow>
+                                </mfrac>
+                                <mo>&gt;</mo>
+                                <mn>0.12</mn></mtd></mtr></mtable></math>
+                          </equation>
+                       </entry>
                     </row>
                 </new-content>
             </replace>

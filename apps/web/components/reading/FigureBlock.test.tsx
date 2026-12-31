@@ -163,4 +163,29 @@ describe('FigureBlock', () => {
       expect(img?.getAttribute('alt')).toBe('Schedule A form');
     });
   });
+
+  describe('forming part', () => {
+    it('links Sentence 4.1.6.6.(1) under Figure 4.1.6.5.-A', () => {
+      const prefix = 'nbc.divB.part4.sect1.subsect6';
+      const figure = {
+        ...baseFigure,
+        id: `${prefix}.art5.figure1`,
+        forming_part: [
+          { type: 'internal', target: `${prefix}.art5.sent1` },
+          { type: 'internal', target: `${prefix}.art5.sent3` },
+          { type: 'internal', target: `${prefix}.art5` },
+          { type: 'internal', target: `${prefix}.art6.sent1` },
+        ],
+      } as any;
+
+      const { container } = render(<FigureBlock figure={figure} />);
+
+      const formingPart = container.querySelector('.figure-block__forming-part');
+      expect(formingPart?.textContent).toBe(
+        'Forming Part of Sentence 4.1.6.5.(1), Sentence 4.1.6.5.(3), Article 4.1.6.5., and Sentence 4.1.6.6.(1)'
+      );
+      const links = Array.from(formingPart?.querySelectorAll('.cross-reference-link') ?? []);
+      expect(links.map((link) => link.textContent)).toEqual(['Sentence 4.1.6.6.(1)']);
+    });
+  });
 });

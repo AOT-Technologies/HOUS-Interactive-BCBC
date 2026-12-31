@@ -779,6 +779,7 @@ const COLUMN_WIDTHS_REM_BY_TABLE_ID: Record<string, number[]> = {
   'nbc.divB.appendixC.table2': [12.5, 5.5, 5.5, 5.5, 5.5, 5.5, 7.98, 5.6, 6.8, 5.5, 5.5, 6, 9.6, 5.5, 5.5, 5.5, 5.5],
   'nbc.divBV2.part9.sect15.subsect4.art2.table1': [13, 10, 10, 10, 10, 10],
   'nbc.divBV2.part9.sect15.subsect4.art2.table2': [13, 9.5, 9.5, 9.5, 9.5, 9.5, 9.5],
+  'nbc.divB.part4.sect1.subsect6.art10.table1': [5, 8, 7.5, 5.5, 13.5, 11.5],
 };
 
 const REINFORCEMENT_SPACING_TABLE_IDS = new Set<string>([

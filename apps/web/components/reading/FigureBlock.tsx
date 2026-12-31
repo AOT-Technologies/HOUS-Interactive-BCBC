@@ -90,6 +90,8 @@ const FORMING_PART_TEXT_BY_FIGURE_ID: Record<string, string> = {
   'nbc.divB.part4.sect1.subsect7.art6.figure1': 'Forming Part of Sentence 4.1.7.6.(2) and Table 4.1.7.6.',
   'nbc.divB.part4.sect1.subsect7.art6.figure3': 'Forming Part of Sentences 4.1.7.6.(4), (7), (8) and (9)',
   'nbc.divB.part4.sect1.subsect7.art13.figure1': 'Forming Part of Clause 4.1.7.13.(3)(b)',
+  'nbc.divB.part4.sect1.subsect6.art5.figure1':
+    'Forming Part of Sentence 4.1.6.5.(1), Sentence 4.1.6.5.(3), Article 4.1.6.5., and [REF:internal:nbc.divB.part4.sect1.subsect6.art6.sent1:long:Sentence 4.1.6.6.(1)]',
 };
 
 function getFigureNoteNumber(noteId: string): string {
